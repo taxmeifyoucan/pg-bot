@@ -90,6 +90,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: feat: attestation arrivals per epoch and after the attestation deadline](https://github.com/ethpandaops/dora/pull/948#pullrequestreview-6058257603) - 2026-11-25
 * [Review] [Review on: feat: fall back to the beacon nodes' single attestation events behind a flag](https://github.com/ethpandaops/dora/pull/947#pullrequestreview-6058256782) - 2026-11-25
 * [Pull Request] [feat: show aggregates per slot and per epoch with their aggregators and timing](https://github.com/ethpandaops/dora/pull/949) - 2026-11-26
+* [Review] [Review on: feat: add a slot arrival endpoint to the API](https://github.com/ethpandaops/dora/pull/944#pullrequestreview-6098017722) - 2026-11-28
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392476841) - 2026-10-02
 

@@ -106,6 +106,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: fix potential attester slashing stall, doppelganger check and bid value overflow](https://github.com/status-im/nimbus-eth2/pull/9462#pullrequestreview-6005021769) - 2026-11-21
 * [Review] [Review on: Storage for blinded envelope](https://github.com/status-im/nimbus-eth2/pull/9454#pullrequestreview-6038135494) - 2026-11-24
 * [Review] [Review on: check block operation counts before sig verification](https://github.com/status-im/nimbus-eth2/pull/9468#pullrequestreview-6037363969) - 2026-11-24
+* [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6099893399) - 2026-11-28
+* [Pull Request] [update zlib to v1.4](https://github.com/status-im/nimbus-eth2/pull/9488) - 2026-11-28
+* [Pull Request] [schedule Hoodi Glamsterdam activation at epoch 143616](https://github.com/status-im/nimbus-eth2/pull/9487) - 2026-11-28
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

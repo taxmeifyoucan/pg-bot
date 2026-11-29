@@ -65,6 +65,9 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Review] [Review on: Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711#pullrequestreview-6052126741) - 2026-11-25
 * [Review] [Review on: Update EIP-7778: remove the contradictory restore-to-original discount example](https://github.com/ethereum/EIPs/pull/12625#pullrequestreview-6052000943) - 2026-11-25
 * [Commit] [Update EIP-8288: move the recursive STARK into the execution payload](https://github.com/ethereum/EIPs/commit/d27448e08f60513856bbe228ea7ce04f156209dc) - 2026-11-24
+* [Review] [Review on: Update EIP-7928: Name EIP-4788 as the omitted pre-execution call](https://github.com/ethereum/EIPs/pull/12742#pullrequestreview-6099468952) - 2026-11-28
+* [Pull Request] [Update EIP-8252: require processing the reorg, consider finality](https://github.com/ethereum/EIPs/pull/12739) - 2026-11-28
+* [Commit] [Update EIP-8252: require processing the reorg, consider finality](https://github.com/ethereum/EIPs/commit/1626e1f5e34407b955b546080d19732ad1f46d9a) - 2026-11-28
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

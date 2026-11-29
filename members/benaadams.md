@@ -524,6 +524,17 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf(core): accelerate single and batched Keccak on ARM64 (#16415)](https://github.com/NethermindEth/nethermind/commit/6ecf30b4335da5e85d74cd9cf5a7860f27720384) - 2026-11-26
 * [Review] [Review on: fix(sync): apply the newPayload encoding checks to block access lists from peers](https://github.com/NethermindEth/nethermind/pull/16451#pullrequestreview-6087650230) - 2026-11-27
 * [Review] [Review on: test(sync): verify flat healing across moving pivots and both layouts](https://github.com/NethermindEth/nethermind/pull/16450#pullrequestreview-6085725346) - 2026-11-27
+* [Review] [Review on: EIP-8369 Profile 2 on current master, with a claim replay payer fix](https://github.com/NethermindEth/nethermind/pull/16470#pullrequestreview-6096657766) - 2026-11-28
+* [Review] [Review on: EVM: serve registered storage-read calls without a child frame](https://github.com/NethermindEth/nethermind/pull/16467#pullrequestreview-6096657351) - 2026-11-28
+* [Review] [Review on: test(trace-store): fire the request timeout from the live trace instead of a 50 ms timer](https://github.com/NethermindEth/nethermind/pull/16477#pullrequestreview-6100481822) - 2026-11-28
+* [Review] [Review on: fix(beacon): keep the pre-beta.5 Gloas upgrade rule on Sepolia](https://github.com/NethermindEth/nethermind/pull/16476#pullrequestreview-6100481658) - 2026-11-28
+* [Review] [Review on: fix(network): stop dialing peers whose Status fails to decode](https://github.com/NethermindEth/nethermind/pull/16474#pullrequestreview-6099744776) - 2026-11-28
+* [Review] [Review on: perf(zkevm): fill the paired dispatch table in doubling copies](https://github.com/NethermindEth/nethermind/pull/16472#pullrequestreview-6099745542) - 2026-11-28
+* [Review] [Review on: ResolvedCodeMemo: answer a repeat of the last address without the probe](https://github.com/NethermindEth/nethermind/pull/16466#pullrequestreview-6096651624) - 2026-11-28
+* [Review] [Review on: refactor(consensus): remove Clique and the chains that run on it (Linea, JOC)](https://github.com/NethermindEth/nethermind/pull/14421#pullrequestreview-6096656237) - 2026-11-28
+* [Review] [Review on: perf(flat): keep catch-up sync off the persisted-snapshot tier and unblock its writers](https://github.com/NethermindEth/nethermind/pull/16413#pullrequestreview-6096651175) - 2026-11-28
+* [Review] [Review on: KeccakCache: size the host cache from NETHERMIND_KECCAK_CACHE_BITS](https://github.com/NethermindEth/nethermind/pull/16465#pullrequestreview-6096651477) - 2026-11-28
+* [Review] [Review on: FlatDb: make the carry-forward slot table's capacity configurable](https://github.com/NethermindEth/nethermind/pull/16468#pullrequestreview-6096651756) - 2026-11-28
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

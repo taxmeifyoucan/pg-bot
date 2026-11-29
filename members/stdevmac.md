@@ -781,6 +781,9 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(sync): apply the newPayload encoding checks to block access lists from peers](https://github.com/NethermindEth/nethermind/pull/16451#pullrequestreview-6089415486) - 2026-11-27
 * [Review] [Review on: test(sync): verify flat healing across moving pivots and both layouts](https://github.com/NethermindEth/nethermind/pull/16450#pullrequestreview-6089487108) - 2026-11-27
 * [Review] [Review on: refactor(beacon): share a thread-safe committee cache singleton](https://github.com/NethermindEth/nethermind/pull/16452#pullrequestreview-6089472214) - 2026-11-27
+* [Pull Request] [fix(beacon): keep the pre-beta.5 Gloas upgrade rule on Sepolia](https://github.com/NethermindEth/nethermind/pull/16476) - 2026-11-28
+* [Review] [Review on: perf(trie): parallelize bulk set on branch levels with missing children](https://github.com/NethermindEth/nethermind/pull/16454#pullrequestreview-6096291054) - 2026-11-28
+* [Commit] [test(runner): name shipped chainspec test cases by file name (#16441)](https://github.com/NethermindEth/nethermind/commit/ddde833cb2045664a7886cd0edf924aa838e8db1) - 2026-11-28
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

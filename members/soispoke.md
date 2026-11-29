@@ -27,6 +27,11 @@ Team: [ethresearch](https://ethresear.ch/u/soispoke/summary/)
 * [Pull Request] [Update EIP-7805: Skip IL transactions that don't fit by size](https://github.com/ethereum/EIPs/pull/12723) - 2026-11-27
 * [Review] [Review on: Update EIP-7805: Skip IL transactions that don't fit by size](https://github.com/ethereum/EIPs/pull/12723#pullrequestreview-6091290468) - 2026-11-27
 * [Review] [Review on: Update EIP-7805: Count the IL size over the EIP-2718 encoding](https://github.com/ethereum/EIPs/pull/12702#pullrequestreview-6093455238) - 2026-11-27
+* [Pull Request] [Update EIP-8369: Use EIP-8141's fee check for Profile 2](https://github.com/ethereum/EIPs/pull/12740) - 2026-11-28
+* [Pull Request] [Update EIP-8250: Use EIP-8141's fee fields in the payload example](https://github.com/ethereum/EIPs/pull/12741) - 2026-11-28
+* [Review] [Review on: Update EIP-8369: deterministic Profile 2 budgets and replay](https://github.com/ethereum/EIPs/pull/12396#pullrequestreview-6096852211) - 2026-11-28
+* [Commit] [Update EIP-8369: Use EIP-8141's fee check for Profile 2](https://github.com/ethereum/EIPs/commit/97dfa8bcae395f6c2344cb945a7ef73171980939) - 2026-11-28
+* [Commit] [Update EIP-8250: Use EIP-8141's fee fields in the payload example](https://github.com/ethereum/EIPs/commit/247fb3ff622b0f7b652bdfcb8d58d20170b51e89) - 2026-11-28
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6090177944) - 2026-11-27
 

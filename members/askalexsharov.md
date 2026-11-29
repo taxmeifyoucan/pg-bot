@@ -1416,6 +1416,31 @@ Team: Erigon
 * [Commit] [db/state: add beginRo test helper for read-only test transactions (#26815)](https://github.com/erigontech/erigon/commit/f7ad3d297e09e918d4405ebed09d33e8d271913a) - 2026-11-27
 * [Commit] [db/state: smaller test fixtures and a beginRw helper (#26814)](https://github.com/erigontech/erigon/commit/f5feedb1d2c4776e37f52add5e8451a578816777) - 2026-11-27
 * [Commit] [exec: a run that reads an unfinished write stops, and re-runs when its writer validates (#25785)](https://github.com/erigontech/erigon/commit/adfe77b8a5e4c1f24884a2aadc34d887b82f99f9) - 2026-11-27
+* [Review] [Review on: cl/beacon/handler, cl/phase1/network: validate known pool submissions from the API](https://github.com/erigontech/erigon/pull/26705#pullrequestreview-6097760073) - 2026-11-28
+* [Pull Request] [db/state: accounts, storage and commitment show one file layout](https://github.com/erigontech/erigon/pull/27033) - 2026-11-29
+* [Review] [Review on: execution, txpool: warm state from mempool transactions between blocks](https://github.com/erigontech/erigon/pull/26921#pullrequestreview-6096801188) - 2026-11-28
+* [Pull Request] [ci, tools: drop the ERIGON_COMMITMENT_PARALLEL plumbing](https://github.com/erigontech/erigon/pull/27032) - 2026-11-29
+* [Pull Request] [genesiswrite: drop earlier constructor storage at a constructor alloc](https://github.com/erigontech/erigon/pull/27030) - 2026-11-29
+* [Pull Request] [cmd/evm: runners open each input file once](https://github.com/erigontech/erigon/pull/27031) - 2026-11-29
+* [Pull Request] [db/kv/mdbx: remove the TxSpill and TxUnspill gauges](https://github.com/erigontech/erigon/pull/27029) - 2026-11-29
+* [Pull Request] [execution/execmodule: refresh receipts rollback point per catch-up commit](https://github.com/erigontech/erigon/pull/27028) - 2026-11-29
+* [Review] [Review on: cl: drop eth1 data and deposit processing in Heze (EIP-8015), skip new BLS-credential validators (EIP-8365)](https://github.com/erigontech/erigon/pull/26805#pullrequestreview-6101330935) - 2026-11-29
+* [Pull Request] [cmd/integration: commitment visualize returns output write errors](https://github.com/erigontech/erigon/pull/27027) - 2026-11-29
+* [Pull Request] [execution/stagedsync: unwind picks the fork header that has a diffset](https://github.com/erigontech/erigon/pull/27026) - 2026-11-29
+* [Review] [Review on: execution/stagedsync: re-run a stale tx after its writer commits, not tx-1](https://github.com/erigontech/erigon/pull/26974#pullrequestreview-6096175736) - 2026-11-28
+* [Pull Request] [common/crypto, execution, db/state: hash small keys through the keccak cache](https://github.com/erigontech/erigon/pull/27025) - 2026-11-29
+* [Pull Request] [db/state, execution/state: store executed code without a second copy](https://github.com/erigontech/erigon/pull/26995) - 2026-11-28
+* [Review] [Review on: db/state, execution/state: store executed code without a second copy](https://github.com/erigontech/erigon/pull/26995#pullrequestreview-6096845155) - 2026-11-28
+* [Pull Request] [execution/vm: run 9 environment ops on the interpreter's hot path](https://github.com/erigontech/erigon/pull/27024) - 2026-11-28
+* [Pull Request] [execution/vm: run MSTORE8 on the interpreter's fast path](https://github.com/erigontech/erigon/pull/27011) - 2026-11-28
+* [Pull Request] [execution/vm: run DUP9-16 on the interpreter's fast path](https://github.com/erigontech/erigon/pull/27019) - 2026-11-28
+* [Pull Request] [db/kv/membatchwithdb: copy-on-write flush into an empty overlay](https://github.com/erigontech/erigon/pull/27000) - 2026-11-28
+* [Commit] [db/state, execution/state: store executed code without a second copy (#26995)](https://github.com/erigontech/erigon/commit/ef5276f4e1a4f20f58597e6945600306f487792a) - 2026-11-29
+* [Commit] [execution/stagedsync: reuse the branch prefetch queue across calculators (#27001)](https://github.com/erigontech/erigon/commit/153ec3886cd2c22d48f600eb7a534c514dcc4569) - 2026-11-28
+* [Commit] [go.mod: upgrade github.com/dop251/goja (#26914)](https://github.com/erigontech/erigon/commit/8c14f823bbc323feb3e3b806e9fdb4a4770365eb) - 2026-11-28
+* [Commit] [execution/vm: run SWAP1-16 on the interpreter's fast path (#26985)](https://github.com/erigontech/erigon/commit/21e416fe4f1f10ec1d5dd291c126ea82ed8a7fd9) - 2026-11-28
+* [Commit] [db/snapshotsync: a merge skips a type with no file inside the range (#26988)](https://github.com/erigontech/erigon/commit/961e616af3c13debb29d4f84fcc63d4f8f352d36) - 2026-11-28
+* [Commit] [execution/stagedsync: keep exec workers across newPayload calls (#26984)](https://github.com/erigontech/erigon/commit/76f16d2e04a130632f542b51d1b98e87c83924c2) - 2026-11-28
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

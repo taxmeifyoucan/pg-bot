@@ -79,6 +79,10 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Commit] [feat: update ere-guests to v0.20.0 (#329)](https://github.com/eth-act/zkevm-benchmark-workload/commit/2ea2294969abe1da7176391a128bad5a3f70e2a5) - 2026-11-23
 * [Pull Request] [ci: only bump GitHub Actions on major versions](https://github.com/eth-act/zkevm-benchmark-workload/pull/333) - 2026-11-24
 * [Commit] [ci: only bump GitHub Actions on major versions (#333)](https://github.com/eth-act/zkevm-benchmark-workload/commit/cfeb9caec429af13e9a185d2f2500abc701d8d3f) - 2026-11-24
+* [Pull Request] [fix: update ere-guests to v0.20.2](https://github.com/eth-act/zkevm-benchmark-workload/pull/336) - 2026-11-28
+* [Pull Request] [ci: add release-please workflow](https://github.com/eth-act/zkevm-benchmark-workload/pull/334) - 2026-11-28
+* [Commit] [fix: update ere-guests to v0.20.2 (#336)](https://github.com/eth-act/zkevm-benchmark-workload/commit/2ea0921a03bb123b6536ee3814bc821b774fcf82) - 2026-11-28
+* [Commit] [ci: add release-please workflow (#334)](https://github.com/eth-act/zkevm-benchmark-workload/commit/fd2b73cf4955b8d838f8ee98149c1882dee6bdfd) - 2026-11-28
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573) - 2026-10-08
 
@@ -112,6 +116,11 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Pull Request] [clients/reth, clients/nethermind: fix the source builds](https://github.com/ethereum/hive/pull/1676) - 2026-11-26
+
+[eth-act/zkboost](https://github.com/eth-act/zkboost)
+* [Pull Request] [fix: update ere-guests to v0.20.2](https://github.com/eth-act/zkboost/pull/107) - 2026-11-28
+* [Review] [Review on: fix: update ere-guests to v0.20.2](https://github.com/eth-act/zkboost/pull/107#pullrequestreview-6098912738) - 2026-11-28
+* [Commit] [fix: update ere-guests to v0.20.2 (#107)](https://github.com/eth-act/zkboost/commit/f49de58709f4305d13a5b96b162664708096a704) - 2026-11-29
 ## Q3 2026
 
 

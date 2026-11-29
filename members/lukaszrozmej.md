@@ -1213,6 +1213,14 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [fix(merge): return null blockAccessList for V2 bodies without a stored access list (#16399)](https://github.com/NethermindEth/nethermind/commit/e01672e2589d224171096350833025a82fee9257) - 2026-11-26
 * [Review] [Review on: fix(ci): pick the RV64 runtime of the OpenVM package in the zkVM A/B](https://github.com/NethermindEth/nethermind/pull/16462#pullrequestreview-6092589329) - 2026-11-27
 * [Pull Request] [perf(trie): parallelize bulk set on branch levels with missing children](https://github.com/NethermindEth/nethermind/pull/16454) - 2026-11-27
+* [Pull Request] [test(trace-store): fire the request timeout from the live trace instead of a 50 ms timer](https://github.com/NethermindEth/nethermind/pull/16477) - 2026-11-28
+* [Review] [Review on: feat(specs): schedule Hoodi Amsterdam fork](https://github.com/NethermindEth/nethermind/pull/16447#pullrequestreview-6097214157) - 2026-11-28
+* [Pull Request] [perf(zkevm): fill the paired dispatch table in doubling copies](https://github.com/NethermindEth/nethermind/pull/16472) - 2026-11-28
+* [Review] [Review on: perf(trie): parallelize bulk set on branch levels with missing children](https://github.com/NethermindEth/nethermind/pull/16454#pullrequestreview-6097204296) - 2026-11-28
+* [Pull Request] [perf(flat): run large early storage passes on idle-priority helpers](https://github.com/NethermindEth/nethermind/pull/16288) - 2026-11-28
+* [Commit] [perf(zkevm): fill the paired dispatch table in doubling copies (#16472)](https://github.com/NethermindEth/nethermind/commit/b536795d5413b35f9081ff766f50342cd7c78b5d) - 2026-11-28
+* [Commit] [perf(trie): parallelize bulk set on branch levels with missing children (#16454)](https://github.com/NethermindEth/nethermind/commit/4920bfc89b5002c9a975351ac17b8622a05da7e5) - 2026-11-28
+* [Commit] [perf(flat): run large early storage passes on idle-priority helpers (#16288)](https://github.com/NethermindEth/nethermind/commit/f016952a81c8119d75ef19466ef553e233f00811) - 2026-11-28
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

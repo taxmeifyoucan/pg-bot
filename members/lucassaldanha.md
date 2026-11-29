@@ -128,6 +128,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Fix BlobSidecarsByRange handling of requests at the Deneb and Fulu fork boundaries](https://github.com/Consensys-Incorporated/teku/pull/11762#pullrequestreview-6083877183) - 2026-11-27
 * [Review] [Review on: Apply released pending attestations to fork choice in batches](https://github.com/Consensys-Incorporated/teku/pull/11761#pullrequestreview-6081518986) - 2026-11-26
 * [Issue] [Remote validator client drops attester_slashing events with more than 2048 attesting indices](https://github.com/Consensys-Incorporated/teku/issues/11774) - 2026-11-27
+* [Issue] [Dead clause in SlashingProtectionImporter interchange version check](https://github.com/Consensys-Incorporated/teku/issues/11786) - 2026-11-28
+* [Issue] [Validator API bearer token is compared with String.equals](https://github.com/Consensys-Incorporated/teku/issues/11785) - 2026-11-28
+* [Issue] [Gloas data column sidecar gossip ignores a sidecar for a known-invalid block where the spec says REJECT](https://github.com/Consensys-Incorporated/teku/issues/11784) - 2026-11-28
+* [Issue] [Gloas data column sidecar with a rewritten slot passes DataColumnSidecarsByRoot response validation](https://github.com/Consensys-Incorporated/teku/issues/11783) - 2026-11-28
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01

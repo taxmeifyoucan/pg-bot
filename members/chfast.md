@@ -324,6 +324,10 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [tidy: Remove redundant typename and lambda parameter list (#1843)](https://github.com/ipsilon/evmone/commit/91992f355342494408531a27be2174ed28cbd657) - 2026-11-27
 * [Commit] [tidy: Replace C-style casts (#1842)](https://github.com/ipsilon/evmone/commit/cfcf797d84d31e0c4759f041f1947d2620e27743) - 2026-11-27
 * [Commit] [build: Keep the sanitizer flags for Google Benchmark (#1841)](https://github.com/ipsilon/evmone/commit/f149ba6986ac3c25b31d3735f784238a71dfdd9f) - 2026-11-27
+* [Pull Request] [ci: Minimize the fuzzing corpus before caching it](https://github.com/ipsilon/evmone/pull/1856) - 2026-11-28
+* [Issue] [MSVC Debug build fails unit tests](https://github.com/ipsilon/evmone/issues/1855) - 2026-11-28
+* [Commit] [Use C++23 library features (#1854)](https://github.com/ipsilon/evmone/commit/0e5336a836eb88a95d843e31166c7e85584d3502) - 2026-11-28
+* [Commit] [cmake: Build with C++23 (#1852)](https://github.com/ipsilon/evmone/commit/a1de7e719c273fe5215dff97064ea8077fd9dfde) - 2026-11-28
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

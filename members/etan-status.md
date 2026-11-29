@@ -65,6 +65,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Cache light client block data on import](https://github.com/status-im/nimbus-eth2/pull/9479) - 2026-11-26
 * [Review] [Review on: Fix `LightClientManager` stop function](https://github.com/status-im/nimbus-eth2/pull/9483#pullrequestreview-6095210731) - 2026-11-28
 * [Pull Request] [Cache light client header and block data when creating bootstraps](https://github.com/status-im/nimbus-eth2/pull/9482) - 2026-11-27
+* [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6100094771) - 2026-11-28
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 

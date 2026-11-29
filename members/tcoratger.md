@@ -363,6 +363,37 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Update EIP-7002: store the amount big-endian in the pseudocode](https://github.com/ethereum/EIPs/pull/12726) - 2026-11-27
 * [Pull Request] [Update EIP-7251: emit the request log in the pseudocode](https://github.com/ethereum/EIPs/pull/12725) - 2026-11-27
 * [Commit] [Update EIP-7805: Count the IL size over the EIP-2718 encoding](https://github.com/ethereum/EIPs/commit/d2be3735b2f894e1e35f54de408159b5c7e14a94) - 2026-11-27
+* [Pull Request] [Update EIP-2929: Fix the name of accessed_addresses](https://github.com/ethereum/EIPs/pull/12769) - 2026-11-29
+* [Pull Request] [Update EIP-2565: Fix the name of GQUADDIVISOR](https://github.com/ethereum/EIPs/pull/12770) - 2026-11-29
+* [Pull Request] [Update EIP-2929: Use the cold account cost in the witness time estimate](https://github.com/ethereum/EIPs/pull/12768) - 2026-11-29
+* [Pull Request] [Update EIP-2929: Warm the CREATE address only after the sender checks](https://github.com/ethereum/EIPs/pull/12767) - 2026-11-29
+* [Pull Request] [Update EIP-197: Count pairs, not points, in the gas cost](https://github.com/ethereum/EIPs/pull/12765) - 2026-11-29
+* [Pull Request] [Update EIP-198: Divide by GQUADDIVISOR in the RSA example](https://github.com/ethereum/EIPs/pull/12761) - 2026-11-29
+* [Pull Request] [Update EIP-197: Accept the point at infinity in the G_2 order check](https://github.com/ethereum/EIPs/pull/12766) - 2026-11-29
+* [Pull Request] [Update EIP-150: Cap the gas of every call at all but one 64th](https://github.com/ethereum/EIPs/pull/12762) - 2026-11-29
+* [Pull Request] [Update EIP-2200: Point the proof's states to EIP-1283](https://github.com/ethereum/EIPs/pull/12764) - 2026-11-29
+* [Pull Request] [Update EIP-2384: Fix the offset from the Byzantium bomb delay](https://github.com/ethereum/EIPs/pull/12763) - 2026-11-29
+* [Pull Request] [Update EIP-7623: Include access list and authorization costs in gasUsed](https://github.com/ethereum/EIPs/pull/12748) - 2026-11-28
+* [Pull Request] [Update EIP-7928: Record unchanged request queue slots as reads](https://github.com/ethereum/EIPs/pull/12747) - 2026-11-28
+* [Pull Request] [Update EIP-2930: Use the FORK_BLOCK name from the parameter table](https://github.com/ethereum/EIPs/pull/12759) - 2026-11-28
+* [Pull Request] [Update EIP-7251: Take the request data from the system call function](https://github.com/ethereum/EIPs/pull/12758) - 2026-11-28
+* [Pull Request] [Update EIP-7002: Say the fee update fraction controls the request fee](https://github.com/ethereum/EIPs/pull/12757) - 2026-11-28
+* [Pull Request] [Update EIP-7918: Say the data period ends at block 22075724](https://github.com/ethereum/EIPs/pull/12753) - 2026-11-28
+* [Pull Request] [Update EIP-7702: Charge the EIP-3860 initcode cost per word](https://github.com/ethereum/EIPs/pull/12760) - 2026-11-28
+* [Pull Request] [Update EIP-6110: Write the deposit request type as 0x00](https://github.com/ethereum/EIPs/pull/12756) - 2026-11-28
+* [Pull Request] [Update EIP-7883: Round three increases to 500%](https://github.com/ethereum/EIPs/pull/12755) - 2026-11-28
+* [Pull Request] [Update EIP-7935: Use the EIP-7825 transaction gas limit of 2^24](https://github.com/ethereum/EIPs/pull/12754) - 2026-11-28
+* [Pull Request] [Update EIP-4844: Link the KZG helpers at the Deneb release](https://github.com/ethereum/EIPs/pull/12751) - 2026-11-28
+* [Pull Request] [Update EIP-2537: Name the G2 point (x',y') in its definition](https://github.com/ethereum/EIPs/pull/12752) - 2026-11-28
+* [Pull Request] [Update EIP-2537: Use |x| in the G2 endomorphism test](https://github.com/ethereum/EIPs/pull/12750) - 2026-11-28
+* [Pull Request] [Update EIP-7928: Name EIP-4788 as the omitted pre-execution call](https://github.com/ethereum/EIPs/pull/12742) - 2026-11-28
+* [Pull Request] [Update EIP-7732: Place blob_kzg_commitments in the bid in the BeaconBlockBody note](https://github.com/ethereum/EIPs/pull/12746) - 2026-11-28
+* [Pull Request] [Update EIP-8037: Drop the double-counted PER_AUTH_BASE from the harmonization table](https://github.com/ethereum/EIPs/pull/12745) - 2026-11-28
+* [Pull Request] [Update EIP-8024: Say exceptional halt in the two invalid-immediate tests](https://github.com/ethereum/EIPs/pull/12743) - 2026-11-28
+* [Pull Request] [Update EIP-2565: Fix Markdown lint and smart quotes](https://github.com/ethereum/EIPs/pull/12738) - 2026-11-28
+* [Issue] [EIP-8070: secondary reliability table does not follow from 8 random columns per sampler](https://github.com/ethereum/EIPs/issues/12749) - 2026-11-28
+* [Commit] [Update EIP-7928: Name EIP-4788 as the omitted pre-execution call](https://github.com/ethereum/EIPs/commit/05c342fe9105140a92d231186402b38e61d7cdd6) - 2026-11-28
+* [Commit] [Update EIP-8024: Say exceptional halt in the two invalid-immediate tests](https://github.com/ethereum/EIPs/commit/31f6810719e7ef0f9d4ce3ff4dd4ea466f2809bd) - 2026-11-28
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5461324537) - 2026-10-08
 
@@ -387,6 +418,13 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Compliance case block_tree_test_5_196133628_1 of v1.7.0-beta.5 fails its own runner](https://github.com/ethereum/consensus-specs/issues/5878) - 2026-11-27
 * [Issue] [Bellatrix: validate_merge_block rejects a terminal block at genesis that the validator guide selects](https://github.com/ethereum/consensus-specs/issues/5877) - 2026-11-27
 * [Issue] [Gloas optimistic sync: is_optimistic reads the bid of a pre-Gloas block](https://github.com/ethereum/consensus-specs/issues/5871) - 2026-11-27
+* [Pull Request] [Say requested, not returned, for a larger BeaconBlocksByRange step](https://github.com/ethereum/consensus-specs/pull/5887) - 2026-11-28
+* [Pull Request] [Fix description of MAX_BLOB_COMMITMENTS_PER_BLOCK](https://github.com/ethereum/consensus-specs/pull/5886) - 2026-11-28
+* [Pull Request] [Use TIMELY_TARGET_FLAG_INDEX in the Deneb participation flag note](https://github.com/ethereum/consensus-specs/pull/5885) - 2026-11-28
+* [Pull Request] [Describe KZG_COMMITMENTS_INCLUSION_PROOF_DEPTH as a depth](https://github.com/ethereum/consensus-specs/pull/5883) - 2026-11-28
+* [Pull Request] [Fix Gloas BeaconBlockBody note on blob_kzg_commitments](https://github.com/ethereum/consensus-specs/pull/5882) - 2026-11-28
+* [Issue] [Attestation gossip checks read the committee from the unadvanced head state](https://github.com/ethereum/consensus-specs/issues/5884) - 2026-11-28
+* [Issue] [Encoding of a zero-length SSZ payload in ssz_snappy req/resp](https://github.com/ethereum/consensus-specs/issues/5880) - 2026-11-28
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add examples for forkchoiceUpdatedV4/V5 and newPayloadV6](https://github.com/ethereum/execution-apis/pull/1007) - 2026-11-21
 * [Pull Request] [Engine: fix the case of inclusionListTransactions in bogota.md](https://github.com/ethereum/execution-apis/pull/1006) - 2026-11-21
@@ -434,6 +472,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [engine: move the executionRequests checks to the newPayloadV4 specification (#1019)](https://github.com/ethereum/execution-apis/commit/b583b08eb6ee5650b312cc4c813617777556af33) - 2026-11-23
 * [Issue] [engine_getPayload examples: the listed commitment is not the commitment of the blob](https://github.com/ethereum/execution-apis/issues/1035) - 2026-11-24
 * [Issue] [Define the errors of a lookup by hash when the index is incomplete or the history is pruned](https://github.com/ethereum/execution-apis/issues/1034) - 2026-11-24
+* [Pull Request] [engine: check payloadAttributes.timestamp in the fork updates of forkchoiceUpdated](https://github.com/ethereum/execution-apis/pull/1045) - 2026-11-28
+* [Pull Request] [schemas: require the address, data and topics of a log](https://github.com/ethereum/execution-apis/pull/1044) - 2026-11-28
+* [Pull Request] [schemas: swap the to and from defaults of an eth_simulateV1 call](https://github.com/ethereum/execution-apis/pull/1043) - 2026-11-28
+* [Issue] [engine_getBlobsV4: when is a blob available?](https://github.com/ethereum/execution-apis/issues/1046) - 2026-11-28
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [fix(tests): allow ACCEPTED for the resent payload in out_of_order_payload_delivery](https://github.com/ethereum/execution-specs/pull/4045) - 2026-11-21
 * [Issue] [BLOBBASEFEE is unspecified when the blob base fee is 2**256 or more](https://github.com/ethereum/execution-specs/issues/4044) - 2026-11-20
@@ -443,6 +485,11 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [fix(tests): allow ACCEPTED for the resent payload in out_of_order_payload_delivery (#4045)](https://github.com/ethereum/execution-specs/commit/b930236ca01dc1e7315d2b7e12162052359f928c) - 2026-11-25
 * [Issue] [Amsterdam accepts a legacy transaction carried as a byte string in a block body](https://github.com/ethereum/execution-specs/issues/4094) - 2026-11-27
 * [Issue] [Clearing a delegation at nonce 0 wipes the authority's storage](https://github.com/ethereum/execution-specs/issues/4093) - 2026-11-27
+* [Pull Request] [docs(spec-specs): state that `check_gas_limit` accepts `LIMIT_MINIMUM`](https://github.com/ethereum/execution-specs/pull/4100) - 2026-11-28
+* [Pull Request] [docs(spec-specs): describe the header gas used under EIP-8037](https://github.com/ethereum/execution-specs/pull/4099) - 2026-11-28
+* [Issue] [Four docstrings disagree with the code in every fork](https://github.com/ethereum/execution-specs/issues/4101) - 2026-11-28
+* [Issue] [Which gas price and origin should a system call see?](https://github.com/ethereum/execution-specs/issues/4096) - 2026-11-28
+* [Issue] [Negative refund counter after an authorization destroys an empty account with storage](https://github.com/ethereum/execution-specs/issues/4095) - 2026-11-28
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 
@@ -456,9 +503,11 @@ Github: [@tcoratger](https://github.com/tcoratger)
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
+* [Pull Request] [eth/catalyst: reject payload attributes v4 without a target gas limit](https://github.com/ethereum/go-ethereum/pull/36257) - 2026-11-28
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/NethermindEth/nethermind/issues/16255) - 2026-11-21
 
+* [Pull Request] [fix(evm): saturate the pre-EIP-2565 MODEXP price instead of wrapping](https://github.com/NethermindEth/nethermind/pull/16471) - 2026-11-28
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 
@@ -468,6 +517,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Pre-Electra weak subjectivity period: the max with the top-up epochs can exceed the attack time](https://github.com/ChainSafe/lodestar/issues/10788) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/ChainSafe/lodestar/issues/10784) - 2026-11-25
 * [Issue] [Ignore a gossiped voluntary exit whose validator has pending partial withdrawals](https://github.com/ChainSafe/lodestar/issues/10782) - 2026-11-25
+* [Issue] [Validator custody counts pending and slashed validators as 0 ETH when the finalized balances are cached](https://github.com/ChainSafe/lodestar/issues/10835) - 2026-11-28
+* [Issue] [Light client update gossip validation can never accept an update](https://github.com/ChainSafe/lodestar/issues/10833) - 2026-11-28
 [grandinetech/grandine](https://github.com/grandinetech/grandine)
 * [Issue] [PTC duties at the Gloas fork epoch: dependent_root and availability](https://github.com/grandinetech/grandine/issues/1065) - 2026-11-22
 
@@ -489,6 +540,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Ignore a gossiped voluntary exit whose validator has pending partial withdrawals](https://github.com/status-im/nimbus-eth2/issues/9473) - 2026-11-25
 * [Issue] [Fast confirmation: the averaged committee weight can confirm a block that is later reorged (consensus-specs#5670)](https://github.com/status-im/nimbus-eth2/issues/9472) - 2026-11-25
 * [Issue] [Gloas partial column group ID uses version byte 0x00 instead of 0x01](https://github.com/status-im/nimbus-eth2/issues/9471) - 2026-11-25
+* [Pull Request] [Use the Electra and Gloas weak subjectivity period formulas](https://github.com/status-im/nimbus-eth2/pull/9486) - 2026-11-28
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/Consensys-Incorporated/teku/issues/11749) - 2026-11-25
 * [Issue] [Gloas: replace the first-bid-per-builder gossip rule with the builder bid limit](https://github.com/Consensys-Incorporated/teku/issues/11748) - 2026-11-25
@@ -507,6 +559,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Partial column group ID with an unknown version byte penalizes the peer instead of being ignored](https://github.com/sigp/lighthouse/issues/10657) - 2026-11-25
 * [Issue] [Fast confirmation: the averaged committee weight can confirm a block that is later reorged (consensus-specs#5670)](https://github.com/sigp/lighthouse/issues/10656) - 2026-11-25
 
+* [Pull Request] [Serve DataColumnsByRange in (slot, column_index) order](https://github.com/sigp/lighthouse/pull/10678) - 2026-11-28
+* [Pull Request] [Publish light client updates on the topic of their attested header's epoch](https://github.com/sigp/lighthouse/pull/10677) - 2026-11-28
+* [Issue] [Light client finality update gossip skips the finalized-slot IGNORE rule](https://github.com/sigp/lighthouse/issues/10676) - 2026-11-28
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [Pre-Electra weak subjectivity period: the max with the top-up epochs can exceed the attack time](https://github.com/OffchainLabs/prysm/issues/17935) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/OffchainLabs/prysm/issues/17934) - 2026-11-25
@@ -515,6 +570,17 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Gloas: upgrade_to_gloas does not unset the fork slot's execution_payload_availability bit (consensus-specs#5808)](https://github.com/OffchainLabs/prysm/issues/17931) - 2026-11-25
 * [Issue] [Partial column group ID with an unknown version byte penalizes the peer instead of being ignored](https://github.com/OffchainLabs/prysm/issues/17930) - 2026-11-25
 * [Issue] [Fast confirmation: the averaged committee weight can confirm a block that is later reorged (consensus-specs#5670)](https://github.com/OffchainLabs/prysm/issues/17929) - 2026-11-25
+
+* [Issue] [Light client finality update gossip skips the finalized-slot IGNORE rule](https://github.com/OffchainLabs/prysm/issues/17942) - 2026-11-28
+[hyperledger/besu](https://github.com/hyperledger/besu)
+* [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
+* [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
+* [Pull Request] [Return -38003 for fcU V4 attributes without slotNumber or targetGasLimit](https://github.com/besu-eth/besu/pull/12076) - 2026-11-28
+* [Issue] [A zero-value call inside a system call leaves an empty account in the state](https://github.com/besu-eth/besu/issues/12080) - 2026-11-28
+* [Issue] [System calls read 0 for BLOBBASEFEE instead of the block's blob base fee](https://github.com/besu-eth/besu/issues/12079) - 2026-11-28
+
+[paradigmxyz/reth](https://github.com/paradigmxyz/reth)
+* [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
 ## Q3 2026
 
 

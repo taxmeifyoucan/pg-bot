@@ -875,6 +875,13 @@ Team: Reth
 * [Commit] [fix(txpool): release blob locks before copying proofs (#28812)](https://github.com/paradigmxyz/reth/commit/adb9ed1a0787fd79430c162bf2f6098c02de5e0c) - 2026-11-27
 * [Commit] [chore(ci): send bench results to clickhouse as JSON rows (#28806)](https://github.com/paradigmxyz/reth/commit/f091483766cd191f06d4468430a33c061503470b) - 2026-11-27
 * [Commit] [fix(consensus): check blob gas used post-execution (#28784)](https://github.com/paradigmxyz/reth/commit/5d07129e0f2e4a51a8a1c5231659433e07ab6de4) - 2026-11-27
+* [Review] [Review on: fix(net): enable futures-util async-await for nat tests](https://github.com/paradigmxyz/reth/pull/28833#pullrequestreview-6098450183) - 2026-11-28
+* [Pull Request] [test(rpc): compare call fees with Alloy](https://github.com/paradigmxyz/reth/pull/28837) - 2026-11-28
+* [Pull Request] [fix(ipc): preserve short frames after whitespace](https://github.com/paradigmxyz/reth/pull/28836) - 2026-11-28
+* [Pull Request] [fix(rpc): accept whitespace in empty params](https://github.com/paradigmxyz/reth/pull/28835) - 2026-11-28
+* [Review] [Review on: fix(net): back off instead of banning on UselessPeer](https://github.com/paradigmxyz/reth/pull/28827#pullrequestreview-6097373275) - 2026-11-28
+* [Pull Request] [perf(net): bound the session disconnect flush](https://github.com/paradigmxyz/reth/pull/28828) - 2026-11-28
+* [Commit] [fix(net): drop peers removed during a dial (#28816)](https://github.com/paradigmxyz/reth/commit/8637da48fb03f25aac2329ed126f744cdafc7f5f) - 2026-11-28
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

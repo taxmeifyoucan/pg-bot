@@ -167,6 +167,10 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/16390#pullrequestreview-6090067372) - 2026-11-27
 * [Commit] [fix(ci): pick the RV64 runtime of the OpenVM package in the zkVM A/B (#16462)](https://github.com/NethermindEth/nethermind/commit/998c5a3dc88b3cce2320418f0ab80a70b998e509) - 2026-11-27
 * [Commit] [chore(deps): update Nethermind.MclBindings to 4.30.0.124 (#16458)](https://github.com/NethermindEth/nethermind/commit/1f76e3635e0f8633b978c9e2f7ea24b43e73f0c4) - 2026-11-27
+* [Pull Request] [feat(network): add an RLPx transport on sockets and System.IO.Pipelines](https://github.com/NethermindEth/nethermind/pull/16473) - 2026-11-28
+* [Review] [Review on: feat(network): add an RLPx transport on sockets and System.IO.Pipelines](https://github.com/NethermindEth/nethermind/pull/16473#pullrequestreview-6097844368) - 2026-11-28
+* [Pull Request] [fix(network): stop dialing peers whose Status fails to decode](https://github.com/NethermindEth/nethermind/pull/16474) - 2026-11-28
+* [Commit] [fix(network): stop dialing peers whose Status fails to decode (#16474)](https://github.com/NethermindEth/nethermind/commit/14d42a1fef588929a50b6b359d531793006acf83) - 2026-11-28
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06
