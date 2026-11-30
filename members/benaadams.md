@@ -535,6 +535,31 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: perf(flat): keep catch-up sync off the persisted-snapshot tier and unblock its writers](https://github.com/NethermindEth/nethermind/pull/16413#pullrequestreview-6096651175) - 2026-11-28
 * [Review] [Review on: KeccakCache: size the host cache from NETHERMIND_KECCAK_CACHE_BITS](https://github.com/NethermindEth/nethermind/pull/16465#pullrequestreview-6096651477) - 2026-11-28
 * [Review] [Review on: FlatDb: make the carry-forward slot table's capacity configurable](https://github.com/NethermindEth/nethermind/pull/16468#pullrequestreview-6096651756) - 2026-11-28
+* [Pull Request] [perf: use span-based Base64Url and Base64.DecodeFromChars for ENR and MCP cursors](https://github.com/NethermindEth/nethermind/pull/16506) - 2026-11-30
+* [Review] [Review on: perf: use span-based Base64Url and Base64.DecodeFromChars for ENR and MCP cursors](https://github.com/NethermindEth/nethermind/pull/16506#pullrequestreview-6106899131) - 2026-11-30
+* [Pull Request] [perf: use span-based ZLibEncoder, GZipDecoder, and DeflateDecoder](https://github.com/NethermindEth/nethermind/pull/16505) - 2026-11-30
+* [Review] [Review on: perf: use span-based ZLibEncoder, GZipDecoder, and DeflateDecoder](https://github.com/NethermindEth/nethermind/pull/16505#pullrequestreview-6106610334) - 2026-11-30
+* [Review] [Review on: fix(state): match flat reads to the persisted state (backport #16252)](https://github.com/NethermindEth/nethermind/pull/16503#pullrequestreview-6106602598) - 2026-11-30
+* [Pull Request] [perf: use Convert.ToHexStringLower and TryToHexStringLower for UTF-16 hex](https://github.com/NethermindEth/nethermind/pull/16504) - 2026-11-30
+* [Review] [Review on: perf: use Convert.ToHexStringLower and TryToHexStringLower for UTF-16 hex](https://github.com/NethermindEth/nethermind/pull/16504#pullrequestreview-6106373149) - 2026-11-30
+* [Review] [Review on: chore: remove unused usings](https://github.com/NethermindEth/nethermind/pull/16500#pullrequestreview-6106202596) - 2026-11-30
+* [Review] [Review on: fix(flat): discard persisted snapshots after a resync wipe](https://github.com/NethermindEth/nethermind/pull/16482#pullrequestreview-6104676467) - 2026-11-29
+* [Review] [Review on: fix(flat): discard persisted snapshots after a resync wipe](https://github.com/NethermindEth/nethermind/pull/16481#pullrequestreview-6104676247) - 2026-11-29
+* [Review] [Review on: fix(sync): stop flat snap-sync healing from stalling on re-healed state leaves](https://github.com/NethermindEth/nethermind/pull/16480#pullrequestreview-6102613587) - 2026-11-29
+* [Pull Request] [perf(beacon): key ColumnGossipRouter publish topics by uint fork digest](https://github.com/NethermindEth/nethermind/pull/16488) - 2026-11-29
+* [Pull Request] [perf: avoid ToString allocations in BeaconPeerTransport and ProtectedKeyStoreWallet lookups](https://github.com/NethermindEth/nethermind/pull/16489) - 2026-11-29
+* [Review] [Review on: perf: avoid ToString allocations in BeaconPeerTransport and ProtectedKeyStoreWallet lookups](https://github.com/NethermindEth/nethermind/pull/16489#pullrequestreview-6105248022) - 2026-11-29
+* [Pull Request] [perf: use params ReadOnlySpan<T> overloads to avoid call-site array allocations](https://github.com/NethermindEth/nethermind/pull/16490) - 2026-11-29
+* [Review] [Review on: perf: use params ReadOnlySpan<T> overloads to avoid call-site array allocations](https://github.com/NethermindEth/nethermind/pull/16490#pullrequestreview-6105276214) - 2026-11-29
+* [Review] [Review on: feat(network): add an RLPx transport on sockets and System.IO.Pipelines](https://github.com/NethermindEth/nethermind/pull/16473#pullrequestreview-6104676008) - 2026-11-29
+* [Pull Request] [perf(beacon): use MemoryExtensions.Split in BlobsEndpoint, EventsEndpoint, and PeerManager](https://github.com/NethermindEth/nethermind/pull/16492) - 2026-11-29
+* [Review] [Review on: perf(beacon): use MemoryExtensions.Split in BlobsEndpoint, EventsEndpoint, and PeerManager](https://github.com/NethermindEth/nethermind/pull/16492#pullrequestreview-6105279074) - 2026-11-29
+* [Pull Request] [perf(json): add PipeReader DeserializeAsync overload to TypeInfoJsonSerializer](https://github.com/NethermindEth/nethermind/pull/16491) - 2026-11-29
+* [Pull Request] [perf: replace Task.WhenAny loops with Task.WhenEach](https://github.com/NethermindEth/nethermind/pull/16499) - 2026-11-30
+* [Pull Request] [test(ssz): measure multiple allocation windows in SszGenerator tests](https://github.com/NethermindEth/nethermind/pull/16498) - 2026-11-30
+* [Pull Request] [perf(json): stream large hex payloads with WriteStringValueSegment](https://github.com/NethermindEth/nethermind/pull/16501) - 2026-11-30
+* [Review] [Review on: Add native Geth flatCallTracer](https://github.com/NethermindEth/nethermind/pull/16483#pullrequestreview-6104677744) - 2026-11-29
+* [Review] [Review on: fix(tracing): honor JavaScript result JSON semantics](https://github.com/NethermindEth/nethermind/pull/16147#pullrequestreview-6104675590) - 2026-11-29
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

@@ -361,6 +361,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: contributing guidelines rewrite, focus on PR quality and review](https://github.com/besu-eth/besu/pull/11911#pullrequestreview-6071376719) - 2026-11-26
 * [Commit] [contributing guidelines rewrite, focus on PR quality and review (#11911)](https://github.com/besu-eth/besu/commit/b5d8dc7cff2f45bda4261e3ea21b223a29cb89df) - 2026-11-26
 * [Review] [Review on: EIP-8070: Serve and fetch the cells of a blob transaction](https://github.com/besu-eth/besu/pull/11876#pullrequestreview-6084755040) - 2026-11-27
+* [Review] [Review on: Upgrade snappy-java to 1.1.10.12](https://github.com/besu-eth/besu/pull/12083#pullrequestreview-6105602005) - 2026-11-30
+* [Issue] [RocksDB max open files derived from free memory at startup makes native memory unpredictable](https://github.com/besu-eth/besu/issues/12084) - 2026-11-30
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

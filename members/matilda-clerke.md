@@ -27,6 +27,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AMa
 * [Pull Request] [Save unknown block attestation gossip for future only after validation](https://github.com/Consensys-Incorporated/teku/pull/11554) - 2026-10-21
 * [Review] [Review on: Update AGENTS.md](https://github.com/Consensys-Incorporated/teku/pull/11647#pullrequestreview-5950689277) - 2026-11-18
 * [Pull Request] [Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733) - 2026-11-24
+* [Review] [Review on: enable blobdb by default](https://github.com/Consensys-Incorporated/teku/pull/11791#pullrequestreview-6106303826) - 2026-11-30
+* [Review] [Review on: Enable missed_period_boundary_slot sync committee gossip reference tests](https://github.com/Consensys-Incorporated/teku/pull/11792#pullrequestreview-6106672127) - 2026-11-30
+* [Review] [Review on: Restore actions: write permission in the CLA workflow](https://github.com/Consensys-Incorporated/teku/pull/11788#pullrequestreview-6105940655) - 2026-11-30
 ## Q3 2026
 
 

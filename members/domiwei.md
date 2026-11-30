@@ -492,6 +492,13 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/phase1/forkchoice: take block timeliness from the time on_block is called](https://github.com/erigontech/erigon/pull/26907#pullrequestreview-6086284870) - 2026-11-27
 * [Review] [Review on: cl/beacon/handler: answer 503 for duties past the head epoch + 2](https://github.com/erigontech/erigon/pull/26870#pullrequestreview-6086177981) - 2026-11-27
 * [Commit] [cl/das, cl/beacon/handler: build Fulu blobs from stored columns on request (#26794)](https://github.com/erigontech/erigon/commit/8f94a96655a17168bda0576045835228bb48a955) - 2026-11-27
+* [Review] [Review on: cl/phase1/stages: mark the antiquary backfilled after a genesis start](https://github.com/erigontech/erigon/pull/27005#pullrequestreview-6107406666) - 2026-11-30
+* [Review] [Review on: cl/beacon/handler: return one blob per requested versioned hash](https://github.com/erigontech/erigon/pull/26961#pullrequestreview-6107359659) - 2026-11-30
+* [Review] [Review on: cl: test the peer selector's MetaData v3 request and the Status decoder limit](https://github.com/erigontech/erigon/pull/27055#pullrequestreview-6107324727) - 2026-11-30
+* [Review] [Review on: cl/phase1/network/registry: give every peer its own attestation gossip budget](https://github.com/erigontech/erigon/pull/27023#pullrequestreview-6102716304) - 2026-11-29
+* [Review] [Review on: cl/phase1/network/services: verify sync contributions before accepting them](https://github.com/erigontech/erigon/pull/27021#pullrequestreview-6102835969) - 2026-11-29
+* [Pull Request] [cl/das: run the owner-deadline test on a fake clock](https://github.com/erigontech/erigon/pull/27048) - 2026-11-29
+* [Commit] [cl/das: run the owner-deadline test on a fake clock (#27048)](https://github.com/erigontech/erigon/commit/daa849cbaaca6d9d9e06651560552c515e590867) - 2026-11-30
 ## Q3 2026
 
 

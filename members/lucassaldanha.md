@@ -132,6 +132,15 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Issue] [Validator API bearer token is compared with String.equals](https://github.com/Consensys-Incorporated/teku/issues/11785) - 2026-11-28
 * [Issue] [Gloas data column sidecar gossip ignores a sidecar for a known-invalid block where the spec says REJECT](https://github.com/Consensys-Incorporated/teku/issues/11784) - 2026-11-28
 * [Issue] [Gloas data column sidecar with a rewritten slot passes DataColumnSidecarsByRoot response validation](https://github.com/Consensys-Incorporated/teku/issues/11783) - 2026-11-28
+* [Pull Request] [Enable missed_period_boundary_slot sync committee gossip reference tests](https://github.com/Consensys-Incorporated/teku/pull/11792) - 2026-11-30
+* [Pull Request] [Pin snappy-java to 1.1.10.12](https://github.com/Consensys-Incorporated/teku/pull/11789) - 2026-11-30
+* [Pull Request] [Restore actions: write permission in the CLA workflow](https://github.com/Consensys-Incorporated/teku/pull/11788) - 2026-11-30
+* [Review] [Review on: Apply beta.5 non-Gloas spec changes and enable their reference tests](https://github.com/Consensys-Incorporated/teku/pull/11781#pullrequestreview-6104781391) - 2026-11-29
+* [Review] [Review on: Answer 400 for an overwritten RANDAO epoch at the window's edge](https://github.com/Consensys-Incorporated/teku/pull/11780#pullrequestreview-6104940714) - 2026-11-29
+* [Issue] [Enable the missed_period_boundary_slot sync committee gossip reference tests (consensus-specs#5838)](https://github.com/Consensys-Incorporated/teku/issues/11790) - 2026-11-30
+* [Commit] [Enable missed_period_boundary_slot sync committee gossip reference tests (#11792)](https://github.com/Consensys-Incorporated/teku/commit/fd4dabae8dcbd5f30839d71e71177dffdf7198fa) - 2026-11-30
+* [Commit] [Pin snappy-java to 1.1.10.12 (#11789)](https://github.com/Consensys-Incorporated/teku/commit/463cfe9dc039ee6eab79f6b676f9ec01b569e033) - 2026-11-30
+* [Commit] [Restore actions: write permission in the CLA workflow (#11788)](https://github.com/Consensys-Incorporated/teku/commit/31946b0b6003b107266ca363a9497af4e70ee84a) - 2026-11-30
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -157,6 +166,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Use the JDK's intrinsified SHA-256 for pubsub message digests](https://github.com/libp2p/jvm-libp2p/pull/544#pullrequestreview-5594802500) - 2026-10-21
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
+
+[hyperledger/besu](https://github.com/hyperledger/besu)
+* [Pull Request] [Upgrade snappy-java to 1.1.10.12](https://github.com/besu-eth/besu/pull/12083) - 2026-11-29
+* [Commit] [Upgrade snappy-java to 1.1.10.12 (#12083)](https://github.com/besu-eth/besu/commit/5d9da9402a94dcfbd74723ff58c9b375181229fb) - 2026-11-30
 ## Q3 2026
 
 

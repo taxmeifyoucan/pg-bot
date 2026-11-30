@@ -29,6 +29,7 @@ Team: [ethresearch](https://ethresear.ch/u/mkalinin), [hackmd](https://hackmd.io
 * [Review] [Review on: Extend Gloas optimistic sync in Heze](https://github.com/ethereum/consensus-specs/pull/5852#pullrequestreview-6013526839) - 2026-11-22
 * [Review] [Review on: Gloas optimistic sync tests](https://github.com/ethereum/consensus-specs/pull/5818#pullrequestreview-6013465095) - 2026-11-22
 * [Review] [Review on: Fix EIP-8453 spec generation and finality voting](https://github.com/ethereum/consensus-specs/pull/5855#pullrequestreview-6057056605) - 2026-11-25
+* [Pull Request] [Rebase attester and proposer incentives to PQ:EIP-8453](https://github.com/ethereum/consensus-specs/pull/5896) - 2026-11-29
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: ✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956#pullrequestreview-5828960336) - 2026-11-09
 * [Review] [Review on: ✨ feat(engine): engine_updatePaylaodV1](https://github.com/ethereum/execution-apis/pull/985#pullrequestreview-5991460802) - 2026-11-20
@@ -46,6 +47,7 @@ Team: [ethresearch](https://ethresear.ch/u/mkalinin), [hackmd](https://hackmd.io
 * [Review] [Review on: engine: move the executionRequests checks to the newPayloadV4 specification](https://github.com/ethereum/execution-apis/pull/1019#pullrequestreview-6019027034) - 2026-11-23
 * [Review] [Review on: ✨ feat(engine): engine_updatePaylaodV1](https://github.com/ethereum/execution-apis/pull/985#pullrequestreview-6062493045) - 2026-11-25
 * [Review] [Review on: add silver cl](https://github.com/ethereum/execution-apis/pull/1037#pullrequestreview-6072122049) - 2026-11-26
+* [Review] [Review on: engine: allow null withdrawals in ExecutionPayloadBodyV1 and V2](https://github.com/ethereum/execution-apis/pull/1022#pullrequestreview-6104420606) - 2026-11-29
 ## Q3 2026
 
 

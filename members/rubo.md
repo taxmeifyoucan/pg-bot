@@ -171,6 +171,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: feat(network): add an RLPx transport on sockets and System.IO.Pipelines](https://github.com/NethermindEth/nethermind/pull/16473#pullrequestreview-6097844368) - 2026-11-28
 * [Pull Request] [fix(network): stop dialing peers whose Status fails to decode](https://github.com/NethermindEth/nethermind/pull/16474) - 2026-11-28
 * [Commit] [fix(network): stop dialing peers whose Status fails to decode (#16474)](https://github.com/NethermindEth/nethermind/commit/14d42a1fef588929a50b6b359d531793006acf83) - 2026-11-28
+* [Review] [Review on: feat(network): add an RLPx transport on sockets and System.IO.Pipelines](https://github.com/NethermindEth/nethermind/pull/16473#pullrequestreview-6103853053) - 2026-11-29
+* [Review] [Review on: Auto-update fast sync settings](https://github.com/NethermindEth/nethermind/pull/16479#pullrequestreview-6103921211) - 2026-11-29
+* [Review] [Review on: Update OP Superchain chains](https://github.com/NethermindEth/nethermind/pull/16478#pullrequestreview-6103920045) - 2026-11-29
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

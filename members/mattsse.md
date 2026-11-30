@@ -882,6 +882,13 @@ Team: Reth
 * [Review] [Review on: fix(net): back off instead of banning on UselessPeer](https://github.com/paradigmxyz/reth/pull/28827#pullrequestreview-6097373275) - 2026-11-28
 * [Pull Request] [perf(net): bound the session disconnect flush](https://github.com/paradigmxyz/reth/pull/28828) - 2026-11-28
 * [Commit] [fix(net): drop peers removed during a dial (#28816)](https://github.com/paradigmxyz/reth/commit/8637da48fb03f25aac2329ed126f744cdafc7f5f) - 2026-11-28
+* [Pull Request] [perf(rpc): prepare exact filters once per scan](https://github.com/paradigmxyz/reth/pull/28849) - 2026-11-29
+* [Pull Request] [perf(rpc): share installed log filters across polls](https://github.com/paradigmxyz/reth/pull/28847) - 2026-11-29
+* [Pull Request] [fix(net): cap incoming transaction announcements](https://github.com/paradigmxyz/reth/pull/28841) - 2026-11-29
+* [Review] [Review on: refactor(rpc): use evm2 block reward helpers](https://github.com/paradigmxyz/reth/pull/28834#pullrequestreview-6102145936) - 2026-11-29
+* [Review] [Review on: fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839#pullrequestreview-6102141509) - 2026-11-29
+* [Review] [Review on: fix(discv4): enable secp256k1 rand for test-utils](https://github.com/paradigmxyz/reth/pull/28840#pullrequestreview-6102030209) - 2026-11-29
+* [Commit] [perf(net): bound the session disconnect flush (#28828)](https://github.com/paradigmxyz/reth/commit/f53574ac72c369c7d3f0a74c5e763722c6c6501c) - 2026-11-29
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

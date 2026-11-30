@@ -305,6 +305,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Commit] [Schedule Amsterdam on Hoodi (#12058)](https://github.com/besu-eth/besu/commit/b26bf7ff4a1e9158c89b7c2c511485095c2bc406) - 2026-11-27
 * [Pull Request] [Carry balance changes over instead of conflicting in the optimistic parallel processor](https://github.com/besu-eth/besu/pull/11809) - 2026-11-28
 * [Commit] [Carry balance changes over instead of conflicting in the optimistic parallel processor (#11809)](https://github.com/besu-eth/besu/commit/4668a0e672d365795b2370a4f6766d49e13bbd93) - 2026-11-28
+* [Review] [Review on: [5/5] snap/2 sorted ingest: write the downloaded state as sorted files](https://github.com/besu-eth/besu/pull/11856#pullrequestreview-6102393522) - 2026-11-29
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

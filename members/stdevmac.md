@@ -784,6 +784,27 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Pull Request] [fix(beacon): keep the pre-beta.5 Gloas upgrade rule on Sepolia](https://github.com/NethermindEth/nethermind/pull/16476) - 2026-11-28
 * [Review] [Review on: perf(trie): parallelize bulk set on branch levels with missing children](https://github.com/NethermindEth/nethermind/pull/16454#pullrequestreview-6096291054) - 2026-11-28
 * [Commit] [test(runner): name shipped chainspec test cases by file name (#16441)](https://github.com/NethermindEth/nethermind/commit/ddde833cb2045664a7886cd0edf924aa838e8db1) - 2026-11-28
+* [Pull Request] [fix(state): match flat reads to the persisted state (backport #16252)](https://github.com/NethermindEth/nethermind/pull/16503) - 2026-11-30
+* [Review] [Review on: perf: use Convert.ToHexStringLower and TryToHexStringLower for UTF-16 hex](https://github.com/NethermindEth/nethermind/pull/16504#pullrequestreview-6106344624) - 2026-11-30
+* [Pull Request] [chore: remove unused usings](https://github.com/NethermindEth/nethermind/pull/16500) - 2026-11-30
+* [Pull Request] [fix(flat): discard persisted snapshots after a resync wipe](https://github.com/NethermindEth/nethermind/pull/16482) - 2026-11-29
+* [Review] [Review on: fix(flat): discard persisted snapshots after a resync wipe](https://github.com/NethermindEth/nethermind/pull/16482#pullrequestreview-6105841029) - 2026-11-30
+* [Pull Request] [fix(flat): discard persisted snapshots after a resync wipe](https://github.com/NethermindEth/nethermind/pull/16481) - 2026-11-29
+* [Review] [Review on: fix(flat): discard persisted snapshots after a resync wipe](https://github.com/NethermindEth/nethermind/pull/16481#pullrequestreview-6105840884) - 2026-11-30
+* [Pull Request] [fix(sync): stop flat snap-sync healing from stalling on re-healed state leaves](https://github.com/NethermindEth/nethermind/pull/16480) - 2026-11-29
+* [Review] [Review on: fix(sync): stop flat snap-sync healing from stalling on re-healed state leaves](https://github.com/NethermindEth/nethermind/pull/16480#pullrequestreview-6105833432) - 2026-11-30
+* [Review] [Review on: ResolvedCodeMemo: answer a repeat of the last address without the probe](https://github.com/NethermindEth/nethermind/pull/16466#pullrequestreview-6106198208) - 2026-11-30
+* [Review] [Review on: FlatDb: make the carry-forward slot table's capacity configurable](https://github.com/NethermindEth/nethermind/pull/16468#pullrequestreview-6106186760) - 2026-11-30
+* [Review] [Review on: test(trace-store): fire the request timeout from the live trace instead of a 50 ms timer](https://github.com/NethermindEth/nethermind/pull/16477#pullrequestreview-6106186068) - 2026-11-30
+* [Review] [Review on: perf(beacon): key ColumnGossipRouter publish topics by uint fork digest](https://github.com/NethermindEth/nethermind/pull/16488#pullrequestreview-6106178349) - 2026-11-30
+* [Review] [Review on: perf: avoid ToString allocations in BeaconPeerTransport and ProtectedKeyStoreWallet lookups](https://github.com/NethermindEth/nethermind/pull/16489#pullrequestreview-6106177085) - 2026-11-30
+* [Review] [Review on: perf: use params ReadOnlySpan<T> overloads to avoid call-site array allocations](https://github.com/NethermindEth/nethermind/pull/16490#pullrequestreview-6106176445) - 2026-11-30
+* [Review] [Review on: feat(network): add an RLPx transport on sockets and System.IO.Pipelines](https://github.com/NethermindEth/nethermind/pull/16473#pullrequestreview-6106169573) - 2026-11-30
+* [Review] [Review on: perf(beacon): use MemoryExtensions.Split in BlobsEndpoint, EventsEndpoint, and PeerManager](https://github.com/NethermindEth/nethermind/pull/16492#pullrequestreview-6106165873) - 2026-11-30
+* [Review] [Review on: perf(json): add PipeReader DeserializeAsync overload to TypeInfoJsonSerializer](https://github.com/NethermindEth/nethermind/pull/16491#pullrequestreview-6106165066) - 2026-11-30
+* [Review] [Review on: perf: replace Task.WhenAny loops with Task.WhenEach](https://github.com/NethermindEth/nethermind/pull/16499#pullrequestreview-6106141181) - 2026-11-30
+* [Review] [Review on: test(ssz): measure multiple allocation windows in SszGenerator tests](https://github.com/NethermindEth/nethermind/pull/16498#pullrequestreview-6106140384) - 2026-11-30
+* [Commit] [fix(logging): keep None disabled under a severity ceiling (#16440)](https://github.com/NethermindEth/nethermind/commit/b8d25101d4c5c02abe80302a5d67c93d0b61a053) - 2026-11-30
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

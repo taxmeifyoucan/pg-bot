@@ -66,9 +66,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Fix `LightClientManager` stop function](https://github.com/status-im/nimbus-eth2/pull/9483#pullrequestreview-6095210731) - 2026-11-28
 * [Pull Request] [Cache light client header and block data when creating bootstraps](https://github.com/status-im/nimbus-eth2/pull/9482) - 2026-11-27
 * [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6100094771) - 2026-11-28
+* [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6102113541) - 2026-11-29
+* [Pull Request] [Ignore sync committee gossip received before genesis](https://github.com/status-im/nimbus-eth2/pull/9489) - 2026-11-29
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
+* [Pull Request] [Ignore gossip messages for far-future slots without overflow](https://github.com/ethereum/consensus-specs/pull/5895) - 2026-11-29
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7495: Clarify inactive field merkleization](https://github.com/ethereum/EIPs/pull/12419#pullrequestreview-5406836527) - 2026-10-04
 * [Review] [Review on: Update EIP-8116: Define gasUsed and RPC cumulativeGasUsed](https://github.com/ethereum/EIPs/pull/12430#pullrequestreview-5420739697) - 2026-10-05

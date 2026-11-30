@@ -476,6 +476,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [schemas: require the address, data and topics of a log](https://github.com/ethereum/execution-apis/pull/1044) - 2026-11-28
 * [Pull Request] [schemas: swap the to and from defaults of an eth_simulateV1 call](https://github.com/ethereum/execution-apis/pull/1043) - 2026-11-28
 * [Issue] [engine_getBlobsV4: when is a blob available?](https://github.com/ethereum/execution-apis/issues/1046) - 2026-11-28
+* [Issue] [eth_simulateV1: a call that names more gas than the global gas limit left](https://github.com/ethereum/execution-apis/issues/1047) - 2026-11-29
+* [Commit] [engine: allow null withdrawals in ExecutionPayloadBodyV1 and V2 (#1022)](https://github.com/ethereum/execution-apis/commit/1159cb0b4a5e3be2b11ffc6dc2d19d8a13432d0a) - 2026-11-29
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [fix(tests): allow ACCEPTED for the resent payload in out_of_order_payload_delivery](https://github.com/ethereum/execution-specs/pull/4045) - 2026-11-21
 * [Issue] [BLOBBASEFEE is unspecified when the blob base fee is 2**256 or more](https://github.com/ethereum/execution-specs/issues/4044) - 2026-11-20
@@ -490,6 +492,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Four docstrings disagree with the code in every fork](https://github.com/ethereum/execution-specs/issues/4101) - 2026-11-28
 * [Issue] [Which gas price and origin should a system call see?](https://github.com/ethereum/execution-specs/issues/4096) - 2026-11-28
 * [Issue] [Negative refund counter after an authorization destroys an empty account with storage](https://github.com/ethereum/execution-specs/issues/4095) - 2026-11-28
+* [Issue] [Six Amsterdam docstrings and comments disagree with the code or the EIPs](https://github.com/ethereum/execution-specs/issues/4102) - 2026-11-29
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 
@@ -508,6 +511,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/NethermindEth/nethermind/issues/16255) - 2026-11-21
 
 * [Pull Request] [fix(evm): saturate the pre-EIP-2565 MODEXP price instead of wrapping](https://github.com/NethermindEth/nethermind/pull/16471) - 2026-11-28
+* [Issue] [System calls leave an empty precompile account after a zero-value CALL (EIP-158 off in system transactions)](https://github.com/NethermindEth/nethermind/issues/16497) - 2026-11-29
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 
@@ -519,6 +523,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Ignore a gossiped voluntary exit whose validator has pending partial withdrawals](https://github.com/ChainSafe/lodestar/issues/10782) - 2026-11-25
 * [Issue] [Validator custody counts pending and slashed validators as 0 ETH when the finalized balances are cached](https://github.com/ChainSafe/lodestar/issues/10835) - 2026-11-28
 * [Issue] [Light client update gossip validation can never accept an update](https://github.com/ChainSafe/lodestar/issues/10833) - 2026-11-28
+* [Issue] [era: EraReader.validate() fails when the first slot of an era is empty](https://github.com/ChainSafe/lodestar/issues/10844) - 2026-11-30
 [grandinetech/grandine](https://github.com/grandinetech/grandine)
 * [Issue] [PTC duties at the Gloas fork epoch: dependent_root and availability](https://github.com/grandinetech/grandine/issues/1065) - 2026-11-22
 
@@ -526,6 +531,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Gloas: replace the first-bid-per-builder gossip rule with the builder bid limit](https://github.com/grandinetech/grandine/issues/1076) - 2026-11-25
 * [Issue] [Ignore a gossiped voluntary exit whose validator has pending partial withdrawals](https://github.com/grandinetech/grandine/issues/1075) - 2026-11-25
 * [Issue] [Fast confirmation: the averaged committee weight can confirm a block that is later reorged (consensus-specs#5670)](https://github.com/grandinetech/grandine/issues/1074) - 2026-11-25
+* [Pull Request] [Ignore a second sync committee message from the same validator, slot and subnet](https://github.com/grandinetech/grandine/pull/1081) - 2026-11-29
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 
@@ -541,6 +547,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Fast confirmation: the averaged committee weight can confirm a block that is later reorged (consensus-specs#5670)](https://github.com/status-im/nimbus-eth2/issues/9472) - 2026-11-25
 * [Issue] [Gloas partial column group ID uses version byte 0x00 instead of 0x01](https://github.com/status-im/nimbus-eth2/issues/9471) - 2026-11-25
 * [Pull Request] [Use the Electra and Gloas weak subjectivity period formulas](https://github.com/status-im/nimbus-eth2/pull/9486) - 2026-11-28
+* [Pull Request] [Serve DataColumnSidecarsByRange in (slot, column_index) order](https://github.com/status-im/nimbus-eth2/pull/9490) - 2026-11-29
+* [Review] [Review on: Use the Electra and Gloas weak subjectivity period formulas](https://github.com/status-im/nimbus-eth2/pull/9486#pullrequestreview-6103614642) - 2026-11-29
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/Consensys-Incorporated/teku/issues/11749) - 2026-11-25
 * [Issue] [Gloas: replace the first-bid-per-builder gossip rule with the builder bid limit](https://github.com/Consensys-Incorporated/teku/issues/11748) - 2026-11-25
@@ -549,6 +557,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Fast confirmation: the averaged committee weight can confirm a block that is later reorged (consensus-specs#5670)](https://github.com/Consensys-Incorporated/teku/issues/11745) - 2026-11-25
 
 * [Pull Request] [Answer 400 for an overwritten RANDAO epoch at the window's edge](https://github.com/Consensys-Incorporated/teku/pull/11780) - 2026-11-27
+* [Commit] [Answer 400 for an overwritten RANDAO epoch at the window's edge (#11780)](https://github.com/Consensys-Incorporated/teku/commit/82905a5ea7dc4add3abe3d14eb19b69f134757b7) - 2026-11-29
 [sigp/lighthouse](https://github.com/sigp/lighthouse)
 * [Issue] [Checkpoint sync stores empty data column sidecars for a Fulu anchor given an empty blob list](https://github.com/sigp/lighthouse/issues/10660) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/sigp/lighthouse/issues/10663) - 2026-11-25
@@ -572,6 +581,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Fast confirmation: the averaged committee weight can confirm a block that is later reorged (consensus-specs#5670)](https://github.com/OffchainLabs/prysm/issues/17929) - 2026-11-25
 
 * [Issue] [Light client finality update gossip skips the finalized-slot IGNORE rule](https://github.com/OffchainLabs/prysm/issues/17942) - 2026-11-28
+* [Issue] [Sync committee message accepted on one subnet is ignored on the validator's other subnets](https://github.com/OffchainLabs/prysm/issues/17945) - 2026-11-29
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
@@ -581,6 +591,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
+* [Commit] [fix(engine): require targetGasLimit in fcU V4 attributes (#28839)](https://github.com/paradigmxyz/reth/commit/c962e252e1ed9cc5c5dd1ffaba75e480e9a96b89) - 2026-11-29
 ## Q3 2026
 
 

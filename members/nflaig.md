@@ -553,6 +553,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [test: give processConsolidationRequest validators an effective balance (#10824)](https://github.com/ChainSafe/lodestar/commit/e53da6424c399619420c9f40ddea8fde9378a1fa) - 2026-11-27
 * [Commit] [feat: submit proposal preferences of the next epoch from mid-epoch (#10343)](https://github.com/ChainSafe/lodestar/commit/119f1f9fe6d200084d53c57bf38ae6e07d2d26e5) - 2026-11-27
 * [Commit] [chore: remove quick slots config from heze (#10817)](https://github.com/ChainSafe/lodestar/commit/ae7beea800f3a1348c1ebf1317c066ca0295656a) - 2026-11-27
+* [Pull Request] [feat: require a known block for sync committee gossip](https://github.com/ChainSafe/lodestar/pull/10842) - 2026-11-29
+* [Review] [Review on: fix: ignore bids whose inclusion list dependent root cannot be derived](https://github.com/ChainSafe/lodestar/pull/10831#pullrequestreview-6105254473) - 2026-11-29
+* [Review] [Review on: fix: publish exits and slashings on the current fork topic](https://github.com/ChainSafe/lodestar/pull/10839#pullrequestreview-6103328922) - 2026-11-29
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

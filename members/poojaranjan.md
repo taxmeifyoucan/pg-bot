@@ -20,10 +20,15 @@ Team: [ethereum/pm](https://github.com/ethereum/pm/pulls?q=is%3Apr+is%3Aclosed+p
 * [Issue] [EIP Editing Office Hour (EIP + ERC ) Meeting #119, November 10, 2026](https://github.com/ethereum/pm/issues/2297) - 2026-11-09
 * [Issue] [EIP Editing Office Hour (EIP + ERC ) Meeting #120, November 24, 2026](https://github.com/ethereum/pm/issues/2307) - 2026-11-17
 * [Pull Request] [Add Ben Edgington as a Consensus facilitator](https://github.com/ethereum/pm/pull/2314) - 2026-11-18
+* [Issue] [EIP Editing Office Hour (EIP + ERC ) Meeting #121, December 1, 2026](https://github.com/ethereum/pm/issues/2325) - 2026-11-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update CONTRIBUTING.md with new contributor guidelines](https://github.com/ethereum/EIPs/commit/cd7b26d2cf39d2eb071a26e1890e331f58767079) - 2026-10-20
 * [Pull Request] [Update EIP-1: Update EIP-1 with EIP Coordinator details](https://github.com/ethereum/EIPs/pull/12643) - 2026-11-10
 * [Review] [Review on: Update EIP-7623: fix broken relative link to EIP-2028](https://github.com/ethereum/EIPs/pull/12660#pullrequestreview-5977921192) - 2026-11-19
+* [Review] [Review on: Add EIP: Hash-Committed Account](https://github.com/ethereum/EIPs/pull/11480#pullrequestreview-6105795519) - 2026-11-30
+* [Review] [Review on: Update EIP-7708: fix gas figures and state the creation-transaction and gas rules](https://github.com/ethereum/EIPs/pull/12623#pullrequestreview-6105432674) - 2026-11-29
+* [Review] [Review on: Update EIP-8288: declare dependencies in the signature list instead of a frame](https://github.com/ethereum/EIPs/pull/12710#pullrequestreview-6105392215) - 2026-11-29
+* [Review] [Review on: Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711#pullrequestreview-6105316366) - 2026-11-29
 ## Q3 2026
 
 

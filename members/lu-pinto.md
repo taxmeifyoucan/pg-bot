@@ -53,6 +53,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Alu
 * [Commit] [AddressStorageSlotKey hashcodes across 32bit lanes (GHSA-xgjc-g2f5-r2pq)](https://github.com/besu-eth/besu/commit/80b3c274778ea0f2ae8c9f66d62c6b125b116478) - 2026-11-24
 
 * [Review] [Review on: Run a child frame on its parent's EVM](https://github.com/besu-eth/besu/pull/11867#pullrequestreview-6086663991) - 2026-11-27
+* [Review] [Review on: Fix callTracer crash when the top frame halts before it starts](https://github.com/besu-eth/besu/pull/11505#pullrequestreview-6105645225) - 2026-11-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8037: Move to Review](https://github.com/ethereum/EIPs/pull/12717) - 2026-11-25
 ## Q3 2026

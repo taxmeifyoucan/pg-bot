@@ -35,6 +35,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Pull Request] [Fix BlobSidecarsByRange handling of requests at the Deneb and Fulu fork boundaries](https://github.com/Consensys-Incorporated/teku/pull/11762) - 2026-11-27
 * [Review] [Review on: Fix BlobSidecarsByRange handling of requests at the Deneb and Fulu fork boundaries](https://github.com/Consensys-Incorporated/teku/pull/11762#pullrequestreview-6083758547) - 2026-11-27
 * [Commit] [Fix BlobSidecarsByRange handling of requests at the Deneb and Fulu fork boundaries (#11762)](https://github.com/Consensys-Incorporated/teku/commit/b1c389d883b2dbf6dbd7ddc0857783d85d967b69) - 2026-11-27
+* [Pull Request] [enable blobdb by default](https://github.com/Consensys-Incorporated/teku/pull/11791) - 2026-11-30
+* [Review] [Review on: Pin snappy-java to 1.1.10.12](https://github.com/Consensys-Incorporated/teku/pull/11789#pullrequestreview-6106016275) - 2026-11-30
+* [Commit] [enable blobdb by default (#11791)](https://github.com/Consensys-Incorporated/teku/commit/51aec5fb960ad4e98927702af324795b1dfb88d4) - 2026-11-30
 ## Q3 2026
 
 

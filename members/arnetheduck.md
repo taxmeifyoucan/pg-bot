@@ -54,6 +54,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [execution: cleanups](https://github.com/status-im/nimbus-eth1/pull/5226) - 2026-11-26
 * [Pull Request] [blocks: move validation out of `processBlock`](https://github.com/status-im/nimbus-eth1/pull/5229) - 2026-11-27
 * [Commit] [execution: cleanups (#5226)](https://github.com/status-im/nimbus-eth1/commit/f0e8fa6e071aaed5d4a2e2a4585804ee3a6946ed) - 2026-11-27
+* [Pull Request] [eth: use allocation-free `Header.extraData`](https://github.com/status-im/nimbus-eth1/pull/5230) - 2026-11-29
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [fix regular payloads not being sent](https://github.com/status-im/nimbus-eth2/pull/9330) - 2026-10-20
 * [Pull Request] [unified client docs](https://github.com/status-im/nimbus-eth2/pull/9339) - 2026-10-22

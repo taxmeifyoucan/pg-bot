@@ -502,6 +502,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [chainspec, clparams: reschedule Glamsterdam on Hoodi (#26948)](https://github.com/erigontech/erigon/commit/b68a1ffe73695a9570f426c18600b157433fb4e9) - 2026-11-27
 * [Commit] [txpool: delete pool DB rows that addLocked rejects on reload (#26828)](https://github.com/erigontech/erigon/commit/2d50a904afd09237cf50f77209e4d1bf339b81ee) - 2026-11-27
 * [Commit] [execution: require a changeset for each block an unwind removes (#26934)](https://github.com/erigontech/erigon/commit/76c8a57383f41d4c2e76f60b38a3d25c51d679b1) - 2026-11-28
+* [Issue] [cl/spectest: remove the Gloas envelope failure budget after the trie fix](https://github.com/erigontech/erigon/issues/27044) - 2026-11-29
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

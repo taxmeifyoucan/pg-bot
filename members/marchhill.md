@@ -264,6 +264,8 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Review] [Review on: EIP-8141: declarative claims, segregated witnesses and HASCLAIM](https://github.com/NethermindEth/nethermind/pull/16461#pullrequestreview-6091652416) - 2026-11-27
 * [Review] [Review on: fix(docgen): generate database-size tabs only for JSON reports](https://github.com/NethermindEth/nethermind/pull/16437#pullrequestreview-6087053870) - 2026-11-27
 * [Review] [Review on: Add eth/76 aggregated proof wrapper propagation](https://github.com/NethermindEth/nethermind/pull/16388#pullrequestreview-6088655307) - 2026-11-27
+* [Pull Request] [EIP-8437: sparse blobpool for blob-carrying type-6 transactions on eth/75](https://github.com/NethermindEth/nethermind/pull/16502) - 2026-11-30
+* [Review] [Review on: EIP-8437: sparse blobpool for blob-carrying type-6 transactions on eth/75](https://github.com/NethermindEth/nethermind/pull/16502#pullrequestreview-6106024401) - 2026-11-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05

@@ -155,6 +155,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [execution/engineapi, txnprovider/txpool: test the rejection of blob transactions without blob hashes (#26745)](https://github.com/erigontech/erigon/commit/ad82469384ac429148dab926d1d45e0a8dcb4659) - 2026-11-25
 * [Commit] [go.mod: bump fastkeccak to v1.1.0 (#26929)](https://github.com/erigontech/erigon/commit/bb867db342292c231e43a2af319824eb348683a2) - 2026-11-27
 * [Commit] [go.mod: bump fastkeccak to the 2-round BMI2 loop kernel (#26839)](https://github.com/erigontech/erigon/commit/8d597b12784c6c5873f9532c9860c5e1db6715b3) - 2026-11-27
+* [Pull Request] [[stacked on #27056] execution/vm: send MODEXP with small exponents and 33-192-byte moduli to evmone](https://github.com/erigontech/erigon/pull/27057) - 2026-11-29
+* [Pull Request] [go.mod, Makefile, docs: bump evmone to v0.26.0, build C++ deps with NDEBUG](https://github.com/erigontech/erigon/pull/27056) - 2026-11-29
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8037: add Gary Rong as co-author](https://github.com/ethereum/EIPs/commit/5d012887e611d295d800a2031f6af9119f4f0737) - 2026-10-02
 * [Commit] [Update EIP-8037: add Spencer Taylor-Brown as co-author](https://github.com/ethereum/EIPs/commit/eb9f828d6d80800c9823b34d47b0c8e46e06c463) - 2026-10-02
@@ -328,6 +330,18 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Issue] [MSVC Debug build fails unit tests](https://github.com/ipsilon/evmone/issues/1855) - 2026-11-28
 * [Commit] [Use C++23 library features (#1854)](https://github.com/ipsilon/evmone/commit/0e5336a836eb88a95d843e31166c7e85584d3502) - 2026-11-28
 * [Commit] [cmake: Build with C++23 (#1852)](https://github.com/ipsilon/evmone/commit/a1de7e719c273fe5215dff97064ea8077fd9dfde) - 2026-11-28
+* [Pull Request] [cmake: Enable the Clang lifetime safety warnings](https://github.com/ipsilon/evmone/pull/1859) - 2026-11-29
+* [Review] [Review on: cmake: Enable the Clang lifetime safety warnings](https://github.com/ipsilon/evmone/pull/1859#pullrequestreview-6104763767) - 2026-11-29
+* [Pull Request] [ci: Test the MSVC Debug build on GitHub Actions](https://github.com/ipsilon/evmone/pull/1860) - 2026-11-29
+* [Pull Request] [crypto: Copy the modexp input through the span it fills](https://github.com/ipsilon/evmone/pull/1863) - 2026-11-29
+* [Pull Request] [cmake: Upgrade Hunter to v0.26.12](https://github.com/ipsilon/evmone/pull/1861) - 2026-11-29
+* [Pull Request] [tidy: Check all project headers](https://github.com/ipsilon/evmone/pull/1862) - 2026-11-29
+* [Pull Request] [ci: Run clang-tidy on GitHub Actions](https://github.com/ipsilon/evmone/pull/1858) - 2026-11-29
+* [Pull Request] [test: Drop the clang-analyzer ignores of the benchmarks](https://github.com/ipsilon/evmone/pull/1383) - 2026-11-29
+* [Commit] [cmake: Upgrade Hunter to v0.26.12 (#1861)](https://github.com/ipsilon/evmone/commit/91cbfd0e8787fb6e295620cc320ce989b76f4ad0) - 2026-11-29
+* [Commit] [test: Drop the clang-analyzer ignores of the benchmarks (#1383)](https://github.com/ipsilon/evmone/commit/1cf62166bb4ac04cc062a916f0b72773da5073af) - 2026-11-29
+* [Commit] [ci: Align the fuzzing job with intx (#1856)](https://github.com/ipsilon/evmone/commit/62caf652c08e3356f5f74f9b009318f9dd11384e) - 2026-11-29
+* [Commit] [ci: Upgrade cpp-build-env images to version 26 (#1848)](https://github.com/ipsilon/evmone/commit/5e579ecf3e1b842677e6613959f9ba045316d05e) - 2026-11-29
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

@@ -789,6 +789,30 @@ Team: Erigon
 * [Issue] [tracers/js: a global regexp call in a JS tracer runs past the trace timeout](https://github.com/erigontech/erigon/issues/27002) - 2026-11-28
 * [Commit] [execution/stagedsync: re-run a stale tx after its writer commits, not tx-1 (#26974)](https://github.com/erigontech/erigon/commit/ed7c836ba3261dd65ecbdc926300f0c76689ab18) - 2026-11-29
 * [Commit] [execution/p2p, node/ethconfig: make block download limits configurable (#26762)](https://github.com/erigontech/erigon/commit/57dd451de043b08f6bfc38cca7988f4ace0d4cef) - 2026-11-28
+* [Review] [Review on: cl/phase1/network/services: check slot, signer and signature before queueing envelopes for unknown blocks](https://github.com/erigontech/erigon/pull/26928#pullrequestreview-6103633821) - 2026-11-29
+* [Review] [Review on: cl/phase1/network/registry: drop the per-peer limiter on beacon_block](https://github.com/erigontech/erigon/pull/27020#pullrequestreview-6103699702) - 2026-11-29
+* [Review] [Review on: cl/phase1/network/registry: give every peer its own attestation gossip budget](https://github.com/erigontech/erigon/pull/27023#pullrequestreview-6103709498) - 2026-11-29
+* [Review] [Review on: cl/phase1/network/services: verify sync contributions before accepting them](https://github.com/erigontech/erigon/pull/27021#pullrequestreview-6103685676) - 2026-11-29
+* [Review] [Review on: ci, tools: drop the ERIGON_COMMITMENT_PARALLEL plumbing](https://github.com/erigontech/erigon/pull/27032#pullrequestreview-6103739772) - 2026-11-29
+* [Review] [Review on: cmd/integration: commitment visualize returns output write errors](https://github.com/erigontech/erigon/pull/27027#pullrequestreview-6103711597) - 2026-11-29
+* [Review] [Review on: db/kv/membatchwithdb: overlay DupSort cursor keeps every value and key](https://github.com/erigontech/erigon/pull/27041#pullrequestreview-6103773659) - 2026-11-29
+* [Review] [Review on: cl/beacon/handler: read a published block body without extra copies](https://github.com/erigontech/erigon/pull/27037#pullrequestreview-6103756685) - 2026-11-29
+* [Review] [Review on: execution/vm: run MSTORE8 on the interpreter's fast path](https://github.com/erigontech/erigon/pull/27011#pullrequestreview-6103643289) - 2026-11-29
+* [Review] [Review on: common/crypto, execution, db/state: hash small keys via keccak cache](https://github.com/erigontech/erigon/pull/27025#pullrequestreview-6103702609) - 2026-11-29
+* [Review] [Review on: rpc/jsonrpc: reject a custom tracer in trace_callMany without trace or vmTrace](https://github.com/erigontech/erigon/pull/27015#pullrequestreview-6103645967) - 2026-11-29
+* [Review] [Review on: cmd/evm: runners open each input file once](https://github.com/erigontech/erigon/pull/27031#pullrequestreview-6103729535) - 2026-11-29
+* [Review] [Review on: execution: build exec progress log fields only when the level is on](https://github.com/erigontech/erigon/pull/27038#pullrequestreview-6103751470) - 2026-11-29
+* [Review] [Review on: execution/commitment/backtester: fail --from past tip, stop profilers](https://github.com/erigontech/erigon/pull/27035#pullrequestreview-6103736200) - 2026-11-29
+* [Review] [Review on: cl/das: run the owner-deadline test on a fake clock](https://github.com/erigontech/erigon/pull/27048#pullrequestreview-6103775038) - 2026-11-29
+* [Pull Request] [execution: defer unread ETH credits in parallel execution](https://github.com/erigontech/erigon/pull/27051) - 2026-11-29
+* [Review] [Review on: genesiswrite: drop earlier constructor storage at a constructor alloc](https://github.com/erigontech/erigon/pull/27030#pullrequestreview-6103728239) - 2026-11-29
+* [Review] [Review on: cl/beacon/handler: duties answer spec-listed statuses while history is pending](https://github.com/erigontech/erigon/pull/26895#pullrequestreview-6105986152) - 2026-11-30
+* [Pull Request] [cl/beacon/handler: read proposer validators from the first recorded slot of the epoch](https://github.com/erigontech/erigon/pull/27006) - 2026-11-30
+* [Review] [Review on: db/state, db/snapcfg, cmd: select the commitment trie from the datadir, snapshot branch release/3.10 for v3](https://github.com/erigontech/erigon/pull/26825#pullrequestreview-6105985593) - 2026-11-30
+* [Issue] [cl/antiquary: no test runs the repair of a truncated static validator table end to end](https://github.com/erigontech/erigon/issues/27066) - 2026-11-30
+* [Issue] [cl/beacon/handler: historical validator routes answer 200 with zero pubkeys without --caplin.archive](https://github.com/erigontech/erigon/issues/27065) - 2026-11-30
+* [Issue] [cl/phase1/network/services: one peer can fill the 32 awaiting-block roots, so honest early attestations are lost](https://github.com/erigontech/erigon/issues/27053) - 2026-11-29
+* [Issue] [cl/phase1/network/registry: per-peer gossip limiters ignore a message after gossipsub marked it seen (data_column_sidecar on Fulu)](https://github.com/erigontech/erigon/issues/27052) - 2026-11-29
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

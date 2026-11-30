@@ -287,6 +287,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Close the connection when a REST response body cannot be completed](https://github.com/Consensys-Incorporated/teku/pull/11753#pullrequestreview-6085547431) - 2026-11-27
 * [Commit] [Schedule Gloas fork on Hoodi at epoch 143616 (#11782)](https://github.com/Consensys-Incorporated/teku/commit/026fb1c20dee2658a16cf1980cf4b49b035597a9) - 2026-11-27
 * [Commit] [Route pending deposits by credentials at Gloas builder onboarding (#11582)](https://github.com/Consensys-Incorporated/teku/commit/a01c20159c3bba6aac63d72e031a224f571586bf) - 2026-11-27
+* [Review] [Review on: Enable missed_period_boundary_slot sync committee gossip reference tests](https://github.com/Consensys-Incorporated/teku/pull/11792#pullrequestreview-6106676184) - 2026-11-30
+* [Pull Request] [Cancel pending key import on delete during doppelganger detection](https://github.com/Consensys-Incorporated/teku/pull/11793) - 2026-11-30
+* [Review] [Review on: Cancel pending key import on delete during doppelganger detection](https://github.com/Consensys-Incorporated/teku/pull/11793#pullrequestreview-6106816980) - 2026-11-30
+* [Review] [Review on: Restore actions: write permission in the CLA workflow](https://github.com/Consensys-Incorporated/teku/pull/11788#pullrequestreview-6105943261) - 2026-11-30
+* [Review] [Review on: allow higher bid from the same builder when proposing](https://github.com/Consensys-Incorporated/teku/pull/11778#pullrequestreview-6104749309) - 2026-11-29
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

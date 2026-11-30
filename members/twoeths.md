@@ -154,6 +154,16 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: chore: remove quick slots config from heze](https://github.com/ChainSafe/lodestar/pull/10817#pullrequestreview-6085283986) - 2026-11-27
 * [Commit] [fix: use parent state with payload for block production and block reward (#9736)](https://github.com/ChainSafe/lodestar/commit/b6f233b9647ee48517f0fec4d65eed19dc1e723b) - 2026-11-27
 * [Commit] [fix: range sync through 0-block epoch (#10777)](https://github.com/ChainSafe/lodestar/commit/6c1c955421efe7140b331357cecf5c54021920bd) - 2026-11-27
+* [Review] [Review on: feat: require a known block for sync committee gossip](https://github.com/ChainSafe/lodestar/pull/10842#pullrequestreview-6106912179) - 2026-11-30
+* [Review] [Review on: feat: send FOCIL omission claims for EIP-8369 Profile 2 (prototype)](https://github.com/ChainSafe/lodestar/pull/10834#pullrequestreview-6106633778) - 2026-11-30
+* [Pull Request] [fix: check DA window for parent payload](https://github.com/ChainSafe/lodestar/pull/10843) - 2026-11-29
+* [Review] [Review on: fix: check DA window for parent payload](https://github.com/ChainSafe/lodestar/pull/10843#pullrequestreview-6106073836) - 2026-11-30
+* [Review] [Review on: fix: ignore bids whose inclusion list dependent root cannot be derived](https://github.com/ChainSafe/lodestar/pull/10831#pullrequestreview-6105206231) - 2026-11-29
+* [Review] [Review on: chore: publish dev docker images in parallel with npm](https://github.com/ChainSafe/lodestar/pull/10832#pullrequestreview-6105259041) - 2026-11-29
+* [Pull Request] [refactor: drop per-block hashmap from pre-gloas getExpectedWithdrawals](https://github.com/ChainSafe/lodestar/pull/10838) - 2026-11-29
+* [Pull Request] [chore: avoid loading the full parent payload bid](https://github.com/ChainSafe/lodestar/pull/10837) - 2026-11-29
+* [Pull Request] [fix(state_transition): avoid writing through undefined optional propo…](https://github.com/ChainSafe/lodestar/pull/10793) - 2026-11-29
+* [Commit] [fix(state_transition): avoid writing through undefined optional propo… (#10793)](https://github.com/ChainSafe/lodestar/commit/31011e1c39e94aadd49538c78f1df42b090cf1df) - 2026-11-29
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

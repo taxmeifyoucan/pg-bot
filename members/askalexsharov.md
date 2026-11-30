@@ -1441,6 +1441,38 @@ Team: Erigon
 * [Commit] [execution/vm: run SWAP1-16 on the interpreter's fast path (#26985)](https://github.com/erigontech/erigon/commit/21e416fe4f1f10ec1d5dd291c126ea82ed8a7fd9) - 2026-11-28
 * [Commit] [db/snapshotsync: a merge skips a type with no file inside the range (#26988)](https://github.com/erigontech/erigon/commit/961e616af3c13debb29d4f84fcc63d4f8f352d36) - 2026-11-28
 * [Commit] [execution/stagedsync: keep exec workers across newPayload calls (#26984)](https://github.com/erigontech/erigon/commit/76f16d2e04a130632f542b51d1b98e87c83924c2) - 2026-11-28
+* [Review] [Review on: [stacked on #27056] execution/vm: send MODEXP with small exponents and 33-192-byte moduli to evmone](https://github.com/erigontech/erigon/pull/27057#pullrequestreview-6107401535) - 2026-11-30
+* [Review] [Review on: go.mod, Makefile, docs: bump evmone to v0.26.0, build C++ deps with NDEBUG](https://github.com/erigontech/erigon/pull/27056#pullrequestreview-6107374883) - 2026-11-30
+* [Pull Request] [execution/exec: walk commitment v3 branch paths in mempool warmup](https://github.com/erigontech/erigon/pull/27068) - 2026-11-30
+* [Review] [Review on: execution/exec: walk commitment v3 branch paths in mempool warmup](https://github.com/erigontech/erigon/pull/27068#pullrequestreview-6107160128) - 2026-11-30
+* [Review] [Review on: execution, txpool: warm state from mempool transactions between blocks](https://github.com/erigontech/erigon/pull/26921#pullrequestreview-6101701797) - 2026-11-29
+* [Review] [Review on: cl: store the validator registry in copy-on-write chunks](https://github.com/erigontech/erigon/pull/26834#pullrequestreview-6107156418) - 2026-11-30
+* [Review] [Review on: ci, tools: drop the ERIGON_COMMITMENT_PARALLEL plumbing](https://github.com/erigontech/erigon/pull/27032#pullrequestreview-6106092603) - 2026-11-30
+* [Review] [Review on: cmd/integration: commitment visualize returns output write errors](https://github.com/erigontech/erigon/pull/27027#pullrequestreview-6106085215) - 2026-11-30
+* [Review] [Review on: execution/stagedsync: unwind finds each diffset by the parent hash](https://github.com/erigontech/erigon/pull/27026#pullrequestreview-6101943669) - 2026-11-29
+* [Pull Request] [[r3.8] txpool: backport #26777](https://github.com/erigontech/erigon/pull/27071) - 2026-11-30
+* [Pull Request] [db/rawdb: a receipt cache lookup answers only from its own entry](https://github.com/erigontech/erigon/pull/27047) - 2026-11-29
+* [Pull Request] [db/state: history reads miss past a gap between files and the database](https://github.com/erigontech/erigon/pull/27046) - 2026-11-29
+* [Pull Request] [db/kv/membatchwithdb: overlay DupSort cursor keeps every value and key](https://github.com/erigontech/erigon/pull/27041) - 2026-11-29
+* [Review] [Review on: db/kv/membatchwithdb: overlay DupSort cursor keeps every value and key](https://github.com/erigontech/erigon/pull/27041#pullrequestreview-6106074332) - 2026-11-30
+* [Pull Request] [cl/beacon/handler: read a published block body without extra copies](https://github.com/erigontech/erigon/pull/27037) - 2026-11-29
+* [Review] [Review on: cl/beacon/handler: read a published block body without extra copies](https://github.com/erigontech/erigon/pull/27037#pullrequestreview-6101941024) - 2026-11-29
+* [Review] [Review on: execution/vm: run MSTORE8 on the interpreter's fast path](https://github.com/erigontech/erigon/pull/27011#pullrequestreview-6101934658) - 2026-11-29
+* [Review] [Review on: cmd/evm: runners open each input file once](https://github.com/erigontech/erigon/pull/27031#pullrequestreview-6101934462) - 2026-11-29
+* [Pull Request] [execution/engineapi: do not start the early sender recovery for a payload that is already validated](https://github.com/erigontech/erigon/pull/27063) - 2026-11-29
+* [Pull Request] [execution: build exec progress log fields only when the level is on](https://github.com/erigontech/erigon/pull/27038) - 2026-11-29
+* [Pull Request] [execution/commitment/backtester: fail --from past tip, stop profilers](https://github.com/erigontech/erigon/pull/27035) - 2026-11-29
+* [Review] [Review on: execution/commitment/backtester: fail --from past tip, stop profilers](https://github.com/erigontech/erigon/pull/27035#pullrequestreview-6101934339) - 2026-11-29
+* [Pull Request] [execution: one Info line per block at the tip](https://github.com/erigontech/erigon/pull/27049) - 2026-11-29
+* [Review] [Review on: genesiswrite: drop earlier constructor storage at a constructor alloc](https://github.com/erigontech/erigon/pull/27030#pullrequestreview-6106061277) - 2026-11-30
+* [Commit] [ci, tools: drop the ERIGON_COMMITMENT_PARALLEL plumbing (#27032)](https://github.com/erigontech/erigon/commit/68fdc0d49ed3414a6231ed1c105a4e573fb2c248) - 2026-11-30
+* [Commit] [execution/stagedsync: unwind finds each diffset by the parent hash (#27026)](https://github.com/erigontech/erigon/commit/f8ccd506123f87a1e614845f5ad96a2e109f19fb) - 2026-11-30
+* [Commit] [cmd/integration: commitment visualize returns output write errors (#27027)](https://github.com/erigontech/erigon/commit/f4769cdddaaccb0897dc45bc408379b49eb0240e) - 2026-11-30
+* [Commit] [execution/vm: run MSTORE8 on the interpreter's fast path (#27011)](https://github.com/erigontech/erigon/commit/7110b99fa8227a26965828e2150c54b79ca72858) - 2026-11-30
+* [Commit] [common/crypto, execution, db/state: hash small keys via keccak cache (#27025)](https://github.com/erigontech/erigon/commit/9fc45bd81e93c169777a8cdf756cb576acb4851d) - 2026-11-30
+* [Commit] [cmd/evm: runners open each input file once (#27031)](https://github.com/erigontech/erigon/commit/64557c690cf0a151c4c877591d797d0079f75b1e) - 2026-11-30
+* [Commit] [execution/commitment/backtester: fail --from past tip, stop profilers (#27035)](https://github.com/erigontech/erigon/commit/0b2be190778c8876e3cef9cf6043490f5bd77760) - 2026-11-30
+* [Commit] [execution: build exec progress log fields only when the level is on (#27038)](https://github.com/erigontech/erigon/commit/7380ac94a3a713def5085fef6d7c3d4948ebd6ea) - 2026-11-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03
