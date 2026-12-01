@@ -145,6 +145,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: test(sync): verify flat healing across moving pivots and both layouts](https://github.com/NethermindEth/nethermind/pull/16450#pullrequestreview-6086918360) - 2026-11-27
 * [Pull Request] [refactor(beacon): share a thread-safe committee cache singleton](https://github.com/NethermindEth/nethermind/pull/16452) - 2026-11-27
 * [Review] [Review on: perf(flat): run large early storage passes on idle-priority helpers](https://github.com/NethermindEth/nethermind/pull/16288#pullrequestreview-6084868764) - 2026-11-27
+* [Commit] [feat(beaconchain): run on a network given by its consensus config.yaml (#16376)](https://github.com/NethermindEth/nethermind/commit/a78d6dce81a517e5e94bf2e65c1c492454d875fa) - 2026-11-30
 ## Q3 2026
 
 

@@ -30,6 +30,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AMa
 * [Review] [Review on: enable blobdb by default](https://github.com/Consensys-Incorporated/teku/pull/11791#pullrequestreview-6106303826) - 2026-11-30
 * [Review] [Review on: Enable missed_period_boundary_slot sync committee gossip reference tests](https://github.com/Consensys-Incorporated/teku/pull/11792#pullrequestreview-6106672127) - 2026-11-30
 * [Review] [Review on: Restore actions: write permission in the CLA workflow](https://github.com/Consensys-Incorporated/teku/pull/11788#pullrequestreview-6105940655) - 2026-11-30
+* [Review] [Review on: Skip javadoc web fonts to shrink the Maven Central bundle](https://github.com/Consensys-Incorporated/teku/pull/11808#pullrequestreview-6124650842) - 2026-12-01
+* [Review] [Review on: Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733#pullrequestreview-6124447188) - 2026-12-01
 ## Q3 2026
 
 

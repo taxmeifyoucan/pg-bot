@@ -556,6 +556,10 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [feat: require a known block for sync committee gossip](https://github.com/ChainSafe/lodestar/pull/10842) - 2026-11-29
 * [Review] [Review on: fix: ignore bids whose inclusion list dependent root cannot be derived](https://github.com/ChainSafe/lodestar/pull/10831#pullrequestreview-6105254473) - 2026-11-29
 * [Review] [Review on: fix: publish exits and slashings on the current fork topic](https://github.com/ChainSafe/lodestar/pull/10839#pullrequestreview-6103328922) - 2026-11-29
+* [Pull Request] [feat: build pq on heze with leanXMSS inclusion lists](https://github.com/ChainSafe/lodestar/pull/10865) - 2026-12-01
+* [Pull Request] [test: fix the type check and the pubkey cache metrics test on pq-devnet-1](https://github.com/ChainSafe/lodestar/pull/10863) - 2026-12-01
+* [Review] [Review on: fix: ignore gossip messages with a slot or epoch >= 2^32](https://github.com/ChainSafe/lodestar/pull/10861#pullrequestreview-6129757747) - 2026-12-01
+* [Review] [Review on: chore(deps): bump the actions group with 6 updates](https://github.com/ChainSafe/lodestar/pull/10852#pullrequestreview-6114778062) - 2026-11-30
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -595,6 +599,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Ignore execution payload bids a proposer cannot select (#5803)](https://github.com/ethereum/consensus-specs/commit/36888ee87b0faa6ad7804b017a0184e8e6e6a1c6) - 2026-11-26
 * [Commit] [Bound envelope transaction count by the parent payload's gas limit (#5802)](https://github.com/ethereum/consensus-specs/commit/0b5f94793e42a21a2371aa37da9141299627b897) - 2026-11-26
 * [Pull Request] [Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873) - 2026-11-27
+* [Review] [Review on: Use `get_contribution_due_ms` for the sync contribution deadline](https://github.com/ethereum/consensus-specs/pull/5903#pullrequestreview-6121736612) - 2026-11-30
+* [Commit] [Apply block messages before queued children in comptests (#5873)](https://github.com/ethereum/consensus-specs/commit/9c20be38d8d884bcff8ac0390877cc860eff63fe) - 2026-11-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

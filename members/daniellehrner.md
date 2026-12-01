@@ -306,6 +306,17 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Pull Request] [Carry balance changes over instead of conflicting in the optimistic parallel processor](https://github.com/besu-eth/besu/pull/11809) - 2026-11-28
 * [Commit] [Carry balance changes over instead of conflicting in the optimistic parallel processor (#11809)](https://github.com/besu-eth/besu/commit/4668a0e672d365795b2370a4f6766d49e13bbd93) - 2026-11-28
 * [Review] [Review on: [5/5] snap/2 sorted ingest: write the downloaded state as sorted files](https://github.com/besu-eth/besu/pull/11856#pullrequestreview-6102393522) - 2026-11-29
+* [Review] [Review on: Make calls without value cheaper](https://github.com/besu-eth/besu/pull/11872#pullrequestreview-6131249943) - 2026-12-01
+* [Pull Request] [Warm only the upper-level SST files that fit in the RocksDB table cache](https://github.com/besu-eth/besu/pull/12089) - 2026-11-30
+* [Review] [Review on: [1/5] Optimistic processor handoff: index the storage slots each run read and wrote](https://github.com/besu-eth/besu/pull/12044#pullrequestreview-6119384219) - 2026-11-30
+* [Pull Request] [[2/2] Parallel block roots: encode and hash the transactions and receipts roots in parallel](https://github.com/besu-eth/besu/pull/12108) - 2026-12-01
+* [Pull Request] [SNAP2: Write the back-filled blocks past the write-ahead log](https://github.com/besu-eth/besu/pull/12107) - 2026-12-01
+* [Review] [Review on: Document how the SNAP2 sync works](https://github.com/besu-eth/besu/pull/12061#pullrequestreview-6114443381) - 2026-11-30
+* [Pull Request] [SNAP2: Run the SNAP sync on the SNAP2 engine, healing at each pivot move](https://github.com/besu-eth/besu/pull/12091) - 2026-11-30
+* [Pull Request] [Derive RocksDB max open files from total memory instead of free memory](https://github.com/besu-eth/besu/pull/11762) - 2026-11-30
+* [Commit] [[1/5] Optimistic processor handoff: index the storage slots each run read and wrote (#12044)](https://github.com/besu-eth/besu/commit/a059435c404cc19363481de2931d377381a909ee) - 2026-12-01
+* [Commit] [Document how the SNAP2 sync works (#12061)](https://github.com/besu-eth/besu/commit/522431a55128dc4ca2e0b27b348989fe08a01c60) - 2026-12-01
+* [Commit] [Derive RocksDB max open files from total memory instead of free memory (#11762)](https://github.com/besu-eth/besu/commit/74507a517e11e03a486582875aa0c34f16ddd88f) - 2026-11-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

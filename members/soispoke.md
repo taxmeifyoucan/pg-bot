@@ -35,6 +35,7 @@ Team: [ethresearch](https://ethresear.ch/u/soispoke/summary/)
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6090177944) - 2026-11-27
 
+* [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6128709824) - 2026-12-01
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: feat(specs,test-specs,tests): support FOCIL frame omission claims](https://github.com/ethereum/execution-specs/pull/3777#pullrequestreview-6090653584) - 2026-11-27
 ## Q3 2026

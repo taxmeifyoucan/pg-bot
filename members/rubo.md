@@ -174,6 +174,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: feat(network): add an RLPx transport on sockets and System.IO.Pipelines](https://github.com/NethermindEth/nethermind/pull/16473#pullrequestreview-6103853053) - 2026-11-29
 * [Review] [Review on: Auto-update fast sync settings](https://github.com/NethermindEth/nethermind/pull/16479#pullrequestreview-6103921211) - 2026-11-29
 * [Review] [Review on: Update OP Superchain chains](https://github.com/NethermindEth/nethermind/pull/16478#pullrequestreview-6103920045) - 2026-11-29
+* [Commit] [feat(network): add an RLPx transport on sockets and System.IO.Pipelines (#16473)](https://github.com/NethermindEth/nethermind/commit/37fe752379ebf92f896e50f175da2819aa01b402) - 2026-11-30
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

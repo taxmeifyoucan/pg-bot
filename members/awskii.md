@@ -813,6 +813,26 @@ Team: Erigon
 * [Issue] [cl/beacon/handler: historical validator routes answer 200 with zero pubkeys without --caplin.archive](https://github.com/erigontech/erigon/issues/27065) - 2026-11-30
 * [Issue] [cl/phase1/network/services: one peer can fill the 32 awaiting-block roots, so honest early attestations are lost](https://github.com/erigontech/erigon/issues/27053) - 2026-11-29
 * [Issue] [cl/phase1/network/registry: per-peer gossip limiters ignore a message after gossipsub marked it seen (data_column_sidecar on Fulu)](https://github.com/erigontech/erigon/issues/27052) - 2026-11-29
+* [Review] [Review on: cl/beacon/handler: collect an unprepared payload at a third of the attestation window before Gloas](https://github.com/erigontech/erigon/pull/27112#pullrequestreview-6131365350) - 2026-12-01
+* [Review] [Review on: cl/phase1/stages, cl/antiquary: mark the antiquary backfilled on a genesis start](https://github.com/erigontech/erigon/pull/26991#pullrequestreview-6113945279) - 2026-11-30
+* [Pull Request] [[r3.9] db/version: set version to 3.9.0, update branch naming for the release/3.9 fork](https://github.com/erigontech/erigon/pull/27142) - 2026-12-01
+* [Pull Request] [db/version, ChangeLog.md: bump to 3.10.0-dev after the release/3.9 fork](https://github.com/erigontech/erigon/pull/27141) - 2026-12-01
+* [Pull Request] [cl/beacon/handler, cl/validator: target committee count for subnets](https://github.com/erigontech/erigon/pull/27138) - 2026-12-01
+* [Pull Request] [cl/phase1: keep attestation gossip open during a chain stall](https://github.com/erigontech/erigon/pull/27134) - 2026-12-01
+* [Pull Request] [cl/beacon/handler: serve proposer duties through a chain stall](https://github.com/erigontech/erigon/pull/27136) - 2026-12-01
+* [Pull Request] [cl/beacon/handler: serve attester duties through a chain stall](https://github.com/erigontech/erigon/pull/27137) - 2026-12-01
+* [Pull Request] [cl/phase1/network/services: accept attestations for stall epochs](https://github.com/erigontech/erigon/pull/27135) - 2026-12-01
+* [Review] [Review on: trie, rlp: encode embedded nodes and single-byte values correctly](https://github.com/erigontech/erigon/pull/26970#pullrequestreview-6127429699) - 2026-12-01
+* [Issue] [cl/beacon/handler: before Gloas, a busy execution module in the collection window fails production despite a valid relay bid](https://github.com/erigontech/erigon/issues/27143) - 2026-12-01
+* [Issue] [execution/commitment/v2: a failed round can leave written branches next to the restored root](https://github.com/erigontech/erigon/issues/27125) - 2026-12-01
+* [Issue] [cmd/rpcdaemon: a commitment file of the other trie that lands between the compatibility check and the state open still panics](https://github.com/erigontech/erigon/issues/27124) - 2026-12-01
+* [Issue] [Caplin: keep a bounded window of historical states (--caplin.prune.states=N)](https://github.com/erigontech/erigon/issues/27104) - 2026-11-30
+* [Commit] [cl/beacon/handler: answer 404 for archive committees of a noncanonical root (#27081)](https://github.com/erigontech/erigon/commit/cdb6ef86863c200e80a96e0e31190e0e885da255) - 2026-12-01
+* [Commit] [execution/commitment/v2, execution/stagedsync: handle an interrupted commitment round (#27129)](https://github.com/erigontech/erigon/commit/ffe3562753470a4109b3e33fcdc15580bb9bf3fb) - 2026-12-01
+* [Commit] [cmd/rpcdaemon: stop, not panic, on state files of the other commitment trie (#27127)](https://github.com/erigontech/erigon/commit/8cc0101fe1dcee89507cfca45856a7cb4cb7ad86) - 2026-12-01
+* [Commit] [db/kv/mdbx, db/state: keep the stored geometry on an Accede open (#27126)](https://github.com/erigontech/erigon/commit/be39c233f3d19c01df77175947e162504e623353) - 2026-12-01
+* [Commit] [cmd/capcli, cmd/downloader: select the commitment trie from the datadir (#27128)](https://github.com/erigontech/erigon/commit/1c995819aa0851d09c51385d34687a3375ed482c) - 2026-12-01
+* [Commit] [db/snapshotsync: keep seen and the version-free fixture helper from #26878 (#27122)](https://github.com/erigontech/erigon/commit/aceabf0c33d3246a20483d0a2f7253ea995ad4ff) - 2026-12-01
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

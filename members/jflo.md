@@ -83,6 +83,19 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Commit] [Test that an empty account range response is rejected without throwing (s241)](https://github.com/besu-eth/besu/commit/3b1495752ecd2e29f0c5d99265a5c4ad73c6206b) - 2026-11-24
 * [Commit] [Skip MODEXP work when the modulus length is zero (GHSA-jqf5-9p33-vgxw) (s242)](https://github.com/besu-eth/besu/commit/f7bddc12b491c5c3bc445c7193a1e13144bac480) - 2026-11-24
 * [Commit] [Stop a malformed ENR fork ID from ending peer dialing (s246)](https://github.com/besu-eth/besu/commit/28b6556dc4f23710c91f144389c71fc1d75373ce) - 2026-11-24
+* [Issue] [EIP-8198 (Quick Slots) execution-layer rules](https://github.com/besu-eth/besu/issues/12101) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-8360 (TCREATE opcode)](https://github.com/besu-eth/besu/issues/12104) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-8279 (block access list byte floor)](https://github.com/besu-eth/besu/issues/12103) - 2026-11-30
+* [Issue] [Bogotá: EIP-8272 (recent roots) public mempool handling](https://github.com/besu-eth/besu/issues/12102) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-8131 (unified transaction content floor)](https://github.com/besu-eth/besu/issues/12100) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-8116 (replace cumulative receipt fields)](https://github.com/besu-eth/besu/issues/12099) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-8077 (announce transactions with nonce)](https://github.com/besu-eth/besu/issues/12098) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-7979 (CALLSUB, CALLDEST, RETURNSUB)](https://github.com/besu-eth/besu/issues/12097) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-7709 (read BLOCKHASH from storage and update cost)](https://github.com/besu-eth/besu/issues/12096) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-7668 (remove bloom filters)](https://github.com/besu-eth/besu/issues/12095) - 2026-11-30
+* [Issue] [Bogotá: enable EIP-5920 (PAY opcode) in Bogotá](https://github.com/besu-eth/besu/issues/12094) - 2026-11-30
+* [Issue] [Bogotá: implement EIP-3298 (remove storage-clear refund and refund cap)](https://github.com/besu-eth/besu/issues/12093) - 2026-11-30
+* [Issue] [Bogotá: track EIP-7805 (FOCIL) Engine API and fork wiring](https://github.com/besu-eth/besu/issues/12092) - 2026-11-30
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

@@ -59,6 +59,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Commit] [Allow builders to submit one bid per staked ETH, excluding pending withdrawals (#11773)](https://github.com/Consensys-Incorporated/teku/commit/ad1b3e69daedd65918164ce5d7fe96b4e872a467) - 2026-11-27
 * [Commit] [Unset fork slot payload availability in Gloas state upgrade (#11772)](https://github.com/Consensys-Incorporated/teku/commit/4afaa80564f3d2f27c8594eaa3c881b9b7a0b76f) - 2026-11-27
 * [Commit] [Apply beta.5 non-Gloas spec changes and enable their reference tests (#11781)](https://github.com/Consensys-Incorporated/teku/commit/9dc133e3e97e4651d7ff9c91db7727500c8e33e4) - 2026-11-29
+* [Pull Request] [Update CHANGELOG after 26.11.1 release](https://github.com/Consensys-Incorporated/teku/pull/11801) - 2026-11-30
+* [Commit] [Update CHANGELOG after 26.11.1 release (#11801)](https://github.com/Consensys-Incorporated/teku/commit/49f700f3f387f90599f699f15c579c392f07dcb7) - 2026-11-30
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

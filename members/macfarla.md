@@ -363,6 +363,16 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: EIP-8070: Serve and fetch the cells of a blob transaction](https://github.com/besu-eth/besu/pull/11876#pullrequestreview-6084755040) - 2026-11-27
 * [Review] [Review on: Upgrade snappy-java to 1.1.10.12](https://github.com/besu-eth/besu/pull/12083#pullrequestreview-6105602005) - 2026-11-30
 * [Issue] [RocksDB max open files derived from free memory at startup makes native memory unpredictable](https://github.com/besu-eth/besu/issues/12084) - 2026-11-30
+* [Review] [Review on: EIP-8070: Serve and fetch the cells of a blob transaction](https://github.com/besu-eth/besu/pull/11876#pullrequestreview-6123753800) - 2026-12-01
+* [Review] [Review on: Fix IPC JSON-RPC rejecting requests split across socket reads](https://github.com/besu-eth/besu/pull/12056#pullrequestreview-6126051896) - 2026-12-01
+* [Review] [Review on: Name undefined opcodes in debug_trace* struct logs as execution-apis proposes](https://github.com/besu-eth/besu/pull/12070#pullrequestreview-6126447838) - 2026-12-01
+* [Review] [Review on: Report struct log errors only at the step that halts itself](https://github.com/besu-eth/besu/pull/12071#pullrequestreview-6126500677) - 2026-12-01
+* [Review] [Review on: debug_setHead: return an error when the target world state is unavailable](https://github.com/besu-eth/besu/pull/11984#pullrequestreview-6123647483) - 2026-12-01
+* [Review] [Review on: Limit the size of the debug_standardTrace*ToFile trace directory](https://github.com/besu-eth/besu/pull/11816#pullrequestreview-6125949336) - 2026-12-01
+* [Review] [Review on: fix(tracing): omit root out-of-gas execution effects](https://github.com/besu-eth/besu/pull/11353#pullrequestreview-6123845704) - 2026-12-01
+* [Review] [Review on: Close owned JSON parsers in JsonUtil](https://github.com/besu-eth/besu/pull/12024#pullrequestreview-6123465792) - 2026-12-01
+* [Review] [Review on: fix(eth): route ETH/SNAP replies on arrival connection](https://github.com/besu-eth/besu/pull/12060#pullrequestreview-6121849532) - 2026-11-30
+* [Commit] [Remove unused private RocksDB metric categories (#12012)](https://github.com/besu-eth/besu/commit/ada9111ea49052b2a85cc75b14b0f43d23cfbbc5) - 2026-12-01
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

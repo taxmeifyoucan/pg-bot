@@ -889,6 +889,19 @@ Team: Reth
 * [Review] [Review on: fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839#pullrequestreview-6102141509) - 2026-11-29
 * [Review] [Review on: fix(discv4): enable secp256k1 rand for test-utils](https://github.com/paradigmxyz/reth/pull/28840#pullrequestreview-6102030209) - 2026-11-29
 * [Commit] [perf(net): bound the session disconnect flush (#28828)](https://github.com/paradigmxyz/reth/commit/f53574ac72c369c7d3f0a74c5e763722c6c6501c) - 2026-11-29
+* [Pull Request] [fix(evm): enforce Amsterdam builder predeploys](https://github.com/paradigmxyz/reth/pull/28882) - 2026-12-01
+* [Review] [Review on: deps: update evm2 to 5ee1db6 (2026-12-01)](https://github.com/paradigmxyz/reth/pull/28793#pullrequestreview-6130612056) - 2026-12-01
+* [Pull Request] [fix(storage): seed genesis slot preimages](https://github.com/paradigmxyz/reth/pull/28878) - 2026-12-01
+* [Pull Request] [fix(rpc): reject withdrawals in debug_traceCall](https://github.com/paradigmxyz/reth/pull/28880) - 2026-12-01
+* [Pull Request] [fix(rpc): return parameter decode errors directly](https://github.com/paradigmxyz/reth/pull/28881) - 2026-12-01
+* [Review] [Review on: fix(exex): skip notifications already in the ExEx head](https://github.com/paradigmxyz/reth/pull/28864#pullrequestreview-6118329897) - 2026-11-30
+* [Review] [Review on: fix(net): don't penalize peers for empty header and body responses](https://github.com/paradigmxyz/reth/pull/28858#pullrequestreview-6130186280) - 2026-12-01
+* [Review] [Review on: fix(net): fall back to other peers for eth/72 cells](https://github.com/paradigmxyz/reth/pull/28883#pullrequestreview-6129528087) - 2026-12-01
+* [Commit] [fix(storage): seed genesis slot preimages (#28878)](https://github.com/paradigmxyz/reth/commit/acd1d1077399a460606003912c42269a8c5b6958) - 2026-12-01
+* [Commit] [fix(rpc): reject withdrawals in debug_traceCall (#28880)](https://github.com/paradigmxyz/reth/commit/8d561b0af036e112b0776480248628c0c9f6f5fc) - 2026-12-01
+* [Commit] [fix(rpc): return parameter decode errors directly (#28881)](https://github.com/paradigmxyz/reth/commit/b6560104e207fc02e087eec4b429101987ae52f6) - 2026-12-01
+* [Commit] [test(rpc): run async RPC tests under DST (#28868)](https://github.com/paradigmxyz/reth/commit/b7cc5f53f592b9dada31b52f44242095cdcfbd22) - 2026-11-30
+* [Commit] [test(engine): cover fcu without known finality (#27249)](https://github.com/paradigmxyz/reth/commit/b648c96a63e1fe6637903a60380a0737fc5f763a) - 2026-11-30
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

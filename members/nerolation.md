@@ -70,6 +70,7 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Commit] [Update EIP-8252: require processing the reorg, consider finality](https://github.com/ethereum/EIPs/commit/1626e1f5e34407b955b546080d19732ad1f46d9a) - 2026-11-28
 * [Pull Request] [Update EIP-8252: retain the last finalized block's post-state](https://github.com/ethereum/EIPs/pull/12771) - 2026-11-29
 * [Commit] [Update EIP-8252: retain the last finalized block's post-state](https://github.com/ethereum/EIPs/commit/228d5ae3cc4defbca331e71e8223aa8a1570ab07) - 2026-11-29
+* [Pull Request] [Update EIP-8252: forbid -38006 between last finalized block and head](https://github.com/ethereum/EIPs/pull/12783) - 2026-12-01
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

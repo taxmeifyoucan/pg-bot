@@ -157,6 +157,9 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [go.mod: bump fastkeccak to the 2-round BMI2 loop kernel (#26839)](https://github.com/erigontech/erigon/commit/8d597b12784c6c5873f9532c9860c5e1db6715b3) - 2026-11-27
 * [Pull Request] [[stacked on #27056] execution/vm: send MODEXP with small exponents and 33-192-byte moduli to evmone](https://github.com/erigontech/erigon/pull/27057) - 2026-11-29
 * [Pull Request] [go.mod, Makefile, docs: bump evmone to v0.26.0, build C++ deps with NDEBUG](https://github.com/erigontech/erigon/pull/27056) - 2026-11-29
+* [Pull Request] [execution/state: invalidate a field read whose cell a re-run drops](https://github.com/erigontech/erigon/pull/27103) - 2026-11-30
+* [Issue] [Parallel execution: make validation follow the read path](https://github.com/erigontech/erigon/issues/27105) - 2026-11-30
+* [Commit] [go.mod, Makefile, docs: bump evmone to v0.26.0, build C++ deps with NDEBUG (#27056)](https://github.com/erigontech/erigon/commit/e84ea483ea0b6b6e402bf2b3d87732399c6bd33c) - 2026-12-01
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8037: add Gary Rong as co-author](https://github.com/ethereum/EIPs/commit/5d012887e611d295d800a2031f6af9119f4f0737) - 2026-10-02
 * [Commit] [Update EIP-8037: add Spencer Taylor-Brown as co-author](https://github.com/ethereum/EIPs/commit/eb9f828d6d80800c9823b34d47b0c8e46e06c463) - 2026-10-02
@@ -342,6 +345,14 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [test: Drop the clang-analyzer ignores of the benchmarks (#1383)](https://github.com/ipsilon/evmone/commit/1cf62166bb4ac04cc062a916f0b72773da5073af) - 2026-11-29
 * [Commit] [ci: Align the fuzzing job with intx (#1856)](https://github.com/ipsilon/evmone/commit/62caf652c08e3356f5f74f9b009318f9dd11384e) - 2026-11-29
 * [Commit] [ci: Upgrade cpp-build-env images to version 26 (#1848)](https://github.com/ipsilon/evmone/commit/5e579ecf3e1b842677e6613959f9ba045316d05e) - 2026-11-29
+* [Pull Request] [test: Create the unit test VMs once per test suite](https://github.com/ipsilon/evmone/pull/1871) - 2026-12-01
+* [Review] [Review on: test: Create the unit test VMs once per test suite](https://github.com/ipsilon/evmone/pull/1871#pullrequestreview-6131578744) - 2026-12-01
+* [Review] [Review on: evm: Introduce VM context](https://github.com/ipsilon/evmone/pull/1770#pullrequestreview-6115760419) - 2026-11-30
+* [Pull Request] [Use C++23 static call operators](https://github.com/ipsilon/evmone/pull/1870) - 2026-12-01
+* [Pull Request] [evm: Find the execution state by comparing pointers](https://github.com/ipsilon/evmone/pull/1787) - 2026-11-30
+* [Commit] [test: Create the unit test VMs once per test suite (#1871)](https://github.com/ipsilon/evmone/commit/8417554ff41ce33d918aee5505777ce7f39bac83) - 2026-12-01
+* [Commit] [evm: Find the execution state by comparing pointers (#1787)](https://github.com/ipsilon/evmone/commit/d1b35e52dfd9ed57c8e3707f8ee922475244acf1) - 2026-11-30
+* [Commit] [ci: Test the MSVC Debug build on GitHub Actions (#1860)](https://github.com/ipsilon/evmone/commit/44c8543752ffe774cd2a3a55135b94f98d9628ef) - 2026-11-30
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

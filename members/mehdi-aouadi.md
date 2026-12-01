@@ -60,6 +60,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Commit] [update spec ref tests (#11764)](https://github.com/Consensys-Incorporated/teku/commit/b8787e101397db4098401e5289f4d2703478d5ef) - 2026-11-27
 * [Review] [Review on: allow higher bid from the same builder when proposing](https://github.com/Consensys-Incorporated/teku/pull/11778#pullrequestreview-6104256044) - 2026-11-29
 * [Commit] [allow higher bid from the same builder when proposing (#11778)](https://github.com/Consensys-Incorporated/teku/commit/f5d11d6c2c8e8f80f97c2165e52c5ef03a1bb8d5) - 2026-11-29
+* [Pull Request] [implement focil with frame transactions](https://github.com/Consensys-Incorporated/teku/pull/11802) - 2026-11-30
+* [Pull Request] [Focil consensus spec v1.7.0-beta.5](https://github.com/Consensys-Incorporated/teku/pull/11800) - 2026-11-30
 ## Q3 2026
 
 

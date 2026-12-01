@@ -93,6 +93,12 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: feat: add a slot arrival endpoint to the API](https://github.com/ethpandaops/dora/pull/944#pullrequestreview-6098017722) - 2026-11-28
 * [Pull Request] [feat: mark missed slots during upgradoor maintenance as expected downtime](https://github.com/ethpandaops/dora/pull/951) - 2026-11-29
 * [Review] [Review on: feat: mark missed slots during upgradoor maintenance as expected downtime](https://github.com/ethpandaops/dora/pull/951#pullrequestreview-6102840837) - 2026-11-29
+* [Pull Request] [fix: count head votes against the block at the attestation slot](https://github.com/ethpandaops/dora/pull/953) - 2026-12-01
+* [Review] [Review on: build(deps): bump the dependencies group across 1 directory with 9 updates](https://github.com/ethpandaops/dora/pull/936#pullrequestreview-6128283273) - 2026-12-01
+* [Review] [Review on: build(deps): bump the ui-package-dependencies group across 1 directory with 12 updates](https://github.com/ethpandaops/dora/pull/952#pullrequestreview-6128195161) - 2026-12-01
+* [Review] [Review on: add ETHGas validator names for hoodi](https://github.com/ethpandaops/dora/pull/937#pullrequestreview-6128263356) - 2026-12-01
+* [Review] [Review on: build(deps): bump the actions group across 1 directory with 7 updates](https://github.com/ethpandaops/dora/pull/943#pullrequestreview-6128255506) - 2026-12-01
+* [Commit] [feat: mark missed slots during upgradoor maintenance as expected downtime (#951)](https://github.com/ethpandaops/dora/commit/d096a3b30cbd1f841d20466014bd354f4185df3d) - 2026-12-01
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392476841) - 2026-10-02
 
@@ -106,6 +112,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Update EIP-8198: derive base fee responsiveness from slot timing](https://github.com/ethereum/EIPs/commit/7d2a68f2b62ad73bd2a5dc2de647d7229aa0d2e1) - 2026-10-23
 * [Pull Request] [Update EIP-8148: Store default sweep threshold explicitly](https://github.com/ethereum/EIPs/pull/12718) - 2026-11-26
 * [Commit] [Update EIP-8148: Store default sweep threshold explicitly](https://github.com/ethereum/EIPs/commit/fdb2d92d73d8118920889f6d0afa47169879a06f) - 2026-11-26
+* [Pull Request] [Update EIP-8282: correct top-up credential wording in Rationale](https://github.com/ethereum/EIPs/pull/12785) - 2026-12-01
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [fix: make the hcloud token optional when no hetzner nodes are defined](https://github.com/ethpandaops/template-devnets/pull/194) - 2026-10-02
 * [Commit] [fix: make the hcloud token optional when no hetzner nodes are defined (#194)](https://github.com/ethpandaops/template-devnets/commit/87dcea546c7381dd740132bd8b48152697816fbf) - 2026-10-02
@@ -156,6 +163,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Remove EIP-8205 withdrawal credentials preregistration](https://github.com/ethereum/consensus-specs/pull/5869) - 2026-11-26
 * [Pull Request] [Remove EIP-8198 quick slots feature](https://github.com/ethereum/consensus-specs/pull/5868) - 2026-11-26
 * [Review] [Review on: Store sweep threshold in withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5790#pullrequestreview-6071301810) - 2026-11-26
+* [Pull Request] [Store sweep threshold in withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5790) - 2026-11-30
+* [Commit] [Store sweep threshold in withdrawal credentials (#5790)](https://github.com/ethereum/consensus-specs/commit/f276071a863bd8dc94c874dc4ee009b74ad1590f) - 2026-11-30
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [feat: add beacon API error check playbook](https://github.com/ethpandaops/assertoor/pull/241) - 2026-10-13
 * [Pull Request] [feat: aggregate and regex-match series in check_http_metrics](https://github.com/ethpandaops/assertoor/pull/240) - 2026-10-13

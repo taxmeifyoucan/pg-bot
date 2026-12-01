@@ -102,6 +102,9 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Commit] [refactor(tests): fold the EIP-8141 warmth probe into one object (#3899)](https://github.com/ethereum/execution-specs/commit/8f042c81e5f59eb1b81eac189ac2530a99b51875) - 2026-11-27
 * [Commit] [refactor(test-benchmark): remove fixed opcode count mode (#4085)](https://github.com/ethereum/execution-specs/commit/91528a2e6da36f654eb39ff837821cc24cf7ac4a) - 2026-11-27
 * [Commit] [feat(ci): add fill-stateful E2E job to hive execute workflow (#4018)](https://github.com/ethereum/execution-specs/commit/9095fb9c516b68549585967c1f2a6137eecadbb3) - 2026-11-27
+* [Pull Request] [feat(test-benchmark): add benchmarks for the bogota-devnet-2 EIPs](https://github.com/ethereum/execution-specs/pull/4109) - 2026-12-01
+* [Review] [Review on: chore(rpc): create `LiveBlock` model for blocks from RPC](https://github.com/ethereum/execution-specs/pull/3381#pullrequestreview-6125339195) - 2026-12-01
+* [Review] [Review on: feat(test-types, test-forks, test-tools): add fork-aware tx protection, EIP-150 call gas helpers and `Operands`](https://github.com/ethereum/execution-specs/pull/4091#pullrequestreview-6125428657) - 2026-12-01
 ## Q3 2026
 
 

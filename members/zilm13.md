@@ -113,6 +113,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Commit] [remove stale reference tests ignores (#11779)](https://github.com/Consensys-Incorporated/teku/commit/70fcdef619e34a161acf4709591789b787e8dc29) - 2026-11-27
 * [Commit] [FCR: Precisely compute committee weight (#11362)](https://github.com/Consensys-Incorporated/teku/commit/241abafec520934917a1b383aa737bfb04d5d2f3) - 2026-11-27
 * [Commit] [FCR: count parent's pending node support in empty-slot discount (#11628)](https://github.com/Consensys-Incorporated/teku/commit/60515b4b066e887b9223bdf8a55511a9359ef301) - 2026-11-27
+* [Review] [Review on: Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733#pullrequestreview-6114190618) - 2026-11-30
+* [Pull Request] [Return JSON errors instead of 500 on octet-stream-default endpoints](https://github.com/Consensys-Incorporated/teku/pull/11799) - 2026-11-30
+* [Pull Request] [Validate slot for sidecar returned from byRoot handler](https://github.com/Consensys-Incorporated/teku/pull/11798) - 2026-11-30
 ## Q3 2026
 
 

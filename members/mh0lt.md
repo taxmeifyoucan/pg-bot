@@ -39,6 +39,8 @@ Team: Erigon
 * [Commit] [execution/state: delete the materialized stateObject type (#26658)](https://github.com/erigontech/erigon/commit/4b6c6fcbdee0646dd25865b9f0479b6653f2adf1) - 2026-11-24
 * [Pull Request] [execution: de-version the IntraBlockState naming (versioned is a stutter)](https://github.com/erigontech/erigon/pull/26835) - 2026-11-25
 * [Commit] [execution: simplify and de-version the IntraBlockState (#26659)](https://github.com/erigontech/erigon/commit/e95a733d2a625ecea19047749ed32046eb18edf6) - 2026-11-25
+* [Pull Request] [docs: pending block processing (pre-confirmations) design proposal](https://github.com/erigontech/erigon/pull/27132) - 2026-12-01
+* [Issue] [Pending block processing (pre-confirmations / flashblocks) in execution and RPC](https://github.com/erigontech/erigon/issues/27133) - 2026-12-01
 ## Q3 2026
 
 

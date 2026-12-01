@@ -451,6 +451,20 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Commit] [fix(sync): bound header skips and node data lookups of peer requests (#16418)](https://github.com/NethermindEth/nethermind/commit/d740e1280a08f5d42c3e1b19058e7ee9764079f8) - 2026-11-27
 * [Commit] [fix(flat): abort a persistence write batch whose body throws (#16419)](https://github.com/NethermindEth/nethermind/commit/f9c4d31dfbd7be9d2997c5110744b254a535d6b9) - 2026-11-27
 * [Commit] [fix(network): attribute wrong sparse blob cells after an ambiguous proof failure (#16385)](https://github.com/NethermindEth/nethermind/commit/b4987d2392852842037e51d0c5ffd80256793a85) - 2026-11-27
+* [Review] [Review on: perf(blockchain): track highest canonical level and batch stale marker sweeps](https://github.com/NethermindEth/nethermind/pull/16530#pullrequestreview-6127566750) - 2026-12-01
+* [Review] [Review on: fix: stabilize A_session_closed_during_identify_is_not_an_identify_timeout](https://github.com/NethermindEth/nethermind/pull/16525#pullrequestreview-6131858691) - 2026-12-01
+* [Review] [Review on: fix(evm): guard null resolved signer in FrameTxSignatureValidator.P256ShapeError](https://github.com/NethermindEth/nethermind/pull/16548#pullrequestreview-6131842429) - 2026-12-01
+* [Pull Request] [fix(merge): gate engine_getBlobsV2/V3/V4 on reported head lag during beacon control](https://github.com/NethermindEth/nethermind/pull/16547) - 2026-12-01
+* [Review] [Review on: fix(rpc): report block filter hashes when blocks become canonical](https://github.com/NethermindEth/nethermind/pull/16508#pullrequestreview-6116755758) - 2026-11-30
+* [Review] [Review on: perf(consensus): let block processing claim unclaimed senders instead of recovering a held one](https://github.com/NethermindEth/nethermind/pull/16520#pullrequestreview-6118886570) - 2026-11-30
+* [Pull Request] [fix(optimism): charge no rollup fees to eth_call, debug_traceCall, eth_simulateV1 and trace_call](https://github.com/NethermindEth/nethermind/pull/16546) - 2026-12-01
+* [Review] [Review on: fix(optimism): charge no rollup fees to eth_call, debug_traceCall, eth_simulateV1 and trace_call](https://github.com/NethermindEth/nethermind/pull/16546#pullrequestreview-6128173810) - 2026-12-01
+* [Review] [Review on: perf(prewarm): replace per-tx TryClaimLate scans with single-worker wave regrouping](https://github.com/NethermindEth/nethermind/pull/16529#pullrequestreview-6121064327) - 2026-11-30
+* [Review] [Review on: fix(rpc): return the next block's blob base fee from eth_blobBaseFee](https://github.com/NethermindEth/nethermind/pull/16507#pullrequestreview-6116764753) - 2026-11-30
+* [Review] [Review on: test(light-client): stop the checkpoint timeout racing the console-signal test](https://github.com/NethermindEth/nethermind/pull/16517#pullrequestreview-6116744468) - 2026-11-30
+* [Review] [Review on: perf(rpc): prove stored receipts without block replay and stream indexed trie proofs](https://github.com/NethermindEth/nethermind/pull/16543#pullrequestreview-6128580344) - 2026-12-01
+* [Commit] [fix(optimism): charge no rollup fees to eth_call, debug_traceCall, eth_simulateV1 and trace_call (#16546)](https://github.com/NethermindEth/nethermind/commit/71f6f240f5ee7bea5b9b65aa0895fd5eb47bd9dc) - 2026-12-01
+* [Commit] [fix(merge): align the engine_getBlobsV4 sync gate with V2 and V3 (#16519)](https://github.com/NethermindEth/nethermind/commit/5749235655b20d8908cca2b0a51a13862f09bd3b) - 2026-12-01
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

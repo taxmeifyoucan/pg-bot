@@ -83,6 +83,8 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Pull Request] [ci: add release-please workflow](https://github.com/eth-act/zkevm-benchmark-workload/pull/334) - 2026-11-28
 * [Commit] [fix: update ere-guests to v0.20.2 (#336)](https://github.com/eth-act/zkevm-benchmark-workload/commit/2ea0921a03bb123b6536ee3814bc821b774fcf82) - 2026-11-28
 * [Commit] [ci: add release-please workflow (#334)](https://github.com/eth-act/zkevm-benchmark-workload/commit/fd2b73cf4955b8d838f8ee98149c1882dee6bdfd) - 2026-11-28
+* [Pull Request] [fix: update ere-guests to v0.20.3](https://github.com/eth-act/zkevm-benchmark-workload/pull/337) - 2026-11-30
+* [Commit] [fix: update ere-guests to v0.20.3 (#337)](https://github.com/eth-act/zkevm-benchmark-workload/commit/f0c9d1b680c6227a3aafcf0196572f8c6565936b) - 2026-11-30
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573) - 2026-10-08
 

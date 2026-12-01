@@ -164,6 +164,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [chore: avoid loading the full parent payload bid](https://github.com/ChainSafe/lodestar/pull/10837) - 2026-11-29
 * [Pull Request] [fix(state_transition): avoid writing through undefined optional propo…](https://github.com/ChainSafe/lodestar/pull/10793) - 2026-11-29
 * [Commit] [fix(state_transition): avoid writing through undefined optional propo… (#10793)](https://github.com/ChainSafe/lodestar/commit/31011e1c39e94aadd49538c78f1df42b090cf1df) - 2026-11-29
+* [Pull Request] [fix: type sync committee indices as fixed-size array](https://github.com/ChainSafe/lodestar/pull/10862) - 2026-12-01
+* [Pull Request] [refactor: compute withdrawn amount from the withdrawals list](https://github.com/ChainSafe/lodestar/pull/10860) - 2026-12-01
+* [Pull Request] [perf(fork-choice): cache native execution statuses apart from the head](https://github.com/ChainSafe/lodestar/pull/10859) - 2026-12-01
+* [Review] [Review on: fix(ssz): conform to simple-serialize.md type and JSON rules](https://github.com/ChainSafe/lodestar/pull/10857#pullrequestreview-6128894710) - 2026-12-01
+* [Pull Request] [fix: harden initFromUnfinalizedSummary](https://github.com/ChainSafe/lodestar/pull/10847) - 2026-12-01
+* [Pull Request] [fix: native forkchoice iterateAncestorBlocks](https://github.com/ChainSafe/lodestar/pull/10846) - 2026-12-01
+* [Commit] [chore: avoid loading the full parent payload bid (#10837)](https://github.com/ChainSafe/lodestar/commit/7fecddd274a804dfc216a159f6c3a4ad66a1a9d6) - 2026-12-01
+* [Commit] [fix: check DA window for parent payload (#10843)](https://github.com/ChainSafe/lodestar/commit/7dc1554fbd411463fa58d88d5fc38e4784885e8f) - 2026-12-01
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

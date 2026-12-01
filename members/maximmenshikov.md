@@ -176,6 +176,10 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Commit] [modules: prove the ACSL contracts of every C module with Frama-C WP](https://github.com/NethermindEth/bflat-riscv64/commit/35a6c9ff954bca31d50573ec710838290e3081df) - 2026-11-24
 * [Commit] [Merge pull request #84 from NethermindEth/chore/runtime-r442](https://github.com/NethermindEth/bflat-riscv64/commit/85efc7543bc6b2c962e8004c2b60443c8fd66b46) - 2026-11-24
 * [Commit] [variant: Take both targets from the dotnet-riscv release 11.0.102-upstream-perf.r442](https://github.com/NethermindEth/bflat-riscv64/commit/aaab6ef408592a10dd7aea3696a231c12a9b79a6) - 2026-11-24
+* [Pull Request] [ci: wait for the bflat-ts run to answer instead of failing on 404](https://github.com/NethermindEth/bflat-riscv64/pull/87) - 2026-12-01
+* [Pull Request] [verify: prove the modules for riscv64 and riscv32, and what WP skipped](https://github.com/NethermindEth/bflat-riscv64/pull/86) - 2026-11-30
+* [Commit] [Merge pull request #87 from NethermindEth/ci/bflat-ts-retry](https://github.com/NethermindEth/bflat-riscv64/commit/bc46a3d87b28bf1401908633c007d7690fa88928) - 2026-12-01
+* [Commit] [ci: wait for the bflat-ts run to answer instead of failing on 404](https://github.com/NethermindEth/bflat-riscv64/commit/f127f35fe7e909893f8137a357274f964a07f3c1) - 2026-12-01
 ## Q3 2026
 
 

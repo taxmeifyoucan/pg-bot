@@ -20,6 +20,7 @@ Team: [Revm](https://github.com/bluealloy/revm/commits/main/?author=rakita)
 * [Pull Request] [feat(engine): warm EVM-reported tx targets in prewarm](https://github.com/paradigmxyz/reth/pull/28713) - 2026-11-24
 * [Pull Request] [fix(txpool): support execution gas block limits](https://github.com/paradigmxyz/reth/pull/28791) - 2026-11-26
 * [Commit] [ci(bench): retry apt-get when the apt lock is held (#28765)](https://github.com/paradigmxyz/reth/commit/4836a8c753e364c0688b1f27104ec1067352849c) - 2026-11-26
+* [Pull Request] [fix(txpool): support execution gas block limits](https://github.com/paradigmxyz/reth/pull/28894) - 2026-12-01
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-2780: Move to Last Call](https://github.com/ethereum/EIPs/pull/12442) - 2026-10-06
 * [Commit] [Update EIP-2780: Move to Last Call (#12442)](https://github.com/ethereum/EIPs/commit/5ef380124bd68d09c02fa90d0de0f2455f37d5ee) - 2026-10-06

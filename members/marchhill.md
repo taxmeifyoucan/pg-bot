@@ -297,6 +297,7 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Commit] [Add EIP: eth/75 - Proof Wrapper Propagation](https://github.com/ethereum/EIPs/commit/81a90efc672bdd6130c813d8dae005e5b3a8ce5b) - 2026-11-23
 * [Pull Request] [Add EIP: eth/76 - Aggregated Proof Propagation](https://github.com/ethereum/EIPs/pull/12713) - 2026-11-24
 * [Pull Request] [Update EIP-8437: Scope eth/75 to Direct Witness Propagation](https://github.com/ethereum/EIPs/pull/12712) - 2026-11-24
+* [Pull Request] [Update EIP-8437: eth/75 aggregate-only propagation](https://github.com/ethereum/EIPs/pull/12784) - 2026-12-01
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(specs,test-specs,tests): support FOCIL frame inclusion claims](https://github.com/ethereum/execution-specs/pull/3777) - 2026-10-12
 * [Pull Request] [feat(spec-specs,tests): implement EIP-4758 SENDALL in Bogota](https://github.com/ethereum/execution-specs/pull/3778) - 2026-10-12
@@ -305,6 +306,7 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Commit] [fix(client-clis): map frame transaction rejections in the Nethermind mapper (#3467)](https://github.com/ethereum/execution-specs/commit/69b597cd8ce29d58bfbe36af62854c455387f2c5) - 2026-11-24
 * [Commit] [feat(specs,tests): dispatch a precompile a VERIFY frame targets (#3407)](https://github.com/ethereum/execution-specs/commit/ef082c9b41c5c79a7274ee42aec2fd4e63472154) - 2026-11-24
 * [Pull Request] [feat(spec-specs,test-types,tests): EIP-8141 declarative claims, segregated witnesses and HASCLAIM](https://github.com/ethereum/execution-specs/pull/4092) - 2026-11-27
+* [Pull Request] [feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames](https://github.com/ethereum/execution-specs/pull/4108) - 2026-12-01
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add EIP-8288 inclusion list proof methods](https://github.com/ethereum/execution-apis/pull/945) - 2026-10-16
 

@@ -254,6 +254,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Review] [Review on: rpc/jsonrpc: reject eth_simulateV1 calls with both blob hashes and an authorization list](https://github.com/erigontech/erigon/pull/27043#pullrequestreview-6103379235) - 2026-11-29
 * [Review] [Review on: rpc/jsonrpc: price eth_blobBaseFee with the head's blob parameters](https://github.com/erigontech/erigon/pull/27009#pullrequestreview-6103351230) - 2026-11-29
 * [Commit] [rpc/jsonrpc: reject a custom tracer in trace_callMany without trace or vmTrace (#27015)](https://github.com/erigontech/erigon/commit/645f11d04c96f648579e3ae65901f6df645e01fe) - 2026-11-30
+* [Commit] [rpc/jsonrpc: accept positional block overrides in trace_call and trace_callMany (#27016)](https://github.com/erigontech/erigon/commit/f3548add8038daf938bc4420c151c6913d0f6b02) - 2026-11-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

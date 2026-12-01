@@ -161,6 +161,20 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [sync: start a header chain session for a zero finalized hash (#5202)](https://github.com/status-im/nimbus-eth1/commit/b30e13b7deab8186a33e20a4e2411ede6d25e58b) - 2026-11-23
 * [Commit] [snap: encode the empty slim account fields as the empty string (#5199)](https://github.com/status-im/nimbus-eth1/commit/3de741ca957d8782547aa84993b83a8b5fef3eb7) - 2026-11-23
 * [Commit] [Let forkchoiceUpdated move finality back to an earlier block (#5205)](https://github.com/status-im/nimbus-eth1/commit/074521feb5a17ecff3f846585b53847cc42d2749) - 2026-11-24
+* [Pull Request] [Builder: count the byte string header of typed txs in the size estimate](https://github.com/status-im/nimbus-eth1/pull/5242) - 2026-12-01
+* [Pull Request] [rlpx: pending inbound limit + throttle per IP](https://github.com/status-im/nimbus-eth1/pull/5239) - 2026-12-01
+* [Pull Request] [snap: reject range proofs that do not cover the returned items](https://github.com/status-im/nimbus-eth1/pull/5243) - 2026-12-01
+* [Pull Request] [Set sync metrics from unvalidated block numbers as float64 and drop i…](https://github.com/status-im/nimbus-eth1/pull/5241) - 2026-12-01
+* [Pull Request] [peer pool: only remove the entry that belongs to the disconnected peer](https://github.com/status-im/nimbus-eth1/pull/5240) - 2026-12-01
+* [Pull Request] [devp2p: await the pong before reading the next message](https://github.com/status-im/nimbus-eth1/pull/5237) - 2026-11-30
+* [Review] [Review on: txpool: reject transactions whose sender cannot pay their maximum cost](https://github.com/status-im/nimbus-eth1/pull/5218#pullrequestreview-6115080179) - 2026-11-30
+* [Pull Request] [rlpx: disconnect a Hello identity mismatch with UnexpectedIdentity](https://github.com/status-im/nimbus-eth1/pull/5234) - 2026-11-30
+* [Issue] [TxPool: remove the test-only TxPoolFlags by having eest_txpool feed the packer directly](https://github.com/status-im/nimbus-eth1/issues/5235) - 2026-11-30
+* [Commit] [Set sync metrics from unvalidated block numbers as float64 and drop i… (#5241)](https://github.com/status-im/nimbus-eth1/commit/6f24f223734f5ecf79b8048600378cbec1abc7d7) - 2026-12-01
+* [Commit] [peer pool: only remove the entry that belongs to the disconnected peer (#5240)](https://github.com/status-im/nimbus-eth1/commit/66c3dcc1b4181b781afec266a8e2ebcccb4abcf6) - 2026-12-01
+* [Commit] [devp2p: await the pong before reading the next message (#5237)](https://github.com/status-im/nimbus-eth1/commit/070362a5937854e44e0a42a4edf62e122125d15f) - 2026-12-01
+* [Commit] [txpool: reject transactions whose sender cannot pay their maximum cost (#5218)](https://github.com/status-im/nimbus-eth1/commit/14f1a70b5bf2f72b51ea428c00f1bcedc9e97344) - 2026-11-30
+* [Commit] [rlpx: disconnect a Hello identity mismatch with UnexpectedIdentity (#5234)](https://github.com/status-im/nimbus-eth1/commit/7e7d9a1842f4b6d1a80517ab8ba46d44e02d7462) - 2026-11-30
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

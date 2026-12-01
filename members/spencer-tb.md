@@ -152,6 +152,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [feat(test-consume,test-client-clis): add buildtest to the client test runner interface](https://github.com/ethereum/execution-specs/pull/4088) - 2026-11-27
 * [Pull Request] [fix(tests): correct the genesis hash test ids and slow mark](https://github.com/ethereum/execution-specs/pull/4090) - 2026-11-27
 * [Commit] [chore(tests): record measured EIP-8282 coverage and rename the inhibitor sentinel (#3619)](https://github.com/ethereum/execution-specs/commit/1a6e871213a4644209096a4a91d638bbfa0e7f54) - 2026-11-27
+* [Review] [Review on: fix(ci): Rename `evmone` branches to `main`](https://github.com/ethereum/execution-specs/pull/4106#pullrequestreview-6116907868) - 2026-11-30
+* [Commit] [refactor(test-fill, test-fixtures): remove optimistic pre-alloc group packing (#4089)](https://github.com/ethereum/execution-specs/commit/b4520550591e1fdac0d18424f10c7d34e9cb3887) - 2026-11-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06

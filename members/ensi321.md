@@ -87,6 +87,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: feat: re-prepare the next slot payload on the PTC verdict](https://github.com/ChainSafe/lodestar/pull/10508#pullrequestreview-6080557110) - 2026-11-26
 * [Pull Request] [fix: ignore gossiped voluntary exits that fail clock or head dependent checks](https://github.com/ChainSafe/lodestar/pull/10812) - 2026-11-26
 * [Commit] [fix: batch verify builder bid signature in blocks (#10759)](https://github.com/ChainSafe/lodestar/commit/11b8cc86138113cf8fa0e685f6232c93cd7dd2fc) - 2026-11-26
+* [Pull Request] [feat: implement FOCIL omission claims for the frames devnet](https://github.com/ChainSafe/lodestar/pull/10864) - 2026-12-01
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 
@@ -95,6 +96,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Exclude pending withdrawals from the builder bid limit](https://github.com/ethereum/consensus-specs/pull/5843#pullrequestreview-5978690952) - 2026-11-19
 * [Commit] [Exclude pending withdrawals from the builder bid limit (#5843)](https://github.com/ethereum/consensus-specs/commit/6ea84333433a840fbd534f8ebbe9dd5e1b599115) - 2026-11-19
 * [Review] [Review on: Remove unreachable slot 0 check in `notify_ptc_messages`](https://github.com/ethereum/consensus-specs/pull/5860#pullrequestreview-6033453667) - 2026-11-24
+* [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6123057089) - 2026-12-01
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Add EIP: Retire 0x00 Validators](https://github.com/ethereum/EIPs/pull/12390#pullrequestreview-5510656753) - 2026-10-13
 * [Commit] [Add EIP: Retire 0x00 Validators](https://github.com/ethereum/EIPs/commit/a53ca05661e55cb4326a7ece19c444d324e3d420) - 2026-10-14

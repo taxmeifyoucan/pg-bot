@@ -503,6 +503,23 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [txpool: delete pool DB rows that addLocked rejects on reload (#26828)](https://github.com/erigontech/erigon/commit/2d50a904afd09237cf50f77209e4d1bf339b81ee) - 2026-11-27
 * [Commit] [execution: require a changeset for each block an unwind removes (#26934)](https://github.com/erigontech/erigon/commit/76c8a57383f41d4c2e76f60b38a3d25c51d679b1) - 2026-11-28
 * [Issue] [cl/spectest: remove the Gloas envelope failure budget after the trie fix](https://github.com/erigontech/erigon/issues/27044) - 2026-11-29
+* [Review] [Review on: txpool: retry deferred SetCode and blob transactions at admission](https://github.com/erigontech/erigon/pull/27079#pullrequestreview-6128268039) - 2026-12-01
+* [Review] [Review on: cl: update Caplin to consensus-specs v1.7.0-beta.5 through Gloas](https://github.com/erigontech/erigon/pull/26951#pullrequestreview-6127806230) - 2026-12-01
+* [Pull Request] [[r3.8] trie, rlp: encode embedded nodes and single-byte values correctly](https://github.com/erigontech/erigon/pull/27139) - 2026-12-01
+* [Review] [Review on: cl/phase1/forkchoice: record highest seen after block acceptance](https://github.com/erigontech/erigon/pull/27098#pullrequestreview-6131808480) - 2026-12-01
+* [Pull Request] [[r3.9] build(deps): bump github.com/pion/dtls/v3 from 3.1.5 to 3.1.16](https://github.com/erigontech/erigon/pull/27146) - 2026-12-01
+* [Review] [Review on: execution, kvcache: preserve account removals in state notifications](https://github.com/erigontech/erigon/pull/26175#pullrequestreview-6129477023) - 2026-12-01
+* [Review] [Review on: build(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /docs/site](https://github.com/erigontech/erigon/pull/27123#pullrequestreview-6130177535) - 2026-12-01
+* [Pull Request] [trie: preserve RLP encoding of retained leaf values](https://github.com/erigontech/erigon/pull/27108) - 2026-11-30
+* [Review] [Review on: build(deps): bump github.com/pion/dtls/v3 from 3.1.5 to 3.1.16](https://github.com/erigontech/erigon/pull/27115#pullrequestreview-6129298490) - 2026-12-01
+* [Review] [Review on: execution/state: invalidate a field read whose cell a re-run drops](https://github.com/erigontech/erigon/pull/27103#pullrequestreview-6129810546) - 2026-12-01
+* [Review] [Review on: build(deps): bump webpack-dev-middleware from 7.4.5 to 7.4.6 in /docs/site](https://github.com/erigontech/erigon/pull/27110#pullrequestreview-6128802758) - 2026-12-01
+* [Pull Request] [trie, rlp: encode embedded nodes and single-byte values correctly](https://github.com/erigontech/erigon/pull/26970) - 2026-12-01
+* [Review] [Review on: trie, rlp: encode embedded nodes and single-byte values correctly](https://github.com/erigontech/erigon/pull/26970#pullrequestreview-6115900953) - 2026-11-30
+* [Issue] [rpc/jsonrpc: trace_block runs the reward system call with the original block context under blockOverrides](https://github.com/erigontech/erigon/issues/27140) - 2026-12-01
+* [Commit] [trie, rlp: encode embedded nodes and single-byte values correctly (#26970)](https://github.com/erigontech/erigon/commit/89dbc61055024e2112f88fad177d0349551382ff) - 2026-12-01
+* [Commit] [execution: implement EIP-8151 for Bogota devnet-2 (#26473)](https://github.com/erigontech/erigon/commit/24936b478a3fa9de9ff40ed940d305182fa03f5f) - 2026-11-30
+* [Commit] [txpool: keep preparation and simulation results with each batch input (#26888)](https://github.com/erigontech/erigon/commit/7e5a42814e598d2e1c0a6b20e97c211c6cb26029) - 2026-11-30
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 
@@ -541,6 +558,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [fix(test-client-clis): map Erigon empty blob execution errors (#3962)](https://github.com/ethereum/execution-specs/commit/ce7375feabcc263b074ffc226f5e74dffc2db9cd) - 2026-11-07
 * [Pull Request] [fix(test-client-clis): map Erigon total frame fee errors](https://github.com/ethereum/execution-specs/pull/4007) - 2026-11-15
 * [Commit] [fix(test-client-clis): map Erigon EIP-8141 frame transaction rejections](https://github.com/ethereum/execution-specs/commit/9dec2ca752176ba5ce961ed44e7005e24d37cecb) - 2026-11-24
+* [Issue] [Clarify EIP-8298 source eligibility across system calls at the same BAL index](https://github.com/ethereum/execution-specs/issues/4110) - 2026-12-01
 ## Q3 2026
 
 

@@ -166,6 +166,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(config): expand ${VAR} in config values (glamsterdam-devnet-8)](https://github.com/ethpandaops/xatu/pull/987) - 2026-11-27
 * [Pull Request] [feat(config): expand ${VAR} in config values (daisugi-devnet-0)](https://github.com/ethpandaops/xatu/pull/986) - 2026-11-27
 * [Pull Request] [feat(config): expand ${VAR} in config values (bogota-devnet-2)](https://github.com/ethpandaops/xatu/pull/985) - 2026-11-27
+* [Pull Request] [feat: receive client telemetry events over OTLP in the sentry (otel_pq_*)](https://github.com/ethpandaops/xatu/pull/1000) - 2026-12-01
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

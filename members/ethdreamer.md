@@ -30,6 +30,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Review] [Review on: Flesh out CODEOWNERS a bit more](https://github.com/sigp/lighthouse/pull/10394#pullrequestreview-5589237754) - 2026-10-20
 * [Issue] [Envelope publish endpoint publishes and imports data columns without KZG verification](https://github.com/sigp/lighthouse/issues/10606) - 2026-11-17
 * [Issue] [Investigate whether the early envelope reprocess queue is reachable](https://github.com/sigp/lighthouse/issues/10614) - 2026-11-18
+
+[ethpandaops/xatu](https://github.com/ethpandaops/xatu)
+* [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 ## Q3 2026
 
 

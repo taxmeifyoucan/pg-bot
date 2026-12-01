@@ -95,6 +95,11 @@ Team: Grandine
 * [Commit] [Verify a lone triple without batch verification](https://github.com/grandinetech/grandine/commit/a6623c237a35dc648252e8ebb0df7c2de6170862) - 2026-11-27
 * [Commit] [Prevalidate and build triples sequentially for attestation batches](https://github.com/grandinetech/grandine/commit/12fc4a3e4ce7939a949407fa054605c0bf85a102) - 2026-11-27
 * [Commit] [Look up v2 aggregate attestations by data root](https://github.com/grandinetech/grandine/commit/7c2893b2a7870c359d6b5b57f5c0f9c0ecc2cf36) - 2026-11-27
+* [Pull Request] [Serve and refresh sync committee duties for the next period](https://github.com/grandinetech/grandine/pull/1086) - 2026-12-01
+* [Review] [Review on: Feature/consensus specs v1.7.0 beta.5](https://github.com/grandinetech/grandine/pull/1084#pullrequestreview-6130170060) - 2026-12-01
+* [Pull Request] [Look up sync committee aggregates without inserting entries](https://github.com/grandinetech/grandine/pull/1083) - 2026-11-30
+* [Review] [Review on: Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/pull/1082#pullrequestreview-6114199315) - 2026-11-30
+* [Commit] [Look up sync committee aggregates without inserting entries](https://github.com/grandinetech/grandine/commit/b161cc425eb92e1e0fe9e06cfa2b03a58ef7d5f0) - 2026-12-01
 ## Q3 2026
 
 

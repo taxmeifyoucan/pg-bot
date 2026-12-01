@@ -235,6 +235,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: add flow control to the reqresp worker bridge](https://github.com/ChainSafe/lodestar/pull/10796#pullrequestreview-6090160086) - 2026-11-27
 * [Review] [Review on: fix: resend the pending WHOAREYOU to repeated cold packets](https://github.com/ChainSafe/lodestar/pull/10775#pullrequestreview-6090177693) - 2026-11-27
 * [Review] [Review on: test: give processConsolidationRequest validators an effective balance](https://github.com/ChainSafe/lodestar/pull/10824#pullrequestreview-6089501868) - 2026-11-27
+* [Review] [Review on: feat: add discv5 for native networking](https://github.com/ChainSafe/lodestar/pull/10669#pullrequestreview-6130082792) - 2026-12-01
+* [Review] [Review on: fix(fork-choice): compute exact committee weight in native fast confirmation](https://github.com/ChainSafe/lodestar/pull/10805#pullrequestreview-6119690089) - 2026-11-30
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

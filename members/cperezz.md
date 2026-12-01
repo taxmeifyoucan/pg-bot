@@ -18,6 +18,9 @@ Github: [@cperezz](https://github.com/cperezz)
 * [Pull Request] [Update EIP-8347: drop internal consistency from a self-converter's dual-check](https://github.com/ethereum/EIPs/pull/12508) - 2026-10-14
 * [Pull Request] [Update EIP-8347: readiness at activation and late migration](https://github.com/ethereum/EIPs/pull/12633) - 2026-11-06
 * [Pull Request] [Update EIP-8298: Defer code change, adopt only from own code](https://github.com/ethereum/EIPs/pull/12716) - 2026-11-25
+* [Review] [Review on: Update EIP-8298: Defer code change, adopt only from own code](https://github.com/ethereum/EIPs/pull/12716#pullrequestreview-6114178122) - 2026-11-30
+* [Pull Request] [Update EIP-8298: note the code lookup for nodes that apply BALs](https://github.com/ethereum/EIPs/pull/12782) - 2026-11-30
+* [Commit] [Update EIP-8298: note the code lookup for nodes that apply BALs](https://github.com/ethereum/EIPs/commit/c902be284ac977106419e68c0816b9bbf7663909) - 2026-11-30
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [PBT migration: BAL follower stalls after an anchor import](https://github.com/NethermindEth/nethermind/issues/14259) - 2026-10-05
 
@@ -62,6 +65,8 @@ Github: [@cperezz](https://github.com/cperezz)
 * [Review] [Review on: feat(doc): draw the reorg tests in the test case reference](https://github.com/ethereum/execution-specs/pull/4075#pullrequestreview-6080916623) - 2026-11-26
 * [Review] [Review on: feat(test-fixtures): say why a reorg fixture block is invalid](https://github.com/ethereum/execution-specs/pull/4074#pullrequestreview-6080902720) - 2026-11-26
 * [Review] [Review on: feat(doc): draw the reorg tests in the test case reference](https://github.com/ethereum/execution-specs/pull/4075#pullrequestreview-6085320658) - 2026-11-27
+* [Pull Request] [feat(tests,test-specs): test EIP-8252 reorgs from retained state](https://github.com/ethereum/execution-specs/pull/4107) - 2026-12-01
+* [Review] [Review on: feat(tests,test-specs): test EIP-8252 reorgs from retained state](https://github.com/ethereum/execution-specs/pull/4107#pullrequestreview-6129637880) - 2026-12-01
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Pull Request] [core, core/vm, core/state: implement EIP-8298 SETCODEFROM](https://github.com/ethereum/go-ethereum/pull/35941) - 2026-10-12
 * [Pull Request] [core, trie/pbt, triedb: add EIP-8297 partitioned binary tree](https://github.com/ethereum/go-ethereum/pull/35955) - 2026-10-15
@@ -91,6 +96,11 @@ Github: [@cperezz](https://github.com/cperezz)
 * [Issue] [Sync does not start for a forkchoiceUpdated with a zero finalized hash after newPayload](https://github.com/status-im/nimbus-eth1/issues/5195) - 2026-11-21
 * [Issue] [engine_forkchoiceUpdated keeps the previous finalized block when given an earlier one](https://github.com/status-im/nimbus-eth1/issues/5194) - 2026-11-21
 * [Issue] [eth_getBlockByNumber("latest") follows engine_newPayload instead of the forkchoice head](https://github.com/status-im/nimbus-eth1/issues/5193) - 2026-11-21
+
+[paradigmxyz/reth](https://github.com/paradigmxyz/reth)
+* [Pull Request] [perf(engine): rewind the trie once for deep reorgs](https://github.com/paradigmxyz/reth/pull/28887) - 2026-12-01
+* [Pull Request] [fix(provider): no canonical blocks above the head](https://github.com/paradigmxyz/reth/pull/28886) - 2026-12-01
+* [Issue] [Deep reorg below the persisted tip: forkchoiceUpdated takes minutes, replaced blocks stay readable](https://github.com/paradigmxyz/reth/issues/28885) - 2026-12-01
 ## Q3 2026
 
 

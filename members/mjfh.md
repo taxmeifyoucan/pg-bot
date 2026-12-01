@@ -46,6 +46,7 @@ Team: Nimbus
 * [Review] [Review on: snap: reject malformed proof nodes instead of raising ResultDefect](https://github.com/status-im/nimbus-eth1/pull/5178#pullrequestreview-5938749377) - 2026-11-17
 * [Pull Request] [Refactor eta for syncers](https://github.com/status-im/nimbus-eth1/pull/5184) - 2026-11-19
 * [Commit] [Refactor eta for syncers (#5184)](https://github.com/status-im/nimbus-eth1/commit/5cb99d3c1b2031f7ecad9dcf3655997fd9c73961) - 2026-11-19
+* [Review] [Review on: snap: reject range proofs that do not cover the returned items](https://github.com/status-im/nimbus-eth1/pull/5243#pullrequestreview-6131692546) - 2026-12-01
 ## Q3 2026
 
 

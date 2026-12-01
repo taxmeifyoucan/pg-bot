@@ -24,6 +24,8 @@ Team: Robust Incentives Group (RIG)
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix EIP-8453 spec generation and finality voting](https://github.com/ethereum/consensus-specs/pull/5855) - 2026-11-23
 * [Pull Request] [Specify attester and proposer incentives for EIP-8453](https://github.com/ethereum/consensus-specs/pull/5856) - 2026-11-23
+* [Pull Request] [Relay previous-target votes and update head-vote weights](https://github.com/ethereum/consensus-specs/pull/5902) - 2026-11-30
+* [Pull Request] [Relay previous-target votes and update head-vote weights](https://github.com/ethereum/consensus-specs/pull/5900) - 2026-11-30
 ## Q3 2026
 
 

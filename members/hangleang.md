@@ -61,6 +61,8 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Commit] [Make execution payload envelope validation generic](https://github.com/grandinetech/grandine/commit/28745a697860843dc72d97bd8bef03fd455f0c92) - 2026-11-14
 * [Pull Request] [Unset fork slot payload availability in `upgrade_to_gloas`](https://github.com/grandinetech/grandine/pull/1050) - 2026-11-16
 * [Issue] [Prototype PQ for devnet-0](https://github.com/grandinetech/grandine/issues/1059) - 2026-11-19
+* [Commit] [Unset fork slot payload availability in `upgrade_to_gloas`](https://github.com/grandinetech/grandine/commit/5683b39df750686a66825f6dab283a311b904c87) - 2026-12-01
+* [Commit] [Separate builder and validator deposits at the Gloas fork](https://github.com/grandinetech/grandine/commit/56ea4db6089d89c11132cda70a698883700a04ff) - 2026-12-01
 ## Q3 2026
 
 

@@ -86,6 +86,7 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Store contract code with its jumpdest bitmap](https://github.com/status-im/nimbus-eth1/pull/5228) - 2026-11-27
 * [Pull Request] [BAL prefetch slot chunks](https://github.com/status-im/nimbus-eth1/pull/5225) - 2026-11-26
 * [Commit] [BAL prefetch slot chunks (#5225)](https://github.com/status-im/nimbus-eth1/commit/ea0c7e600b6745ca1a82c3da3e7f8071a97a26cb) - 2026-11-26
+* [Pull Request] [Warm written trie paths in a second BAL prefetch pass](https://github.com/status-im/nimbus-eth1/pull/5236) - 2026-11-30
 ## Q3 2026
 
 

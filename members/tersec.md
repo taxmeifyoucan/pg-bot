@@ -34,6 +34,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: proxy: abstract storage to store checkpoints](https://github.com/status-im/nimbus-eth1/pull/5103#pullrequestreview-5815537278) - 2026-11-07
 * [Pull Request] [bump nimbus-eth2](https://github.com/status-im/nimbus-eth1/pull/5231) - 2026-11-30
 * [Commit] [bump nimbus-eth2 (#5231)](https://github.com/status-im/nimbus-eth1/commit/860e35141c8d21636d9ab15b1523c6e1ffbab976) - 2026-11-30
+* [Review] [Review on: proxy: beacon frontend passthrough](https://github.com/status-im/nimbus-eth1/pull/5222#pullrequestreview-6128955331) - 2026-12-01
+* [Pull Request] [schedule Hoodi Glamsterdam activation](https://github.com/status-im/nimbus-eth1/pull/5233) - 2026-11-30
+* [Commit] [version v0.4.5](https://github.com/status-im/nimbus-eth1/commit/13599af3830d84403060453afdb33baa4fed1c73) - 2026-12-01
+* [Commit] [schedule Hoodi Glamsterdam activation (#5233)](https://github.com/status-im/nimbus-eth1/commit/2b16c7ef308d2399d6b35eabd22a31cbe42aaa70) - 2026-11-30
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -113,6 +117,11 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [schedule Hoodi Glamsterdam activation at epoch 143616](https://github.com/status-im/nimbus-eth2/pull/9487) - 2026-11-28
 * [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6102473592) - 2026-11-29
 * [Review] [Review on: Use the Electra and Gloas weak subjectivity period formulas](https://github.com/status-im/nimbus-eth2/pull/9486#pullrequestreview-6103156680) - 2026-11-29
+* [Pull Request] [clean up changelog](https://github.com/status-im/nimbus-eth2/pull/9498) - 2026-12-01
+* [Commit] [version v26.11.2](https://github.com/status-im/nimbus-eth2/commit/a90a9dedca2e66221bc61a02fa2c996c86bc0e75) - 2026-11-30
+* [Commit] [version v26.11.1](https://github.com/status-im/nimbus-eth2/commit/02e6eaef44f9c606cb3b973f4eb320b4b5a67304) - 2026-11-30
+* [Commit] [version v26.11.0](https://github.com/status-im/nimbus-eth2/commit/3f17b3c53233d37e00cbcefe36482b3d935aa747) - 2026-11-30
+* [Commit] [update release script to match newer fpm/rpmbuild versions](https://github.com/status-im/nimbus-eth2/commit/fb934a0cf8384196cb4bd3338d66d3f1b930af3b) - 2026-11-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

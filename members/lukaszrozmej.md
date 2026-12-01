@@ -1221,6 +1221,25 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(zkevm): fill the paired dispatch table in doubling copies (#16472)](https://github.com/NethermindEth/nethermind/commit/b536795d5413b35f9081ff766f50342cd7c78b5d) - 2026-11-28
 * [Commit] [perf(trie): parallelize bulk set on branch levels with missing children (#16454)](https://github.com/NethermindEth/nethermind/commit/4920bfc89b5002c9a975351ac17b8622a05da7e5) - 2026-11-28
 * [Commit] [perf(flat): run large early storage passes on idle-priority helpers (#16288)](https://github.com/NethermindEth/nethermind/commit/f016952a81c8119d75ef19466ef553e233f00811) - 2026-11-28
+* [Review] [Review on: ci(gcp-runner): address review follow-ups for the per-run runners](https://github.com/NethermindEth/nethermind/pull/16526#pullrequestreview-6128275650) - 2026-12-01
+* [Review] [Review on: perf(blockchain): track highest canonical level and batch stale marker sweeps](https://github.com/NethermindEth/nethermind/pull/16530#pullrequestreview-6128330503) - 2026-12-01
+* [Review] [Review on: fix: stabilize A_session_closed_during_identify_is_not_an_identify_timeout](https://github.com/NethermindEth/nethermind/pull/16525#pullrequestreview-6128274371) - 2026-12-01
+* [Review] [Review on: fix(evm): guard null resolved signer in FrameTxSignatureValidator.P256ShapeError](https://github.com/NethermindEth/nethermind/pull/16548#pullrequestreview-6131364905) - 2026-12-01
+* [Review] [Review on: fix(merge): gate engine_getBlobsV2/V3/V4 on reported head lag during beacon control](https://github.com/NethermindEth/nethermind/pull/16547#pullrequestreview-6128394849) - 2026-12-01
+* [Review] [Review on: fix(rpc): report block filter hashes when blocks become canonical](https://github.com/NethermindEth/nethermind/pull/16508#pullrequestreview-6126883258) - 2026-12-01
+* [Review] [Review on: fix(trace): valid JSON for streamed reward envelopes (#16085)](https://github.com/NethermindEth/nethermind/pull/16487#pullrequestreview-6126888458) - 2026-12-01
+* [Review] [Review on: fix(trie): count FindCachedOrUnknown inserts once under race](https://github.com/NethermindEth/nethermind/pull/16485#pullrequestreview-6126878756) - 2026-12-01
+* [Pull Request] [perf(consensus): let block processing claim unclaimed senders instead of recovering a held one](https://github.com/NethermindEth/nethermind/pull/16520) - 2026-11-30
+* [Review] [Review on: perf(consensus): let block processing claim unclaimed senders instead of recovering a held one](https://github.com/NethermindEth/nethermind/pull/16520#pullrequestreview-6114616024) - 2026-11-30
+* [Review] [Review on: fix(optimism): charge no rollup fees to eth_call, debug_traceCall, eth_simulateV1 and trace_call](https://github.com/NethermindEth/nethermind/pull/16546#pullrequestreview-6128279816) - 2026-12-01
+* [Review] [Review on: fix(rpc): return the next block's blob base fee from eth_blobBaseFee](https://github.com/NethermindEth/nethermind/pull/16507#pullrequestreview-6128281565) - 2026-12-01
+* [Pull Request] [test(light-client): stop the checkpoint timeout racing the console-signal test](https://github.com/NethermindEth/nethermind/pull/16517) - 2026-12-01
+* [Review] [Review on: test(light-client): stop the checkpoint timeout racing the console-signal test](https://github.com/NethermindEth/nethermind/pull/16517#pullrequestreview-6114612273) - 2026-11-30
+* [Review] [Review on: perf(rpc): prove stored receipts without block replay and stream indexed trie proofs](https://github.com/NethermindEth/nethermind/pull/16543#pullrequestreview-6128335512) - 2026-12-01
+* [Review] [Review on: refactor(trie)!: extract pruning trie store and its tests to its own package](https://github.com/NethermindEth/nethermind/pull/16510#pullrequestreview-6128277100) - 2026-12-01
+* [Review] [Review on: fix(tracing): align native and JavaScript tracer config parsing with Geth (NAT-18, NAT-21, JS-11, SWJ-10)](https://github.com/NethermindEth/nethermind/pull/16289#pullrequestreview-6128366302) - 2026-12-01
+* [Commit] [test(light-client): stop the checkpoint timeout racing the console-signal test (#16517)](https://github.com/NethermindEth/nethermind/commit/62d6d618355695bce398a1caed43aa2ad3418767) - 2026-12-01
+* [Commit] [ci(expb): wait for the client head when a run has no snapshot checkpoint (#16521)](https://github.com/NethermindEth/nethermind/commit/38a6173664dab3747ff8a288e3e74292972065c7) - 2026-12-01
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

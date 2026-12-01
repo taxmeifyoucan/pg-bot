@@ -805,6 +805,18 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: perf: replace Task.WhenAny loops with Task.WhenEach](https://github.com/NethermindEth/nethermind/pull/16499#pullrequestreview-6106141181) - 2026-11-30
 * [Review] [Review on: test(ssz): measure multiple allocation windows in SszGenerator tests](https://github.com/NethermindEth/nethermind/pull/16498#pullrequestreview-6106140384) - 2026-11-30
 * [Commit] [fix(logging): keep None disabled under a severity ceiling (#16440)](https://github.com/NethermindEth/nethermind/commit/b8d25101d4c5c02abe80302a5d67c93d0b61a053) - 2026-11-30
+* [Review] [Review on: ci(sync): pin Lodestar to v1.51.0](https://github.com/NethermindEth/nethermind/pull/16524#pullrequestreview-6116026985) - 2026-11-30
+* [Review] [Review on: feat(eez): add a RollupX composer](https://github.com/NethermindEth/nethermind/pull/16522#pullrequestreview-6115367426) - 2026-11-30
+* [Review] [Review on: test(light-client): stop the checkpoint timeout racing the console-signal test](https://github.com/NethermindEth/nethermind/pull/16517#pullrequestreview-6115218587) - 2026-11-30
+* [Pull Request] [Release 2.3.0](https://github.com/NethermindEth/nethermind/pull/16539) - 2026-12-01
+* [Issue] [Flaky tests on the 2.3.0 release branch](https://github.com/NethermindEth/nethermind/issues/16542) - 2026-12-01
+* [Commit] [fix(beacon): keep the pre-beta.5 Gloas upgrade rule on Sepolia (#16476)](https://github.com/NethermindEth/nethermind/commit/f4e434ce7cc0af1cacffab9047a643ce28d9b84a) - 2026-12-01
+* [Commit] [fix(core): follow linked parent directories when selecting database drives (#16443)](https://github.com/NethermindEth/nethermind/commit/c60f2937b45d13ae21b851fa28f1fa0166ed0625) - 2026-12-01
+* [Commit] [fix(docgen): generate database-size tabs only for JSON reports (#16437)](https://github.com/NethermindEth/nethermind/commit/b45f0e6b738976b08c34b0544421096ed68e7cde) - 2026-12-01
+* [Commit] [fix(db): clear read-only column overlays on reset (#16435)](https://github.com/NethermindEth/nethermind/commit/1bf1eec4f3d445f99bdc242ce38b5194bf29c9c4) - 2026-12-01
+* [Commit] [test(state): read a block below the new persisted state during a persist (#16523)](https://github.com/NethermindEth/nethermind/commit/65c8328c21ae6fe27fac77e4c5f45ede6bc5b512) - 2026-12-01
+* [Commit] [fix(bench): read grouped reports from resume-enabled runs (#16442)](https://github.com/NethermindEth/nethermind/commit/592e27cddaf4e111a34db94ed802a2b59f6e683b) - 2026-12-01
+* [Commit] [fix(flat): discard persisted snapshots after a resync wipe (#16482)](https://github.com/NethermindEth/nethermind/commit/1126be93dab0b3a3b0b248342573ff816101e5c7) - 2026-11-30
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

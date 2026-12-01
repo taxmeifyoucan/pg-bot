@@ -141,6 +141,13 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Enable missed_period_boundary_slot sync committee gossip reference tests (#11792)](https://github.com/Consensys-Incorporated/teku/commit/fd4dabae8dcbd5f30839d71e71177dffdf7198fa) - 2026-11-30
 * [Commit] [Pin snappy-java to 1.1.10.12 (#11789)](https://github.com/Consensys-Incorporated/teku/commit/463cfe9dc039ee6eab79f6b676f9ec01b569e033) - 2026-11-30
 * [Commit] [Restore actions: write permission in the CLA workflow (#11788)](https://github.com/Consensys-Incorporated/teku/commit/31946b0b6003b107266ca363a9497af4e70ee84a) - 2026-11-30
+* [Review] [Review on: Cancel pending key import on delete during doppelganger detection](https://github.com/Consensys-Incorporated/teku/pull/11793#pullrequestreview-6124542040) - 2026-12-01
+* [Review] [Review on: Reject `BlobSidecarsByRoot` requests longer than the spec limit](https://github.com/Consensys-Incorporated/teku/pull/11804#pullrequestreview-6125315847) - 2026-12-01
+* [Pull Request] [Skip javadoc web fonts to shrink the Maven Central bundle](https://github.com/Consensys-Incorporated/teku/pull/11808) - 2026-12-01
+* [Pull Request] [Verify Maven Central deployment state after publishing](https://github.com/Consensys-Incorporated/teku/pull/11807) - 2026-12-01
+* [Issue] [Unchecked head-event slot permanently stops all sync committee duties](https://github.com/Consensys-Incorporated/teku/issues/11809) - 2026-12-01
+* [Commit] [Skip javadoc web fonts to shrink the Maven Central bundle (#11808)](https://github.com/Consensys-Incorporated/teku/commit/f3c84b8edd734acb0ee1ea22dc5daf7af448f41a) - 2026-12-01
+* [Commit] [Verify Maven Central deployment state after publishing (#11807)](https://github.com/Consensys-Incorporated/teku/commit/2486d73f757aab93a85399dc864b61be6e4ee651) - 2026-12-01
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -164,6 +171,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Fix slow-peer pressure tracking above 256 peers](https://github.com/libp2p/jvm-libp2p/pull/541#pullrequestreview-5592927022) - 2026-10-20
 * [Review] [Review on: Notify only peers with new RPC parts on flush instead of every draining peer](https://github.com/libp2p/jvm-libp2p/pull/543#pullrequestreview-5607988112) - 2026-10-22
 * [Review] [Review on: Use the JDK's intrinsified SHA-256 for pubsub message digests](https://github.com/libp2p/jvm-libp2p/pull/544#pullrequestreview-5594802500) - 2026-10-21
+* [Pull Request] [Ignore PRUNE for topics we have not joined and bound the backoff map](https://github.com/libp2p/jvm-libp2p/pull/553) - 2026-12-01
+* [Pull Request] [Bound remote topic subscriptions by default](https://github.com/libp2p/jvm-libp2p/pull/552) - 2026-11-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

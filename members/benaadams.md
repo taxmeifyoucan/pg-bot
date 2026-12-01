@@ -560,6 +560,39 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [perf(json): stream large hex payloads with WriteStringValueSegment](https://github.com/NethermindEth/nethermind/pull/16501) - 2026-11-30
 * [Review] [Review on: Add native Geth flatCallTracer](https://github.com/NethermindEth/nethermind/pull/16483#pullrequestreview-6104677744) - 2026-11-29
 * [Review] [Review on: fix(tracing): honor JavaScript result JSON semantics](https://github.com/NethermindEth/nethermind/pull/16147#pullrequestreview-6104675590) - 2026-11-29
+* [Review] [Review on: ci(gcp-runner): address review follow-ups for the per-run runners](https://github.com/NethermindEth/nethermind/pull/16526#pullrequestreview-6118217030) - 2026-11-30
+* [Pull Request] [perf(blockchain): track highest canonical level and batch stale marker sweeps](https://github.com/NethermindEth/nethermind/pull/16530) - 2026-11-30
+* [Review] [Review on: perf(blockchain): track highest canonical level and batch stale marker sweeps](https://github.com/NethermindEth/nethermind/pull/16530#pullrequestreview-6118289401) - 2026-11-30
+* [Pull Request] [fix(evm): guard null resolved signer in FrameTxSignatureValidator.P256ShapeError](https://github.com/NethermindEth/nethermind/pull/16548) - 2026-12-01
+* [Review] [Review on: refactor(consensus): remove Clique and the chains that run on it (Linea, JOC)](https://github.com/NethermindEth/nethermind/pull/14421#pullrequestreview-6114256842) - 2026-11-30
+* [Review] [Review on: feat(eez): add a RollupX composer](https://github.com/NethermindEth/nethermind/pull/16522#pullrequestreview-6116646320) - 2026-11-30
+* [Review] [Review on: fix(merge): gate engine_getBlobsV2/V3/V4 on reported head lag during beacon control](https://github.com/NethermindEth/nethermind/pull/16547#pullrequestreview-6130447612) - 2026-12-01
+* [Pull Request] [perf(kzg): short-circuit systematic PeerDAS cells and parallelize multi-blob KZG](https://github.com/NethermindEth/nethermind/pull/16534) - 2026-11-30
+* [Review] [Review on: perf(kzg): short-circuit systematic PeerDAS cells and parallelize multi-blob KZG](https://github.com/NethermindEth/nethermind/pull/16534#pullrequestreview-6124804093) - 2026-12-01
+* [Review] [Review on: perf(consensus): let block processing claim unclaimed senders instead of recovering a held one](https://github.com/NethermindEth/nethermind/pull/16520#pullrequestreview-6116645042) - 2026-11-30
+* [Pull Request] [perf(state): warm and parallelize BAL catch-up and snap healing](https://github.com/NethermindEth/nethermind/pull/16544) - 2026-12-01
+* [Review] [Review on: perf(state): warm and parallelize BAL catch-up and snap healing](https://github.com/NethermindEth/nethermind/pull/16544#pullrequestreview-6127590792) - 2026-12-01
+* [Pull Request] [perf(prewarm): replace per-tx TryClaimLate scans with single-worker wave regrouping](https://github.com/NethermindEth/nethermind/pull/16529) - 2026-11-30
+* [Review] [Review on: perf(prewarm): replace per-tx TryClaimLate scans with single-worker wave regrouping](https://github.com/NethermindEth/nethermind/pull/16529#pullrequestreview-6118200000) - 2026-11-30
+* [Pull Request] [perf(sync): parallelize receipt sync validation and batch eth/69 blooms](https://github.com/NethermindEth/nethermind/pull/16545) - 2026-12-01
+* [Review] [Review on: perf(sync): parallelize receipt sync validation and batch eth/69 blooms](https://github.com/NethermindEth/nethermind/pull/16545#pullrequestreview-6127565059) - 2026-12-01
+* [Pull Request] [perf(consensus): cache and parallelize EIP-8141 and EIP-7702 signature verification](https://github.com/NethermindEth/nethermind/pull/16531) - 2026-11-30
+* [Review] [Review on: perf(consensus): cache and parallelize EIP-8141 and EIP-7702 signature verification](https://github.com/NethermindEth/nethermind/pull/16531#pullrequestreview-6119031831) - 2026-11-30
+* [Review] [Review on: test(light-client): stop the checkpoint timeout racing the console-signal test](https://github.com/NethermindEth/nethermind/pull/16517#pullrequestreview-6114259001) - 2026-11-30
+* [Pull Request] [perf(logindex): add SkipTo leapfrog intersection and batched header/receipt prefetching](https://github.com/NethermindEth/nethermind/pull/16532) - 2026-11-30
+* [Review] [Review on: perf(logindex): add SkipTo leapfrog intersection and batched header/receipt prefetching](https://github.com/NethermindEth/nethermind/pull/16532#pullrequestreview-6118982292) - 2026-11-30
+* [Review] [Review on: fix(flat): heal a removed state branch without reading the storage under its children](https://github.com/NethermindEth/nethermind/pull/16514#pullrequestreview-6114235315) - 2026-11-30
+* [Review] [Review on: Release 2.3.0](https://github.com/NethermindEth/nethermind/pull/16539#pullrequestreview-6125003275) - 2026-12-01
+* [Pull Request] [perf(rpc): prove stored receipts without block replay and stream indexed trie proofs](https://github.com/NethermindEth/nethermind/pull/16543) - 2026-12-01
+* [Review] [Review on: perf(rpc): prove stored receipts without block replay and stream indexed trie proofs](https://github.com/NethermindEth/nethermind/pull/16543#pullrequestreview-6127820502) - 2026-12-01
+* [Review] [Review on: refactor(trie)!: extract pruning trie store and its tests to its own package](https://github.com/NethermindEth/nethermind/pull/16510#pullrequestreview-6118307291) - 2026-11-30
+* [Commit] [perf(kzg): short-circuit systematic PeerDAS cells and parallelize multi-blob KZG (#16534)](https://github.com/NethermindEth/nethermind/commit/deadb18b5dac78b4e5f70beb1fd17c24a13fd92d) - 2026-12-01
+* [Commit] [perf(prewarm): replace per-tx TryClaimLate scans with single-worker wave regrouping (#16529)](https://github.com/NethermindEth/nethermind/commit/222227725833437d23e68322d1c34f1dc396a766) - 2026-12-01
+* [Commit] [perf(consensus): cache and parallelize EIP-8141 and EIP-7702 signature verification (#16531)](https://github.com/NethermindEth/nethermind/commit/319b8e334e33a807fe2bb7f48482e475634ab2b9) - 2026-12-01
+* [Commit] [test(merge): await tracked verdict completion before resend in race test (#16541)](https://github.com/NethermindEth/nethermind/commit/5ab1803fa0551620075ecddc4fc98ad947c1294f) - 2026-12-01
+* [Commit] [perf: use span-based Base64Url and Base64.DecodeFromChars for ENR and MCP cursors (#16506)](https://github.com/NethermindEth/nethermind/commit/8c1684999b712f1d992eab7ba6578112b39eaf4c) - 2026-11-30
+* [Commit] [perf(evm): add frameless untraced fast path for MSTORE8 (#15774)](https://github.com/NethermindEth/nethermind/commit/510d67dbd07ad5c6da0d8e660cb1c0c87fe45a04) - 2026-11-30
+* [Commit] [perf: use span-based ZLibEncoder, GZipDecoder, and DeflateDecoder (#16505)](https://github.com/NethermindEth/nethermind/commit/0fc46bc507f436d0c735f475cb9266b004a4600d) - 2026-11-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

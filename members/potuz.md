@@ -55,6 +55,9 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Request a missing block from the best peers if it is an ancestor of a block from the proposer expected by the head state. Otherwise, request it only from the peer that referenced it, and downscore that peer if it does not serve it.](https://github.com/OffchainLabs/prysm/pull/17871#pullrequestreview-5938240180) - 2026-11-17
 * [Pull Request] [Ignore proposer preferences on long forks](https://github.com/OffchainLabs/prysm/pull/17787) - 2026-11-25
 * [Commit] [Ignore proposer preferences on long forks (#17787)](https://github.com/OffchainLabs/prysm/commit/e625ddd1c0bda092ae5e3a27eb58c529cdb483ff) - 2026-11-25
+* [Review] [Review on: Bound envelope transaction count by the parent payload's gas limit](https://github.com/OffchainLabs/prysm/pull/17940#pullrequestreview-6118269828) - 2026-11-30
+* [Pull Request] [Verify execution block hashes of gossiped payloads locally](https://github.com/OffchainLabs/prysm/pull/17786) - 2026-12-01
+* [Commit] [Verify execution block hashes of gossiped payloads locally (#17786)](https://github.com/OffchainLabs/prysm/commit/defe7ab777a3483ef692a2b76d6f63ba94ec36b7) - 2026-11-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20

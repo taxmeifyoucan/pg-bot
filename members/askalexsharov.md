@@ -1473,6 +1473,8 @@ Team: Erigon
 * [Commit] [cmd/evm: runners open each input file once (#27031)](https://github.com/erigontech/erigon/commit/64557c690cf0a151c4c877591d797d0079f75b1e) - 2026-11-30
 * [Commit] [execution/commitment/backtester: fail --from past tip, stop profilers (#27035)](https://github.com/erigontech/erigon/commit/0b2be190778c8876e3cef9cf6043490f5bd77760) - 2026-11-30
 * [Commit] [execution: build exec progress log fields only when the level is on (#27038)](https://github.com/erigontech/erigon/commit/7380ac94a3a713def5085fef6d7c3d4948ebd6ea) - 2026-11-30
+* [Pull Request] [rpcdaemon: a filter update that cannot be sent no longer blocks subscribes](https://github.com/erigontech/erigon/pull/27120) - 2026-12-01
+* [Review] [Review on: cl: store the validator registry in copy-on-write chunks](https://github.com/erigontech/erigon/pull/26834#pullrequestreview-6124720026) - 2026-12-01
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

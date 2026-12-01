@@ -124,6 +124,13 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: discount pending parent support in fast confirmation empty slots (#10539)](https://github.com/ChainSafe/lodestar/commit/39197139b25c6bd6738a7f53cac78546591ee396) - 2026-11-27
 * [Commit] [fix: compute exact committee weight in fast confirmation (#10525)](https://github.com/ChainSafe/lodestar/commit/0adec86ce372c26f05c579c2e3fa4e688958927d) - 2026-11-26
 * [Commit] [feat: reject gossip envelopes if payload does not match its block hash (#10490)](https://github.com/ChainSafe/lodestar/commit/c431fb8b1ebcc98d234ff5a208165fad8f77fbcc) - 2026-11-26
+* [Review] [Review on: feat: add discv5 for native networking](https://github.com/ChainSafe/lodestar/pull/10669#pullrequestreview-6129811269) - 2026-12-01
+* [Review] [Review on: refactor(fork-choice): take slot timing from the clock module](https://github.com/ChainSafe/lodestar/pull/10791#pullrequestreview-6128910392) - 2026-12-01
+* [Review] [Review on: fix: harden initFromUnfinalizedSummary](https://github.com/ChainSafe/lodestar/pull/10847#pullrequestreview-6128327714) - 2026-12-01
+* [Review] [Review on: fix: native forkchoice iterateAncestorBlocks](https://github.com/ChainSafe/lodestar/pull/10846#pullrequestreview-6128177028) - 2026-12-01
+* [Review] [Review on: fix(fork-choice): record the native anchor at its block's slot](https://github.com/ChainSafe/lodestar/pull/10836#pullrequestreview-6115825643) - 2026-11-30
+* [Review] [Review on: fix(fork-choice): keep execution payloads in their own table](https://github.com/ChainSafe/lodestar/pull/10799#pullrequestreview-6115909910) - 2026-11-30
+* [Review] [Review on: fix(fork-choice): native fork choice follow-ups from #10584](https://github.com/ChainSafe/lodestar/pull/10769#pullrequestreview-6116491697) - 2026-11-30
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

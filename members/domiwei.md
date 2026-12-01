@@ -499,6 +499,15 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/phase1/network/services: verify sync contributions before accepting them](https://github.com/erigontech/erigon/pull/27021#pullrequestreview-6102835969) - 2026-11-29
 * [Pull Request] [cl/das: run the owner-deadline test on a fake clock](https://github.com/erigontech/erigon/pull/27048) - 2026-11-29
 * [Commit] [cl/das: run the owner-deadline test on a fake clock (#27048)](https://github.com/erigontech/erigon/commit/daa849cbaaca6d9d9e06651560552c515e590867) - 2026-11-30
+* [Review] [Review on: cl: update Caplin to consensus-specs v1.7.0-beta.5 through Gloas](https://github.com/erigontech/erigon/pull/26951#pullrequestreview-6116846314) - 2026-11-30
+* [Review] [Review on: cl/phase1/forkchoice: record highest seen after block acceptance](https://github.com/erigontech/erigon/pull/27098#pullrequestreview-6128842181) - 2026-12-01
+* [Review] [Review on: cl/beacon/handler: collect an unprepared payload at a third of the attestation window before Gloas](https://github.com/erigontech/erigon/pull/27112#pullrequestreview-6129085016) - 2026-12-01
+* [Review] [Review on: cl/phase1/network/services: check slot, signer and signature before queueing envelopes for unknown blocks](https://github.com/erigontech/erigon/pull/26928#pullrequestreview-6128960813) - 2026-12-01
+* [Review] [Review on: cl/beacon/beaconevents: do not wait for a slow subscriber of the contribution event](https://github.com/erigontech/erigon/pull/27106#pullrequestreview-6128769877) - 2026-12-01
+* [Review] [Review on: cl/phase1/network/registry: drop per-peer limiters that can drop honest gossip copies](https://github.com/erigontech/erigon/pull/27101#pullrequestreview-6129188439) - 2026-12-01
+* [Review] [Review on: cl/phase1/network/services: keep seen aggregators for every admitted epoch](https://github.com/erigontech/erigon/pull/27114#pullrequestreview-6128957581) - 2026-12-01
+* [Review] [Review on: cl/beacon/builder, cl/beacon/handler: do not hold a winning builder bid for the local collection window](https://github.com/erigontech/erigon/pull/27113#pullrequestreview-6128888079) - 2026-12-01
+* [Review] [Review on: cl/phase1/network/services: ban sender when a replayed attestation has an invalid signature](https://github.com/erigontech/erigon/pull/27096#pullrequestreview-6128821492) - 2026-12-01
 ## Q3 2026
 
 

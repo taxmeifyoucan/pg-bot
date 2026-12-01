@@ -106,10 +106,22 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Update all dependencies](https://github.com/ethereum/consensus-specs/pull/5854#pullrequestreview-6015602275) - 2026-11-23
 * [Review] [Review on: Clarify that error codes start at 128](https://github.com/ethereum/consensus-specs/pull/5851#pullrequestreview-6013203937) - 2026-11-22
 * [Review] [Review on: Fix typo in Altair light client p2p interface](https://github.com/ethereum/consensus-specs/pull/5850#pullrequestreview-6013163356) - 2026-11-22
+* [Pull Request] [Use `get_contribution_due_ms` for the sync contribution deadline](https://github.com/ethereum/consensus-specs/pull/5903) - 2026-11-30
+* [Review] [Review on: Fix the Gloas previous-epoch builder payment slashing tests](https://github.com/ethereum/consensus-specs/pull/5907#pullrequestreview-6125019125) - 2026-12-01
+* [Review] [Review on: Skip aggregates whose public keys add up to infinity](https://github.com/ethereum/consensus-specs/pull/5906#pullrequestreview-6124917711) - 2026-12-01
+* [Review] [Review on: Reject aggregate public keys at infinity in `FastAggregateVerify`](https://github.com/ethereum/consensus-specs/pull/5905#pullrequestreview-6123643333) - 2026-12-01
+* [Pull Request] [Reject malformed KZG inputs in sidecar gossip validation](https://github.com/ethereum/consensus-specs/pull/5904) - 2026-11-30
+* [Pull Request] [Remove unused code from the testing framework](https://github.com/ethereum/consensus-specs/pull/5901) - 2026-11-30
+* [Review] [Review on: Ignore gossip messages for far-future slots without overflow](https://github.com/ethereum/consensus-specs/pull/5895#pullrequestreview-6117227941) - 2026-11-30
+* [Review] [Review on: Store sweep threshold in withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5790#pullrequestreview-6115475389) - 2026-11-30
+* [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6115163915) - 2026-11-30
+* [Commit] [Use `get_contribution_due_ms` for the sync contribution deadline (#5903)](https://github.com/ethereum/consensus-specs/commit/71be61307e3eb88b1345ea7edd93a683bc246ba5) - 2026-12-01
+* [Commit] [Remove unused code from the testing framework (#5901)](https://github.com/ethereum/consensus-specs/commit/1d315bcb4f1b2b5f2e14b3e97d6a380cc2b85760) - 2026-11-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
 * [Issue] [All Core Devs - Testing (ACDT) #102 October 26, 2026](https://github.com/ethereum/pm/issues/2281) - 2026-10-21
+* [Issue] [All Core Devs - Testing (ACDT) #106, December 7, 2026](https://github.com/ethereum/pm/issues/2328) - 2026-11-30
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Recurring periods of late block imports](https://github.com/Consensys-Incorporated/teku/issues/11465) - 2026-10-09
 

@@ -111,6 +111,27 @@ Team: Grandine
 * [Review] [Review on: Look up v2 aggregate attestations by data root](https://github.com/grandinetech/grandine/pull/1080#pullrequestreview-6089973131) - 2026-11-27
 * [Issue] [Update to consensus specs v1.7.0-beta.5](https://github.com/grandinetech/grandine/issues/1079) - 2026-11-27
 * [Commit] [Skip FCU for heads the execution engine rejected](https://github.com/grandinetech/grandine/commit/9261c9ec6fb0584c5154d8e1d5b1c2c88fc4b3f2) - 2026-11-27
+* [Pull Request] [Feature/consensus specs v1.7.0 beta.5](https://github.com/grandinetech/grandine/pull/1084) - 2026-11-30
+* [Pull Request] [Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/pull/1082) - 2026-11-30
+* [Commit] [Reuse `slots_since_epoch_start` in the Fast Confirmation Rule](https://github.com/grandinetech/grandine/commit/0c90cb172c2dae3da5ac97a7e41b461db6954151) - 2026-12-01
+* [Commit] [Ignore gossiped voluntary exits where `consensus-specs` ignores them](https://github.com/grandinetech/grandine/commit/967883ed2305a13e413866e3f518283e1f760db4) - 2026-12-01
+* [Commit] [Check pending withdrawals before the signature of voluntary exits](https://github.com/grandinetech/grandine/commit/cbf0ff0d8aa495ee46b027644e462b9a279989c2) - 2026-12-01
+* [Commit] [Update snapshot tests](https://github.com/grandinetech/grandine/commit/86b89305d6f6c6dfa144a8ae611d758877a8a928) - 2026-12-01
+* [Commit] [Skip a proposer boost check that contradicts the compliance test format](https://github.com/grandinetech/grandine/commit/6856b09b9f76e5a04834c6380ef25880d5c43c9d) - 2026-12-01
+* [Commit] [Recompute the head when an execution payload envelope arrives](https://github.com/grandinetech/grandine/commit/69f787bbb4bd9a0dc9cee6a021c3b6ec3ed7a5db) - 2026-12-01
+* [Commit] [Validate transactions and parent root of execution payload envelopes](https://github.com/grandinetech/grandine/commit/fb1b50ca5fcb94529da54e66b4051d7beb5096e2) - 2026-12-01
+* [Commit] [Limit payload bids per builder by its balance](https://github.com/grandinetech/grandine/commit/64212aee12ee4b51b3597cedcf7bf63e618740a1) - 2026-12-01
+* [Commit] [Ignore payload bids received before the payload attestation deadline](https://github.com/grandinetech/grandine/commit/3dec31941bd133c43c343805a375c5885f565939) - 2026-12-01
+* [Commit] [Accept bids on the head's parent only when the head can be reorged](https://github.com/grandinetech/grandine/commit/154eb0fe78dbb46edd9fb8d39f8468289a278266) - 2026-12-01
+* [Commit] [Compute Fast Confirmation Rule committee weights precisely](https://github.com/grandinetech/grandine/commit/826cc8380a13fe8c4cb78b9b9f66be971a5f0891) - 2026-12-01
+* [Commit] [Return no data column sidecars for blocks without blobs](https://github.com/grandinetech/grandine/commit/fb8eb64bfdfa8f9aa7bc1ef8bff573d37e0a814a) - 2026-12-01
+* [Commit] [Ignore gossiped voluntary exits with pending partial withdrawals](https://github.com/grandinetech/grandine/commit/b6714adc3edaa6b4b41d6f441ed8adbfe9282ec1) - 2026-12-01
+* [Commit] [Extract `initiate_validator_consolidation`](https://github.com/grandinetech/grandine/commit/0e98f3dd0f56470d2cf4b79624592f8b07ffe96f) - 2026-12-01
+* [Commit] [Use the message slot to select sync committees](https://github.com/grandinetech/grandine/commit/b696c125b08d7a3325c687bb41003fea78dfb211) - 2026-12-01
+* [Commit] [Round slot component durations to the nearest millisecond](https://github.com/grandinetech/grandine/commit/c3b5d942284ffa98fd082a23e3ed0b682e10afe9) - 2026-12-01
+* [Commit] [Find covered spec tests with `git grep`](https://github.com/grandinetech/grandine/commit/97cf6e2bf70edcbaecd3050305f55a30cc173bf5) - 2026-12-01
+* [Commit] [Download consensus spec tests v1.7.0-beta.5](https://github.com/grandinetech/grandine/commit/7ebd27bec36506b1aca791f7af2be3a3166d5056) - 2026-12-01
+* [Commit] [Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/commit/b0b6fc6b6e075eb1007b38c520bf8189b9c16f51) - 2026-11-30
 ## Q3 2026
 
 

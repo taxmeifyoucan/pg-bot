@@ -68,10 +68,18 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6100094771) - 2026-11-28
 * [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6102113541) - 2026-11-29
 * [Pull Request] [Ignore sync committee gossip received before genesis](https://github.com/status-im/nimbus-eth2/pull/9489) - 2026-11-29
+* [Pull Request] [Load spec test states in place](https://github.com/status-im/nimbus-eth2/pull/9496) - 2026-11-30
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
 * [Pull Request] [Ignore gossip messages for far-future slots without overflow](https://github.com/ethereum/consensus-specs/pull/5895) - 2026-11-29
+* [Pull Request] [Fix the Gloas previous-epoch builder payment slashing tests](https://github.com/ethereum/consensus-specs/pull/5907) - 2026-11-30
+* [Pull Request] [Skip aggregates whose public keys add up to infinity](https://github.com/ethereum/consensus-specs/pull/5906) - 2026-11-30
+* [Pull Request] [Reject aggregate public keys at infinity in `FastAggregateVerify`](https://github.com/ethereum/consensus-specs/pull/5905) - 2026-11-30
+* [Commit] [Fix the Gloas previous-epoch builder payment slashing tests (#5907)](https://github.com/ethereum/consensus-specs/commit/73c3f3d030cb4cc45f11d2d6dfda85fe4fcb92b4) - 2026-12-01
+* [Commit] [Skip aggregates whose public keys add up to infinity (#5906)](https://github.com/ethereum/consensus-specs/commit/ca48394df4e920ccafc056351a6432066e65b1ba) - 2026-12-01
+* [Commit] [Reject aggregate public keys at infinity in `FastAggregateVerify` (#5905)](https://github.com/ethereum/consensus-specs/commit/6fe6bab28af7145ca8f07ec74742ccc4e607e16f) - 2026-12-01
+* [Commit] [Ignore gossip messages for far-future slots without overflow (#5895)](https://github.com/ethereum/consensus-specs/commit/ee690844c8e5ca590dcb1e5f4388b71a7e25ed74) - 2026-11-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7495: Clarify inactive field merkleization](https://github.com/ethereum/EIPs/pull/12419#pullrequestreview-5406836527) - 2026-10-04
 * [Review] [Review on: Update EIP-8116: Define gasUsed and RPC cumulativeGasUsed](https://github.com/ethereum/EIPs/pull/12430#pullrequestreview-5420739697) - 2026-10-05
@@ -82,6 +90,17 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Update EIP-7708: fix gas figures and state the creation-transaction and gas rules](https://github.com/ethereum/EIPs/pull/12623#pullrequestreview-5782547535) - 2026-11-05
 * [Review] [Review on: Update EIP-7807: reference Gloas execution requests](https://github.com/ethereum/EIPs/pull/12669#pullrequestreview-5937938007) - 2026-11-17
 * [Commit] [Update EIP-7773: Add EIP-7495 and EIP-7916 to Glamsterdam](https://github.com/ethereum/EIPs/commit/f3de103bc6eb82d2780e051e50d47a92aac45b40) - 2026-11-18
+* [Pull Request] [Update EIP-7773: Add Hoodi timestamp](https://github.com/ethereum/EIPs/pull/12781) - 2026-11-30
+* [Pull Request] [Update EIP-7773: Move to Last Call](https://github.com/ethereum/EIPs/pull/12779) - 2026-11-30
+* [Pull Request] [Add EIP: SSZ Keccak Merkleization](https://github.com/ethereum/EIPs/pull/12774) - 2026-11-30
+* [Pull Request] [Update EIP-7688: Move to Last Call](https://github.com/ethereum/EIPs/pull/12780) - 2026-11-30
+* [Pull Request] [Update EIP-7495: Move to Last Call](https://github.com/ethereum/EIPs/pull/12777) - 2026-11-30
+* [Pull Request] [Update EIP-7916: Move to Last Call](https://github.com/ethereum/EIPs/pull/12778) - 2026-11-30
+* [Commit] [Update EIP-7688: Move to Last Call (#12780)](https://github.com/ethereum/EIPs/commit/bc0e57f1d9e84344160e9a668f6590bbc3761779) - 2026-11-30
+* [Commit] [Update EIP-7773: Move to Last Call (#12779)](https://github.com/ethereum/EIPs/commit/8df5e3ceeb668bbd90522cc6cdbd69c574307981) - 2026-11-30
+* [Commit] [Add EIP: SSZ Keccak Merkleization (#12774)](https://github.com/ethereum/EIPs/commit/93a956de60046a8d26f3920b4aba3c73df6d9781) - 2026-11-30
+* [Commit] [Update EIP-7495: Move to Last Call (#12777)](https://github.com/ethereum/EIPs/commit/5502c342ea7455afb38fcdd6a2980464c80ce07f) - 2026-11-30
+* [Commit] [Update EIP-7916: Move to Last Call (#12778)](https://github.com/ethereum/EIPs/commit/544d66abcd69af060e0c9fa1cfbb45cdbababeb6) - 2026-11-30
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

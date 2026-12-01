@@ -114,6 +114,8 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Handle Windows paths in fast confirmation tests](https://github.com/grandinetech/grandine/commit/c3a3cdf2288b458ebb98a2e23ee958c0f75c9406) - 2026-11-25
 * [Commit] [Fix cache size estimation tests](https://github.com/grandinetech/grandine/commit/413848e1f8912b41bdaa867e836581b8412d5c94) - 2026-11-25
 * [Review] [Review on: Skip FCU for heads the execution engine rejected](https://github.com/grandinetech/grandine/pull/1072#pullrequestreview-6087104959) - 2026-11-27
+* [Review] [Review on: Look up sync committee aggregates without inserting entries](https://github.com/grandinetech/grandine/pull/1083#pullrequestreview-6128960719) - 2026-12-01
+* [Issue] [Syncing archival node with era files](https://github.com/grandinetech/grandine/issues/1085) - 2026-12-01
 ## Q3 2026
 
 
