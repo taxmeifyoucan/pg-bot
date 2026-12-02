@@ -48,6 +48,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Review] [Review on: eez: compose L1 calls into steady Sync blocks](https://github.com/erigontech/erigon/pull/26773#pullrequestreview-6048134657) - 2026-11-24
 * [Pull Request] [eez: post batches under the manager's quorum and harden recovery](https://github.com/erigontech/erigon/pull/26909) - 2026-11-27
 * [Review] [Review on: eez: post batches under the manager's quorum and harden recovery](https://github.com/erigontech/erigon/pull/26909#pullrequestreview-6082119824) - 2026-11-27
+* [Pull Request] [eez: run the sequencer beside its L1 in one process](https://github.com/erigontech/erigon/pull/27211) - 2026-12-02
+* [Review] [Review on: eez: run the sequencer beside its L1 in one process](https://github.com/erigontech/erigon/pull/27211#pullrequestreview-6155930049) - 2026-12-02
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: rpc_pattern_gen: eth_getLogs filter families and or-lists, profiles drawn from the window](https://github.com/erigontech/rpc-tests/pull/624#pullrequestreview-5556942658) - 2026-10-17
 * [Review] [Review on: rpc_pattern_gen: gzip the output tar when --out ends in .tar.gz or .tgz](https://github.com/erigontech/rpc-tests/pull/625#pullrequestreview-5556945322) - 2026-10-17

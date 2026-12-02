@@ -69,6 +69,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: update to consensus spec v1.7.0-beta.5](https://github.com/status-im/nimbus-eth2/pull/9481#pullrequestreview-6102113541) - 2026-11-29
 * [Pull Request] [Ignore sync committee gossip received before genesis](https://github.com/status-im/nimbus-eth2/pull/9489) - 2026-11-29
 * [Pull Request] [Load spec test states in place](https://github.com/status-im/nimbus-eth2/pull/9496) - 2026-11-30
+* [Review] [Review on: Load spec test states in place](https://github.com/status-im/nimbus-eth2/pull/9496#pullrequestreview-6151289180) - 2026-12-02
+* [Pull Request] [Look up finalized blocks at or before a slot with one query](https://github.com/status-im/nimbus-eth2/pull/9502) - 2026-12-02
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 

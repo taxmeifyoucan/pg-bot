@@ -131,6 +131,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(fork-choice): record the native anchor at its block's slot](https://github.com/ChainSafe/lodestar/pull/10836#pullrequestreview-6115825643) - 2026-11-30
 * [Review] [Review on: fix(fork-choice): keep execution payloads in their own table](https://github.com/ChainSafe/lodestar/pull/10799#pullrequestreview-6115909910) - 2026-11-30
 * [Review] [Review on: fix(fork-choice): native fork choice follow-ups from #10584](https://github.com/ChainSafe/lodestar/pull/10769#pullrequestreview-6116491697) - 2026-11-30
+* [Review] [Review on: fix: model a pre-Gloas anchor of a Gloas state by its block's fork](https://github.com/ChainSafe/lodestar/pull/10881#pullrequestreview-6152459663) - 2026-12-02
+* [Review] [Review on: fix(fork-choice): native fork choice at the Gloas fork boundary](https://github.com/ChainSafe/lodestar/pull/10879#pullrequestreview-6154063039) - 2026-12-02
+* [Pull Request] [test: port discv5 tests from reference implementations](https://github.com/ChainSafe/lodestar/pull/10891) - 2026-12-02
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

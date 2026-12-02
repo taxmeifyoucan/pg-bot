@@ -33,6 +33,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(tracing): refuse intermediate roots over trie-less historical state](https://github.com/NethermindEth/nethermind/pull/15619#pullrequestreview-5857739287) - 2026-11-11
 * [Review] [Review on: perf(evm): credit a value-less precompile call only to an existing empty account](https://github.com/NethermindEth/nethermind/pull/16238#pullrequestreview-6024846356) - 2026-11-23
 * [Review] [Review on: test(eest): run blockchain_tests_engine_reorg fixtures natively](https://github.com/NethermindEth/nethermind/pull/16210#pullrequestreview-6025057355) - 2026-11-23
+* [Review] [Review on: feat(network): make sockets the default RLPx transport](https://github.com/NethermindEth/nethermind/pull/16587#pullrequestreview-6153754703) - 2026-12-02
 ## Q3 2026
 
 

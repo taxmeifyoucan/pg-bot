@@ -25,6 +25,7 @@ Team: Consensus R&D (EF)
 
 * [Pull Request] [Extract Daisugi CL changes for review (do not merge)](https://github.com/ethereum/consensus-specs/pull/5859) - 2026-11-23
 * [Review] [Review on: Extract Daisugi CL changes for review (do not merge)](https://github.com/ethereum/consensus-specs/pull/5859#pullrequestreview-6026262662) - 2026-11-23
+* [Review] [Review on: Remove the EIP-8321 feature](https://github.com/ethereum/consensus-specs/pull/5910#pullrequestreview-6140867953) - 2026-12-01
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-2780: Align titles and descriptions of Glamsterdam EIPs](https://github.com/ethereum/EIPs/pull/12561#pullrequestreview-5600488448) - 2026-10-21
 * [Pull Request] [Update EIP-8450: Address post-merge review](https://github.com/ethereum/EIPs/pull/12599) - 2026-11-05

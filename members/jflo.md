@@ -96,6 +96,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Issue] [Bogotá: enable EIP-5920 (PAY opcode) in Bogotá](https://github.com/besu-eth/besu/issues/12094) - 2026-11-30
 * [Issue] [Bogotá: implement EIP-3298 (remove storage-clear refund and refund cap)](https://github.com/besu-eth/besu/issues/12093) - 2026-11-30
 * [Issue] [Bogotá: track EIP-7805 (FOCIL) Engine API and fork wiring](https://github.com/besu-eth/besu/issues/12092) - 2026-11-30
+* [Review] [Review on: Keep the hostname of an unresolvable enode when DNS update is enabled](https://github.com/besu-eth/besu/pull/12047#pullrequestreview-6154675111) - 2026-12-02
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 
@@ -105,6 +106,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.2.0](https://github.com/besu-eth/besu-native/pull/329#pullrequestreview-5891886446) - 2026-11-13
+* [Issue] [Remove the unused constantine module](https://github.com/besu-eth/besu-native/issues/330) - 2026-12-02
 ## Q3 2026
 
 

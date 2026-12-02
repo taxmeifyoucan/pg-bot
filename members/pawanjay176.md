@@ -61,6 +61,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Apawa
 * [Review] [Review on: Update to consensus-specs v1.7.0-beta.5](https://github.com/sigp/lighthouse/pull/10675#pullrequestreview-6122229225) - 2026-11-30
 * [Review] [Review on: update libp2p](https://github.com/sigp/lighthouse/pull/10605#pullrequestreview-6123598165) - 2026-12-01
 * [Review] [Review on: Schedule Gloas on Hoodi](https://github.com/sigp/lighthouse/pull/10684#pullrequestreview-6122269378) - 2026-11-30
+* [Review] [Review on: Use the Gloas min epochs for block requests as the backfill range](https://github.com/sigp/lighthouse/pull/10270#pullrequestreview-6155844380) - 2026-12-02
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5424113559) - 2026-10-06
 

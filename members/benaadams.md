@@ -593,6 +593,34 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf: use span-based Base64Url and Base64.DecodeFromChars for ENR and MCP cursors (#16506)](https://github.com/NethermindEth/nethermind/commit/8c1684999b712f1d992eab7ba6578112b39eaf4c) - 2026-11-30
 * [Commit] [perf(evm): add frameless untraced fast path for MSTORE8 (#15774)](https://github.com/NethermindEth/nethermind/commit/510d67dbd07ad5c6da0d8e660cb1c0c87fe45a04) - 2026-11-30
 * [Commit] [perf: use span-based ZLibEncoder, GZipDecoder, and DeflateDecoder (#16505)](https://github.com/NethermindEth/nethermind/commit/0fc46bc507f436d0c735f475cb9266b004a4600d) - 2026-11-30
+* [Pull Request] [perf(producer): build payload improvements incrementally](https://github.com/NethermindEth/nethermind/pull/16586) - 2026-12-02
+* [Review] [Review on: perf(producer): build payload improvements incrementally](https://github.com/NethermindEth/nethermind/pull/16586#pullrequestreview-6153135538) - 2026-12-02
+* [Review] [Review on: feat(network): make sockets the default RLPx transport](https://github.com/NethermindEth/nethermind/pull/16587#pullrequestreview-6152615338) - 2026-12-02
+* [Review] [Review on: perf(zkevm): run a CALL that moves value to a precompile in the caller](https://github.com/NethermindEth/nethermind/pull/16583#pullrequestreview-6150880250) - 2026-12-02
+* [Pull Request] [perf(consensus): reduce inclusion list validation work](https://github.com/NethermindEth/nethermind/pull/16579) - 2026-12-02
+* [Review] [Review on: perf(consensus): reduce inclusion list validation work](https://github.com/NethermindEth/nethermind/pull/16579#pullrequestreview-6148545428) - 2026-12-02
+* [Pull Request] [perf(tracing): seed indexed calls and storage ranges from transaction prefixes](https://github.com/NethermindEth/nethermind/pull/16573) - 2026-12-02
+* [Review] [Review on: perf(tracing): seed indexed calls and storage ranges from transaction prefixes](https://github.com/NethermindEth/nethermind/pull/16573#pullrequestreview-6150815178) - 2026-12-02
+* [Pull Request] [perf(txpool): reuse sender snapshots and cache RPC status counts](https://github.com/NethermindEth/nethermind/pull/16569) - 2026-12-02
+* [Review] [Review on: perf(txpool): reuse sender snapshots and cache RPC status counts](https://github.com/NethermindEth/nethermind/pull/16569#pullrequestreview-6147391212) - 2026-12-02
+* [Review] [Review on: feat(config): add archive snapshot to mainnet and gnosis presets (opt-in)](https://github.com/NethermindEth/nethermind/pull/16566#pullrequestreview-6148898955) - 2026-12-02
+* [Review] [Review on: perf(zkevm): charge context pushes, SELFBALANCE and comparison results untested](https://github.com/NethermindEth/nethermind/pull/16585#pullrequestreview-6152645981) - 2026-12-02
+* [Review] [Review on: perf(bal): index storage slots of an account with OptimizedDictionary](https://github.com/NethermindEth/nethermind/pull/16578#pullrequestreview-6148902252) - 2026-12-02
+* [Review] [Review on: perf(bal): find a written slot's record through a hint kept per guest slot](https://github.com/NethermindEth/nethermind/pull/16582#pullrequestreview-6150877978) - 2026-12-02
+* [Review] [Review on: perf(zkevm): push CALLER, ADDRESS and COINBASE from kept limbs](https://github.com/NethermindEth/nethermind/pull/16559#pullrequestreview-6146392886) - 2026-12-02
+* [Review] [Review on: fix(evm): cache frame P256 verification results only from the protocol verifier](https://github.com/NethermindEth/nethermind/pull/16575#pullrequestreview-6148900672) - 2026-12-02
+* [Review] [Review on: fix(flat): do not advise FlatInTrie when flat history is on](https://github.com/NethermindEth/nethermind/pull/16581#pullrequestreview-6149521529) - 2026-12-02
+* [Review] [Review on: perf(bal): resolve the last two accounts of a slice without the map](https://github.com/NethermindEth/nethermind/pull/16564#pullrequestreview-6146394768) - 2026-12-02
+* [Review] [Review on: perf(zkevm): run RIPEMD-160 calls in the caller](https://github.com/NethermindEth/nethermind/pull/16563#pullrequestreview-6146394190) - 2026-12-02
+* [Review] [Review on: perf(zkevm): run DELEGATECALL and CALLCODE to a precompile in the caller](https://github.com/NethermindEth/nethermind/pull/16558#pullrequestreview-6146392276) - 2026-12-02
+* [Review] [Review on: perf(zkevm): skip the entry gas sign test before an untraced checked body](https://github.com/NethermindEth/nethermind/pull/16557#pullrequestreview-6152636439) - 2026-12-02
+* [Commit] [perf(tracing): skip trie root calculation for state overrides (#16568)](https://github.com/NethermindEth/nethermind/commit/4285d54757a38158d12e09916aaff11a9cdaed4e) - 2026-12-02
+* [Commit] [perf(state): warm and parallelize BAL catch-up and snap healing (#16544)](https://github.com/NethermindEth/nethermind/commit/8b55116c5ba7573bab0d77b92d8a415c12480db4) - 2026-12-02
+* [Commit] [perf(rpc): prove stored receipts without block replay and stream indexed trie proofs (#16543)](https://github.com/NethermindEth/nethermind/commit/2076f681c735c077abdc57448b3515b418551655) - 2026-12-02
+* [Commit] [perf(rpc): avoid full live fallback and use TraceAddressIndex in trace_filter (#16540)](https://github.com/NethermindEth/nethermind/commit/38c7356236f8d698a04f8c7c7501c63ccbdede47) - 2026-12-02
+* [Commit] [perf(logindex): add SkipTo leapfrog intersection and batched header/receipt prefetching (#16532)](https://github.com/NethermindEth/nethermind/commit/209955c5f100270a6dd6d1c55f55ee3a1e1069db) - 2026-12-02
+* [Commit] [perf(sync): parallelize receipt sync validation and batch eth/69 blooms (#16545)](https://github.com/NethermindEth/nethermind/commit/41562b544f2169ac50a460051e08d14e5e1331be) - 2026-12-02
+* [Commit] [fix(evm): guard null resolved signer in FrameTxSignatureValidator.P256ShapeError (#16548)](https://github.com/NethermindEth/nethermind/commit/3d243eba0d63e0f5f64d8a3f8e7a08028f1cbc08) - 2026-12-01
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

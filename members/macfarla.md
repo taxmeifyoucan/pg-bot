@@ -373,6 +373,17 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Close owned JSON parsers in JsonUtil](https://github.com/besu-eth/besu/pull/12024#pullrequestreview-6123465792) - 2026-12-01
 * [Review] [Review on: fix(eth): route ETH/SNAP replies on arrival connection](https://github.com/besu-eth/besu/pull/12060#pullrequestreview-6121849532) - 2026-11-30
 * [Commit] [Remove unused private RocksDB metric categories (#12012)](https://github.com/besu-eth/besu/commit/ada9111ea49052b2a85cc75b14b0f43d23cfbbc5) - 2026-12-01
+* [Review] [Review on: Align debug_trace* struct log gasCost and returnValue with execution-apis](https://github.com/besu-eth/besu/pull/12068#pullrequestreview-6144859182) - 2026-12-02
+* [Review] [Review on: Return -38003 for fcU V4 attributes without slotNumber or targetGasLimit](https://github.com/besu-eth/besu/pull/12076#pullrequestreview-6145127631) - 2026-12-02
+* [Review] [Review on: fix(cli): close input readers in RLP encode and decode commands](https://github.com/besu-eth/besu/pull/12087#pullrequestreview-6145355371) - 2026-12-02
+* [Pull Request] [Raise KZG background-load test timeout to cover CI load times](https://github.com/besu-eth/besu/pull/12121) - 2026-12-02
+* [Review] [Review on: Reject JSON-RPC parameter values that coerce to null](https://github.com/besu-eth/besu/pull/12072#pullrequestreview-6145093060) - 2026-12-02
+* [Review] [Review on: Report struct log errors only at the step that halts itself](https://github.com/besu-eth/besu/pull/12071#pullrequestreview-6143124107) - 2026-12-02
+* [Pull Request] [Base the Docker images on Ubuntu 26.04](https://github.com/besu-eth/besu/pull/12119) - 2026-12-02
+* [Pull Request] [Run docker workflows on ubuntu-latest](https://github.com/besu-eth/besu/pull/12118) - 2026-12-02
+* [Review] [Review on: fix(rpc): match eth_simulateV1 call logs by transaction index](https://github.com/besu-eth/besu/pull/12062#pullrequestreview-6142807288) - 2026-12-02
+* [Review] [Review on: fix(rpc): keep contract logs with eth_simulateV1 traceTransfers](https://github.com/besu-eth/besu/pull/12021#pullrequestreview-6141385795) - 2026-12-01
+* [Review] [Review on: Always apply the promotion filter when promoting to the prioritized layer](https://github.com/besu-eth/besu/pull/12113#pullrequestreview-6140719904) - 2026-12-01
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

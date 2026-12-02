@@ -902,6 +902,14 @@ Team: Reth
 * [Commit] [fix(rpc): return parameter decode errors directly (#28881)](https://github.com/paradigmxyz/reth/commit/b6560104e207fc02e087eec4b429101987ae52f6) - 2026-12-01
 * [Commit] [test(rpc): run async RPC tests under DST (#28868)](https://github.com/paradigmxyz/reth/commit/b7cc5f53f592b9dada31b52f44242095cdcfbd22) - 2026-11-30
 * [Commit] [test(engine): cover fcu without known finality (#27249)](https://github.com/paradigmxyz/reth/commit/b648c96a63e1fe6637903a60380a0737fc5f763a) - 2026-11-30
+* [Pull Request] [chore(txpool): test computed cell evictions, share DATA_COLUMNS](https://github.com/paradigmxyz/reth/pull/28942) - 2026-12-02
+* [Review] [Review on: perf(txpool): compute the cells of a full sidecar once for eth/72 peers](https://github.com/paradigmxyz/reth/pull/28930#pullrequestreview-6154018152) - 2026-12-02
+* [Review] [Review on: fix(downloaders): restart headers download on new tip](https://github.com/paradigmxyz/reth/pull/28891#pullrequestreview-6153211598) - 2026-12-02
+* [Review] [Review on: perf(rpc): decode call-many params with alloy](https://github.com/paradigmxyz/reth/pull/28893#pullrequestreview-6149519022) - 2026-12-02
+* [Review] [Review on: perf(storage): read the hashed-state flag from the overlay provider](https://github.com/paradigmxyz/reth/pull/28913#pullrequestreview-6149255445) - 2026-12-02
+* [Review] [Review on: fix(rpc): stop cancelled BAL replays](https://github.com/paradigmxyz/reth/pull/28895#pullrequestreview-6148143959) - 2026-12-02
+* [Commit] [chore(txpool): test computed cell evictions, share DATA_COLUMNS (#28942)](https://github.com/paradigmxyz/reth/commit/68a560c2a7fc8c7777f2364249c76018155ab265) - 2026-12-02
+* [Commit] [fix(engine): preserve V4 REST blob cell indices (#28635)](https://github.com/paradigmxyz/reth/commit/3f8fbea044a4a14ed8188538456f5d2396bbfeab) - 2026-12-02
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

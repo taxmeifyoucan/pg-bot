@@ -104,6 +104,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [FlatDb: make the carry-forward slot table's capacity configurable](https://github.com/NethermindEth/nethermind/pull/16468) - 2026-11-27
 * [Pull Request] [KeccakCache: size the host cache from NETHERMIND_KECCAK_CACHE_BITS](https://github.com/NethermindEth/nethermind/pull/16465) - 2026-11-27
 * [Commit] [fix(receipts): store compact receipts with the registered storage decoder (#15397)](https://github.com/NethermindEth/nethermind/commit/e16ba4577b1a2f3fd9b23075577c5f2a7715d9c3) - 2026-11-27
+* [Review] [Review on: fix(sync): start state sync within the StateNodes window, verify before finalizing, rank peers by trie node timeouts](https://github.com/NethermindEth/nethermind/pull/16515#pullrequestreview-6155623610) - 2026-12-02
+* [Review] [Review on: feat(config): add archive snapshot to mainnet and gnosis presets (opt-in)](https://github.com/NethermindEth/nethermind/pull/16566#pullrequestreview-6150578820) - 2026-12-02
+* [Commit] [perf(flat): keep catch-up sync off the persisted-snapshot tier and unblock its writers (#16413)](https://github.com/NethermindEth/nethermind/commit/072828074cb353401798252871860043ee75d321) - 2026-12-02
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

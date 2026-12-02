@@ -508,6 +508,9 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/phase1/network/services: keep seen aggregators for every admitted epoch](https://github.com/erigontech/erigon/pull/27114#pullrequestreview-6128957581) - 2026-12-01
 * [Review] [Review on: cl/beacon/builder, cl/beacon/handler: do not hold a winning builder bid for the local collection window](https://github.com/erigontech/erigon/pull/27113#pullrequestreview-6128888079) - 2026-12-01
 * [Review] [Review on: cl/phase1/network/services: ban sender when a replayed attestation has an invalid signature](https://github.com/erigontech/erigon/pull/27096#pullrequestreview-6128821492) - 2026-12-01
+* [Review] [Review on: cl/phase1/forkchoice/fork_graph, cl/phase1/core/state/raw, cl/cltypes/solid: stream the fork-graph state file](https://github.com/erigontech/erigon/pull/26932#pullrequestreview-6150334682) - 2026-12-02
+* [Issue] [cl/phase1/network/services: the admission-busy path queues envelopes for known blocks without a signature check](https://github.com/erigontech/erigon/issues/27196) - 2026-12-02
+* [Issue] [cl/phase1/network/services: expired pending envelopes still count against the signer limits while the worker imports](https://github.com/erigontech/erigon/issues/27195) - 2026-12-02
 ## Q3 2026
 
 

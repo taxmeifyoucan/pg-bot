@@ -44,6 +44,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Review] [Review on: Skip javadoc web fonts to shrink the Maven Central bundle](https://github.com/Consensys-Incorporated/teku/pull/11808#pullrequestreview-6124635993) - 2026-12-01
 * [Review] [Review on: Verify Maven Central deployment state after publishing](https://github.com/Consensys-Incorporated/teku/pull/11807#pullrequestreview-6124655979) - 2026-12-01
 * [Commit] [Reject `BlobSidecarsByRoot` requests longer than the spec limit (#11804)](https://github.com/Consensys-Incorporated/teku/commit/a78c9ae4730b2c33dafd8e27976847aee387dea5) - 2026-12-01
+* [Pull Request] [Fix data column sidecar reject case](https://github.com/Consensys-Incorporated/teku/pull/11819) - 2026-12-02
+* [Pull Request] [add gossip data column sidecar test executor](https://github.com/Consensys-Incorporated/teku/pull/11824) - 2026-12-02
+* [Review] [Review on: Update third-party dependencies](https://github.com/Consensys-Incorporated/teku/pull/11823#pullrequestreview-6144780960) - 2026-12-02
+* [Issue] [Enabled networking/gossip_data_column_sidecar in ref tests](https://github.com/Consensys-Incorporated/teku/issues/11820) - 2026-12-02
 ## Q3 2026
 
 

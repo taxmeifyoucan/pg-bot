@@ -194,6 +194,7 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Commit] [Update EIP-2780: correct the floor reference and state the delegation-target warming rule](https://github.com/ethereum/EIPs/commit/5310a31af7458fa7d95a8f9ef4a185738495e034) - 2026-11-26
 * [Commit] [Update EIP-8038: qualify the ACCOUNT_WRITE rule and the worst-case-client claim](https://github.com/ethereum/EIPs/commit/b0c9c52b789d0fd7fcc44896456b43daa67b8ca5) - 2026-11-26
 * [Commit] [Update EIP-8037: correct statements contradicted by the specification](https://github.com/ethereum/EIPs/commit/514f00c369f9586e4d70a25da798ae2bd3d0ead7) - 2026-11-26
+* [Commit] [Update EIP-7928: align per-field recording rules and pseudocode with the change rule](https://github.com/ethereum/EIPs/commit/40e528889a3d3cf8de99bad89212573075698e22) - 2026-12-02
 ## Q3 2026
 
 

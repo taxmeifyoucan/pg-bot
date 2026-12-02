@@ -33,6 +33,16 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
+* [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02
+* [Pull Request] [feat(otlp): ingest typed Brakebear network observations](https://github.com/ethpandaops/xatu/pull/1019) - 2026-12-02
+* [Pull Request] [fix(sentry): synchronize event clock correction snapshots](https://github.com/ethpandaops/xatu/pull/1020) - 2026-12-02
+* [Pull Request] [feat(otlp): support measurement wire 0.4 duty timing](https://github.com/ethpandaops/xatu/pull/1021) - 2026-12-02
+* [Pull Request] [Preserve original legacy timestamps and exact corrected times](https://github.com/ethpandaops/xatu/pull/1003) - 2026-12-01
+* [Pull Request] [feat: ingest client bandwidth and Brakebear network observations](https://github.com/ethpandaops/xatu/pull/1008) - 2026-12-02
+* [Pull Request] [feat: ingest CL block envelope timing and native readiness events](https://github.com/ethpandaops/xatu/pull/1004) - 2026-12-02
+* [Pull Request] [feat: record compressed and uncompressed gossip message sizes](https://github.com/ethpandaops/xatu/pull/1007) - 2026-12-02
+* [Pull Request] [Preserve PQ query API NULL buckets and nanosecond timestamps](https://github.com/ethpandaops/xatu/pull/1001) - 2026-12-01
+* [Pull Request] [fix(sentry): acknowledge OTLP output queue admission](https://github.com/ethpandaops/xatu/pull/1002) - 2026-12-01
 ## Q3 2026
 
 

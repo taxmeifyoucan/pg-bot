@@ -70,8 +70,11 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Issue] [Add frame transsaction test cases](https://github.com/ethereum/execution-specs/issues/4086) - 2026-11-27
 * [Commit] [fix(test-client-clis): map ethrex, geth and nethermind EIP-8141 frame transaction rejections (#4070)](https://github.com/ethereum/execution-specs/commit/875071b966830f5e140fd987f9f26b2f4fb6c871) - 2026-11-27
 * [Issue] [EIP-8141 Implement PROOF frame](https://github.com/ethereum/execution-specs/issues/4105) - 2026-11-30
+* [Review] [Review on: feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames](https://github.com/ethereum/execution-specs/pull/4108#pullrequestreview-6138810440) - 2026-12-01
+* [Review] [Review on: feat(spec, tests): implement EIP-8253](https://github.com/ethereum/execution-specs/pull/4087#pullrequestreview-6150958821) - 2026-12-02
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: set code from the default code in SENDER mode](https://github.com/ethereum/EIPs/pull/12506#pullrequestreview-6020064054) - 2026-11-23
+* [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6147892881) - 2026-12-02
 ## Q3 2026
 
 

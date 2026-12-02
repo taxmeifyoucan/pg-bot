@@ -237,6 +237,15 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: test: give processConsolidationRequest validators an effective balance](https://github.com/ChainSafe/lodestar/pull/10824#pullrequestreview-6089501868) - 2026-11-27
 * [Review] [Review on: feat: add discv5 for native networking](https://github.com/ChainSafe/lodestar/pull/10669#pullrequestreview-6130082792) - 2026-12-01
 * [Review] [Review on: fix(fork-choice): compute exact committee weight in native fast confirmation](https://github.com/ChainSafe/lodestar/pull/10805#pullrequestreview-6119690089) - 2026-11-30
+* [Review] [Review on: refactor: compute withdrawn amount from the withdrawals list](https://github.com/ChainSafe/lodestar/pull/10860#pullrequestreview-6155215009) - 2026-12-02
+* [Review] [Review on: fix(era): handle both empty-slot encodings](https://github.com/ChainSafe/lodestar/pull/10888#pullrequestreview-6155084575) - 2026-12-02
+* [Review] [Review on: fix: type sync committee indices as fixed-size array](https://github.com/ChainSafe/lodestar/pull/10862#pullrequestreview-6155041393) - 2026-12-02
+* [Review] [Review on: fix: model a pre-Gloas anchor of a Gloas state by its block's fork](https://github.com/ChainSafe/lodestar/pull/10881#pullrequestreview-6154843374) - 2026-12-02
+* [Review] [Review on: fix(fork-choice): native fork choice at the Gloas fork boundary](https://github.com/ChainSafe/lodestar/pull/10879#pullrequestreview-6154778008) - 2026-12-02
+* [Review] [Review on: test: port discv5 tests from reference implementations](https://github.com/ChainSafe/lodestar/pull/10891#pullrequestreview-6154708464) - 2026-12-02
+* [Pull Request] [fix: report native state transition error details](https://github.com/ChainSafe/lodestar/pull/10872) - 2026-12-01
+* [Pull Request] [refactor(ssz): remove hashTreeRoot allocator](https://github.com/ChainSafe/lodestar/pull/10868) - 2026-12-02
+* [Commit] [refactor(ssz): remove hashTreeRoot allocator (#10868)](https://github.com/ChainSafe/lodestar/commit/acc02fe35ab8315379d580209f682a17ca1ec375) - 2026-12-02
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01
@@ -290,6 +299,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Add EIP: SSZ Compact Multiproofs](https://github.com/ethereum/EIPs/commit/9d27a4f2facf3b4536e61c4bb81ea996175aa07e) - 2026-10-14
 * [Review] [Review on: Update EIP-8282: Sync specification with sys-asm@83f9801](https://github.com/ethereum/EIPs/pull/12120#pullrequestreview-5865314846) - 2026-11-11
+* [Review] [Review on: Update EIP-8016: Mix in the selector as one 32-byte chunk](https://github.com/ethereum/EIPs/pull/12700#pullrequestreview-6138981916) - 2026-12-01
 ## Q3 2026
 
 

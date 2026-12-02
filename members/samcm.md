@@ -167,6 +167,25 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(config): expand ${VAR} in config values (daisugi-devnet-0)](https://github.com/ethpandaops/xatu/pull/986) - 2026-11-27
 * [Pull Request] [feat(config): expand ${VAR} in config values (bogota-devnet-2)](https://github.com/ethpandaops/xatu/pull/985) - 2026-11-27
 * [Pull Request] [feat: receive client telemetry events over OTLP in the sentry (otel_pq_*)](https://github.com/ethpandaops/xatu/pull/1000) - 2026-12-01
+* [Pull Request] [feat: backport the xatu run sentry, mimicry, relay-monitor and discovery services to pq-devnet-1](https://github.com/ethpandaops/xatu/pull/1018) - 2026-12-02
+* [Pull Request] [feat: run sentry, mimicry, relay-monitor and discovery under xatu run](https://github.com/ethpandaops/xatu/pull/1017) - 2026-12-02
+* [Pull Request] [feat: backport xatu run, embedded ClickHouse schema and cannon ClickHouse coordinator to pq-devnet-1](https://github.com/ethpandaops/xatu/pull/1016) - 2026-12-02
+* [Pull Request] [feat: add xatu run to run several services in one process](https://github.com/ethpandaops/xatu/pull/1015) - 2026-12-02
+* [Pull Request] [feat(cannon): keep deriver positions in ClickHouse with coordinator.type clickhouse](https://github.com/ethpandaops/xatu/pull/1014) - 2026-12-02
+* [Pull Request] [feat: embed the ClickHouse schema and add xatu migrate clickhouse](https://github.com/ethpandaops/xatu/pull/1013) - 2026-12-02
+* [Pull Request] [feat: receive OTLP metrics in the sentry and store data points in otel_metrics_*](https://github.com/ethpandaops/xatu/pull/1012) - 2026-12-02
+* [Pull Request] [feat: store eth.cl.* client telemetry events in typed otel_cl_* tables](https://github.com/ethpandaops/xatu/pull/1011) - 2026-12-02
+* [Pull Request] [feat: record each event's signed NTP clock correction](https://github.com/ethpandaops/xatu/pull/1009) - 2026-12-02
+* [Pull Request] [feat: record each event's signed NTP clock correction (pq-devnet-1)](https://github.com/ethpandaops/xatu/pull/1010) - 2026-12-02
+* [Pull Request] [fix(consumoor): don't treat a retention-trimmed topic as new](https://github.com/ethpandaops/xatu/pull/1006) - 2026-12-02
+* [Pull Request] [fix: don't drop the first records of a newly created Kafka topic](https://github.com/ethpandaops/xatu/pull/1005) - 2026-12-02
+* [Commit] [Merge pull request #1017 from ethpandaops/feat/xatu-run-all-services](https://github.com/ethpandaops/xatu/commit/04c3a176519df5760360bc8b3b2dc3791c89b3ba) - 2026-12-02
+* [Commit] [Merge pull request #1015 from ethpandaops/feat/xatu-run](https://github.com/ethpandaops/xatu/commit/1efd00b4893eed99417157824fa10e1c1a9a1406) - 2026-12-02
+* [Commit] [Merge pull request #1014 from ethpandaops/feat/cannon-clickhouse-coordinator](https://github.com/ethpandaops/xatu/commit/e5d4f7e5991563dd7866e2864a5afd781ccda451) - 2026-12-02
+* [Commit] [Merge pull request #1013 from ethpandaops/feat/embedded-clickhouse-migrations](https://github.com/ethpandaops/xatu/commit/6e361f32cc5709196dc9a0ea99204a041676a74d) - 2026-12-02
+* [Commit] [Merge pull request #1009 from ethpandaops/feat/signed-clock-drift](https://github.com/ethpandaops/xatu/commit/9eae490e6fc7bd3e5764403ab9f5cb106100b1da) - 2026-12-02
+* [Commit] [Merge pull request #1006 from ethpandaops/fix/new-topic-age-retention](https://github.com/ethpandaops/xatu/commit/197dfda26705f7af1e23b3302a303c7583d6a160) - 2026-12-02
+* [Commit] [Merge pull request #1005 from ethpandaops/fix/new-topic-first-records](https://github.com/ethpandaops/xatu/commit/0ddca8bd9ca83205e28fa5435d59c159b6a26da3) - 2026-12-02
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

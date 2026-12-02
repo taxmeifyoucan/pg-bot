@@ -69,6 +69,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Pull Request] [Update to consensus-specs v1.7.0-beta.5](https://github.com/sigp/lighthouse/pull/10675) - 2026-11-27
 * [Review] [Review on: Update to consensus-specs v1.7.0-beta.5](https://github.com/sigp/lighthouse/pull/10675#pullrequestreview-6128079815) - 2026-12-01
 * [Pull Request] [Schedule Gloas on Hoodi](https://github.com/sigp/lighthouse/pull/10684) - 2026-12-01
+* [Pull Request] [Skip FCR while fork choice is ahead of the wall clock](https://github.com/sigp/lighthouse/pull/10724) - 2026-12-02
+* [Pull Request] [Add metrics for late gossip payload attestations in fork choice](https://github.com/sigp/lighthouse/pull/10723) - 2026-12-02
+* [Pull Request] [Ignore gossip envelopes for payloads already in fork choice](https://github.com/sigp/lighthouse/pull/10722) - 2026-12-02
+* [Pull Request] [Focil frames devnet 0](https://github.com/sigp/lighthouse/pull/10721) - 2026-12-02
+* [Pull Request] [Don't penalize peers for gossip blocks with bad state root](https://github.com/sigp/lighthouse/pull/10720) - 2026-12-02
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

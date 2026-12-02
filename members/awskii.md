@@ -833,6 +833,19 @@ Team: Erigon
 * [Commit] [db/kv/mdbx, db/state: keep the stored geometry on an Accede open (#27126)](https://github.com/erigontech/erigon/commit/be39c233f3d19c01df77175947e162504e623353) - 2026-12-01
 * [Commit] [cmd/capcli, cmd/downloader: select the commitment trie from the datadir (#27128)](https://github.com/erigontech/erigon/commit/1c995819aa0851d09c51385d34687a3375ed482c) - 2026-12-01
 * [Commit] [db/snapshotsync: keep seen and the version-free fixture helper from #26878 (#27122)](https://github.com/erigontech/erigon/commit/aceabf0c33d3246a20483d0a2f7253ea995ad4ff) - 2026-12-01
+* [Review] [Review on: cl/phase1/forkchoice/fork_graph, cl/phase1/core/state/raw, cl/cltypes/solid: stream the fork-graph state file](https://github.com/erigontech/erigon/pull/26932#pullrequestreview-6145416306) - 2026-12-02
+* [Pull Request] [cmd, db/state: select the commitment trie from file names, refuse chaindata of the other trie](https://github.com/erigontech/erigon/pull/27175) - 2026-12-02
+* [Review] [Review on: cmd, db/state: select the commitment trie from file names, refuse chaindata of the other trie](https://github.com/erigontech/erigon/pull/27175#pullrequestreview-6149789477) - 2026-12-02
+* [Review] [Review on: cl/blobfetch: redact inner HTTP error text that can echo the API key](https://github.com/erigontech/erigon/pull/27008#pullrequestreview-6153027285) - 2026-12-02
+* [Review] [Review on: cl/beacon/builder, cl/beacon/handler: do not hold a winning builder bid for the local collection window](https://github.com/erigontech/erigon/pull/27113#pullrequestreview-6145564667) - 2026-12-02
+* [Pull Request] [execution/stagedsync: run one v3 branch prefetch worker per GOMAXPROCS](https://github.com/erigontech/erigon/pull/27187) - 2026-12-02
+* [Pull Request] [db/snapcfg: classify malformed manifest names by the parsed type](https://github.com/erigontech/erigon/pull/27003) - 2026-12-02
+* [Pull Request] [[r3.9] execution/stagedsync: run one v3 branch prefetch worker per GOMAXPROCS](https://github.com/erigontech/erigon/pull/27188) - 2026-12-02
+* [Issue] [downloader manifest: the list omits .torrent files of accessor and caplin snapshots](https://github.com/erigontech/erigon/issues/27198) - 2026-12-02
+* [Issue] [Epic: Caplin on the PQ devnets (consensus-specs pq fork)](https://github.com/erigontech/erigon/issues/27191) - 2026-12-02
+* [Commit] [execution/stagedsync: run one v3 branch prefetch worker per GOMAXPROCS (#27187)](https://github.com/erigontech/erigon/commit/b8d91c16330682026f059e7dd97970f351307758) - 2026-12-02
+* [Commit] [db/snapcfg: classify malformed manifest names by the parsed type (#27003)](https://github.com/erigontech/erigon/commit/ee5e55dbd3b0f8c10b044bc88cd3f4cb9dea3233) - 2026-12-02
+* [Commit] [db/version, ChangeLog.md: bump to 3.10.0-dev after the release/3.9 fork (#27141)](https://github.com/erigontech/erigon/commit/a8d1e065f31a44813aa3f6ce7e1194a7aa2e6941) - 2026-12-02
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

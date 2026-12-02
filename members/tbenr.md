@@ -177,6 +177,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Review] [Review on: Update CHANGELOG after 26.11.1 release](https://github.com/Consensys-Incorporated/teku/pull/11801#pullrequestreview-6117668474) - 2026-11-30
 * [Pull Request] [Look up finalized states by slot when the block is already loaded](https://github.com/Consensys-Incorporated/teku/pull/11796) - 2026-11-30
 * [Issue] [`beaconchain` task queue overflows at the epoch boundary when the first block is late: gossip attestations dropped and block import rejected (since #11507, first released in 26.11.0)](https://github.com/Consensys-Incorporated/teku/issues/11797) - 2026-11-30
+* [Review] [Review on: Let telemetry families name their namespace and drop service.version](https://github.com/Consensys-Incorporated/teku/pull/11828#pullrequestreview-6149780352) - 2026-12-02
+* [Review] [Review on: Fix data column sidecar reject case](https://github.com/Consensys-Incorporated/teku/pull/11819#pullrequestreview-6151615503) - 2026-12-02
+* [Pull Request] [Read the recorded storage mode in the weak subjectivity command](https://github.com/Consensys-Incorporated/teku/pull/11814) - 2026-12-01
+* [Issue] [Evaluate bounded queuing for Gloas data-column sidecars received before their block](https://github.com/Consensys-Incorporated/teku/issues/11831) - 2026-12-02
+* [Commit] [Read the recorded storage mode in the weak subjectivity command (#11814)](https://github.com/Consensys-Incorporated/teku/commit/bda22420b4771d76deb01cd939708375cdc7f942) - 2026-12-01
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

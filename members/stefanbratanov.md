@@ -61,6 +61,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Commit] [Apply beta.5 non-Gloas spec changes and enable their reference tests (#11781)](https://github.com/Consensys-Incorporated/teku/commit/9dc133e3e97e4651d7ff9c91db7727500c8e33e4) - 2026-11-29
 * [Pull Request] [Update CHANGELOG after 26.11.1 release](https://github.com/Consensys-Incorporated/teku/pull/11801) - 2026-11-30
 * [Commit] [Update CHANGELOG after 26.11.1 release (#11801)](https://github.com/Consensys-Incorporated/teku/commit/49f700f3f387f90599f699f15c579c392f07dcb7) - 2026-11-30
+* [Pull Request] [Score invalid messages on every gossip topic](https://github.com/Consensys-Incorporated/teku/pull/11835) - 2026-12-02
+* [Review] [Review on: Reject Builder API bids from a builder the parent payload exits](https://github.com/Consensys-Incorporated/teku/pull/11812#pullrequestreview-6148861828) - 2026-12-02
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

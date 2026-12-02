@@ -55,6 +55,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Alu
 * [Review] [Review on: Run a child frame on its parent's EVM](https://github.com/besu-eth/besu/pull/11867#pullrequestreview-6086663991) - 2026-11-27
 * [Review] [Review on: Fix callTracer crash when the top frame halts before it starts](https://github.com/besu-eth/besu/pull/11505#pullrequestreview-6105645225) - 2026-11-30
 * [Review] [Review on: Make calls without value cheaper](https://github.com/besu-eth/besu/pull/11872#pullrequestreview-6115644035) - 2026-11-30
+* [Review] [Review on: Remove logging from transaction processing downwards](https://github.com/besu-eth/besu/pull/11919#pullrequestreview-6155898730) - 2026-12-02
+* [Pull Request] [Fetch OperationTracer from TxValues instead of passing it around](https://github.com/besu-eth/besu/pull/12127) - 2026-12-02
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8037: Move to Review](https://github.com/ethereum/EIPs/pull/12717) - 2026-11-25
 ## Q3 2026

@@ -172,6 +172,15 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix: native forkchoice iterateAncestorBlocks](https://github.com/ChainSafe/lodestar/pull/10846) - 2026-12-01
 * [Commit] [chore: avoid loading the full parent payload bid (#10837)](https://github.com/ChainSafe/lodestar/commit/7fecddd274a804dfc216a159f6c3a4ad66a1a9d6) - 2026-12-01
 * [Commit] [fix: check DA window for parent payload (#10843)](https://github.com/ChainSafe/lodestar/commit/7dc1554fbd411463fa58d88d5fc38e4784885e8f) - 2026-12-01
+* [Review] [Review on: fix: report native state transition error details](https://github.com/ChainSafe/lodestar/pull/10872#pullrequestreview-6144712571) - 2026-12-02
+* [Pull Request] [chore: avoid cloning cached state in computeUnrealizedCheckpoints](https://github.com/ChainSafe/lodestar/pull/10885) - 2026-12-02
+* [Pull Request] [refactor: always compute unrealized checkpoints in fork choice](https://github.com/ChainSafe/lodestar/pull/10882) - 2026-12-02
+* [Review] [Review on: refactor(ssz): remove hashTreeRoot allocator](https://github.com/ChainSafe/lodestar/pull/10868#pullrequestreview-6144317066) - 2026-12-02
+* [Review] [Review on: fix: ignore fulu data column sidecars of a repeated proposal](https://github.com/ChainSafe/lodestar/pull/10875#pullrequestreview-6146532699) - 2026-12-02
+* [Review] [Review on: fix: do not lower slashing protection attestation lower bound on import](https://github.com/ChainSafe/lodestar/pull/10876#pullrequestreview-6146819749) - 2026-12-02
+* [Pull Request] [perf: reuse index_scratch for gloas eligible proposers](https://github.com/ChainSafe/lodestar/pull/10880) - 2026-12-02
+* [Commit] [refactor: always compute unrealized checkpoints in fork choice (#10882)](https://github.com/ChainSafe/lodestar/commit/52f6c9664e7e8a9167ae01db3194bb01e1e25fad) - 2026-12-02
+* [Commit] [perf: reuse index_scratch for gloas eligible proposers (#10880)](https://github.com/ChainSafe/lodestar/commit/fd8d76a39f18c1132bebf94ec674005244132840) - 2026-12-02
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

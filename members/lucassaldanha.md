@@ -148,6 +148,14 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Issue] [Unchecked head-event slot permanently stops all sync committee duties](https://github.com/Consensys-Incorporated/teku/issues/11809) - 2026-12-01
 * [Commit] [Skip javadoc web fonts to shrink the Maven Central bundle (#11808)](https://github.com/Consensys-Incorporated/teku/commit/f3c84b8edd734acb0ee1ea22dc5daf7af448f41a) - 2026-12-01
 * [Commit] [Verify Maven Central deployment state after publishing (#11807)](https://github.com/Consensys-Incorporated/teku/commit/2486d73f757aab93a85399dc864b61be6e4ee651) - 2026-12-01
+* [Pull Request] [Update error-prone to 2.53.0](https://github.com/Consensys-Incorporated/teku/pull/11827) - 2026-12-02
+* [Review] [Review on: Always expose telemetry exporter health metrics when exporting events](https://github.com/Consensys-Incorporated/teku/pull/11822#pullrequestreview-6145221718) - 2026-12-02
+* [Pull Request] [Update third-party dependencies](https://github.com/Consensys-Incorporated/teku/pull/11823) - 2026-12-02
+* [Review] [Review on: Add OpenTelemetry log export framework for telemetry events](https://github.com/Consensys-Incorporated/teku/pull/11818#pullrequestreview-6142953539) - 2026-12-02
+* [Pull Request] [Pin jvm-libp2p to develop for node testing](https://github.com/Consensys-Incorporated/teku/pull/11821) - 2026-12-02
+* [Review] [Review on: Make light client flag `true` by default](https://github.com/Consensys-Incorporated/teku/pull/11811#pullrequestreview-6141055924) - 2026-12-01
+* [Commit] [Update error-prone to 2.53.0 (#11827)](https://github.com/Consensys-Incorporated/teku/commit/a4b945c38cb115f4131d0d58fd096fe51f05786a) - 2026-12-02
+* [Commit] [Update third-party dependencies (#11823)](https://github.com/Consensys-Incorporated/teku/commit/e4d2b3b6b49b6cc8d211d2ce33f5d50c5e53336e) - 2026-12-02
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -173,6 +181,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Use the JDK's intrinsified SHA-256 for pubsub message digests](https://github.com/libp2p/jvm-libp2p/pull/544#pullrequestreview-5594802500) - 2026-10-21
 * [Pull Request] [Ignore PRUNE for topics we have not joined and bound the backoff map](https://github.com/libp2p/jvm-libp2p/pull/553) - 2026-12-01
 * [Pull Request] [Bound remote topic subscriptions by default](https://github.com/libp2p/jvm-libp2p/pull/552) - 2026-11-30
+* [Review] [Review on: Bound remote topic subscriptions by default](https://github.com/libp2p/jvm-libp2p/pull/552#pullrequestreview-6140308448) - 2026-12-01
+* [Review] [Review on: Ignore PRUNE for topics we have not joined and bound the backoff map](https://github.com/libp2p/jvm-libp2p/pull/553#pullrequestreview-6140606819) - 2026-12-01
+* [Issue] [FloodRouter has no frame size or RPC limits](https://github.com/libp2p/jvm-libp2p/issues/554) - 2026-12-01
+* [Commit] [Bound remote topic subscriptions by default (#552)](https://github.com/libp2p/jvm-libp2p/commit/0a823be850cc955f589e7f85b3e5bd6675ed6c4a) - 2026-12-02
+* [Commit] [Ignore PRUNE for topics we have not joined and bound the backoff map (#553)](https://github.com/libp2p/jvm-libp2p/commit/729cd2abe0ea54e304b0d6f85af7e632433a9985) - 2026-12-01
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

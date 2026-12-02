@@ -105,6 +105,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: refactor(test-fill, test-fixtures): remove optimistic pre-alloc group packing](https://github.com/ethereum/execution-specs/pull/4089#pullrequestreview-6116435280) - 2026-11-30
 * [Pull Request] [fix(ci): Rename `evmone` branches to `main`](https://github.com/ethereum/execution-specs/pull/4106) - 2026-11-30
 * [Commit] [fix(ci): rename evmone references to `main` (#4106)](https://github.com/ethereum/execution-specs/commit/af7720b4c446d430447c0b65cc3c6ed070c39a8a) - 2026-11-30
+* [Review] [Review on: feat(spec-specs,tests): implement EIP-8298 deferred SETCODEFROM and own-code checks (EIPs#12716)](https://github.com/ethereum/execution-specs/pull/4103#pullrequestreview-6142085885) - 2026-12-01
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building](https://github.com/ethereum/hive/pull/1610#pullrequestreview-5435808997) - 2026-10-06
 

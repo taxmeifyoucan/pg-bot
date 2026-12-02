@@ -29,6 +29,7 @@ Team: [ethereum/pm](https://github.com/ethereum/pm/pulls?q=is%3Apr+is%3Aclosed+p
 * [Review] [Review on: Update EIP-7708: fix gas figures and state the creation-transaction and gas rules](https://github.com/ethereum/EIPs/pull/12623#pullrequestreview-6105432674) - 2026-11-29
 * [Review] [Review on: Update EIP-8288: declare dependencies in the signature list instead of a frame](https://github.com/ethereum/EIPs/pull/12710#pullrequestreview-6105392215) - 2026-11-29
 * [Review] [Review on: Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711#pullrequestreview-6105316366) - 2026-11-29
+* [Review] [Review on: Update EIP-8141: Treat exceptional halts like reverts in rollback wording](https://github.com/ethereum/EIPs/pull/12776#pullrequestreview-6143883617) - 2026-12-02
 ## Q3 2026
 
 

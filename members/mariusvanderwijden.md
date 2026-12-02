@@ -58,6 +58,9 @@ Team: Geth
 * [Review] [Review on: core: trackle the net bal changes in the post syscalls](https://github.com/ethereum/go-ethereum/pull/36223#pullrequestreview-6058690953) - 2026-11-25
 * [Review] [Review on: cmd/geth: fix trie generation benchmark](https://github.com/ethereum/go-ethereum/pull/36222#pullrequestreview-6058719318) - 2026-11-25
 * [Pull Request] [core, params: schedule amsterdam fork on hoodi](https://github.com/ethereum/go-ethereum/pull/36247) - 2026-11-27
+* [Review] [Review on: version: release v1.17.11](https://github.com/ethereum/go-ethereum/pull/36279#pullrequestreview-6151444019) - 2026-12-02
+* [Review] [Review on: eth/tracers/js: copy contract code for javascript tracers](https://github.com/ethereum/go-ethereum/pull/36277#pullrequestreview-6150249829) - 2026-12-02
+* [Commit] [core, params: schedule amsterdam fork on hoodi (#36247)](https://github.com/ethereum/go-ethereum/commit/30fb5148b2290869cc6f4bdc1a394b22aca85ab9) - 2026-12-02
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5376973346) - 2026-10-01
 ## Q3 2026

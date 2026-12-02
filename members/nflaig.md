@@ -560,6 +560,32 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [test: fix the type check and the pubkey cache metrics test on pq-devnet-1](https://github.com/ChainSafe/lodestar/pull/10863) - 2026-12-01
 * [Review] [Review on: fix: ignore gossip messages with a slot or epoch >= 2^32](https://github.com/ChainSafe/lodestar/pull/10861#pullrequestreview-6129757747) - 2026-12-01
 * [Review] [Review on: chore(deps): bump the actions group with 6 updates](https://github.com/ChainSafe/lodestar/pull/10852#pullrequestreview-6114778062) - 2026-11-30
+* [Review] [Review on: fix: only log address and port if the REST API server fails to start](https://github.com/ChainSafe/lodestar/pull/10899#pullrequestreview-6157647130) - 2026-12-02
+* [Review] [Review on: fix: restrict private file permissions before writing](https://github.com/ChainSafe/lodestar/pull/10897#pullrequestreview-6157621398) - 2026-12-02
+* [Pull Request] [fix: use `CELLS_PER_EXT_BLOB` for fulu `KZGProofs` limit](https://github.com/ChainSafe/lodestar/pull/10900) - 2026-12-02
+* [Review] [Review on: feat(builder): builder bid subsidy](https://github.com/ChainSafe/lodestar/pull/10892#pullrequestreview-6155867498) - 2026-12-02
+* [Review] [Review on: feat(builder): bid when proposer preferences arrive after payload attributes](https://github.com/ChainSafe/lodestar/pull/10798#pullrequestreview-6155757749) - 2026-12-02
+* [Review] [Review on: fix: notify fork choice of ptc messages if the proposer lookup fails](https://github.com/ChainSafe/lodestar/pull/10890#pullrequestreview-6150666359) - 2026-12-02
+* [Review] [Review on: fix: handle pruned roots and unordered slots in fork choice attestation queue](https://github.com/ChainSafe/lodestar/pull/10874#pullrequestreview-6153909802) - 2026-12-02
+* [Review] [Review on: fix: verify the execution block hash of a payload before bidding](https://github.com/ChainSafe/lodestar/pull/10893#pullrequestreview-6155294805) - 2026-12-02
+* [Pull Request] [perf: keep PQ attestation proofs ready for proposals](https://github.com/ChainSafe/lodestar/pull/10894) - 2026-12-02
+* [Review] [Review on: fix(builder): shorten the default retry delay of engine API requests](https://github.com/ChainSafe/lodestar/pull/10803#pullrequestreview-6155218469) - 2026-12-02
+* [Pull Request] [fix(era): handle both empty-slot encodings](https://github.com/ChainSafe/lodestar/pull/10888) - 2026-12-02
+* [Pull Request] [perf: prove small PQ block batches from local signatures](https://github.com/ChainSafe/lodestar/pull/10886) - 2026-12-02
+* [Review] [Review on: fix: do not start a reveal retry after the cutoff](https://github.com/ChainSafe/lodestar/pull/10870#pullrequestreview-6148518785) - 2026-12-02
+* [Review] [Review on: fix: prune verified proposer signatures when block input cache is over max size](https://github.com/ChainSafe/lodestar/pull/10887#pullrequestreview-6149426144) - 2026-12-02
+* [Review] [Review on: fix: throw if keymanager api token file is empty](https://github.com/ChainSafe/lodestar/pull/10878#pullrequestreview-6148618919) - 2026-12-02
+* [Review] [Review on: fix: find era group start when the first slot is empty](https://github.com/ChainSafe/lodestar/pull/10855#pullrequestreview-6148707522) - 2026-12-02
+* [Review] [Review on: fix: blob count from serialized electra and fulu blocks with execution requests](https://github.com/ChainSafe/lodestar/pull/10877#pullrequestreview-6148361905) - 2026-12-02
+* [Review] [Review on: refactor: always compute unrealized checkpoints in fork choice](https://github.com/ChainSafe/lodestar/pull/10882#pullrequestreview-6148260894) - 2026-12-02
+* [Review] [Review on: refactor(ssz): remove hashTreeRoot allocator](https://github.com/ChainSafe/lodestar/pull/10868#pullrequestreview-6148235586) - 2026-12-02
+* [Review] [Review on: fix: do not lower slashing protection attestation lower bound on import](https://github.com/ChainSafe/lodestar/pull/10876#pullrequestreview-6148195156) - 2026-12-02
+* [Review] [Review on: perf: reuse index_scratch for gloas eligible proposers](https://github.com/ChainSafe/lodestar/pull/10880#pullrequestreview-6148182723) - 2026-12-02
+* [Review] [Review on: fix: accept a non-empty finalized light client header at the genesis slot](https://github.com/ChainSafe/lodestar/pull/10883#pullrequestreview-6147839633) - 2026-12-02
+* [Review] [Review on: test: skip far-future slot gossip spec vectors](https://github.com/ChainSafe/lodestar/pull/10861#pullrequestreview-6148066209) - 2026-12-02
+* [Commit] [fix(builder): reject a builder bid deadline before the payload attestation deadline (#10811)](https://github.com/ChainSafe/lodestar/commit/055e423ed95d6d3b5159a8c4f6ecb14706db56ea) - 2026-12-02
+* [Commit] [fix(era): handle both empty-slot encodings (#10888)](https://github.com/ChainSafe/lodestar/commit/0de411e3a12d72f70fc9f19482cd18522a859af7) - 2026-12-02
+* [Commit] [fix: match payload status variants of the same root in `isDescendant()` (#10131)](https://github.com/ChainSafe/lodestar/commit/5dd2d9c725a6cb5ab3420da360a50dfc89cfb74c) - 2026-12-01
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

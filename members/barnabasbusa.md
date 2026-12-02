@@ -99,6 +99,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: add ETHGas validator names for hoodi](https://github.com/ethpandaops/dora/pull/937#pullrequestreview-6128263356) - 2026-12-01
 * [Review] [Review on: build(deps): bump the actions group across 1 directory with 7 updates](https://github.com/ethpandaops/dora/pull/943#pullrequestreview-6128255506) - 2026-12-01
 * [Commit] [feat: mark missed slots during upgradoor maintenance as expected downtime (#951)](https://github.com/ethpandaops/dora/commit/d096a3b30cbd1f841d20466014bd354f4185df3d) - 2026-12-01
+* [Commit] [feat: attestation arrivals per epoch and after the attestation deadline (#948)](https://github.com/ethpandaops/dora/commit/39bc49e337361d3a11b179d84b3bbce613bc18bd) - 2026-12-02
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392476841) - 2026-10-02
 
@@ -130,6 +131,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 * [Pull Request] [Fix restart of a Gloas-at-genesis node before finalization](https://github.com/Consensys-Incorporated/teku/pull/11556) - 2026-10-21
 * [Issue] [Teku fails to start after restart on Gloas-at-genesis chain before finalization](https://github.com/Consensys-Incorporated/teku/issues/11555) - 2026-10-21
+* [Issue] [Heap leak on the pq-devnet-1 telemetry build: every imported block stays reachable](https://github.com/Consensys-Incorporated/teku/issues/11832) - 2026-12-02
 [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
 * [Pull Request] [fix: verify inclusion list signatures without batching](https://github.com/ChainSafe/lodestar/pull/10282) - 2026-10-06
 
@@ -220,6 +222,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(clmimicry): keep the length bit in aggregate_and_proof aggregation_bits](https://github.com/ethpandaops/xatu/commit/e4388e3129930aeb0139a2d3819d4ace7ef2a088) - 2026-11-26
 * [Commit] [Merge pull request #976 from ethpandaops/bbusa/bump-otel-1-47](https://github.com/ethpandaops/xatu/commit/b44dddae29335a3db731064e4012acbe4c0a3962) - 2026-11-26
 * [Commit] [fix(deps): bump go.opentelemetry.io/otel to v1.47.0](https://github.com/ethpandaops/xatu/commit/c00291bfbe3063916d25d71d9bd5f31a2ea4f24f) - 2026-11-26
+* [Review] [Review on: fix(sentry): synchronize event clock correction snapshots](https://github.com/ethpandaops/xatu/pull/1020#pullrequestreview-6154249735) - 2026-12-02
+* [Review] [Review on: feat(otlp): support measurement wire 0.4 duty timing](https://github.com/ethpandaops/xatu/pull/1021#pullrequestreview-6153713192) - 2026-12-02
 [ethpandaops/pandafuzz](https://github.com/ethpandaops/pandafuzz)
 * [Pull Request] [fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/pandafuzz/pull/9) - 2026-10-21
 * [Commit] [fix: build with Go 1.26.10 for the eMudhra CA compromise (#9)](https://github.com/ethpandaops/pandafuzz/commit/284c1ef39f2d381520d722089c87ddf7019cb117) - 2026-10-21

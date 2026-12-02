@@ -117,6 +117,11 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6115163915) - 2026-11-30
 * [Commit] [Use `get_contribution_due_ms` for the sync contribution deadline (#5903)](https://github.com/ethereum/consensus-specs/commit/71be61307e3eb88b1345ea7edd93a683bc246ba5) - 2026-12-01
 * [Commit] [Remove unused code from the testing framework (#5901)](https://github.com/ethereum/consensus-specs/commit/1d315bcb4f1b2b5f2e14b3e97d6a380cc2b85760) - 2026-11-30
+* [Review] [Review on: Limit CellKZGProofs by cells, not field elements](https://github.com/ethereum/consensus-specs/pull/5911#pullrequestreview-6151465101) - 2026-12-02
+* [Review] [Review on: Add `X_COMMITTEE_COUNTS` to rotate committee counts](https://github.com/ethereum/consensus-specs/pull/5879#pullrequestreview-6142050529) - 2026-12-01
+* [Pull Request] [Remove the EIP-8321 feature](https://github.com/ethereum/consensus-specs/pull/5910) - 2026-12-01
+* [Commit] [Add PQ registration requests (EIP-8483) (#5809)](https://github.com/ethereum/consensus-specs/commit/a0d94fdc844c713f44e80e5ab53b57c497f24bed) - 2026-12-01
+* [Commit] [Remove the EIP-8321 feature (#5910)](https://github.com/ethereum/consensus-specs/commit/0a57b5e07fa2592c72fbe7062bfba86ce3368ce2) - 2026-12-01
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -131,6 +136,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Update EIP-8282: require the builder credential prefix and document locked funds](https://github.com/ethereum/EIPs/pull/12572#pullrequestreview-5630644214) - 2026-10-23
 * [Review] [Review on: Add EIP: Post-Quantum Material Registration](https://github.com/ethereum/EIPs/pull/12609#pullrequestreview-5739919749) - 2026-11-02
 * [Review] [Review on: Add EIP: Post-Quantum Material Registration](https://github.com/ethereum/EIPs/pull/12609#pullrequestreview-5809622577) - 2026-11-07
+* [Review] [Review on: Update EIP-8282: correct top-up credential wording in Rationale](https://github.com/ethereum/EIPs/pull/12785#pullrequestreview-6154953803) - 2026-12-02
 ## Q3 2026
 
 

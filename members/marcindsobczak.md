@@ -465,6 +465,31 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: perf(rpc): prove stored receipts without block replay and stream indexed trie proofs](https://github.com/NethermindEth/nethermind/pull/16543#pullrequestreview-6128580344) - 2026-12-01
 * [Commit] [fix(optimism): charge no rollup fees to eth_call, debug_traceCall, eth_simulateV1 and trace_call (#16546)](https://github.com/NethermindEth/nethermind/commit/71f6f240f5ee7bea5b9b65aa0895fd5eb47bd9dc) - 2026-12-01
 * [Commit] [fix(merge): align the engine_getBlobsV4 sync gate with V2 and V3 (#16519)](https://github.com/NethermindEth/nethermind/commit/5749235655b20d8908cca2b0a51a13862f09bd3b) - 2026-12-01
+* [Review] [Review on: perf(producer): build payload improvements incrementally](https://github.com/NethermindEth/nethermind/pull/16586#pullrequestreview-6157596329) - 2026-12-02
+* [Review] [Review on: perf(bal): key, sort and size the generated access list without interface calls](https://github.com/NethermindEth/nethermind/pull/16590#pullrequestreview-6157587292) - 2026-12-02
+* [Pull Request] [fix(rpc): apply precompile state overrides on EIP-7928 blocks in debug and trace calls](https://github.com/NethermindEth/nethermind/pull/16600) - 2026-12-02
+* [Review] [Review on: fix(sync): use the local total difficulty for a peer head that is already known](https://github.com/NethermindEth/nethermind/pull/16594#pullrequestreview-6157579229) - 2026-12-02
+* [Review] [Review on: refactor(state): share StorageSlotKey with the storage provider's slot maps](https://github.com/NethermindEth/nethermind/pull/16593#pullrequestreview-6157571224) - 2026-12-02
+* [Review] [Review on: perf(zkvm): copy DUP words with one ZisK DMA memcpy](https://github.com/NethermindEth/nethermind/pull/16591#pullrequestreview-6157561495) - 2026-12-02
+* [Review] [Review on: feat(network): make sockets the default RLPx transport](https://github.com/NethermindEth/nethermind/pull/16587#pullrequestreview-6155012974) - 2026-12-02
+* [Review] [Review on: perf(snap): size served access list batches by the largest list and read repeated hashes once](https://github.com/NethermindEth/nethermind/pull/16595#pullrequestreview-6155996146) - 2026-12-02
+* [Review] [Review on: perf(zisk): raise the inliner's profitability multiplier to 6](https://github.com/NethermindEth/nethermind/pull/16592#pullrequestreview-6155018851) - 2026-12-02
+* [Review] [Review on: perf(tracing): seed indexed calls and storage ranges from transaction prefixes](https://github.com/NethermindEth/nethermind/pull/16573#pullrequestreview-6151823878) - 2026-12-02
+* [Review] [Review on: perf(txpool): reuse sender snapshots and cache RPC status counts](https://github.com/NethermindEth/nethermind/pull/16569#pullrequestreview-6153781574) - 2026-12-02
+* [Review] [Review on: feat(config): add archive snapshot to mainnet and gnosis presets (opt-in)](https://github.com/NethermindEth/nethermind/pull/16566#pullrequestreview-6152166888) - 2026-12-02
+* [Review] [Review on: fix(trie): count dirty memory when flushing the commit buffer](https://github.com/NethermindEth/nethermind/pull/16550#pullrequestreview-6138817231) - 2026-12-01
+* [Review] [Review on: perf(zkevm): charge context pushes, SELFBALANCE and comparison results untested](https://github.com/NethermindEth/nethermind/pull/16585#pullrequestreview-6154289244) - 2026-12-02
+* [Review] [Review on: perf(bal): find a written slot's record through a hint kept per guest slot](https://github.com/NethermindEth/nethermind/pull/16582#pullrequestreview-6154089156) - 2026-12-02
+* [Review] [Review on: perf(zkevm): push CALLER, ADDRESS and COINBASE from kept limbs](https://github.com/NethermindEth/nethermind/pull/16559#pullrequestreview-6147283289) - 2026-12-02
+* [Pull Request] [fix(evm): cache frame P256 verification results only from the protocol verifier](https://github.com/NethermindEth/nethermind/pull/16575) - 2026-12-02
+* [Review] [Review on: fix(evm): cache frame P256 verification results only from the protocol verifier](https://github.com/NethermindEth/nethermind/pull/16575#pullrequestreview-6149813500) - 2026-12-02
+* [Review] [Review on: fix(flat): do not advise FlatInTrie when flat history is on](https://github.com/NethermindEth/nethermind/pull/16581#pullrequestreview-6151844015) - 2026-12-02
+* [Review] [Review on: perf(bal): resolve the last two accounts of a slice without the map](https://github.com/NethermindEth/nethermind/pull/16564#pullrequestreview-6149796077) - 2026-12-02
+* [Review] [Review on: perf(zkevm): run RIPEMD-160 calls in the caller](https://github.com/NethermindEth/nethermind/pull/16563#pullrequestreview-6149753673) - 2026-12-02
+* [Review] [Review on: perf(zkevm): run DELEGATECALL and CALLCODE to a precompile in the caller](https://github.com/NethermindEth/nethermind/pull/16558#pullrequestreview-6147372226) - 2026-12-02
+* [Review] [Review on: fix(rpc): reject unknown and case-duplicate block override keys](https://github.com/NethermindEth/nethermind/pull/16549#pullrequestreview-6138838519) - 2026-12-01
+* [Review] [Review on: perf(zkevm): skip the entry gas sign test before an untraced checked body](https://github.com/NethermindEth/nethermind/pull/16557#pullrequestreview-6148689833) - 2026-12-02
+* [Commit] [fix(evm): cache frame P256 verification results only from the protocol verifier (#16575)](https://github.com/NethermindEth/nethermind/commit/2ff7d0269add8e4ffddeb0875d3cc8b77ec69673) - 2026-12-02
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

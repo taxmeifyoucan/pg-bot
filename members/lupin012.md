@@ -255,6 +255,12 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Review] [Review on: rpc/jsonrpc: price eth_blobBaseFee with the head's blob parameters](https://github.com/erigontech/erigon/pull/27009#pullrequestreview-6103351230) - 2026-11-29
 * [Commit] [rpc/jsonrpc: reject a custom tracer in trace_callMany without trace or vmTrace (#27015)](https://github.com/erigontech/erigon/commit/645f11d04c96f648579e3ae65901f6df645e01fe) - 2026-11-30
 * [Commit] [rpc/jsonrpc: accept positional block overrides in trace_call and trace_callMany (#27016)](https://github.com/erigontech/erigon/commit/f3548add8038daf938bc4420c151c6913d0f6b02) - 2026-11-30
+* [Pull Request] [rpc/jsonrpc: hash a block's txns in one batch for eth_getBlockReceipts](https://github.com/erigontech/erigon/pull/27212) - 2026-12-02
+* [Pull Request] [execution/tracing/tracers/js: check tracer properties in order and name the failing one](https://github.com/erigontech/erigon/pull/27206) - 2026-12-02
+* [Pull Request] [rpc/jsonrpc: reject unknown members in the trace_call override wrapper](https://github.com/erigontech/erigon/pull/27205) - 2026-12-02
+* [Review] [Review on: rpc/jsonrpc, db, execution/types: hash a block's txns in one batch for eth_getBlockByNumber and eth_getBlockByHash](https://github.com/erigontech/erigon/pull/26996#pullrequestreview-6139451957) - 2026-12-01
+* [Pull Request] [[r3.8] rpc/jsonrpc: reject an empty blobVersionedHashes list in trace_call before the fork check](https://github.com/erigontech/erigon/pull/27190) - 2026-12-02
+* [Commit] [rpc/jsonrpc, db, execution/types: hash a block's txns in one batch for eth_getBlockByNumber and eth_getBlockByHash (#26996)](https://github.com/erigontech/erigon/commit/1ac2655c987e54ad69ad14906d08c763eecb314a) - 2026-12-02
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -359,6 +365,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [integration: debug_traceCall test_25 expects -32602 for an unsupported block override (#670)](https://github.com/erigontech/rpc-tests/commit/34796c5e1a51214a1cdff982c6ec3ddf883d982d) - 2026-11-26
 * [Pull Request] [integration: debug_trace* expect the error and zero gasCost on an exceptionally halting step](https://github.com/erigontech/rpc-tests/pull/671) - 2026-11-26
 * [Commit] [integration: debug_trace* expect the error and zero gasCost on an exceptionally halting step (#671)](https://github.com/erigontech/rpc-tests/commit/19b602626e0dfb55f2171e0c64d04424204a4488) - 2026-11-26
+* [Pull Request] [integration: debug_traceCall test_51 uses only block override keys that the spec defines](https://github.com/erigontech/rpc-tests/pull/672) - 2026-12-01
+* [Commit] [integration: debug_traceCall test_51 uses only block override keys that the spec defines (#672)](https://github.com/erigontech/rpc-tests/commit/59b8eb6864ffc871bb64fed52183e9f855163843) - 2026-12-01
 ## Q3 2026
 
 

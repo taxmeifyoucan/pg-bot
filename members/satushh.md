@@ -102,6 +102,9 @@ Github: [@satushh](https://github.com/satushh)
 * [Pull Request] [Only sign for managed keys with the Web3Signer keymanager](https://github.com/OffchainLabs/prysm/pull/17951) - 2026-12-01
 * [Pull Request] [Put the surrounding attestation first in slasher surround slashings](https://github.com/OffchainLabs/prysm/pull/17950) - 2026-12-01
 * [Review] [Review on: Remove the deprecated /prysm/v1/beacon/blobs endpoint](https://github.com/OffchainLabs/prysm/pull/17948#pullrequestreview-6117464573) - 2026-11-30
+* [Pull Request] [Apply each GetPeers filter value once](https://github.com/OffchainLabs/prysm/pull/17962) - 2026-12-02
+* [Pull Request] [Check the keystore pubkey against its secret key on import](https://github.com/OffchainLabs/prysm/pull/17961) - 2026-12-02
+* [Pull Request] [Reject out-of-range sync committee indices in subscriptions](https://github.com/OffchainLabs/prysm/pull/17960) - 2026-12-02
 ## Q3 2026
 
 

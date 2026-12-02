@@ -175,6 +175,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [devp2p: await the pong before reading the next message (#5237)](https://github.com/status-im/nimbus-eth1/commit/070362a5937854e44e0a42a4edf62e122125d15f) - 2026-12-01
 * [Commit] [txpool: reject transactions whose sender cannot pay their maximum cost (#5218)](https://github.com/status-im/nimbus-eth1/commit/14f1a70b5bf2f72b51ea428c00f1bcedc9e97344) - 2026-11-30
 * [Commit] [rlpx: disconnect a Hello identity mismatch with UnexpectedIdentity (#5234)](https://github.com/status-im/nimbus-eth1/commit/7e7d9a1842f4b6d1a80517ab8ba46d44e02d7462) - 2026-11-30
+* [Pull Request] [portal: reject non-hex node ids and data radii in JSON-RPC params](https://github.com/status-im/nimbus-eth1/pull/5247) - 2026-12-02
+* [Pull Request] [portal: reject content that does not decode in portal_historyStore](https://github.com/status-im/nimbus-eth1/pull/5246) - 2026-12-02
+* [Pull Request] [engine_api: older newPayload and getPayloadV3 reject payloads of a la…](https://github.com/status-im/nimbus-eth1/pull/5245) - 2026-12-02
+* [Commit] [portal: reject non-hex node ids and data radii in JSON-RPC params (#5247)](https://github.com/status-im/nimbus-eth1/commit/9d9d5e83154326a9cd1f6fc13cced105a1fc8aa2) - 2026-12-02
+* [Commit] [portal: reject content that does not decode in portal_historyStore (#5246)](https://github.com/status-im/nimbus-eth1/commit/ff2baf30eb4a84c7e31f7720e7324c88011324c5) - 2026-12-02
+* [Commit] [engine_api: older newPayload and getPayloadV3 reject payloads of a la… (#5245)](https://github.com/status-im/nimbus-eth1/commit/b2b4c8c7b85c3a7f14c0222aa9fd56e21bf291ad) - 2026-12-02
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

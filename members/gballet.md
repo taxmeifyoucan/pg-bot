@@ -30,6 +30,8 @@ Team: [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum/pulls?q=is%
 * [Pull Request] [.github/workflows, cmd/keeper: run keeper on ziskemu in ci](https://github.com/ethereum/go-ethereum/pull/36206) - 2026-11-23
 * [Commit] [go.mod, crypto, cmd/keeper: recover and verify secp256k1 using zisk precompiles (#36094)](https://github.com/ethereum/go-ethereum/commit/92cbc7782990381949447f4b07d860e1c239df02) - 2026-11-23
 * [Commit] [go.mod, crypto, cmd/keeper: use zisk's keccak precompile (#36120)](https://github.com/ethereum/go-ethereum/commit/c379c78165662b2605e782b1616bbbc004843c8c) - 2026-11-24
+* [Pull Request] [rlp/rlpgen: load types from source instead of export data](https://github.com/ethereum/go-ethereum/pull/36274) - 2026-12-01
+* [Commit] [rlp/rlpgen: load types from source instead of export data (#36274)](https://github.com/ethereum/go-ethereum/commit/2b9fa270d9a5fd2fd16cf8ae863c29b31697c80d) - 2026-12-01
 ## Q3 2026
 
 

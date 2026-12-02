@@ -122,6 +122,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [version v26.11.1](https://github.com/status-im/nimbus-eth2/commit/02e6eaef44f9c606cb3b973f4eb320b4b5a67304) - 2026-11-30
 * [Commit] [version v26.11.0](https://github.com/status-im/nimbus-eth2/commit/3f17b3c53233d37e00cbcefe36482b3d935aa747) - 2026-11-30
 * [Commit] [update release script to match newer fpm/rpmbuild versions](https://github.com/status-im/nimbus-eth2/commit/fb934a0cf8384196cb4bd3338d66d3f1b930af3b) - 2026-11-30
+* [Review] [Review on: return one blob per requested versioned hash in getBlobs](https://github.com/status-im/nimbus-eth2/pull/9480#pullrequestreview-6157229922) - 2026-12-02
+* [Review] [Review on: Serve DataColumnSidecarsByRange in (slot, column_index) order](https://github.com/status-im/nimbus-eth2/pull/9490#pullrequestreview-6156203814) - 2026-12-02
+* [Review] [Review on: fixes](https://github.com/status-im/nimbus-eth2/pull/9501#pullrequestreview-6155969414) - 2026-12-02
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

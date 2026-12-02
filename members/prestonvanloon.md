@@ -77,6 +77,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aprestonvan
 * [Review] [Review on: Skip blocks received by root whose proposer is not the expected one.](https://github.com/OffchainLabs/prysm/pull/17849#pullrequestreview-5878355096) - 2026-11-12
 * [Pull Request] [Update changelog for v7.3.2](https://github.com/OffchainLabs/prysm/pull/17889) - 2026-11-18
 * [Commit] [Update changelog for v7.3.2 (#17889)](https://github.com/OffchainLabs/prysm/commit/affd0b0e0d2c01f659d4430628d354244215ea90) - 2026-11-18
+* [Review] [Review on: Read only effective balance in `BaseRewardWithTotalBalance`](https://github.com/OffchainLabs/prysm/pull/17914#pullrequestreview-6154364133) - 2026-12-02
+* [Review] [Review on: chore: remove sbom-export.yaml](https://github.com/OffchainLabs/prysm/pull/17954#pullrequestreview-6154324224) - 2026-12-02
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: rm Kasey](https://github.com/protocolguild/documentation/pull/554#pullrequestreview-5461266019) - 2026-10-08
 ## Q3 2026

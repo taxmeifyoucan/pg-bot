@@ -175,6 +175,10 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: Auto-update fast sync settings](https://github.com/NethermindEth/nethermind/pull/16479#pullrequestreview-6103921211) - 2026-11-29
 * [Review] [Review on: Update OP Superchain chains](https://github.com/NethermindEth/nethermind/pull/16478#pullrequestreview-6103920045) - 2026-11-29
 * [Commit] [feat(network): add an RLPx transport on sockets and System.IO.Pipelines (#16473)](https://github.com/NethermindEth/nethermind/commit/37fe752379ebf92f896e50f175da2819aa01b402) - 2026-11-30
+* [Pull Request] [refactor(zkevm): move the OpenVM guest to develop-v2.x.0 and drop the MULMOD division hint](https://github.com/NethermindEth/nethermind/pull/16598) - 2026-12-02
+* [Pull Request] [feat(network): make sockets the default RLPx transport](https://github.com/NethermindEth/nethermind/pull/16587) - 2026-12-02
+* [Review] [Review on: feat(network): make sockets the default RLPx transport](https://github.com/NethermindEth/nethermind/pull/16587#pullrequestreview-6153109820) - 2026-12-02
+* [Commit] [feat(network): make sockets the default RLPx transport (#16587)](https://github.com/NethermindEth/nethermind/commit/7065bc90721b468ca10e99bb7f73e9efcd2f73fc) - 2026-12-02
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

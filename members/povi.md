@@ -132,6 +132,8 @@ Team: Grandine
 * [Commit] [Find covered spec tests with `git grep`](https://github.com/grandinetech/grandine/commit/97cf6e2bf70edcbaecd3050305f55a30cc173bf5) - 2026-12-01
 * [Commit] [Download consensus spec tests v1.7.0-beta.5](https://github.com/grandinetech/grandine/commit/7ebd27bec36506b1aca791f7af2be3a3166d5056) - 2026-12-01
 * [Commit] [Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/commit/b0b6fc6b6e075eb1007b38c520bf8189b9c16f51) - 2026-11-30
+* [Pull Request] [Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/pull/1088) - 2026-12-02
+* [Commit] [Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/commit/e8050bccdaf8a2fee3d33d71df822d81ac337099) - 2026-12-02
 ## Q3 2026
 
 

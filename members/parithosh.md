@@ -25,6 +25,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Review] [Review on: fix(deps): bump go.opentelemetry.io/otel to v1.47.0](https://github.com/ethpandaops/xatu/pull/976#pullrequestreview-6070567907) - 2026-11-26
+
+[ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
+* [Pull Request] [playbooks: add fast-forward-deep-reorg](https://github.com/ethpandaops/assertoor/pull/254) - 2026-12-02
 ## Q3 2026
 
 

@@ -520,6 +520,18 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [trie, rlp: encode embedded nodes and single-byte values correctly (#26970)](https://github.com/erigontech/erigon/commit/89dbc61055024e2112f88fad177d0349551382ff) - 2026-12-01
 * [Commit] [execution: implement EIP-8151 for Bogota devnet-2 (#26473)](https://github.com/erigontech/erigon/commit/24936b478a3fa9de9ff40ed940d305182fa03f5f) - 2026-11-30
 * [Commit] [txpool: keep preparation and simulation results with each batch input (#26888)](https://github.com/erigontech/erigon/commit/7e5a42814e598d2e1c0a6b20e97c211c6cb26029) - 2026-11-30
+* [Review] [Review on: execution, txpool: implement SETCODEFROM (EIP-8298) for Bogotá devnet 2](https://github.com/erigontech/erigon/pull/26570#pullrequestreview-6148729651) - 2026-12-02
+* [Pull Request] [txnprovider/txpool: reclaim blob slots from fee-blocked transactions](https://github.com/erigontech/erigon/pull/27209) - 2026-12-02
+* [Review] [Review on: txnprovider/txpool: reclaim blob slots from fee-blocked transactions](https://github.com/erigontech/erigon/pull/27209#pullrequestreview-6154978702) - 2026-12-02
+* [Review] [Review on: txpool: fix stale frame rejections during admission and revalidation](https://github.com/erigontech/erigon/pull/26889#pullrequestreview-6139487080) - 2026-12-01
+* [Pull Request] [execution: validate blob gas used in headers and payloads](https://github.com/erigontech/erigon/pull/27204) - 2026-12-02
+* [Review] [Review on: execution: validate blob gas used in headers and payloads](https://github.com/erigontech/erigon/pull/27204#pullrequestreview-6154154466) - 2026-12-02
+* [Pull Request] [[r3.9] cl/phase1/forkchoice: record highest seen after block acceptance](https://github.com/erigontech/erigon/pull/27149) - 2026-12-02
+* [Issue] [txnprovider/txpool: use blob slots freed by an earlier replacement in the same batch](https://github.com/erigontech/erigon/issues/27213) - 2026-12-02
+* [Issue] [cl/phase1/forkchoice: envelope head_v2 can report an invalidated FULL payload as verified](https://github.com/erigontech/erigon/issues/27200) - 2026-12-02
+* [Issue] [Caplin can lose a sync contribution relay after a Beacon API publish error](https://github.com/erigontech/erigon/issues/27162) - 2026-12-01
+* [Issue] [Beacon API encodes sync contribution aggregation bits before checking their length](https://github.com/erigontech/erigon/issues/27163) - 2026-12-01
+* [Issue] [Caplin can accept a second sync contribution for the same aggregator after cache eviction](https://github.com/erigontech/erigon/issues/27164) - 2026-12-01
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

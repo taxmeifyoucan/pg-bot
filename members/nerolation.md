@@ -71,12 +71,20 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Pull Request] [Update EIP-8252: retain the last finalized block's post-state](https://github.com/ethereum/EIPs/pull/12771) - 2026-11-29
 * [Commit] [Update EIP-8252: retain the last finalized block's post-state](https://github.com/ethereum/EIPs/commit/228d5ae3cc4defbca331e71e8223aa8a1570ab07) - 2026-11-29
 * [Pull Request] [Update EIP-8252: forbid -38006 between last finalized block and head](https://github.com/ethereum/EIPs/pull/12783) - 2026-12-01
+* [Pull Request] [Update EIP-8298: define the BAL form in SETCODEFROM](https://github.com/ethereum/EIPs/pull/12790) - 2026-12-02
+* [Pull Request] [Update EIP-7805: Split the IL size check into EL and CL checks](https://github.com/ethereum/EIPs/pull/12789) - 2026-12-02
+* [Pull Request] [Update EIP-7928: tighten recording rules wording](https://github.com/ethereum/EIPs/pull/12788) - 2026-12-02
+* [Review] [Review on: Update EIP-7928: align per-field recording rules and pseudocode with the change rule](https://github.com/ethereum/EIPs/pull/12620#pullrequestreview-6145312297) - 2026-12-02
+* [Commit] [Update EIP-8298: define the BAL form in SETCODEFROM](https://github.com/ethereum/EIPs/commit/66cf1f2ba4455873a82a59798baa28684d957528) - 2026-12-02
+* [Commit] [Update EIP-7928: tighten recording rules wording](https://github.com/ethereum/EIPs/commit/b9754cca306b4e6bd6e6b4040d4514964cea5f9b) - 2026-12-02
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01
 * [Pull Request] [feat(spec-specs): EIP-8279 block access list byte floor](https://github.com/ethereum/execution-specs/pull/4047) - 2026-11-21
 * [Pull Request] [feat(spec-specs): EIP-8131 unified transaction content floor](https://github.com/ethereum/execution-specs/pull/4046) - 2026-11-21
 
+* [Pull Request] [feat(tests): test BAL factory nonce when create init code fails](https://github.com/ethereum/execution-specs/pull/4113) - 2026-12-02
+* [Commit] [feat(tests): test BAL factory nonce when create init code fails (#4113)](https://github.com/ethereum/execution-specs/commit/a77f408928b7aa61c02e518581245ada59dfda77) - 2026-12-02
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Pull Request] [beacon/engine: size tx-decode workers by bytes as well as count](https://github.com/ethereum/go-ethereum/pull/36215) - 2026-11-24
 * [Review] [Review on: beacon/engine: size tx-decode workers by bytes as well as count](https://github.com/ethereum/go-ethereum/pull/36215#pullrequestreview-6040511541) - 2026-11-24
@@ -94,6 +102,12 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Review] [Review on: FlatDb: set long-finality reorg backstop to EIP-8252 retention window](https://github.com/NethermindEth/nethermind/pull/16457#pullrequestreview-6101696509) - 2026-11-29
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [feat(prune): retain EIP-8252 reorg state window on full nodes](https://github.com/paradigmxyz/reth/pull/28811) - 2026-11-27
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Require bids to match proposer preferences on selection](https://github.com/ethereum/consensus-specs/pull/5916) - 2026-12-02
+
+[status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
+* [Pull Request] [Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504) - 2026-12-02
 ## Q3 2026
 
 

@@ -100,6 +100,7 @@ Team: Grandine
 * [Pull Request] [Look up sync committee aggregates without inserting entries](https://github.com/grandinetech/grandine/pull/1083) - 2026-11-30
 * [Review] [Review on: Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/pull/1082#pullrequestreview-6114199315) - 2026-11-30
 * [Commit] [Look up sync committee aggregates without inserting entries](https://github.com/grandinetech/grandine/commit/b161cc425eb92e1e0fe9e06cfa2b03a58ef7d5f0) - 2026-12-01
+* [Review] [Review on: Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/pull/1088#pullrequestreview-6149766924) - 2026-12-02
 ## Q3 2026
 
 

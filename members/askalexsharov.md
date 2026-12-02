@@ -1475,6 +1475,25 @@ Team: Erigon
 * [Commit] [execution: build exec progress log fields only when the level is on (#27038)](https://github.com/erigontech/erigon/commit/7380ac94a3a713def5085fef6d7c3d4948ebd6ea) - 2026-11-30
 * [Pull Request] [rpcdaemon: a filter update that cannot be sent no longer blocks subscribes](https://github.com/erigontech/erigon/pull/27120) - 2026-12-01
 * [Review] [Review on: cl: store the validator registry in copy-on-write chunks](https://github.com/erigontech/erigon/pull/26834#pullrequestreview-6124720026) - 2026-12-01
+* [Review] [Review on: cl: store the validator registry in copy-on-write chunks](https://github.com/erigontech/erigon/pull/26834#pullrequestreview-6143265734) - 2026-12-02
+* [Review] [Review on: execution, txpool: implement SETCODEFROM (EIP-8298) for Bogotá devnet 2](https://github.com/erigontech/erigon/pull/26570#pullrequestreview-6143363354) - 2026-12-02
+* [Review] [Review on: cl/phase1/forkchoice/fork_graph, cl/phase1/core/state/raw, cl/cltypes/solid: stream the fork-graph state file](https://github.com/erigontech/erigon/pull/26932#pullrequestreview-6143491442) - 2026-12-02
+* [Review] [Review on: execution/vm: speed up EVM memory copies above 1 MiB on AMD](https://github.com/erigontech/erigon/pull/26986#pullrequestreview-6143740583) - 2026-12-02
+* [Review] [Review on: cl/phase1/network/services: apply the spec gossip slot window to subnet attestations and aggregates](https://github.com/erigontech/erigon/pull/26754#pullrequestreview-6147370696) - 2026-12-02
+* [Pull Request] [exec: non-interface WriteSet](https://github.com/erigontech/erigon/pull/27174) - 2026-12-02
+* [Pull Request] [execution/types: decode stored logs' topics and data into one buffer each](https://github.com/erigontech/erigon/pull/27210) - 2026-12-02
+* [Review] [Review on: rpc/jsonrpc: skip origin collection in more RPCs that never finalize their message](https://github.com/erigontech/erigon/pull/27131#pullrequestreview-6143155253) - 2026-12-02
+* [Review] [Review on: execution/state: skip origin collection in eth_call and eth_estimateGas](https://github.com/erigontech/erigon/pull/27118#pullrequestreview-6143175891) - 2026-12-02
+* [Review] [Review on: rpc/jsonrpc, db, execution/types: hash a block's txns in one batch for eth_getBlockByNumber and eth_getBlockByHash](https://github.com/erigontech/erigon/pull/26996#pullrequestreview-6143710968) - 2026-12-02
+* [Review] [Review on: execution/stagedsync: run one v3 branch prefetch worker per GOMAXPROCS](https://github.com/erigontech/erigon/pull/27187#pullrequestreview-6150598247) - 2026-12-02
+* [Review] [Review on: db/snapcfg: classify malformed manifest names by the parsed type](https://github.com/erigontech/erigon/pull/27003#pullrequestreview-6143849777) - 2026-12-02
+* [Review] [Review on: [r3.9] execution/stagedsync: run one v3 branch prefetch worker per GOMAXPROCS](https://github.com/erigontech/erigon/pull/27188#pullrequestreview-6150621289) - 2026-12-02
+* [Review] [Review on: [r3.9] cl/phase1/forkchoice: record highest seen after block acceptance](https://github.com/erigontech/erigon/pull/27149#pullrequestreview-6143566685) - 2026-12-02
+* [Commit] [execution: per-block Debug lines of fork validation go to Trace (#27109)](https://github.com/erigontech/erigon/commit/40f25ef61464e85a6ae0afb93b9844a6ff6fc4ae) - 2026-12-02
+* [Commit] [db/snapshotsync: stop reading transactions-to-block.idx (#27121)](https://github.com/erigontech/erigon/commit/c3bd3c67ae128fb07eb24ee5f8da3fae2320b06c) - 2026-12-02
+* [Commit] [execution/execmodule: refresh receipts rollback per catch-up commit (#27028)](https://github.com/erigontech/erigon/commit/723a63b1040d60364bea66e6058aa8d19adc51c4) - 2026-12-02
+* [Commit] [execution/state: ApplyWrites skips categories a tx did not write (#26941)](https://github.com/erigontech/erigon/commit/a4ecc53bf7b5db9c143f225b01b85ed044842828) - 2026-12-02
+* [Commit] [db/kv/membatchwithdb: apply and hide DupSort deletions of the overlay (#27117)](https://github.com/erigontech/erigon/commit/0202c6ad4c84a85ea05332e17a3d0cd3c6a30d5b) - 2026-12-02
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

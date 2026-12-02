@@ -28,6 +28,10 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Commit] [✨ feat: Extend expiry flag coverage (#3954)](https://github.com/ethereum/execution-specs/commit/2dd45b2c1924e14b28ea3e052a42e4b6c3c36373) - 2026-11-24
 * [Commit] [✨ feat(tests): EIP-8141 extend secp r coverage (#3956)](https://github.com/ethereum/execution-specs/commit/d172a79c12ebb17d6db2edfd1bedac6e3ec51033) - 2026-11-24
 * [Commit] [🧹 chore(tests): Remove duplicate frame tx coverage (#3946)](https://github.com/ethereum/execution-specs/commit/1a54cfb4b0616e1571ad4e8fe7bae7b970488723) - 2026-11-24
+* [Pull Request] [🏌️perf(fill): Optimize pre state allocation](https://github.com/ethereum/execution-specs/pull/4115) - 2026-12-02
+* [Pull Request] [🏌️perf(test-specs):  Speed up BAL invariant check ](https://github.com/ethereum/execution-specs/pull/4114) - 2026-12-02
+* [Review] [Review on: 🏌️perf(test-specs):  Speed up BAL invariant check ](https://github.com/ethereum/execution-specs/pull/4114#pullrequestreview-6150121238) - 2026-12-02
+* [Commit] [🏌️perf(test-specs):  Speed up BAL invariant check  (#4114)](https://github.com/ethereum/execution-specs/commit/8fd0475c91acc1d2ccc5295a5167f6cbc7e9d7ca) - 2026-12-02
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8141: Move mode section under Frame definition](https://github.com/ethereum/EIPs/commit/d02998e877c6589597f887df324d550a8e07389a) - 2026-10-22
 

@@ -33,6 +33,10 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 [hyperledger/besu-stateless](https://github.com/hyperledger/besu-stateless)
 * [Review] [Review on: Add partitioned binary trie](https://github.com/besu-eth/besu-stateless/pull/92#pullrequestreview-5448352329) - 2026-10-07
 * [Review] [Review on: Add partitioned binary trie](https://github.com/besu-eth/besu-stateless/pull/92#pullrequestreview-5592778431) - 2026-10-20
+
+[hyperledger/besu-native](https://github.com/hyperledger/besu-native)
+* [Pull Request] [Address interface drift on graal static libs](https://github.com/besu-eth/besu-native/pull/332) - 2026-12-02
+* [Pull Request] [Remove constantine from build](https://github.com/besu-eth/besu-native/pull/331) - 2026-12-02
 ## Q3 2026
 
 

@@ -394,6 +394,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [EIP-8070: secondary reliability table does not follow from 8 random columns per sampler](https://github.com/ethereum/EIPs/issues/12749) - 2026-11-28
 * [Commit] [Update EIP-7928: Name EIP-4788 as the omitted pre-execution call](https://github.com/ethereum/EIPs/commit/05c342fe9105140a92d231186402b38e61d7cdd6) - 2026-11-28
 * [Commit] [Update EIP-8024: Say exceptional halt in the two invalid-immediate tests](https://github.com/ethereum/EIPs/commit/31f6810719e7ef0f9d4ce3ff4dd4ea466f2809bd) - 2026-11-28
+* [Commit] [Update EIP-8016: Mix in the selector as one 32-byte chunk](https://github.com/ethereum/EIPs/commit/f2a1996987ca6753f026f7265dfac9c036bcfa58) - 2026-12-01
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5461324537) - 2026-10-08
 
@@ -425,6 +426,13 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Fix Gloas BeaconBlockBody note on blob_kzg_commitments](https://github.com/ethereum/consensus-specs/pull/5882) - 2026-11-28
 * [Issue] [Attestation gossip checks read the committee from the unadvanced head state](https://github.com/ethereum/consensus-specs/issues/5884) - 2026-11-28
 * [Issue] [Encoding of a zero-length SSZ payload in ssz_snappy req/resp](https://github.com/ethereum/consensus-specs/issues/5880) - 2026-11-28
+* [Pull Request] [Bound the snappy decompression of the gossip message-id](https://github.com/ethereum/consensus-specs/pull/5917) - 2026-12-02
+* [Pull Request] [Require gossipsub v1.3 for partial columns](https://github.com/ethereum/consensus-specs/pull/5915) - 2026-12-02
+* [Pull Request] [Resolve the gossip attestation committee from the target state](https://github.com/ethereum/consensus-specs/pull/5914) - 2026-12-02
+* [Pull Request] [Drop the top-up term from the weak subjectivity period](https://github.com/ethereum/consensus-specs/pull/5913) - 2026-12-02
+* [Pull Request] [Store the justified checkpoint state when it advances](https://github.com/ethereum/consensus-specs/pull/5912) - 2026-12-02
+* [Pull Request] [Limit CellKZGProofs by cells, not field elements](https://github.com/ethereum/consensus-specs/pull/5911) - 2026-12-02
+* [Commit] [Limit CellKZGProofs by cells, not field elements (#5911)](https://github.com/ethereum/consensus-specs/commit/7091c5ce64c9dbaf98543f4dd9978d0f55d3e984) - 2026-12-02
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add examples for forkchoiceUpdatedV4/V5 and newPayloadV6](https://github.com/ethereum/execution-apis/pull/1007) - 2026-11-21
 * [Pull Request] [Engine: fix the case of inclusionListTransactions in bogota.md](https://github.com/ethereum/execution-apis/pull/1006) - 2026-11-21
@@ -488,6 +496,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Type the withdrawal amount as uint64 (#1013)](https://github.com/ethereum/execution-apis/commit/80c01b972eff24a4e9acd701502176ab365bc223) - 2026-11-30
 * [Commit] [Require an even number of hex digits in bytes (#1023)](https://github.com/ethereum/execution-apis/commit/2ed771dbed42617a68d561e6832e6374ba2f3c9a) - 2026-11-30
 * [Commit] [engine: replace the blockAccessList of the engine_newPayloadV5 example with a valid encoding (#1026)](https://github.com/ethereum/execution-apis/commit/b06abee59b78f9f18d5cf640d981507a2a9eeecb) - 2026-11-30
+* [Pull Request] [schemas: say that failed covers every exceptional halt](https://github.com/ethereum/execution-apis/pull/1051) - 2026-12-02
+* [Issue] [callTracer: which frame reports an EIP-7708 transfer log?](https://github.com/ethereum/execution-apis/issues/1050) - 2026-12-02
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [fix(tests): allow ACCEPTED for the resent payload in out_of_order_payload_delivery](https://github.com/ethereum/execution-specs/pull/4045) - 2026-11-21
 * [Issue] [BLOBBASEFEE is unspecified when the blob base fee is 2**256 or more](https://github.com/ethereum/execution-specs/issues/4044) - 2026-11-20
@@ -534,6 +544,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Validator custody counts pending and slashed validators as 0 ETH when the finalized balances are cached](https://github.com/ChainSafe/lodestar/issues/10835) - 2026-11-28
 * [Issue] [Light client update gossip validation can never accept an update](https://github.com/ChainSafe/lodestar/issues/10833) - 2026-11-28
 * [Issue] [era: EraReader.validate() fails when the first slot of an era is empty](https://github.com/ChainSafe/lodestar/issues/10844) - 2026-11-30
+* [Pull Request] [fix: serve data columns by range in column index order](https://github.com/ChainSafe/lodestar/pull/10895) - 2026-12-02
 [grandinetech/grandine](https://github.com/grandinetech/grandine)
 * [Issue] [PTC duties at the Gloas fork epoch: dependent_root and availability](https://github.com/grandinetech/grandine/issues/1065) - 2026-11-22
 
@@ -542,9 +553,15 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Ignore a gossiped voluntary exit whose validator has pending partial withdrawals](https://github.com/grandinetech/grandine/issues/1075) - 2026-11-25
 * [Issue] [Fast confirmation: the averaged committee weight can confirm a block that is later reorged (consensus-specs#5670)](https://github.com/grandinetech/grandine/issues/1074) - 2026-11-25
 * [Pull Request] [Ignore a second sync committee message from the same validator, slot and subnet](https://github.com/grandinetech/grandine/pull/1081) - 2026-11-29
+* [Pull Request] [Ignore gossip blocks whose own or parent payload is invalid](https://github.com/grandinetech/grandine/pull/1093) - 2026-12-02
+* [Pull Request] [Ignore a gossip block when the proposer already has one in the slot](https://github.com/grandinetech/grandine/pull/1092) - 2026-12-02
+* [Pull Request] [Do not drop a block copy whose signature differs from the one seen](https://github.com/grandinetech/grandine/pull/1091) - 2026-12-02
+* [Pull Request] [End by-range requests at the last slot instead of failing on overflow](https://github.com/grandinetech/grandine/pull/1090) - 2026-12-02
+* [Pull Request] [Serve each requested data column once in DataColumnSidecarsByRange](https://github.com/grandinetech/grandine/pull/1089) - 2026-12-02
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 
+* [Pull Request] [Check the ENR node id matches the packet source id in the handshake](https://github.com/sigp/discv5/pull/321) - 2026-12-02
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [PTC duties: wrong dependent_root for the Gloas fork epoch](https://github.com/status-im/nimbus-eth2/issues/9466) - 2026-11-22
 
@@ -559,6 +576,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Use the Electra and Gloas weak subjectivity period formulas](https://github.com/status-im/nimbus-eth2/pull/9486) - 2026-11-28
 * [Pull Request] [Serve DataColumnSidecarsByRange in (slot, column_index) order](https://github.com/status-im/nimbus-eth2/pull/9490) - 2026-11-29
 * [Review] [Review on: Use the Electra and Gloas weak subjectivity period formulas](https://github.com/status-im/nimbus-eth2/pull/9486#pullrequestreview-6103614642) - 2026-11-29
+* [Pull Request] [Keep slashing protection for an imported key whose source exceeds its target](https://github.com/status-im/nimbus-eth2/pull/9507) - 2026-12-02
+* [Pull Request] [Keep a maximum source epoch of 0 when importing slashing protection](https://github.com/status-im/nimbus-eth2/pull/9506) - 2026-12-02
+* [Pull Request] [Serve light client updates for consecutive periods only](https://github.com/status-im/nimbus-eth2/pull/9505) - 2026-12-02
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/Consensys-Incorporated/teku/issues/11749) - 2026-11-25
 * [Issue] [Gloas: replace the first-bid-per-builder gossip rule with the builder bid limit](https://github.com/Consensys-Incorporated/teku/issues/11748) - 2026-11-25
@@ -568,6 +588,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 
 * [Pull Request] [Answer 400 for an overwritten RANDAO epoch at the window's edge](https://github.com/Consensys-Incorporated/teku/pull/11780) - 2026-11-27
 * [Commit] [Answer 400 for an overwritten RANDAO epoch at the window's edge (#11780)](https://github.com/Consensys-Incorporated/teku/commit/82905a5ea7dc4add3abe3d14eb19b69f134757b7) - 2026-11-29
+* [Pull Request] [Answer DataColumnSidecarsByRange requests with no columns with an empty response](https://github.com/Consensys-Incorporated/teku/pull/11833) - 2026-12-02
+* [Pull Request] [Ignore gossiped blocks whose parent has an invalid execution payload](https://github.com/Consensys-Incorporated/teku/pull/11834) - 2026-12-02
 [sigp/lighthouse](https://github.com/sigp/lighthouse)
 * [Issue] [Checkpoint sync stores empty data column sidecars for a Fulu anchor given an empty blob list](https://github.com/sigp/lighthouse/issues/10660) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/sigp/lighthouse/issues/10663) - 2026-11-25
@@ -581,6 +603,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Serve DataColumnsByRange in (slot, column_index) order](https://github.com/sigp/lighthouse/pull/10678) - 2026-11-28
 * [Pull Request] [Publish light client updates on the topic of their attested header's epoch](https://github.com/sigp/lighthouse/pull/10677) - 2026-11-28
 * [Issue] [Light client finality update gossip skips the finalized-slot IGNORE rule](https://github.com/sigp/lighthouse/issues/10676) - 2026-11-28
+* [Pull Request] [Return no light client updates for a range past the last period](https://github.com/sigp/lighthouse/pull/10726) - 2026-12-02
+* [Pull Request] [Serve light client updates for consecutive periods only](https://github.com/sigp/lighthouse/pull/10725) - 2026-12-02
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [Pre-Electra weak subjectivity period: the max with the top-up epochs can exceed the attack time](https://github.com/OffchainLabs/prysm/issues/17935) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/OffchainLabs/prysm/issues/17934) - 2026-11-25
@@ -592,6 +616,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 
 * [Issue] [Light client finality update gossip skips the finalized-slot IGNORE rule](https://github.com/OffchainLabs/prysm/issues/17942) - 2026-11-28
 * [Issue] [Sync committee message accepted on one subnet is ignored on the validator's other subnets](https://github.com/OffchainLabs/prysm/issues/17945) - 2026-11-29
+* [Pull Request] [Serve each requested data column once in by-range responses](https://github.com/OffchainLabs/prysm/pull/17958) - 2026-12-02
+* [Pull Request] [Ignore gossip blocks whose parent has an INVALID execution payload](https://github.com/OffchainLabs/prysm/pull/17957) - 2026-12-02
+* [Pull Request] [Reject data column requests for a column index out of range](https://github.com/OffchainLabs/prysm/pull/17959) - 2026-12-02
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
@@ -599,9 +626,13 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [A zero-value call inside a system call leaves an empty account in the state](https://github.com/besu-eth/besu/issues/12080) - 2026-11-28
 * [Issue] [System calls read 0 for BLOBBASEFEE instead of the block's blob base fee](https://github.com/besu-eth/besu/issues/12079) - 2026-11-28
 
+* [Pull Request] [Reject range proofs whose first key precedes the start key](https://github.com/besu-eth/besu/pull/12126) - 2026-12-02
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
 * [Commit] [fix(engine): require targetGasLimit in fcU V4 attributes (#28839)](https://github.com/paradigmxyz/reth/commit/c962e252e1ed9cc5c5dd1ffaba75e480e9a96b89) - 2026-11-29
+
+[ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo)
+* [Pull Request] [devp2p: reject RLPx messages above 16 MiB uncompressed](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4463) - 2026-12-02
 ## Q3 2026
 
 

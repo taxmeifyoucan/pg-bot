@@ -160,6 +160,13 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [execution/state: invalidate a field read whose cell a re-run drops](https://github.com/erigontech/erigon/pull/27103) - 2026-11-30
 * [Issue] [Parallel execution: make validation follow the read path](https://github.com/erigontech/erigon/issues/27105) - 2026-11-30
 * [Commit] [go.mod, Makefile, docs: bump evmone to v0.26.0, build C++ deps with NDEBUG (#27056)](https://github.com/erigontech/erigon/commit/e84ea483ea0b6b6e402bf2b3d87732399c6bd33c) - 2026-12-01
+* [Review] [Review on: execution/state: publish no storage origin for a contract the tx created](https://github.com/erigontech/erigon/pull/26823#pullrequestreview-6151912562) - 2026-12-02
+* [Issue] [execution/stagedsync: the read-set parent state can take a created contract's fresh storage as a slot's pre-block value](https://github.com/erigontech/erigon/issues/27208) - 2026-12-02
+* [Issue] [execution/state: a storage read before CreateAccount, or inside a reverted create frame, keeps serving the tx](https://github.com/erigontech/erigon/issues/27207) - 2026-12-02
+* [Issue] [cl/phase1/network: flaky TestBackwardBeaconDownloaderRefetchesPrefetchedRangeFromAnotherFork depends on ticker timing](https://github.com/erigontech/erigon/issues/27201) - 2026-12-02
+* [Issue] [execution/execmodule: TestValidateChainAcceptsPayloadBeyondBatchSize depends on goroutine scheduling (fails with -cpu=1)](https://github.com/erigontech/erigon/issues/27199) - 2026-12-02
+* [Commit] [execution/state: invalidate a field read whose cell a re-run drops (#27103)](https://github.com/erigontech/erigon/commit/65ee2024e061ca3396b5c4c89d8976a3f5417f2f) - 2026-12-02
+* [Commit] [execution/vm: send MODEXP with small exponents and 33-192-byte moduli to evmone (#27057)](https://github.com/erigontech/erigon/commit/37ec9dc2b011bb05a30e248c7109b4cb5768d9e9) - 2026-12-02
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8037: add Gary Rong as co-author](https://github.com/ethereum/EIPs/commit/5d012887e611d295d800a2031f6af9119f4f0737) - 2026-10-02
 * [Commit] [Update EIP-8037: add Spencer Taylor-Brown as co-author](https://github.com/ethereum/EIPs/commit/eb9f828d6d80800c9823b34d47b0c8e46e06c463) - 2026-10-02
@@ -353,6 +360,15 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [test: Create the unit test VMs once per test suite (#1871)](https://github.com/ipsilon/evmone/commit/8417554ff41ce33d918aee5505777ce7f39bac83) - 2026-12-01
 * [Commit] [evm: Find the execution state by comparing pointers (#1787)](https://github.com/ipsilon/evmone/commit/d1b35e52dfd9ed57c8e3707f8ee922475244acf1) - 2026-11-30
 * [Commit] [ci: Test the MSVC Debug build on GitHub Actions (#1860)](https://github.com/ipsilon/evmone/commit/44c8543752ffe774cd2a3a55135b94f98d9628ef) - 2026-11-30
+* [Pull Request] [evm: Place the EVM stacks and memories in segments of the VM context](https://github.com/ipsilon/evmone/pull/1878) - 2026-12-02
+* [Pull Request] [evm: Reset the execution state in the VM context](https://github.com/ipsilon/evmone/pull/1877) - 2026-12-02
+* [Pull Request] [advanced: Execute with the execution states of the VM context](https://github.com/ipsilon/evmone/pull/1874) - 2026-12-02
+* [Review] [Review on: evm: Introduce VM context](https://github.com/ipsilon/evmone/pull/1770#pullrequestreview-6140143899) - 2026-12-01
+* [Issue] [Advanced does not implement DUPN, SWAPN and EXCHANGE (EIP-8024)](https://github.com/ipsilon/evmone/issues/1876) - 2026-12-02
+* [Issue] [Advanced skips state accesses that the block access list records (Amsterdam)](https://github.com/ipsilon/evmone/issues/1875) - 2026-12-02
+* [Issue] [Undefined behavior when evmc::bytes32 arrays cross the C API](https://github.com/ipsilon/evmone/issues/1873) - 2026-12-01
+* [Commit] [advanced: Execute with the execution states of the VM context (#1874)](https://github.com/ipsilon/evmone/commit/f46d16df2c6af14af697a200a60880d2ccf23d6c) - 2026-12-02
+* [Commit] [evm: Introduce VM context (#1770)](https://github.com/ipsilon/evmone/commit/2722e281fb251f8d9f6bc5caf670724df39005e2) - 2026-12-02
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

@@ -298,6 +298,22 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Pull Request] [Resolve votes for pre-Gloas blocks to the base node](https://github.com/Consensys-Incorporated/teku/pull/11803) - 2026-12-01
 * [Review] [Review on: Return JSON errors instead of 500 on octet-stream-default endpoints](https://github.com/Consensys-Incorporated/teku/pull/11799#pullrequestreview-6121513542) - 2026-11-30
 * [Issue] [when cleandb is run, cleanup the other persistance files](https://github.com/Consensys-Incorporated/teku/issues/11810) - 2026-12-01
+* [Pull Request] [Let telemetry families name their namespace and drop service.version](https://github.com/Consensys-Incorporated/teku/pull/11828) - 2026-12-02
+* [Review] [Review on: Limit the size of builder API responses and time out Gloas builder bids](https://github.com/Consensys-Incorporated/teku/pull/11813#pullrequestreview-6157186781) - 2026-12-02
+* [Pull Request] [Record the network aggregates a proposal reuses](https://github.com/Consensys-Incorporated/teku/pull/11830) - 2026-12-02
+* [Pull Request] [Add optional PQ measurement fields](https://github.com/Consensys-Incorporated/teku/pull/11829) - 2026-12-02
+* [Pull Request] [Export PQ and CL telemetry events (eth.telemetry/0.3)](https://github.com/Consensys-Incorporated/teku/pull/11826) - 2026-12-02
+* [Review] [Review on: Export PQ and CL telemetry events (eth.telemetry/0.3)](https://github.com/Consensys-Incorporated/teku/pull/11826#pullrequestreview-6147741984) - 2026-12-02
+* [Pull Request] [Bring the telemetry event framework from master to pq-devnet-1](https://github.com/Consensys-Incorporated/teku/pull/11825) - 2026-12-02
+* [Review] [Review on: Update error-prone to 2.53.0](https://github.com/Consensys-Incorporated/teku/pull/11827#pullrequestreview-6147548305) - 2026-12-02
+* [Review] [Review on: add gossip data column sidecar test executor](https://github.com/Consensys-Incorporated/teku/pull/11824#pullrequestreview-6145532589) - 2026-12-02
+* [Pull Request] [Always expose telemetry exporter health metrics when exporting events](https://github.com/Consensys-Incorporated/teku/pull/11822) - 2026-12-02
+* [Pull Request] [Add OpenTelemetry log export framework for telemetry events](https://github.com/Consensys-Incorporated/teku/pull/11818) - 2026-12-02
+* [Review] [Review on: Add OpenTelemetry log export framework for telemetry events](https://github.com/Consensys-Incorporated/teku/pull/11818#pullrequestreview-6142584796) - 2026-12-02
+* [Pull Request] [Complete verified signature batches in one completion task](https://github.com/Consensys-Incorporated/teku/pull/11817) - 2026-12-01
+* [Commit] [Cancel pending key import on delete during doppelganger detection (#11793)](https://github.com/Consensys-Incorporated/teku/commit/04f84670d125be29d89edc00f9bbcb5152e0dd2d) - 2026-12-02
+* [Commit] [Always expose telemetry exporter health metrics when exporting events (#11822)](https://github.com/Consensys-Incorporated/teku/commit/8ae7229f4fe40ad79bff3889e0ab965e0a0d0432) - 2026-12-02
+* [Commit] [Add OpenTelemetry log export framework for telemetry events (#11818)](https://github.com/Consensys-Incorporated/teku/commit/6276498c124c41e75395e5ef84beec01b2c29223) - 2026-12-02
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 
