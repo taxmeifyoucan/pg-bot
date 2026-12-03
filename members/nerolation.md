@@ -77,6 +77,9 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Review] [Review on: Update EIP-7928: align per-field recording rules and pseudocode with the change rule](https://github.com/ethereum/EIPs/pull/12620#pullrequestreview-6145312297) - 2026-12-02
 * [Commit] [Update EIP-8298: define the BAL form in SETCODEFROM](https://github.com/ethereum/EIPs/commit/66cf1f2ba4455873a82a59798baa28684d957528) - 2026-12-02
 * [Commit] [Update EIP-7928: tighten recording rules wording](https://github.com/ethereum/EIPs/commit/b9754cca306b4e6bd6e6b4040d4514964cea5f9b) - 2026-12-02
+* [Pull Request] [Update EIP-7851: add a key hash to the ECDSA-disabled delegation](https://github.com/ethereum/EIPs/pull/12797) - 2026-12-03
+* [Pull Request] [Update EIP-8141: retire the ECDSA key from the default code](https://github.com/ethereum/EIPs/pull/12803) - 2026-12-03
+* [Pull Request] [Update EIP-8298: lock to a delegation indicator with a key hash](https://github.com/ethereum/EIPs/pull/12794) - 2026-12-03
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01
@@ -106,8 +109,10 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Require bids to match proposer preferences on selection](https://github.com/ethereum/consensus-specs/pull/5916) - 2026-12-02
 
+* [Review] [Review on: Require bids to match proposer preferences on selection](https://github.com/ethereum/consensus-specs/pull/5916#pullrequestreview-6163904728) - 2026-12-03
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504) - 2026-12-02
+* [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6164584464) - 2026-12-03
 ## Q3 2026
 
 

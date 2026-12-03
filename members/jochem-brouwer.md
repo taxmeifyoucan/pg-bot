@@ -79,6 +79,10 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Pull Request] [Update EIP-8279: address gas griefing using multiple code deploys](https://github.com/ethereum/EIPs/pull/12736) - 2026-11-28
 * [Review] [Review on: Update EIP-7805: Skip IL transactions that don't fit by size](https://github.com/ethereum/EIPs/pull/12723#pullrequestreview-6091820630) - 2026-11-27
 * [Review] [Review on: Update EIP-8360: Clarify code opcodes, CREATE collision nonce, and state-gas table](https://github.com/ethereum/EIPs/pull/12721#pullrequestreview-6087584815) - 2026-11-27
+* [Review] [Review on: Add EIP: Decoupled Consensus](https://github.com/ethereum/EIPs/pull/12566#pullrequestreview-6177191486) - 2026-12-03
+* [Review] [Review on: Add EIP: Post-Quantum Consensus Signatures](https://github.com/ethereum/EIPs/pull/12801#pullrequestreview-6170864714) - 2026-12-03
+* [Pull Request] [Update EIP-8298: state what a syncing node must fetch for an adopted code hash](https://github.com/ethereum/EIPs/pull/12793) - 2026-12-03
+* [Commit] [Update EIP-8298: state what a syncing node must fetch for an adopted code hash](https://github.com/ethereum/EIPs/commit/0519fe31e4993d8efa6682bbbfed154435b52955) - 2026-12-03
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

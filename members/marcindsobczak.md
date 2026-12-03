@@ -490,6 +490,11 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: fix(rpc): reject unknown and case-duplicate block override keys](https://github.com/NethermindEth/nethermind/pull/16549#pullrequestreview-6138838519) - 2026-12-01
 * [Review] [Review on: perf(zkevm): skip the entry gas sign test before an untraced checked body](https://github.com/NethermindEth/nethermind/pull/16557#pullrequestreview-6148689833) - 2026-12-02
 * [Commit] [fix(evm): cache frame P256 verification results only from the protocol verifier (#16575)](https://github.com/NethermindEth/nethermind/commit/2ff7d0269add8e4ffddeb0875d3cc8b77ec69673) - 2026-12-02
+* [Review] [Review on: refactor(zkevm): move the OpenVM guest to develop-v2.x.0 and drop the MULMOD division hint](https://github.com/NethermindEth/nethermind/pull/16598#pullrequestreview-6165766852) - 2026-12-03
+* [Review] [Review on: perf(zkevm): compute EXP on the bigint multiplication in the OpenVM guest](https://github.com/NethermindEth/nethermind/pull/16622#pullrequestreview-6169610131) - 2026-12-03
+* [Review] [Review on: perf(zkevm): compute EXP on arith256 in the ZisK guest](https://github.com/NethermindEth/nethermind/pull/16613#pullrequestreview-6168496187) - 2026-12-03
+* [Commit] [fix(txpool): do not cache an account read that overlaps an eviction (#16611)](https://github.com/NethermindEth/nethermind/commit/f7db1cbf01a6409014a946671f5472b4018421a7) - 2026-12-03
+* [Commit] [fix(rpc): apply precompile state overrides on EIP-7928 blocks in debug and trace calls (#16600)](https://github.com/NethermindEth/nethermind/commit/4f5cddbe11b91534063dba9f5bf053d4821336eb) - 2026-12-03
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

@@ -160,6 +160,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Review] [Review on: EIP-8070: Keep a blob transaction out of block building until its blobs are held](https://github.com/besu-eth/besu/pull/12106#pullrequestreview-6131530873) - 2026-12-01
 * [Review] [Review on: Fix IPC JSON-RPC rejecting requests split across socket reads](https://github.com/besu-eth/besu/pull/12056#pullrequestreview-6126859216) - 2026-12-01
 * [Commit] [EIP-8070: Serve and fetch the cells of a blob transaction (#11876)](https://github.com/besu-eth/besu/commit/0975f5f6cff7e141b77ebd936a923c2ea7604f77) - 2026-12-01
+* [Pull Request] [ci: remove the fast checks, every run of CI runs every suite](https://github.com/besu-eth/besu/pull/12157) - 2026-12-03
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

@@ -156,6 +156,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Make light client flag `true` by default](https://github.com/Consensys-Incorporated/teku/pull/11811#pullrequestreview-6141055924) - 2026-12-01
 * [Commit] [Update error-prone to 2.53.0 (#11827)](https://github.com/Consensys-Incorporated/teku/commit/a4b945c38cb115f4131d0d58fd096fe51f05786a) - 2026-12-02
 * [Commit] [Update third-party dependencies (#11823)](https://github.com/Consensys-Incorporated/teku/commit/e4d2b3b6b49b6cc8d211d2ce33f5d50c5e53336e) - 2026-12-02
+* [Review] [Review on: Advance the validator index cache by the scanned state, not the cache size](https://github.com/Consensys-Incorporated/teku/pull/11846#pullrequestreview-6167563342) - 2026-12-03
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01

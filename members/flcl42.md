@@ -168,6 +168,9 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: chore(chains): update JOC mainnet bootnodes](https://github.com/NethermindEth/nethermind/pull/16394#pullrequestreview-6099356580) - 2026-11-28
 * [Review] [Review on: EVM: serve registered storage-read calls without a child frame](https://github.com/NethermindEth/nethermind/pull/16467#pullrequestreview-6132233783) - 2026-12-01
 * [Review] [Review on: refactor(consensus): remove Clique and the chains that run on it (Linea, JOC)](https://github.com/NethermindEth/nethermind/pull/14421#pullrequestreview-6131657468) - 2026-12-01
+* [Commit] [fix(light-client): lift log query caps and clarify future ranges (#16513)](https://github.com/NethermindEth/nethermind/commit/e134a9c678fb2661e71bc0a44705e7249fb5a926) - 2026-12-03
+* [Commit] [fix(light-client): support longer verified log queries (#16555)](https://github.com/NethermindEth/nethermind/commit/8fd3d4744cb86f97d2b880c7a552ce4aa18bc57a) - 2026-12-03
+* [Commit] [feat(light-client): resolve safe to finalized (#16512)](https://github.com/NethermindEth/nethermind/commit/d278d6aded5d3c1471ef5e3b7f80457350860ac0) - 2026-12-03
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

@@ -20,6 +20,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Pq devnet 0](https://github.com/status-im/nimbus-eth2/pull/9459) - 2026-11-19
 * [Review] [Review on: fix: complete PQ VRF trees from precomputed states](https://github.com/status-im/nimbus-eth2/pull/9463#pullrequestreview-5998298596) - 2026-11-20
 * [Pull Request] [Pq devnet 2](https://github.com/status-im/nimbus-eth2/pull/9503) - 2026-12-02
+* [Pull Request] [Compute validator custody requirement from effective balances](https://github.com/status-im/nimbus-eth2/pull/9513) - 2026-12-03
+* [Review] [Review on: Compute validator custody requirement from effective balances](https://github.com/status-im/nimbus-eth2/pull/9513#pullrequestreview-6167923946) - 2026-12-03
 ## Q3 2026
 
 

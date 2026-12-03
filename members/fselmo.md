@@ -100,6 +100,7 @@ Team: [STEEL](https://github.com/ethereum/execution-spec-tests)
 * [Review] [Review on: feat(spec-tests): add a Hypothesis property suite for the spec](https://github.com/ethereum/execution-specs/pull/4043#pullrequestreview-5999830522) - 2026-11-20
 * [Commit] [feat(tests): 8141 approval edge cases (#3801)](https://github.com/ethereum/execution-specs/commit/6bbb4458a5a6e4f91de4555657b969798ec7d44b) - 2026-11-24
 * [Commit] [docs(spec-specs): keep the forks/bogota fork docstring](https://github.com/ethereum/execution-specs/commit/871f3075becdc8af74e4d81c5d84ef9212d49cd2) - 2026-11-24
+* [Review] [Review on: feat(tests): cover invalid fee caps, block numbers and BAL edge cases](https://github.com/ethereum/execution-specs/pull/3875#pullrequestreview-6180132283) - 2026-12-03
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [Fix system calls in block access lists and contract creation (#11397)](https://github.com/besu-eth/besu/commit/a95be45c9f872f72901a05b50dfeee330c6ffc7a) - 2026-10-02
 

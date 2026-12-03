@@ -95,6 +95,7 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Commit] [Merge pull request #44 from NethermindEth/perf/riscv32-zk-rev8](https://github.com/NethermindEth/dotnet-riscv/commit/5b69d4553ab2173177046b6f72ff4c98065f7515) - 2026-11-20
 * [Pull Request] [fixup/11: struct fields and pieces on RISC-V, handler calls and stack layout on riscv32](https://github.com/NethermindEth/dotnet-riscv/pull/47) - 2026-11-23
 * [Commit] [Merge pull request #47 from NethermindEth/fix/struct-pieces-and-handler-calls](https://github.com/NethermindEth/dotnet-riscv/commit/e9cda7f4b323c41767fab869cdfb04cd106b3114) - 2026-11-24
+* [Commit] [Merge pull request #49 from NethermindEth/perf/riscv64-zisk-inline-calls](https://github.com/NethermindEth/dotnet-riscv/commit/931a3a5320acc095b579200373d550bd0ec43a43) - 2026-12-03
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Commit] [Merge pull request #43 from NethermindEth/zisk-bitmanip-extensions](https://github.com/NethermindEth/bflat-riscv64/commit/0eefff0d1a6d9ddefe4e63758d41436be6c4617a) - 2026-10-02
 * [Commit] [Merge pull request #44 from NethermindEth/tls-get-addr-leaf](https://github.com/NethermindEth/bflat-riscv64/commit/e2d3461a945088c9e17b4eada2e5ecff52c63982) - 2026-10-02

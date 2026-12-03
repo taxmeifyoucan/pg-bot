@@ -62,6 +62,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Commit] [allow higher bid from the same builder when proposing (#11778)](https://github.com/Consensys-Incorporated/teku/commit/f5d11d6c2c8e8f80f97c2165e52c5ef03a1bb8d5) - 2026-11-29
 * [Pull Request] [implement focil with frame transactions](https://github.com/Consensys-Incorporated/teku/pull/11802) - 2026-11-30
 * [Pull Request] [Focil consensus spec v1.7.0-beta.5](https://github.com/Consensys-Incorporated/teku/pull/11800) - 2026-11-30
+* [Pull Request] [Ignore out of slot standalone PTC votes in fork choice](https://github.com/Consensys-Incorporated/teku/pull/11870) - 2026-12-03
+* [Review] [Review on: Ignore out of slot standalone PTC votes in fork choice](https://github.com/Consensys-Incorporated/teku/pull/11870#pullrequestreview-6178360195) - 2026-12-03
+* [Pull Request] [11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868) - 2026-12-03
+* [Review] [Review on: 11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868#pullrequestreview-6177426250) - 2026-12-03
 ## Q3 2026
 
 

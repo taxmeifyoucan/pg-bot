@@ -317,6 +317,13 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Commit] [[1/5] Optimistic processor handoff: index the storage slots each run read and wrote (#12044)](https://github.com/besu-eth/besu/commit/a059435c404cc19363481de2931d377381a909ee) - 2026-12-01
 * [Commit] [Document how the SNAP2 sync works (#12061)](https://github.com/besu-eth/besu/commit/522431a55128dc4ca2e0b27b348989fe08a01c60) - 2026-12-01
 * [Commit] [Derive RocksDB max open files from total memory instead of free memory (#11762)](https://github.com/besu-eth/besu/commit/74507a517e11e03a486582875aa0c34f16ddd88f) - 2026-11-30
+* [Review] [Review on: Follow EIP-7702 delegation designators in system calls](https://github.com/besu-eth/besu/pull/12090#pullrequestreview-6169268929) - 2026-12-03
+* [Review] [Review on: Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078#pullrequestreview-6178066056) - 2026-12-03
+* [Review] [Review on: Make calls without value cheaper](https://github.com/besu-eth/besu/pull/11872#pullrequestreview-6176893255) - 2026-12-03
+* [Review] [Review on: SNAP2: keep the snap server from slowing block import](https://github.com/besu-eth/besu/pull/12085#pullrequestreview-6178016231) - 2026-12-03
+* [Review] [Review on: Fetch OperationTracer from TxValues instead of passing it around](https://github.com/besu-eth/besu/pull/12127#pullrequestreview-6168095790) - 2026-12-03
+* [Review] [Review on: SNAP2: keep the back-fill off syncing peers](https://github.com/besu-eth/besu/pull/12064#pullrequestreview-6177800739) - 2026-12-03
+* [Review] [Review on: Return pre-transaction account state from debug_accountAt](https://github.com/besu-eth/besu/pull/11950#pullrequestreview-6168124426) - 2026-12-03
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

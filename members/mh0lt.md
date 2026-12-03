@@ -41,6 +41,10 @@ Team: Erigon
 * [Commit] [execution: simplify and de-version the IntraBlockState (#26659)](https://github.com/erigontech/erigon/commit/e95a733d2a625ecea19047749ed32046eb18edf6) - 2026-11-25
 * [Pull Request] [docs: pending block processing (pre-confirmations) design proposal](https://github.com/erigontech/erigon/pull/27132) - 2026-12-01
 * [Issue] [Pending block processing (pre-confirmations / flashblocks) in execution and RPC](https://github.com/erigontech/erigon/issues/27133) - 2026-12-01
+* [Commit] [execution: block-wide log aggregate + extract ReceiptState (state separation 4/6) (#27225)](https://github.com/erigontech/erigon/commit/42ff469e0439b5a776ef25361ea9de1a65bbb6d8) - 2026-12-03
+* [Commit] [execution: wire BlockState through taskVersion and IntraBlockState (state separation 3/6) (#27224)](https://github.com/erigontech/erigon/commit/b9167455c428c27803542c73e181d1cf6a201683) - 2026-12-03
+* [Commit] [execution: introduce BlockState store owned by the block executor (state separation 2/6) (#27223)](https://github.com/erigontech/erigon/commit/be46e700ea24fc3e23623abab0451bc144575770) - 2026-12-03
+* [Commit] [execution/state: bind the block version map at construction (state separation 1/6) (#27219)](https://github.com/erigontech/erigon/commit/0348dde5ab277b812d3640d241a39242b6337dbe) - 2026-12-03
 ## Q3 2026
 
 

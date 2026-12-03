@@ -130,6 +130,8 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Pull Request] [feat(validator): publish pq attestations as they are signed](https://github.com/ChainSafe/lodestar/pull/10780) - 2026-11-25
 * [Review] [Review on: test: enable `light_client/data_collection` spec tests](https://github.com/ChainSafe/lodestar/pull/10792#pullrequestreview-6078100337) - 2026-11-26
 * [Review] [Review on: test: fix inverted `hasBlock()` in `MockBlockInput`](https://github.com/ChainSafe/lodestar/pull/10814#pullrequestreview-6081993177) - 2026-11-27
+* [Review] [Review on: chore: download test data with Zig and share it between checkouts](https://github.com/ChainSafe/lodestar/pull/10904#pullrequestreview-6167250964) - 2026-12-03
+* [Commit] [fix: compare merkle root without Buffer.equals in verifyMerkleBranch (#10934)](https://github.com/ChainSafe/lodestar/commit/8e668b372b8f7de5d331e787c8f4d4121b852fcf) - 2026-12-03
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

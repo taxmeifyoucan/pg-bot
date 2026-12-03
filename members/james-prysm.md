@@ -95,6 +95,9 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Pull Request] [fix flaky tests](https://github.com/OffchainLabs/prysm/pull/17756) - 2026-10-21
 * [Commit] [update go to 1.26.10 (#17746)](https://github.com/OffchainLabs/prysm/commit/59d56353d3314b66c9a6cbcc05807dc18b663972) - 2026-10-21
 * [Commit] [fix flaky tests (#17756)](https://github.com/OffchainLabs/prysm/commit/6a65531728987ae94673b7a5efbc5694395865ef) - 2026-10-22
+* [Pull Request] [updating apis to use balance instead of effective balance for withdrawal status ](https://github.com/OffchainLabs/prysm/pull/17987) - 2026-12-03
+* [Pull Request] [fixing constant for KZG cell proof SSZ list limit](https://github.com/OffchainLabs/prysm/pull/17986) - 2026-12-03
+* [Review] [Review on: Update changelog for v7.3.3](https://github.com/OffchainLabs/prysm/pull/17981#pullrequestreview-6179195318) - 2026-12-03
 ## Q3 2026
 
 

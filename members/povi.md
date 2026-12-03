@@ -134,6 +134,11 @@ Team: Grandine
 * [Commit] [Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/commit/b0b6fc6b6e075eb1007b38c520bf8189b9c16f51) - 2026-11-30
 * [Pull Request] [Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/pull/1088) - 2026-12-02
 * [Commit] [Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/commit/e8050bccdaf8a2fee3d33d71df822d81ac337099) - 2026-12-02
+* [Pull Request] [Adapt plugin to Nethermind 2.3](https://github.com/grandinetech/grandine/pull/1107) - 2026-12-03
+* [Review] [Review on: Updated crates](https://github.com/grandinetech/grandine/pull/1104#pullrequestreview-6169900654) - 2026-12-03
+* [Pull Request] [Skip waiting for late blocks for attest duty at first epoch slot](https://github.com/grandinetech/grandine/pull/1103) - 2026-12-03
+* [Commit] [Adapt plugin to Nethermind 2.3](https://github.com/grandinetech/grandine/commit/bfbabc40dcc3d419f22ebd1c4f08ac2e30a465a1) - 2026-12-03
+* [Commit] [Skip waiting for late blocks for attest duty at first epoch slot](https://github.com/grandinetech/grandine/commit/faf3f17a0da4addf3449e8d09786a55d83387f2a) - 2026-12-03
 ## Q3 2026
 
 

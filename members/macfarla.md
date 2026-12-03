@@ -384,6 +384,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: fix(rpc): match eth_simulateV1 call logs by transaction index](https://github.com/besu-eth/besu/pull/12062#pullrequestreview-6142807288) - 2026-12-02
 * [Review] [Review on: fix(rpc): keep contract logs with eth_simulateV1 traceTransfers](https://github.com/besu-eth/besu/pull/12021#pullrequestreview-6141385795) - 2026-12-01
 * [Review] [Review on: Always apply the promotion filter when promoting to the prioritized layer](https://github.com/besu-eth/besu/pull/12113#pullrequestreview-6140719904) - 2026-12-01
+* [Pull Request] [Check new files for legacy copyright headers](https://github.com/besu-eth/besu/pull/12144) - 2026-12-03
+* [Review] [Review on: fix BFT transactiongaslimit override dropping Amsterdam EIP-8037 caps](https://github.com/besu-eth/besu/pull/12010#pullrequestreview-6163722695) - 2026-12-03
+* [Commit] [Run docker workflows on ubuntu-latest like the rest of CI (#12118)](https://github.com/besu-eth/besu/commit/b2d2707724b3238dce8db9e2c96a5c8dc91bef79) - 2026-12-03
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01
@@ -391,6 +394,10 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Pull Request] [fix(ci): correct release-branch condition for gradle publish](https://github.com/besu-eth/besu-native/pull/323) - 2026-10-15
 
+* [Review] [Review on: API hardening of bls12-381 precompile implementation in gnark](https://github.com/besu-eth/besu-native/pull/333#pullrequestreview-6161383295) - 2026-12-03
+* [Review] [Review on: Address interface drift on graal static libs](https://github.com/besu-eth/besu-native/pull/332#pullrequestreview-6161506064) - 2026-12-03
+* [Review] [Review on: Remove constantine from build](https://github.com/besu-eth/besu-native/pull/331#pullrequestreview-6161466790) - 2026-12-03
+* [Review] [Review on: bump actions to their latest rev/SHA versions](https://github.com/besu-eth/besu-native/pull/322#pullrequestreview-6161437896) - 2026-12-03
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: clients/besu: run the version check without the flight recording](https://github.com/ethereum/hive/pull/1664#pullrequestreview-5948945058) - 2026-11-18
 ## Q3 2026

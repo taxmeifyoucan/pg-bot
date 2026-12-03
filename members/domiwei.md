@@ -511,6 +511,19 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/phase1/forkchoice/fork_graph, cl/phase1/core/state/raw, cl/cltypes/solid: stream the fork-graph state file](https://github.com/erigontech/erigon/pull/26932#pullrequestreview-6150334682) - 2026-12-02
 * [Issue] [cl/phase1/network/services: the admission-busy path queues envelopes for known blocks without a signature check](https://github.com/erigontech/erigon/issues/27196) - 2026-12-02
 * [Issue] [cl/phase1/network/services: expired pending envelopes still count against the signer limits while the worker imports](https://github.com/erigontech/erigon/issues/27195) - 2026-12-02
+* [Review] [Review on: cl/beacon/handler, cl/validator: target committee count for subnets](https://github.com/erigontech/erigon/pull/27138#pullrequestreview-6165146441) - 2026-12-03
+* [Review] [Review on: cl/phase1/network/services: accept attestations for stall epochs](https://github.com/erigontech/erigon/pull/27135#pullrequestreview-6165005470) - 2026-12-03
+* [Review] [Review on: cl/beacon/handler: serve proposer duties through a chain stall](https://github.com/erigontech/erigon/pull/27136#pullrequestreview-6165193377) - 2026-12-03
+* [Review] [Review on: cl/beacon/handler: serve attester duties through a chain stall](https://github.com/erigontech/erigon/pull/27137#pullrequestreview-6165308081) - 2026-12-03
+* [Review] [Review on: cl/phase1: keep attestation gossip open during a chain stall](https://github.com/erigontech/erigon/pull/27134#pullrequestreview-6164833399) - 2026-12-03
+* [Review] [Review on: cl/beacon/handler: check block operations and attestations against the FULL parent state](https://github.com/erigontech/erigon/pull/27222#pullrequestreview-6164867268) - 2026-12-03
+* [Review] [Review on: cl: mark invalidation fallback heads as optimistic in beacon events](https://github.com/erigontech/erigon/pull/27160#pullrequestreview-6164786794) - 2026-12-03
+* [Review] [Review on: cl/phase1/stages: wait before retrying a failed finalized-state save at startup](https://github.com/erigontech/erigon/pull/27144#pullrequestreview-6164695526) - 2026-12-03
+* [Pull Request] [cl/phase1/forkchoice/fork_graph, cl/phase1/core/state/raw, cl/cltypes/solid: stream the fork-graph state file](https://github.com/erigontech/erigon/pull/26932) - 2026-12-03
+* [Commit] [cl/phase1/forkchoice/fork_graph, cl/phase1/core/state/raw, cl/cltypes/solid: stream the fork-graph state file (#26932)](https://github.com/erigontech/erigon/commit/e7a6b0412f03930c214b6d70487a8f677fa1f89f) - 2026-12-03
+* [Commit] [cl/phase1/network/gossip, cl/phase1/network/services: relay deferred Gloas data column sidecars after validation (#27119)](https://github.com/erigontech/erigon/commit/60a5498737cab1fe691eeea4dcb9eeaba4a349b6) - 2026-12-03
+* [Commit] [cl: store the validator registry in copy-on-write chunks (#26834)](https://github.com/erigontech/erigon/commit/547f83456e56278d2d5748f0738654d60d10df26) - 2026-12-03
+* [Commit] [cl/phase1/network/services, cl/phase1/forkchoice: check slot, signer and signature before queueing envelopes for unknown blocks (#26928)](https://github.com/erigontech/erigon/commit/1a045acca4cc5aabb00031e5be71c0f14af5cd27) - 2026-12-03
 ## Q3 2026
 
 

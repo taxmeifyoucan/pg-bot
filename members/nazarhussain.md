@@ -134,6 +134,10 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: model a pre-Gloas anchor of a Gloas state by its block's fork](https://github.com/ChainSafe/lodestar/pull/10881#pullrequestreview-6152459663) - 2026-12-02
 * [Review] [Review on: fix(fork-choice): native fork choice at the Gloas fork boundary](https://github.com/ChainSafe/lodestar/pull/10879#pullrequestreview-6154063039) - 2026-12-02
 * [Pull Request] [test: port discv5 tests from reference implementations](https://github.com/ChainSafe/lodestar/pull/10891) - 2026-12-02
+* [Pull Request] [test: add discv5 interop tests against go-ethereum and sigp/discv5](https://github.com/ChainSafe/lodestar/pull/10936) - 2026-12-03
+* [Review] [Review on: test: add discv5 interop tests against go-ethereum and sigp/discv5](https://github.com/ChainSafe/lodestar/pull/10936#pullrequestreview-6175430991) - 2026-12-03
+* [Pull Request] [fix(discv5): address follow-up review findings](https://github.com/ChainSafe/lodestar/pull/10940) - 2026-12-03
+* [Commit] [feat: spec-driven fork choice store in zig (#10564)](https://github.com/ChainSafe/lodestar/commit/fc40f9ed838b6c4a5b01f56640aeb99559f41985) - 2026-12-03
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

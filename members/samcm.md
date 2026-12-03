@@ -186,6 +186,21 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Merge pull request #1009 from ethpandaops/feat/signed-clock-drift](https://github.com/ethpandaops/xatu/commit/9eae490e6fc7bd3e5764403ab9f5cb106100b1da) - 2026-12-02
 * [Commit] [Merge pull request #1006 from ethpandaops/fix/new-topic-age-retention](https://github.com/ethpandaops/xatu/commit/197dfda26705f7af1e23b3302a303c7583d6a160) - 2026-12-02
 * [Commit] [Merge pull request #1005 from ethpandaops/fix/new-topic-first-records](https://github.com/ethpandaops/xatu/commit/0ddca8bd9ca83205e28fa5435d59c159b6a26da3) - 2026-12-02
+* [Pull Request] [bench: Go-versus-Rust benchmark, parity and fault tooling](https://github.com/ethpandaops/xatu/pull/1041) - 2026-12-03
+* [Pull Request] [chore(pq-devnet-1): merge master into release/pq-devnet-1](https://github.com/ethpandaops/xatu/pull/1046) - 2026-12-03
+* [Pull Request] [chore(heze-devnet-2): merge master into release/heze-devnet-2](https://github.com/ethpandaops/xatu/pull/1045) - 2026-12-03
+* [Pull Request] [chore(glamsterdam-devnet-8): merge master into release/glamsterdam-devnet-8](https://github.com/ethpandaops/xatu/pull/1044) - 2026-12-03
+* [Pull Request] [chore(daisugi-devnet-0): merge master into release/daisugi-devnet-0](https://github.com/ethpandaops/xatu/pull/1043) - 2026-12-03
+* [Pull Request] [chore(bogota-devnet-2): merge master into release/bogota-devnet-2](https://github.com/ethpandaops/xatu/pull/1042) - 2026-12-03
+* [Pull Request] [fix(cannon): match blobs to commitments when a block commits to a blob twice](https://github.com/ethpandaops/xatu/pull/1040) - 2026-12-03
+* [Pull Request] [feat(otlp): drop measurement wire 0.3](https://github.com/ethpandaops/xatu/pull/1039) - 2026-12-03
+* [Pull Request] [feat(otlp): accept measurement wire 0.5 alongside 0.3 and 0.4](https://github.com/ethpandaops/xatu/pull/1037) - 2026-12-03
+* [Pull Request] [chore(heze-devnet-2): merge master into release/heze-devnet-2](https://github.com/ethpandaops/xatu/pull/1033) - 2026-12-02
+* [Pull Request] [chore(glamsterdam-devnet-8): merge master into release/glamsterdam-devnet-8](https://github.com/ethpandaops/xatu/pull/1032) - 2026-12-02
+* [Pull Request] [chore(pq-devnet-1): merge master into release/pq-devnet-1](https://github.com/ethpandaops/xatu/pull/1034) - 2026-12-02
+* [Pull Request] [chore(daisugi-devnet-0): merge master into release/daisugi-devnet-0](https://github.com/ethpandaops/xatu/pull/1031) - 2026-12-02
+* [Pull Request] [chore(bogota-devnet-2): merge master into release/bogota-devnet-2](https://github.com/ethpandaops/xatu/pull/1030) - 2026-12-02
+* [Commit] [Merge pull request #1040 from ethpandaops/fix/cannon-duplicate-blob-commitments](https://github.com/ethpandaops/xatu/commit/211b6af7cac6c258ed163d95e114927ad1e192f4) - 2026-12-03
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

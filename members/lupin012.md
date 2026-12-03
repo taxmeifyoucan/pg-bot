@@ -261,6 +261,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Review] [Review on: rpc/jsonrpc, db, execution/types: hash a block's txns in one batch for eth_getBlockByNumber and eth_getBlockByHash](https://github.com/erigontech/erigon/pull/26996#pullrequestreview-6139451957) - 2026-12-01
 * [Pull Request] [[r3.8] rpc/jsonrpc: reject an empty blobVersionedHashes list in trace_call before the fork check](https://github.com/erigontech/erigon/pull/27190) - 2026-12-02
 * [Commit] [rpc/jsonrpc, db, execution/types: hash a block's txns in one batch for eth_getBlockByNumber and eth_getBlockByHash (#26996)](https://github.com/erigontech/erigon/commit/1ac2655c987e54ad69ad14906d08c763eecb314a) - 2026-12-02
+* [Commit] [rpc/jsonrpc, rpc/rpchelper: ignore system call logs in eth_simulateV1 (#27230)](https://github.com/erigontech/erigon/commit/6196410ec7a4ec9eb9becfb8ecff08f7f0aed208) - 2026-12-03
+* [Commit] [rpc/jsonrpc: hash a block's txns in one batch for eth_getBlockReceipts (#27212)](https://github.com/erigontech/erigon/commit/005461b07d6c6089405bbcaac046ac50731e1d7d) - 2026-12-03
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

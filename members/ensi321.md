@@ -89,6 +89,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: batch verify builder bid signature in blocks (#10759)](https://github.com/ChainSafe/lodestar/commit/11b8cc86138113cf8fa0e685f6232c93cd7dd2fc) - 2026-11-26
 * [Pull Request] [feat: implement FOCIL omission claims for the frames devnet](https://github.com/ChainSafe/lodestar/pull/10864) - 2026-12-01
 * [Review] [Review on: fix(builder): reject a builder bid deadline before the payload attestation deadline](https://github.com/ChainSafe/lodestar/pull/10811#pullrequestreview-6142595209) - 2026-12-02
+* [Pull Request] [chore: merge unstable into pq-devnet-1](https://github.com/ChainSafe/lodestar/pull/10956) - 2026-12-03
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

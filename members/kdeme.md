@@ -181,6 +181,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [portal: reject non-hex node ids and data radii in JSON-RPC params (#5247)](https://github.com/status-im/nimbus-eth1/commit/9d9d5e83154326a9cd1f6fc13cced105a1fc8aa2) - 2026-12-02
 * [Commit] [portal: reject content that does not decode in portal_historyStore (#5246)](https://github.com/status-im/nimbus-eth1/commit/ff2baf30eb4a84c7e31f7720e7324c88011324c5) - 2026-12-02
 * [Commit] [engine_api: older newPayload and getPayloadV3 reject payloads of a la… (#5245)](https://github.com/status-im/nimbus-eth1/commit/b2b4c8c7b85c3a7f14c0222aa9fd56e21bf291ad) - 2026-12-02
+* [Pull Request] [eth: limit transactions and hashes per tx gossip message](https://github.com/status-im/nimbus-eth1/pull/5253) - 2026-12-03
+* [Pull Request] [eth: add tx gossip metrics](https://github.com/status-im/nimbus-eth1/pull/5250) - 2026-12-03
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

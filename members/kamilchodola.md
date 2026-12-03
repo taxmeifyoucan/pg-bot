@@ -107,6 +107,13 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(sync): start state sync within the StateNodes window, verify before finalizing, rank peers by trie node timeouts](https://github.com/NethermindEth/nethermind/pull/16515#pullrequestreview-6155623610) - 2026-12-02
 * [Review] [Review on: feat(config): add archive snapshot to mainnet and gnosis presets (opt-in)](https://github.com/NethermindEth/nethermind/pull/16566#pullrequestreview-6150578820) - 2026-12-02
 * [Commit] [perf(flat): keep catch-up sync off the persisted-snapshot tier and unblock its writers (#16413)](https://github.com/NethermindEth/nethermind/commit/072828074cb353401798252871860043ee75d321) - 2026-12-02
+* [Pull Request] [perf(evm): fuse fixed-gas and stack-bounds checks](https://github.com/NethermindEth/nethermind/pull/16617) - 2026-12-03
+* [Review] [Review on: perf(evm): fuse fixed-gas and stack-bounds checks](https://github.com/NethermindEth/nethermind/pull/16617#pullrequestreview-6168339875) - 2026-12-03
+* [Pull Request] [feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629) - 2026-12-03
+* [Review] [Review on: feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629#pullrequestreview-6179432283) - 2026-12-03
+* [Commit] [fix(flat): heal a removed state branch without reading the storage under its children (#16514)](https://github.com/NethermindEth/nethermind/commit/ba1cda7403373d6abc3866136d9fba5bc7da839f) - 2026-12-03
+* [Commit] [feat(plugins): extend execution and synchronization support (#14820)](https://github.com/NethermindEth/nethermind/commit/9c96649f283987e0501ef41de85e94f7e6e8d3aa) - 2026-12-03
+* [Commit] [refactor(core)!: move OP Stack support out of core (#16345)](https://github.com/NethermindEth/nethermind/commit/a265c6a8c2b55041a97d32a343c0e0b57abffc05) - 2026-12-03
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

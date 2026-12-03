@@ -116,6 +116,9 @@ Team: Reth
 * [Commit] [fix(ipc): stop splitting interprocess streams (#28751)](https://github.com/paradigmxyz/reth/commit/d2252adeb1c69b96933da783144e9798cfb0dccd) - 2026-11-26
 * [Pull Request] [perf: enable the MCL BN254 backend by default](https://github.com/paradigmxyz/reth/pull/28807) - 2026-11-27
 * [Pull Request] [test(eth-wire): name the sink item when flushing a framed stream](https://github.com/paradigmxyz/reth/pull/28798) - 2026-11-27
+* [Pull Request] [chore(deps): bump evm2 to 1.0.0](https://github.com/paradigmxyz/reth/pull/28962) - 2026-12-03
+* [Pull Request] [chore(ci): remove cyclops-audit workflow](https://github.com/paradigmxyz/reth/pull/28965) - 2026-12-03
+* [Commit] [chore(ci): remove cyclops-audit workflow (#28965)](https://github.com/paradigmxyz/reth/commit/0d56613830f66a8482246887f9915980e1facf00) - 2026-12-03
 [bluealloy/revm](https://github.com/bluealloy/revm)
 * [Review] [Review on: refactor(bytecode): avoid refcounting empty bytecode](https://github.com/bluealloy/revm/pull/3963#pullrequestreview-5444951270) - 2026-10-07
 

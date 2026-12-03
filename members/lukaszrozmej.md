@@ -1284,6 +1284,32 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(zkevm): keep the block's blob base fee and RANDAO mix in limb layout (#16565)](https://github.com/NethermindEth/nethermind/commit/0ea6dce5d8de49026073d9eda80efccad085df20) - 2026-12-02
 * [Commit] [perf(bal): index storage slots of an account with OptimizedDictionary (#16578)](https://github.com/NethermindEth/nethermind/commit/ee7f288eff3d737833aa6f6c1c011a5001399916) - 2026-12-02
 * [Commit] [perf(consensus): let block processing claim unclaimed senders instead of recovering a held one (#16520)](https://github.com/NethermindEth/nethermind/commit/1878886462eeb8018ce584c933599383f6beaffd) - 2026-12-02
+* [Review] [Review on: refactor(zkevm): move the OpenVM guest to develop-v2.x.0 and drop the MULMOD division hint](https://github.com/NethermindEth/nethermind/pull/16598#pullrequestreview-6167381099) - 2026-12-03
+* [Review] [Review on: fix(xdc): keep the XDC header type when tracing and drop blob gas from processed headers](https://github.com/NethermindEth/nethermind/pull/16400#pullrequestreview-6167399210) - 2026-12-03
+* [Review] [Review on: perf(evm): fuse fixed-gas and stack-bounds checks](https://github.com/NethermindEth/nethermind/pull/16617#pullrequestreview-6167370571) - 2026-12-03
+* [Pull Request] [perf(zkevm): compute EXP on the bigint multiplication in the OpenVM guest](https://github.com/NethermindEth/nethermind/pull/16622) - 2026-12-03
+* [Review] [Review on: perf(zkevm): compute EXP on the bigint multiplication in the OpenVM guest](https://github.com/NethermindEth/nethermind/pull/16622#pullrequestreview-6170145701) - 2026-12-03
+* [Review] [Review on: perf(zkevm): run RIPEMD-160 calls in the caller](https://github.com/NethermindEth/nethermind/pull/16563#pullrequestreview-6167384103) - 2026-12-03
+* [Pull Request] [perf(zkevm): compute EXP on arith256 in the ZisK guest](https://github.com/NethermindEth/nethermind/pull/16613) - 2026-12-03
+* [Review] [Review on: perf(zkevm): compute EXP on arith256 in the ZisK guest](https://github.com/NethermindEth/nethermind/pull/16613#pullrequestreview-6167116631) - 2026-12-03
+* [Review] [Review on: perf(bal): avoid block replays and overlap payload validation](https://github.com/NethermindEth/nethermind/pull/16610#pullrequestreview-6164769557) - 2026-12-03
+* [Commit] [perf(core): compare addresses by three big-endian words (#16612)](https://github.com/NethermindEth/nethermind/commit/a046b788e02d270dd19fa8462ca9c3dd5c1cc835) - 2026-12-03
+* [Commit] [test(crypto): repeat the sender-cache hit loop when a background GC adds phantom bytes (#16597)](https://github.com/NethermindEth/nethermind/commit/de837552f93390724ffe38ea8529cc6f850fa010) - 2026-12-03
+* [Commit] [fix(sync): derive the total difficulty of a peer head from its locally known parent (#16594)](https://github.com/NethermindEth/nethermind/commit/d06bd05b708c0d6a24de292577fb01a77de4ab66) - 2026-12-03
+* [Commit] [perf(zkvm): check the block access list by comparing its bytes with the generated encoding (#16588)](https://github.com/NethermindEth/nethermind/commit/ca16faa8fb2ab5a1bf82facc3fe38c2c272577de) - 2026-12-03
+* [Commit] [perf(zkevm): run a CALL that moves value to a precompile in the caller (#16583)](https://github.com/NethermindEth/nethermind/commit/38dd8fd555d868e68f5ff01dee7e362023eceb49) - 2026-12-03
+* [Commit] [fix(discovery): keep discv5 live-node admission inside the node's own bucket (#16596)](https://github.com/NethermindEth/nethermind/commit/758a329017c969dfe4cff64d106fa553b419aae2) - 2026-12-03
+* [Commit] [perf(zkevm): copy data into written memory with fewer saved registers (#16615)](https://github.com/NethermindEth/nethermind/commit/8de0d199c1a116534c061082abf94b75bd81745f) - 2026-12-03
+* [Commit] [perf(snap): size served access list batches by the largest list and read repeated hashes once (#16595)](https://github.com/NethermindEth/nethermind/commit/a35817987e336a8f63ad3244f1b955b6c0d6241d) - 2026-12-03
+* [Commit] [refactor(state): share StorageSlotKey with the storage provider's slot maps (#16593)](https://github.com/NethermindEth/nethermind/commit/8949c51abe458e0a4d05cd7d2d2f69464c0be6ed) - 2026-12-03
+* [Commit] [perf(zisk): add 6 to the inliner's profitability multiplier (#16592)](https://github.com/NethermindEth/nethermind/commit/88f847d1b908f8d398c31aa619bfd04b28a42b4b) - 2026-12-03
+* [Commit] [perf(zkvm): copy DUP words with one ZisK DMA memcpy (#16591)](https://github.com/NethermindEth/nethermind/commit/bcf8027359eb4b8440963e61e3ef06b44b628b0c) - 2026-12-03
+* [Commit] [perf(bal): key, sort and size the generated access list without interface calls (#16590)](https://github.com/NethermindEth/nethermind/commit/3df718a0ed059db929085ec99ad0c5d828afdfc5) - 2026-12-03
+* [Commit] [perf(bal): record each slot's read once per block in the guest (#16589)](https://github.com/NethermindEth/nethermind/commit/71c3afe7c8ad2ebd8c212a334fbe9d1048968dd0) - 2026-12-03
+* [Commit] [perf(bal): hold the last unchecked storage read out of the read set (#16562)](https://github.com/NethermindEth/nethermind/commit/6bde7601da930a420c55ccc69278f8ac914ea34b) - 2026-12-03
+* [Commit] [perf(zkevm): push CALLER, ADDRESS and COINBASE from kept limbs (#16559)](https://github.com/NethermindEth/nethermind/commit/341e3284093c79f7173c2b1056487f7e31ec9f3f) - 2026-12-03
+* [Commit] [perf(zkevm): run DELEGATECALL and CALLCODE to a precompile in the caller (#16558)](https://github.com/NethermindEth/nethermind/commit/a20469845b900c85359623b17535e2305da13a35) - 2026-12-03
+* [Commit] [perf(zkevm): skip the entry gas sign test before an untraced checked body (#16557)](https://github.com/NethermindEth/nethermind/commit/44b1accfefa5c82f978a60dfdf2f7e441372de8f) - 2026-12-03
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02
@@ -1371,6 +1397,7 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Review] [Review on: fixup/11/riscv32: Emit rev8 for ReverseEndianness under JitZkRev8](https://github.com/NethermindEth/dotnet-riscv/pull/44#pullrequestreview-5968017840) - 2026-11-19
 * [Pull Request] [perf(jit): elide narrowing casts on RV64 shift counts](https://github.com/NethermindEth/dotnet-riscv/pull/48) - 2026-11-26
 * [Pull Request] [fixup/11/riscv32: ZisK inline calls, library-routine kill sets, immediate DMA copy lengths, no GS cookie](https://github.com/NethermindEth/dotnet-riscv/pull/49) - 2026-12-02
+* [Commit] [fixup/11/riscv32: operands of ZisK sequences, precompiles and DMA copies in any register; leaf methods with integer intrinsics](https://github.com/NethermindEth/dotnet-riscv/commit/57e1436b2f4399937963a0c84e7f336332a4b3e5) - 2026-12-03
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255) - 2026-10-05
 * [Commit] [Update Nethermind contributors with GitHub links](https://github.com/ethereum/pm/commit/722f11b2ec53da6bb53b83f0a39663f9ff581612) - 2026-10-05

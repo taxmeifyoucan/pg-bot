@@ -148,6 +148,8 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [feat(beaconchain): run on a network given by its consensus config.yaml (#16376)](https://github.com/NethermindEth/nethermind/commit/a78d6dce81a517e5e94bf2e65c1c492454d875fa) - 2026-11-30
 * [Commit] [refactor(txpool)!: split the mempool form out of Transaction into MempoolTransaction (#16006)](https://github.com/NethermindEth/nethermind/commit/8032d70d0c7d90a232b20b89ee910ddec6d311c1) - 2026-12-02
 * [Commit] [feat(beaconchain): add the validator API seam and serve the attest path (#16303)](https://github.com/NethermindEth/nethermind/commit/c8eaee9c2e5bcbffe7cd0e915a742be5ed502892) - 2026-12-01
+* [Pull Request] [refactor(trie)!: extract pruning trie store and its tests to its own package](https://github.com/NethermindEth/nethermind/pull/16510) - 2026-12-03
+* [Commit] [refactor(trie)!: extract pruning trie store and its tests to its own package (#16510)](https://github.com/NethermindEth/nethermind/commit/c89a3a7e2fd2b60fdcca006bb70208fc9b96f870) - 2026-12-03
 ## Q3 2026
 
 

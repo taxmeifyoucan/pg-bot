@@ -48,6 +48,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Pull Request] [add gossip data column sidecar test executor](https://github.com/Consensys-Incorporated/teku/pull/11824) - 2026-12-02
 * [Review] [Review on: Update third-party dependencies](https://github.com/Consensys-Incorporated/teku/pull/11823#pullrequestreview-6144780960) - 2026-12-02
 * [Issue] [Enabled networking/gossip_data_column_sidecar in ref tests](https://github.com/Consensys-Incorporated/teku/issues/11820) - 2026-12-02
+* [Review] [Review on: Remove dead clause from interchange version check](https://github.com/Consensys-Incorporated/teku/pull/11806#pullrequestreview-6163205899) - 2026-12-03
+* [Review] [Review on: Update github/codeql-action digest to 915412f](https://github.com/Consensys-Incorporated/teku/pull/11699#pullrequestreview-6164485649) - 2026-12-03
+* [Review] [Review on: Look up finalized states by slot when the block is already loaded](https://github.com/Consensys-Incorporated/teku/pull/11796#pullrequestreview-6163556139) - 2026-12-03
+* [Review] [Review on: add gossip data column sidecar test executor](https://github.com/Consensys-Incorporated/teku/pull/11824#pullrequestreview-6163431783) - 2026-12-03
+* [Review] [Review on: Fix data column sidecar reject case](https://github.com/Consensys-Incorporated/teku/pull/11819#pullrequestreview-6161544054) - 2026-12-03
+* [Commit] [Fix data column sidecar reject case (#11819)](https://github.com/Consensys-Incorporated/teku/commit/e50edb4ca137ecfeb43a17c526b0cc31ef9362b6) - 2026-12-03
 ## Q3 2026
 
 

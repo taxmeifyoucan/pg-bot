@@ -846,6 +846,31 @@ Team: Erigon
 * [Commit] [execution/stagedsync: run one v3 branch prefetch worker per GOMAXPROCS (#27187)](https://github.com/erigontech/erigon/commit/b8d91c16330682026f059e7dd97970f351307758) - 2026-12-02
 * [Commit] [db/snapcfg: classify malformed manifest names by the parsed type (#27003)](https://github.com/erigontech/erigon/commit/ee5e55dbd3b0f8c10b044bc88cd3f4cb9dea3233) - 2026-12-02
 * [Commit] [db/version, ChangeLog.md: bump to 3.10.0-dev after the release/3.9 fork (#27141)](https://github.com/erigontech/erigon/commit/a8d1e065f31a44813aa3f6ce7e1194a7aa2e6941) - 2026-12-02
+* [Review] [Review on: txpool: retry deferred SetCode and blob inputs before applying sender penalties](https://github.com/erigontech/erigon/pull/27079#pullrequestreview-6164149656) - 2026-12-03
+* [Pull Request] [db/integrity: add the CaplinState integrity check](https://github.com/erigontech/erigon/pull/27267) - 2026-12-03
+* [Review] [Review on: cl/phase1: keep attestation gossip open during a chain stall](https://github.com/erigontech/erigon/pull/27134#pullrequestreview-6163978766) - 2026-12-03
+* [Pull Request] [db/integrity: add the CaplinBlocks integrity check](https://github.com/erigontech/erigon/pull/27266) - 2026-12-03
+* [Pull Request] [db/integrity: shared Caplin segment checks for CaplinBlobSidecars](https://github.com/erigontech/erigon/pull/27265) - 2026-12-03
+* [Review] [Review on: execution, kvcache: preserve account removals in state notifications](https://github.com/erigontech/erigon/pull/26175#pullrequestreview-6163757882) - 2026-12-03
+* [Pull Request] [db/state: retire merged history inputs before the inverted index cleanup](https://github.com/erigontech/erigon/pull/27260) - 2026-12-03
+* [Pull Request] [db/snapshotsync: check Caplin segment files on the opened descriptor](https://github.com/erigontech/erigon/pull/27263) - 2026-12-03
+* [Review] [Review on: cl: mark invalidation fallback heads as optimistic in beacon events](https://github.com/erigontech/erigon/pull/27160#pullrequestreview-6164203420) - 2026-12-03
+* [Issue] [execution/exec: historical trace replay keeps a transaction result after a state read error](https://github.com/erigontech/erigon/issues/27253) - 2026-12-03
+* [Issue] [execution/exec: a single custom trace worker reads headers through the producer's transaction](https://github.com/erigontech/erigon/issues/27252) - 2026-12-03
+* [Issue] [execution/exec: CustomTraceMapReduce hangs when a block read fails](https://github.com/erigontech/erigon/issues/27251) - 2026-12-03
+* [Commit] [execution/tracing/tracers/js: return errors without the JS exception (#27261)](https://github.com/erigontech/erigon/commit/a6dabf4861569ddbb68cd5b93a7730742102c2aa) - 2026-12-03
+* [Commit] [cl/phase1/stages: wait before retrying a failed history download (#27258)](https://github.com/erigontech/erigon/commit/7bd37a4a5bcb084ea98b542b924e2388f8dfdbfc) - 2026-12-03
+* [Commit] [cl/validator/validator_params: drop the injected clock so a zero value works (#27259)](https://github.com/erigontech/erigon/commit/0b0556cc6449db8d8f89efd69a98e127c3c07377) - 2026-12-03
+* [Commit] [db/migrations: print <chaindata> in the rm -rf hint when the chaindata path is empty (#27255)](https://github.com/erigontech/erigon/commit/5d541e140c8b091f8335f2e43570d065aee724ad) - 2026-12-03
+* [Commit] [rpc: make the HTTP overload flag atomic for parallel batch calls (#27245)](https://github.com/erigontech/erigon/commit/278abb4ebdc549e3a1914b197e9414784e8e08f4) - 2026-12-03
+* [Commit] [common/dir, db, stagedsync: shell-quote the path in rm -rf hints (#27248)](https://github.com/erigontech/erigon/commit/0fb81979082fe05ec819b5c550d666b662a3b310) - 2026-12-03
+* [Commit] [db/snapshotsync: correct the OpenList and RetireFilesAbove doc comments (#27244)](https://github.com/erigontech/erigon/commit/113bd8d2a8824b215d9a927d959d19723689f81a) - 2026-12-03
+* [Commit] [execution/execmodule: close SharedDomains on ValidatePayload early returns (#27246)](https://github.com/erigontech/erigon/commit/8381bb9e3946eaf08110174f11a1a6407fa417a1) - 2026-12-03
+* [Commit] [cl/rpc: report the peer when a blob sidecar or block response does not decode (#27242)](https://github.com/erigontech/erigon/commit/dbe1513a8b81a0234c22821182c5a3e539f0f806) - 2026-12-03
+* [Commit] [db/state, cmd: quote the chaindata path in the trie refusal hint (#27241)](https://github.com/erigontech/erigon/commit/08656be71e8735639d56cc7514c1d704b6d8cb4d) - 2026-12-03
+* [Commit] [db/snapshotsync: keep the root erigondb.toml under --snap.download.to.block (#27243)](https://github.com/erigontech/erigon/commit/198f8cecb9e71086495a9fe38852b923ccfb95c6) - 2026-12-03
+* [Commit] [cl/blobfetch: redact inner HTTP error text that can echo the API key (#27008)](https://github.com/erigontech/erigon/commit/1db8d38624bc9478fdb140f702d88add495cbcd7) - 2026-12-03
+* [Commit] [cmd, db/state: select the commitment trie from file names, refuse chaindata of the other trie (#27175)](https://github.com/erigontech/erigon/commit/247a9e17fd929e46e72296079d2f231264bed7b3) - 2026-12-03
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

@@ -189,6 +189,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 
+* [Review] [Review on: Skip unknown indices in get_validators_custody_requirement](https://github.com/ethereum/consensus-specs/pull/5918#pullrequestreview-6166533192) - 2026-12-03
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Butta (EthCoordinate)](https://github.com/protocolguild/documentation/pull/579#pullrequestreview-5524553492) - 2026-10-14
 

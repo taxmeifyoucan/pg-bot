@@ -910,6 +910,25 @@ Team: Reth
 * [Review] [Review on: fix(rpc): stop cancelled BAL replays](https://github.com/paradigmxyz/reth/pull/28895#pullrequestreview-6148143959) - 2026-12-02
 * [Commit] [chore(txpool): test computed cell evictions, share DATA_COLUMNS (#28942)](https://github.com/paradigmxyz/reth/commit/68a560c2a7fc8c7777f2364249c76018155ab265) - 2026-12-02
 * [Commit] [fix(engine): preserve V4 REST blob cell indices (#28635)](https://github.com/paradigmxyz/reth/commit/3f8fbea044a4a14ed8188538456f5d2396bbfeab) - 2026-12-02
+* [Pull Request] [fix(engine): skip getBlobsV2 metrics while syncing](https://github.com/paradigmxyz/reth/pull/28977) - 2026-12-03
+* [Review] [Review on: fix(rpc): stop clamping fee block overrides](https://github.com/paradigmxyz/reth/pull/28969#pullrequestreview-6178856439) - 2026-12-03
+* [Pull Request] [fix(rpc): require buffered JSON for batch entries](https://github.com/paradigmxyz/reth/pull/28973) - 2026-12-03
+* [Pull Request] [fix(rpc): bound raw trace frames before encoding](https://github.com/paradigmxyz/reth/pull/28972) - 2026-12-03
+* [Review] [Review on: perf(txpool): skip no-op pending blob fee rebuild](https://github.com/paradigmxyz/reth/pull/28901#pullrequestreview-6174737677) - 2026-12-03
+* [Review] [Review on: perf(trie): reuse cached reverts above a changeset range](https://github.com/paradigmxyz/reth/pull/28938#pullrequestreview-6174021356) - 2026-12-03
+* [Review] [Review on: perf(cli): seek to selected changeset rows](https://github.com/paradigmxyz/reth/pull/28961#pullrequestreview-6174227060) - 2026-12-03
+* [Review] [Review on: chore(deps): bump evm2 to 1.0.0](https://github.com/paradigmxyz/reth/pull/28962#pullrequestreview-6173606777) - 2026-12-03
+* [Pull Request] [test(rpc): check RPC methods against the gas cap](https://github.com/paradigmxyz/reth/pull/28960) - 2026-12-03
+* [Review] [Review on: fix(net): retry eth/72 blob transactions turned away for a nonce gap](https://github.com/paradigmxyz/reth/pull/28941#pullrequestreview-6170785494) - 2026-12-03
+* [Pull Request] [fix(rpc): check traced headers against parent](https://github.com/paradigmxyz/reth/pull/28959) - 2026-12-03
+* [Review] [Review on: fix(rpc): check traced headers against parent](https://github.com/paradigmxyz/reth/pull/28959#pullrequestreview-6171127563) - 2026-12-03
+* [Review] [Review on: fix(txpool): bound eth/72 cell computation with a shared budget](https://github.com/paradigmxyz/reth/pull/28931#pullrequestreview-6170786319) - 2026-12-03
+* [Review] [Review on: fix(txpool): apply local policy to pending eviction](https://github.com/paradigmxyz/reth/pull/28888#pullrequestreview-6170787435) - 2026-12-03
+* [Review] [Review on: refactor(storage): remove unused provider APIs](https://github.com/paradigmxyz/reth/pull/28956#pullrequestreview-6169126310) - 2026-12-03
+* [Commit] [fix(engine): skip getBlobsV2 metrics while syncing (#28977)](https://github.com/paradigmxyz/reth/commit/0f88b6850a8ac4a0ab5516303b4ff5da4003db02) - 2026-12-03
+* [Commit] [test(rpc): check RPC methods against the gas cap (#28960)](https://github.com/paradigmxyz/reth/commit/ac015caf878789c1398c8e2b48496ded1113d66a) - 2026-12-03
+* [Commit] [fix(rpc): check traced headers against parent (#28959)](https://github.com/paradigmxyz/reth/commit/dba911b8bed24d2626ac5fda94f60b291214a63e) - 2026-12-03
+* [Commit] [feat: schedule Hoodi Amsterdam activation (#28782)](https://github.com/paradigmxyz/reth/commit/c992d7be6b7aa5307a5e1bbd9d4eea574843b2a2) - 2026-12-03
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

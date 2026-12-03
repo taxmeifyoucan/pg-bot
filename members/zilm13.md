@@ -116,6 +116,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733#pullrequestreview-6114190618) - 2026-11-30
 * [Pull Request] [Return JSON errors instead of 500 on octet-stream-default endpoints](https://github.com/Consensys-Incorporated/teku/pull/11799) - 2026-11-30
 * [Pull Request] [Validate slot for sidecar returned from byRoot handler](https://github.com/Consensys-Incorporated/teku/pull/11798) - 2026-11-30
+* [Pull Request] [Don't mark a block root as invalid when only its proposer signature fails](https://github.com/Consensys-Incorporated/teku/pull/11869) - 2026-12-03
+* [Review] [Review on: Reject gossiped sidecars whose parent block is known invalid](https://github.com/Consensys-Incorporated/teku/pull/11863#pullrequestreview-6174150875) - 2026-12-03
+* [Review] [Review on: Answer DataColumnSidecarsByRange requests with no columns with an empty response](https://github.com/Consensys-Incorporated/teku/pull/11833#pullrequestreview-6172789735) - 2026-12-03
+* [Issue] [Don’t cache proposer signature failures by unsigned block root](https://github.com/Consensys-Incorporated/teku/issues/11867) - 2026-12-03
 ## Q3 2026
 
 

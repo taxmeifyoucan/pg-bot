@@ -101,6 +101,8 @@ Team: Grandine
 * [Review] [Review on: Schedule Hoodi Glamsterdam activation](https://github.com/grandinetech/grandine/pull/1082#pullrequestreview-6114199315) - 2026-11-30
 * [Commit] [Look up sync committee aggregates without inserting entries](https://github.com/grandinetech/grandine/commit/b161cc425eb92e1e0fe9e06cfa2b03a58ef7d5f0) - 2026-12-01
 * [Review] [Review on: Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/pull/1088#pullrequestreview-6149766924) - 2026-12-02
+* [Review] [Review on: Skip waiting for late blocks for attest duty at first epoch slot](https://github.com/grandinetech/grandine/pull/1103#pullrequestreview-6168319515) - 2026-12-03
+* [Review] [Review on: Check the genesis block root during back-sync](https://github.com/grandinetech/grandine/pull/1102#pullrequestreview-6168592608) - 2026-12-03
 ## Q3 2026
 
 

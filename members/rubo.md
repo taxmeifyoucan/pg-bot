@@ -179,6 +179,8 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [feat(network): make sockets the default RLPx transport](https://github.com/NethermindEth/nethermind/pull/16587) - 2026-12-02
 * [Review] [Review on: feat(network): make sockets the default RLPx transport](https://github.com/NethermindEth/nethermind/pull/16587#pullrequestreview-6153109820) - 2026-12-02
 * [Commit] [feat(network): make sockets the default RLPx transport (#16587)](https://github.com/NethermindEth/nethermind/commit/7065bc90721b468ca10e99bb7f73e9efcd2f73fc) - 2026-12-02
+* [Review] [Review on: refactor(zkevm): move the OpenVM guest to develop-v2.x.0 and drop the MULMOD division hint](https://github.com/NethermindEth/nethermind/pull/16598#pullrequestreview-6166660624) - 2026-12-03
+* [Pull Request] [ci(zkevm): run only the Sepolia batches of the pinned tests-zkevm release](https://github.com/NethermindEth/nethermind/pull/16626) - 2026-12-03
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

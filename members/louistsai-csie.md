@@ -111,6 +111,9 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: feat(tests): test BAL factory nonce when create init code fails](https://github.com/ethereum/execution-specs/pull/4113#pullrequestreview-6147822332) - 2026-12-02
 * [Review] [Review on: feat(tests): cover invalid fee caps, block numbers and BAL edge cases](https://github.com/ethereum/execution-specs/pull/3875#pullrequestreview-6146442197) - 2026-12-02
 * [Commit] [feat(test-benchmark): benchmark blocks rejected for a false BAL (#4019)](https://github.com/ethereum/execution-specs/commit/be65a87322b82b11246ca052b2c053583231a927) - 2026-12-02
+* [Review] [Review on: 🏌️perf(fill): Optimize pre state allocation](https://github.com/ethereum/execution-specs/pull/4115#pullrequestreview-6165297776) - 2026-12-03
+* [Review] [Review on: fix(test-benchmark): benchmark shifts with random values](https://github.com/ethereum/execution-specs/pull/4116#pullrequestreview-6164782676) - 2026-12-03
+* [Commit] [refactor(tests): derive amsterdam mainnet test gas limits, add EIP-7778 (#3884)](https://github.com/ethereum/execution-specs/commit/215d34e91a81476bed8d5762c586c7ab283e37e5) - 2026-12-03
 ## Q3 2026
 
 

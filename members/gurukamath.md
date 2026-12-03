@@ -72,9 +72,11 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Issue] [EIP-8141 Implement PROOF frame](https://github.com/ethereum/execution-specs/issues/4105) - 2026-11-30
 * [Review] [Review on: feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames](https://github.com/ethereum/execution-specs/pull/4108#pullrequestreview-6138810440) - 2026-12-01
 * [Review] [Review on: feat(spec, tests): implement EIP-8253](https://github.com/ethereum/execution-specs/pull/4087#pullrequestreview-6150958821) - 2026-12-02
+* [Pull Request] [feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames](https://github.com/ethereum/execution-specs/pull/4123) - 2026-12-03
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: set code from the default code in SENDER mode](https://github.com/ethereum/EIPs/pull/12506#pullrequestreview-6020064054) - 2026-11-23
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6147892881) - 2026-12-02
+* [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6167021393) - 2026-12-03
 ## Q3 2026
 
 

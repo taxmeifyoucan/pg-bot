@@ -532,6 +532,17 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Issue] [Caplin can lose a sync contribution relay after a Beacon API publish error](https://github.com/erigontech/erigon/issues/27162) - 2026-12-01
 * [Issue] [Beacon API encodes sync contribution aggregation bits before checking their length](https://github.com/erigontech/erigon/issues/27163) - 2026-12-01
 * [Issue] [Caplin can accept a second sync contribution for the same aggregator after cache eviction](https://github.com/erigontech/erigon/issues/27164) - 2026-12-01
+* [Pull Request] [stagedsync: simplify bad-block return and test unwind retry after rollback](https://github.com/erigontech/erigon/pull/27292) - 2026-12-03
+* [Pull Request] [kvcache: test that code-only notifications preserve account data](https://github.com/erigontech/erigon/pull/27291) - 2026-12-03
+* [Pull Request] [txpool: update EIP-8151 for Bogota devnet-3](https://github.com/erigontech/erigon/pull/27286) - 2026-12-03
+* [Review] [Review on: [r3.9] build, cl/spectest, cmd/evm: remove GOEXPERIMENT=jsonv2](https://github.com/erigontech/erigon/pull/27254#pullrequestreview-6178113065) - 2026-12-03
+* [Issue] [execmodule: checkpoint child can fail validation after a catch-up error](https://github.com/erigontech/erigon/issues/27290) - 2026-12-03
+* [Issue] [txpool: define a revalidation policy for shared ECRECOVER signers](https://github.com/erigontech/erigon/issues/27284) - 2026-12-03
+* [Issue] [txpool: handle a complete block notification delivered after the next commit](https://github.com/erigontech/erigon/issues/27280) - 2026-12-03
+* [Issue] [txpool: refresh pooled senders with a nonzero account incarnation](https://github.com/erigontech/erigon/issues/27281) - 2026-12-03
+* [Commit] [execmodule: reset the local head after catch-up rejects a block (#26176)](https://github.com/erigontech/erigon/commit/0219255c1792b0abe3f7ef88cbe86bd0513339aa) - 2026-12-03
+* [Commit] [execution, kvcache: preserve account removals in state notifications (#26175)](https://github.com/erigontech/erigon/commit/b94192693cc682917ac686d874f04b49a1dfd5ff) - 2026-12-03
+* [Commit] [execution/stagedsync: discard failed unwind requests in Sync.Run (#26174)](https://github.com/erigontech/erigon/commit/47ec0f3a0d0e340aadc2e3c2cf66103a4d6eac84) - 2026-12-03
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

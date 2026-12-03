@@ -61,6 +61,12 @@ Team: Geth
 * [Review] [Review on: version: release v1.17.11](https://github.com/ethereum/go-ethereum/pull/36279#pullrequestreview-6151444019) - 2026-12-02
 * [Review] [Review on: eth/tracers/js: copy contract code for javascript tracers](https://github.com/ethereum/go-ethereum/pull/36277#pullrequestreview-6150249829) - 2026-12-02
 * [Commit] [core, params: schedule amsterdam fork on hoodi (#36247)](https://github.com/ethereum/go-ethereum/commit/30fb5148b2290869cc6f4bdc1a394b22aca85ab9) - 2026-12-02
+* [Review] [Review on: eth/catalyst: return null from engine_getBlobsV2 and V3 while syncing](https://github.com/ethereum/go-ethereum/pull/36294#pullrequestreview-6167461940) - 2026-12-03
+* [Review] [Review on: accounts/abi/abigen: handle unnamed and keyword constructor args](https://github.com/ethereum/go-ethereum/pull/36228#pullrequestreview-6167169167) - 2026-12-03
+* [Review] [Review on: eth/catalyst: validate the safe and finalized before move the chain](https://github.com/ethereum/go-ethereum/pull/36241#pullrequestreview-6166276485) - 2026-12-03
+* [Review] [Review on: cmd/devp2p/internal/ethtest: add GetBlockHeaders query and bounds tests](https://github.com/ethereum/go-ethereum/pull/36291#pullrequestreview-6167485100) - 2026-12-03
+* [Review] [Review on: cmd/rlpdump: fix -reverse for top-level values and quoted strings](https://github.com/ethereum/go-ethereum/pull/35764#pullrequestreview-6169172687) - 2026-12-03
+* [Review] [Review on: version: start v1.17.12 cycle](https://github.com/ethereum/go-ethereum/pull/36290#pullrequestreview-6166595362) - 2026-12-03
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5376973346) - 2026-10-01
 ## Q3 2026

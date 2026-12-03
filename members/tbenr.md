@@ -182,6 +182,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Pull Request] [Read the recorded storage mode in the weak subjectivity command](https://github.com/Consensys-Incorporated/teku/pull/11814) - 2026-12-01
 * [Issue] [Evaluate bounded queuing for Gloas data-column sidecars received before their block](https://github.com/Consensys-Incorporated/teku/issues/11831) - 2026-12-02
 * [Commit] [Read the recorded storage mode in the weak subjectivity command (#11814)](https://github.com/Consensys-Incorporated/teku/commit/bda22420b4771d76deb01cd939708375cdc7f942) - 2026-12-01
+* [Review] [Review on: Make OtlpTelemetryEventsTest deterministic](https://github.com/Consensys-Incorporated/teku/pull/11864#pullrequestreview-6171006810) - 2026-12-03
+* [Review] [Review on: Complete verified signature batches in one completion task](https://github.com/Consensys-Incorporated/teku/pull/11817#pullrequestreview-6173522748) - 2026-12-03
+* [Pull Request] [Add the schema-aware state diff engine and versioned codec](https://github.com/Consensys-Incorporated/teku/pull/11866) - 2026-12-03
+* [Pull Request] [Expose SSZ supernode layouts and unpack single-value views](https://github.com/Consensys-Incorporated/teku/pull/11840) - 2026-12-03
+* [Review] [Review on: Expose SSZ supernode layouts and unpack single-value views](https://github.com/Consensys-Incorporated/teku/pull/11840#pullrequestreview-6168055895) - 2026-12-03
+* [Commit] [Expose SSZ supernode layouts and unpack single-value views (#11840)](https://github.com/Consensys-Incorporated/teku/commit/1ad7ef122ae69d6119d089bc1e987415962bbfcf) - 2026-12-03
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

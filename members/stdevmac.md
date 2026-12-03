@@ -817,6 +817,14 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [test(state): read a block below the new persisted state during a persist (#16523)](https://github.com/NethermindEth/nethermind/commit/65c8328c21ae6fe27fac77e4c5f45ede6bc5b512) - 2026-12-01
 * [Commit] [fix(bench): read grouped reports from resume-enabled runs (#16442)](https://github.com/NethermindEth/nethermind/commit/592e27cddaf4e111a34db94ed802a2b59f6e683b) - 2026-12-01
 * [Commit] [fix(flat): discard persisted snapshots after a resync wipe (#16482)](https://github.com/NethermindEth/nethermind/commit/1126be93dab0b3a3b0b248342573ff816101e5c7) - 2026-11-30
+* [Review] [Review on: Add native Geth flatCallTracer](https://github.com/NethermindEth/nethermind/pull/16483#pullrequestreview-6180267770) - 2026-12-03
+* [Review] [Review on: feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629#pullrequestreview-6180237575) - 2026-12-03
+* [Review] [Review on: ci(zkevm): run only the Sepolia batches of the pinned tests-zkevm release](https://github.com/NethermindEth/nethermind/pull/16626#pullrequestreview-6180221873) - 2026-12-03
+* [Review] [Review on: perf(zkevm): run RIPEMD-160 calls in the caller](https://github.com/NethermindEth/nethermind/pull/16563#pullrequestreview-6162145608) - 2026-12-03
+* [Review] [Review on: perf(zkevm): compute EXP on arith256 in the ZisK guest](https://github.com/NethermindEth/nethermind/pull/16613#pullrequestreview-6173670038) - 2026-12-03
+* [Review] [Review on: perf(producer): build payload improvements incrementally](https://github.com/NethermindEth/nethermind/pull/16586#pullrequestreview-6162093059) - 2026-12-03
+* [Review] [Review on: perf(tracing): reuse prepared state and JavaScript runtimes across independent calls](https://github.com/NethermindEth/nethermind/pull/16571#pullrequestreview-6162145980) - 2026-12-03
+* [Review] [Review on: fix(rpc): apply precompile state overrides on EIP-7928 blocks in debug and trace calls](https://github.com/NethermindEth/nethermind/pull/16600#pullrequestreview-6161940483) - 2026-12-03
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

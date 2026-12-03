@@ -63,6 +63,7 @@ Team: Erigon
 * [Review] [Review on: rpc_perf: measure logs and receipts against the first head on any connection](https://github.com/erigontech/rpc-tests/pull/669#pullrequestreview-6004487911) - 2026-11-21
 * [Review] [Review on: integration: debug_trace* expect the error and zero gasCost on an exceptionally halting step](https://github.com/erigontech/rpc-tests/pull/671#pullrequestreview-6075517825) - 2026-11-26
 * [Review] [Review on: integration: debug_traceCall test_51 uses only block override keys that the spec defines](https://github.com/erigontech/rpc-tests/pull/672#pullrequestreview-6140602182) - 2026-12-01
+* [Review] [Review on: integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data](https://github.com/erigontech/rpc-tests/pull/673#pullrequestreview-6164688365) - 2026-12-03
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Review] [Review on: QA: read the rpc-tests version from rpc_version.env in the RPC perf workflows; run the latest perf test with rpc_perf](https://github.com/erigontech/erigon/pull/24539#pullrequestreview-5426655801) - 2026-10-06
 * [Review] [Review on: QA: read the rpc-tests version from rpc_version.env in the RPC perf workflows; run the latest perf test with rpc_perf](https://github.com/erigontech/erigon/pull/24539#pullrequestreview-5440541702) - 2026-10-07
@@ -82,6 +83,7 @@ Team: Erigon
 * [Review] [Review on: .github/workflows: show the rows by method and by subscription measure in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/26474#pullrequestreview-5947289565) - 2026-11-17
 * [Review] [Review on: .github/workflows: add eth_subscribe to RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/26361#pullrequestreview-5935961329) - 2026-11-17
 * [Commit] [ci: unset ERIGON_ASSERT for seg du in sync-from-scratch workflows (#26453)](https://github.com/erigontech/erigon/commit/3e201075dc65fce4ff6f15461a591c10acc603e7) - 2026-11-17
+* [Pull Request] [qa-tests: fallback to default reference directories in workflows](https://github.com/erigontech/erigon/pull/27273) - 2026-12-03
 ## Q3 2026
 
 

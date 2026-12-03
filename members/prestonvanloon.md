@@ -79,6 +79,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aprestonvan
 * [Commit] [Update changelog for v7.3.2 (#17889)](https://github.com/OffchainLabs/prysm/commit/affd0b0e0d2c01f659d4430628d354244215ea90) - 2026-11-18
 * [Review] [Review on: Read only effective balance in `BaseRewardWithTotalBalance`](https://github.com/OffchainLabs/prysm/pull/17914#pullrequestreview-6154364133) - 2026-12-02
 * [Review] [Review on: chore: remove sbom-export.yaml](https://github.com/OffchainLabs/prysm/pull/17954#pullrequestreview-6154324224) - 2026-12-02
+* [Pull Request] [Update changelog for v7.3.3](https://github.com/OffchainLabs/prysm/pull/17981) - 2026-12-03
+* [Commit] [helpers: fix sync committee cache key collision across periods (#17835)](https://github.com/OffchainLabs/prysm/commit/1a402ada835a0e50889e8feb5800de47ce237e72) - 2026-12-03
+* [Commit] [validator/rpc: do not write the web auth token to logs (#17831)](https://github.com/OffchainLabs/prysm/commit/cc3e27bb055cfaac64564e009801a76a47b614ac) - 2026-12-03
+* [Commit] [rpc: only delete stale attestations from the pool during block production (#17825)](https://github.com/OffchainLabs/prysm/commit/aefd9afda94c21974f92c49903f909cafb41f27e) - 2026-12-03
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: rm Kasey](https://github.com/protocolguild/documentation/pull/554#pullrequestreview-5461266019) - 2026-10-08
 ## Q3 2026

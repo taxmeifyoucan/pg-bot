@@ -32,6 +32,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AMa
 * [Review] [Review on: Restore actions: write permission in the CLA workflow](https://github.com/Consensys-Incorporated/teku/pull/11788#pullrequestreview-6105940655) - 2026-11-30
 * [Review] [Review on: Skip javadoc web fonts to shrink the Maven Central bundle](https://github.com/Consensys-Incorporated/teku/pull/11808#pullrequestreview-6124650842) - 2026-12-01
 * [Review] [Review on: Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733#pullrequestreview-6124447188) - 2026-12-01
+* [Review] [Review on: Remove dead clause from interchange version check](https://github.com/Consensys-Incorporated/teku/pull/11806#pullrequestreview-6163816910) - 2026-12-03
 ## Q3 2026
 
 

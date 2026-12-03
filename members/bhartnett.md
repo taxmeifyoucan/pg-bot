@@ -87,6 +87,10 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [BAL prefetch slot chunks](https://github.com/status-im/nimbus-eth1/pull/5225) - 2026-11-26
 * [Commit] [BAL prefetch slot chunks (#5225)](https://github.com/status-im/nimbus-eth1/commit/ea0c7e600b6745ca1a82c3da3e7f8071a97a26cb) - 2026-11-26
 * [Pull Request] [Warm written trie paths in a second BAL prefetch pass](https://github.com/status-im/nimbus-eth1/pull/5236) - 2026-11-30
+* [Pull Request] [Transient storage journal](https://github.com/status-im/nimbus-eth1/pull/5249) - 2026-12-03
+* [Pull Request] [Grow ConcurrentLruCache cache gradually](https://github.com/status-im/nimbus-eth1/pull/5248) - 2026-12-03
+* [Commit] [Transient storage journal (#5249)](https://github.com/status-im/nimbus-eth1/commit/8250bb58d68ef3c480cb9cb962d2e716d84db2e0) - 2026-12-03
+* [Commit] [Grow ConcurrentLruCache cache gradually (#5248)](https://github.com/status-im/nimbus-eth1/commit/c6fcd94933f74659138ee106a43a15e7f9a286f6) - 2026-12-03
 ## Q3 2026
 
 

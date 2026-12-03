@@ -167,6 +167,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: Store sweep threshold in withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5790#pullrequestreview-6071301810) - 2026-11-26
 * [Pull Request] [Store sweep threshold in withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5790) - 2026-11-30
 * [Commit] [Store sweep threshold in withdrawal credentials (#5790)](https://github.com/ethereum/consensus-specs/commit/f276071a863bd8dc94c874dc4ee009b74ad1590f) - 2026-11-30
+* [Pull Request] [Validate pre-fork parent execution requests in EIP-8148](https://github.com/ethereum/consensus-specs/pull/5921) - 2026-12-03
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [feat: add beacon API error check playbook](https://github.com/ethpandaops/assertoor/pull/241) - 2026-10-13
 * [Pull Request] [feat: aggregate and regex-match series in check_http_metrics](https://github.com/ethpandaops/assertoor/pull/240) - 2026-10-13
@@ -224,6 +225,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(deps): bump go.opentelemetry.io/otel to v1.47.0](https://github.com/ethpandaops/xatu/commit/c00291bfbe3063916d25d71d9bd5f31a2ea4f24f) - 2026-11-26
 * [Review] [Review on: fix(sentry): synchronize event clock correction snapshots](https://github.com/ethpandaops/xatu/pull/1020#pullrequestreview-6154249735) - 2026-12-02
 * [Review] [Review on: feat(otlp): support measurement wire 0.4 duty timing](https://github.com/ethpandaops/xatu/pull/1021#pullrequestreview-6153713192) - 2026-12-02
+* [Review] [Review on: fix(otlp): accept cross-client CL wire 0.5 lifecycles](https://github.com/ethpandaops/xatu/pull/1047#pullrequestreview-6173833956) - 2026-12-03
 [ethpandaops/pandafuzz](https://github.com/ethpandaops/pandafuzz)
 * [Pull Request] [fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/pandafuzz/pull/9) - 2026-10-21
 * [Commit] [fix: build with Go 1.26.10 for the eMudhra CA compromise (#9)](https://github.com/ethpandaops/pandafuzz/commit/284c1ef39f2d381520d722089c87ddf7019cb117) - 2026-10-21

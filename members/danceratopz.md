@@ -192,6 +192,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [simulators/ethereum/eels: ignore a staged fixtures.tar.gz (#1667)](https://github.com/ethereum/hive/commit/3011ec9a4863749f5aa2cc66b29e597b2f0a1b2e) - 2026-11-19
 * [Commit] [clients/ethrex: import the blocks directory in one process (#1661)](https://github.com/ethereum/hive/commit/a235c763eee0c0a61fe78340458251fd2b367a53) - 2026-11-19
 * [Review] [Review on: simulators/ethereum/engine: remove the remaining re-org tests](https://github.com/ethereum/hive/pull/1668#pullrequestreview-5989545022) - 2026-11-20
+* [Review] [Review on: clients/reth: allow enabling snap v2](https://github.com/ethereum/hive/pull/1638#pullrequestreview-6170089852) - 2026-12-03
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: docs: keep unmerged EIPs off calls and default unsupported PFIs to DFI](https://github.com/ethereum/pm/pull/2275#pullrequestreview-5550585793) - 2026-10-16
 

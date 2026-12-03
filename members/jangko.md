@@ -94,6 +94,9 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Commit] [Bump nim-eth (#5227)](https://github.com/status-im/nimbus-eth1/commit/3470516047937f2edde15b0e2818ca28345b8d42) - 2026-11-27
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
+
+[ethereum/execution-specs](https://github.com/ethereum/execution-specs)
+* [Issue] [bug(tests): test_gas_limit_cap_counts_keyed_nonce_access_transaction generates wrong intrinsic](https://github.com/ethereum/execution-specs/issues/4120) - 2026-12-03
 ## Q3 2026
 
 

@@ -314,6 +314,22 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Commit] [Cancel pending key import on delete during doppelganger detection (#11793)](https://github.com/Consensys-Incorporated/teku/commit/04f84670d125be29d89edc00f9bbcb5152e0dd2d) - 2026-12-02
 * [Commit] [Always expose telemetry exporter health metrics when exporting events (#11822)](https://github.com/Consensys-Incorporated/teku/commit/8ae7229f4fe40ad79bff3889e0ab965e0a0d0432) - 2026-12-02
 * [Commit] [Add OpenTelemetry log export framework for telemetry events (#11818)](https://github.com/Consensys-Incorporated/teku/commit/6276498c124c41e75395e5ef84beec01b2c29223) - 2026-12-02
+* [Pull Request] [Load ERC-8519 PQ keystores from --validator-keys](https://github.com/Consensys-Incorporated/teku/pull/11873) - 2026-12-03
+* [Pull Request] [Update lean-pq to 0.19.2](https://github.com/Consensys-Incorporated/teku/pull/11872) - 2026-12-03
+* [Pull Request] [Make OtlpTelemetryEventsTest deterministic](https://github.com/Consensys-Incorporated/teku/pull/11864) - 2026-12-03
+* [Pull Request] [Exclude known EIP-8483 reference test failures](https://github.com/Consensys-Incorporated/teku/pull/11859) - 2026-12-03
+* [Pull Request] [Move PQ and CL telemetry to eth.telemetry/0.5](https://github.com/Consensys-Incorporated/teku/pull/11871) - 2026-12-03
+* [Review] [Review on: Move PQ and CL telemetry to eth.telemetry/0.5](https://github.com/Consensys-Incorporated/teku/pull/11871#pullrequestreview-6179254237) - 2026-12-03
+* [Review] [Review on: Expose SSZ supernode layouts and unpack single-value views](https://github.com/Consensys-Incorporated/teku/pull/11840#pullrequestreview-6168859204) - 2026-12-03
+* [Review] [Review on: Fix data column sidecar reject case](https://github.com/Consensys-Incorporated/teku/pull/11819#pullrequestreview-6162225786) - 2026-12-03
+* [Pull Request] [Align EIP-8483 PQ registrations with consensus-specs 66f143ec](https://github.com/Consensys-Incorporated/teku/pull/11855) - 2026-12-03
+* [Pull Request] [Raise the devnet XMSS cache's key set limit to 2^20 keys](https://github.com/Consensys-Incorporated/teku/pull/11854) - 2026-12-02
+* [Pull Request] [Score PQ aggregates by aggregation committee and rotation stage](https://github.com/Consensys-Incorporated/teku/pull/11853) - 2026-12-02
+* [Pull Request] [Expire PQ preregistrations by epoch](https://github.com/Consensys-Incorporated/teku/pull/11852) - 2026-12-02
+* [Pull Request] [Rotate PQ committee counts with X_COMMITTEE_COUNTS](https://github.com/Consensys-Incorporated/teku/pull/11850) - 2026-12-02
+* [Pull Request] [Derive PQ validator keys from a mnemonic with ERC-8517](https://github.com/Consensys-Incorporated/teku/pull/11848) - 2026-12-02
+* [Commit] [Make OtlpTelemetryEventsTest deterministic (#11864)](https://github.com/Consensys-Incorporated/teku/commit/7ebd3225f26697b1f1eca85ddfae0fd20fa6f402) - 2026-12-03
+* [Commit] [Remove dead clause from interchange version check (#11806)](https://github.com/Consensys-Incorporated/teku/commit/5a5aa291928fb9678ddf66beb4e7be170515df2b) - 2026-12-03
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

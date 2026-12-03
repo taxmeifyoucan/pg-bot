@@ -122,6 +122,11 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Remove the EIP-8321 feature](https://github.com/ethereum/consensus-specs/pull/5910) - 2026-12-01
 * [Commit] [Add PQ registration requests (EIP-8483) (#5809)](https://github.com/ethereum/consensus-specs/commit/a0d94fdc844c713f44e80e5ab53b57c497f24bed) - 2026-12-01
 * [Commit] [Remove the EIP-8321 feature (#5910)](https://github.com/ethereum/consensus-specs/commit/0a57b5e07fa2592c72fbe7062bfba86ce3368ce2) - 2026-12-01
+* [Pull Request] [Increase builder PQ registration request limit to 1024](https://github.com/ethereum/consensus-specs/pull/5924) - 2026-12-03
+* [Pull Request] [Skip reftests directory in codespell](https://github.com/ethereum/consensus-specs/pull/5923) - 2026-12-03
+* [Review] [Review on: Skip unknown indices in get_validators_custody_requirement](https://github.com/ethereum/consensus-specs/pull/5918#pullrequestreview-6160815936) - 2026-12-02
+* [Commit] [Increase builder PQ registration request limit to 1024 (#5924)](https://github.com/ethereum/consensus-specs/commit/070cfc8d5c40a2001a360b8f859269e29b50bada) - 2026-12-03
+* [Commit] [Skip reftests directory in codespell (#5923)](https://github.com/ethereum/consensus-specs/commit/8848d512a5cb9ed89993168cd81a23cd7af2e80b) - 2026-12-03
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -137,6 +142,10 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Add EIP: Post-Quantum Material Registration](https://github.com/ethereum/EIPs/pull/12609#pullrequestreview-5739919749) - 2026-11-02
 * [Review] [Review on: Add EIP: Post-Quantum Material Registration](https://github.com/ethereum/EIPs/pull/12609#pullrequestreview-5809622577) - 2026-11-07
 * [Review] [Review on: Update EIP-8282: correct top-up credential wording in Rationale](https://github.com/ethereum/EIPs/pull/12785#pullrequestreview-6154953803) - 2026-12-02
+* [Pull Request] [Update EIP-8483: split constants by role and name validator constants](https://github.com/ethereum/EIPs/pull/12802) - 2026-12-03
+* [Pull Request] [Add EIP: Post-Quantum Consensus Signatures](https://github.com/ethereum/EIPs/pull/12801) - 2026-12-03
+* [Commit] [Update EIP-8483: split constants by role and name validator constants](https://github.com/ethereum/EIPs/commit/edba685d7f9a99910c0b5bb5d8c99ffd58e9f56d) - 2026-12-03
+* [Commit] [Add EIP: Post-Quantum Consensus Signatures](https://github.com/ethereum/EIPs/commit/94433ac718cc93de3a0cc1ce674c019ccd4d1d5f) - 2026-12-03
 ## Q3 2026
 
 

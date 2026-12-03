@@ -181,6 +181,10 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [perf: reuse index_scratch for gloas eligible proposers](https://github.com/ChainSafe/lodestar/pull/10880) - 2026-12-02
 * [Commit] [refactor: always compute unrealized checkpoints in fork choice (#10882)](https://github.com/ChainSafe/lodestar/commit/52f6c9664e7e8a9167ae01db3194bb01e1e25fad) - 2026-12-02
 * [Commit] [perf: reuse index_scratch for gloas eligible proposers (#10880)](https://github.com/ChainSafe/lodestar/commit/fd8d76a39f18c1132bebf94ec674005244132840) - 2026-12-02
+* [Pull Request] [refactor: pull up head state in BeaconChain for FCR](https://github.com/ChainSafe/lodestar/pull/10921) - 2026-12-03
+* [Review] [Review on: refactor: pull up head state in BeaconChain for FCR](https://github.com/ChainSafe/lodestar/pull/10921#pullrequestreview-6169488348) - 2026-12-03
+* [Commit] [fix: count equivocators and drop boost in pre-gloas isHeadWeak/isParentStrong (#10912)](https://github.com/ChainSafe/lodestar/commit/652c9fd492d320b76e9b74f46bc65d4c5c40020f) - 2026-12-03
+* [Commit] [fix: keep includable voluntary exits in op pool (#10915)](https://github.com/ChainSafe/lodestar/commit/87a87da1752527634e38651c881dcd24c7f28472) - 2026-12-03
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

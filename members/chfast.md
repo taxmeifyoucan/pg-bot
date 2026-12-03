@@ -167,6 +167,9 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Issue] [execution/execmodule: TestValidateChainAcceptsPayloadBeyondBatchSize depends on goroutine scheduling (fails with -cpu=1)](https://github.com/erigontech/erigon/issues/27199) - 2026-12-02
 * [Commit] [execution/state: invalidate a field read whose cell a re-run drops (#27103)](https://github.com/erigontech/erigon/commit/65ee2024e061ca3396b5c4c89d8976a3f5417f2f) - 2026-12-02
 * [Commit] [execution/vm: send MODEXP with small exponents and 33-192-byte moduli to evmone (#27057)](https://github.com/erigontech/erigon/commit/37ec9dc2b011bb05a30e248c7109b4cb5768d9e9) - 2026-12-02
+* [Review] [Review on: execution/state: re-version an equal balance write with another status](https://github.com/erigontech/erigon/pull/26784#pullrequestreview-6168964095) - 2026-12-03
+* [Pull Request] [execution/state: publish no storage origin for a contract the tx created](https://github.com/erigontech/erigon/pull/26823) - 2026-12-03
+* [Commit] [execution/state: publish no storage origin for a contract the tx created (#26823)](https://github.com/erigontech/erigon/commit/0094f11822774b23ed51270021d486f30f291134) - 2026-12-03
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8037: add Gary Rong as co-author](https://github.com/ethereum/EIPs/commit/5d012887e611d295d800a2031f6af9119f4f0737) - 2026-10-02
 * [Commit] [Update EIP-8037: add Spencer Taylor-Brown as co-author](https://github.com/ethereum/EIPs/commit/eb9f828d6d80800c9823b34d47b0c8e46e06c463) - 2026-10-02
@@ -369,6 +372,18 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Issue] [Undefined behavior when evmc::bytes32 arrays cross the C API](https://github.com/ipsilon/evmone/issues/1873) - 2026-12-01
 * [Commit] [advanced: Execute with the execution states of the VM context (#1874)](https://github.com/ipsilon/evmone/commit/f46d16df2c6af14af697a200a60880d2ccf23d6c) - 2026-12-02
 * [Commit] [evm: Introduce VM context (#1770)](https://github.com/ipsilon/evmone/commit/2722e281fb251f8d9f6bc5caf670724df39005e2) - 2026-12-02
+* [Pull Request] [evm: Add abort_unless() for API contract violations in all builds](https://github.com/ipsilon/evmone/pull/1884) - 2026-12-03
+* [Review] [Review on: evm: Add abort_unless() for API contract violations in all builds](https://github.com/ipsilon/evmone/pull/1884#pullrequestreview-6172094506) - 2026-12-03
+* [Pull Request] [crypto: Rename ProjPoint to JacobianPoint](https://github.com/ipsilon/evmone/pull/1882) - 2026-12-03
+* [Pull Request] [ci: Run fuzzing on a 4-CPU CircleCI machine and collect its coverage](https://github.com/ipsilon/evmone/pull/1883) - 2026-12-03
+* [Review] [Review on: ci: Run fuzzing on a 4-CPU CircleCI machine and collect its coverage](https://github.com/ipsilon/evmone/pull/1883#pullrequestreview-6170868833) - 2026-12-03
+* [Issue] [test: State tests of the BPO forks get the Osaka or Amsterdam blob parameters](https://github.com/ipsilon/evmone/issues/1881) - 2026-12-03
+* [Issue] [t8n: The hash of a transaction with a chain id over 64 bits is computed from the substituted values](https://github.com/ipsilon/evmone/issues/1880) - 2026-12-03
+* [Issue] [t8n: A legacy transaction with v over 64 bits and no chainId is executed](https://github.com/ipsilon/evmone/issues/1879) - 2026-12-03
+* [Commit] [evm: Add abort_unless() for API contract violations in all builds (#1884)](https://github.com/ipsilon/evmone/commit/455496193705d8f5274a479188fccba59a50e76f) - 2026-12-03
+* [Commit] [crypto: Rename ProjPoint to JacobianPoint (#1882)](https://github.com/ipsilon/evmone/commit/04408c0c882f218c8f5915a77b85e7c96e958860) - 2026-12-03
+* [Commit] [ci: Run fuzzing on a 4-CPU CircleCI machine and collect its coverage (#1883)](https://github.com/ipsilon/evmone/commit/6c755ee16d37e5a145938c0bd58cd3112314920b) - 2026-12-03
+* [Commit] [crypto: Rename ModArith conversions to to_internal() and from_internal() (#1666)](https://github.com/ipsilon/evmone/commit/2dca512a884196c2c6eb897239f2f52ec17592c1) - 2026-12-03
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -397,6 +412,10 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [feat(tests): test SIGNEXTEND from every byte position (#4061)](https://github.com/ethereum/execution-specs/commit/858d77ab144bfb33bdd0f59918f3680272a0b592) - 2026-11-25
 * [Commit] [fix(test-benchmark): compare same-sign operands in the SLT/SGT benchmarks (#4065)](https://github.com/ethereum/execution-specs/commit/dbfd33f3e7ef96102990f54918e0d262f99ef14a) - 2026-11-26
 * [Commit] [feat(tests): test the code size limit from its activation (#4058)](https://github.com/ethereum/execution-specs/commit/088f8b0e4f1d4b60422b8c2d4465db8e98ce25d1) - 2026-11-27
+* [Pull Request] [fix(test-benchmark): benchmark MCOPY with overlapping ranges](https://github.com/ethereum/execution-specs/pull/4122) - 2026-12-03
+* [Pull Request] [fix(test-benchmark): benchmark EXP with chained dense exponents](https://github.com/ethereum/execution-specs/pull/4119) - 2026-12-03
+* [Pull Request] [fix(test-benchmark): benchmark shifts with random values](https://github.com/ethereum/execution-specs/pull/4116) - 2026-12-03
+* [Commit] [fix(test-benchmark): benchmark shifts with random values (#4116)](https://github.com/ethereum/execution-specs/commit/2d92885e23f40070289dbc69a4720d207850428f) - 2026-12-03
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

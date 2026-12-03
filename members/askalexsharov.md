@@ -1494,6 +1494,28 @@ Team: Erigon
 * [Commit] [execution/execmodule: refresh receipts rollback per catch-up commit (#27028)](https://github.com/erigontech/erigon/commit/723a63b1040d60364bea66e6058aa8d19adc51c4) - 2026-12-02
 * [Commit] [execution/state: ApplyWrites skips categories a tx did not write (#26941)](https://github.com/erigontech/erigon/commit/a4ecc53bf7b5db9c143f225b01b85ed044842828) - 2026-12-02
 * [Commit] [db/kv/membatchwithdb: apply and hide DupSort deletions of the overlay (#27117)](https://github.com/erigontech/erigon/commit/0202c6ad4c84a85ea05332e17a3d0cd3c6a30d5b) - 2026-12-02
+* [Pull Request] [db/state: put step first in domain values keys, 60% fewer MDBX pages touched](https://github.com/erigontech/erigon/pull/27249) - 2026-12-03
+* [Review] [Review on: db/state: put step first in domain values keys, 60% fewer MDBX pages touched](https://github.com/erigontech/erigon/pull/27249#pullrequestreview-6168062587) - 2026-12-03
+* [Pull Request] [[r3.9] build, cl/spectest, cmd/evm: remove GOEXPERIMENT=jsonv2](https://github.com/erigontech/erigon/pull/27254) - 2026-12-03
+* [Review] [Review on: cl/phase1/network/services: accept attestations for stall epochs](https://github.com/erigontech/erigon/pull/27135#pullrequestreview-6164201021) - 2026-12-03
+* [Review] [Review on: cl/beacon/handler: serve proposer duties through a chain stall](https://github.com/erigontech/erigon/pull/27136#pullrequestreview-6164237366) - 2026-12-03
+* [Review] [Review on: cl/beacon/handler: serve attester duties through a chain stall](https://github.com/erigontech/erigon/pull/27137#pullrequestreview-6164267613) - 2026-12-03
+* [Review] [Review on: cl/phase1: keep attestation gossip open during a chain stall](https://github.com/erigontech/erigon/pull/27134#pullrequestreview-6164287993) - 2026-12-03
+* [Review] [Review on: rpc/jsonrpc: return empty arrays for an empty fee history](https://github.com/erigontech/erigon/pull/27235#pullrequestreview-6162346017) - 2026-12-03
+* [Review] [Review on: db/state: retire merged history inputs before the inverted index cleanup](https://github.com/erigontech/erigon/pull/27260#pullrequestreview-6165236508) - 2026-12-03
+* [Review] [Review on: execution/state: re-version an equal balance write with another status](https://github.com/erigontech/erigon/pull/26784#pullrequestreview-6162462065) - 2026-12-03
+* [Review] [Review on: cl: mark invalidation fallback heads as optimistic in beacon events](https://github.com/erigontech/erigon/pull/27160#pullrequestreview-6162410088) - 2026-12-03
+* [Review] [Review on: execution/state: publish no storage origin for a contract the tx created](https://github.com/erigontech/erigon/pull/26823#pullrequestreview-6162422617) - 2026-12-03
+* [Commit] [db: `erigon seg compact` add `--db.pagesize` (#27184)](https://github.com/erigontech/erigon/commit/3f676830f06ffea633028e760c89ddadf24f6e4e) - 2026-12-03
+* [Commit] [execution/commitment/v3: fewer allocs in partitioner and deltaParts (#27185)](https://github.com/erigontech/erigon/commit/1a3d747c4e48ca167412e520846805c7fbdac09f) - 2026-12-03
+* [Commit] [rpcdaemon: a stuck filter update no longer blocks subscribes (#27120)](https://github.com/erigontech/erigon/commit/48be549ca2675368c730fd005c661728f909d997) - 2026-12-03
+* [Commit] [execution/commitment/v3: one allocation for a leaf suffix and value (#27178)](https://github.com/erigontech/erigon/commit/07824a79cdf289f133eae7def4c527e90db7c52c) - 2026-12-03
+* [Commit] [cl/phase1/forkchoice, execution, node/app/event, p2p: run timing tests on synctest's fake clock (#27247)](https://github.com/erigontech/erigon/commit/0be725c90686066cf2ccb085312234f367b72a99) - 2026-12-03
+* [Commit] [execution/vm: speed up EVM memory copies above 1 MiB on AMD (#26986)](https://github.com/erigontech/erigon/commit/8ecb2ca71b1a2e3a8bb2de6067be02b96447c539) - 2026-12-03
+* [Commit] [execution/commitment/v2: cut race-test RAM of the whale parity test (#27183)](https://github.com/erigontech/erigon/commit/d198cf1c9aa539b053b169b294c92394af3d6a71) - 2026-12-03
+* [Commit] [execution/cache: cut race-test RAM of the many-round cache tests (#27182)](https://github.com/erigontech/erigon/commit/315b013aa29ac80a851dd698b905c4157292dcfc) - 2026-12-03
+* [Commit] [execution/commitment/nibbles: CommonPrefixLen 8 bytes at a time (#27176)](https://github.com/erigontech/erigon/commit/2f96bed1bbd16b48b6ac31bd2f13bb42659805df) - 2026-12-03
+* [Commit] [execution/commitment: pack and unpack v3 paths 8 nibbles at a time (#27177)](https://github.com/erigontech/erigon/commit/8f836fd71b775c8239cf77fc4da2616caae69ab8) - 2026-12-03
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

@@ -43,6 +43,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [feat: record compressed and uncompressed gossip message sizes](https://github.com/ethpandaops/xatu/pull/1007) - 2026-12-02
 * [Pull Request] [Preserve PQ query API NULL buckets and nanosecond timestamps](https://github.com/ethpandaops/xatu/pull/1001) - 2026-12-01
 * [Pull Request] [fix(sentry): acknowledge OTLP output queue admission](https://github.com/ethpandaops/xatu/pull/1002) - 2026-12-01
+* [Pull Request] [fix(otlp): accept cross-client CL wire 0.5 lifecycles](https://github.com/ethpandaops/xatu/pull/1047) - 2026-12-03
+* [Pull Request] [fix(otlp): accept wire 0.5 CL decode on either side of queue submission](https://github.com/ethpandaops/xatu/pull/1038) - 2026-12-03
 ## Q3 2026
 
 

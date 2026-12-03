@@ -621,6 +621,23 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf(logindex): add SkipTo leapfrog intersection and batched header/receipt prefetching (#16532)](https://github.com/NethermindEth/nethermind/commit/209955c5f100270a6dd6d1c55f55ee3a1e1069db) - 2026-12-02
 * [Commit] [perf(sync): parallelize receipt sync validation and batch eth/69 blooms (#16545)](https://github.com/NethermindEth/nethermind/commit/41562b544f2169ac50a460051e08d14e5e1331be) - 2026-12-02
 * [Commit] [fix(evm): guard null resolved signer in FrameTxSignatureValidator.P256ShapeError (#16548)](https://github.com/NethermindEth/nethermind/commit/3d243eba0d63e0f5f64d8a3f8e7a08028f1cbc08) - 2026-12-01
+* [Review] [Review on: refactor(zkevm): move the OpenVM guest to develop-v2.x.0 and drop the MULMOD division hint](https://github.com/NethermindEth/nethermind/pull/16598#pullrequestreview-6162915349) - 2026-12-03
+* [Review] [Review on: perf(zkevm): compute EXP on the bigint multiplication in the OpenVM guest](https://github.com/NethermindEth/nethermind/pull/16622#pullrequestreview-6170030329) - 2026-12-03
+* [Review] [Review on: perf(zkevm): run RIPEMD-160 calls in the caller](https://github.com/NethermindEth/nethermind/pull/16563#pullrequestreview-6170034118) - 2026-12-03
+* [Pull Request] [perf(rpc): index subscription fan-out by log filter and transaction hash](https://github.com/NethermindEth/nethermind/pull/16567) - 2026-12-03
+* [Pull Request] [perf(tracing): reuse prepared state and JavaScript runtimes across independent calls](https://github.com/NethermindEth/nethermind/pull/16571) - 2026-12-03
+* [Pull Request] [perf(bal): avoid block replays and overlap payload validation](https://github.com/NethermindEth/nethermind/pull/16610) - 2026-12-03
+* [Review] [Review on: perf(bal): avoid block replays and overlap payload validation](https://github.com/NethermindEth/nethermind/pull/16610#pullrequestreview-6163556558) - 2026-12-03
+* [Review] [Review on: fix(rpc): apply precompile state overrides on EIP-7928 blocks in debug and trace calls](https://github.com/NethermindEth/nethermind/pull/16600#pullrequestreview-6162921284) - 2026-12-03
+* [Commit] [perf(producer): build payload improvements incrementally (#16586)](https://github.com/NethermindEth/nethermind/commit/728b52a83be4e5ce49f70410641cc997cdd1976a) - 2026-12-03
+* [Commit] [perf(bal): avoid block replays and overlap payload validation (#16610)](https://github.com/NethermindEth/nethermind/commit/b28b0b0e4a91f4d49412974146b19cd9e22206e9) - 2026-12-03
+* [Commit] [perf(txpool): reuse sender snapshots and cache RPC status counts (#16569)](https://github.com/NethermindEth/nethermind/commit/50991e4a02905dd50dd155c6cece818c96974247) - 2026-12-03
+* [Commit] [perf(rpc): index subscription fan-out by log filter and transaction hash (#16567)](https://github.com/NethermindEth/nethermind/commit/bdbb4419a312a8f82830a8802125c4921f842247) - 2026-12-03
+* [Commit] [perf(tracing): reuse prepared state and JavaScript runtimes across independent calls (#16571)](https://github.com/NethermindEth/nethermind/commit/1fcb1ce16804bf31e768e8e79e3c488afc0341b4) - 2026-12-03
+* [Commit] [fix(network): bound partial RLPx frame buffers and queued snap/1 trie node requests (#16606)](https://github.com/NethermindEth/nethermind/commit/4a1de437c1908c9df687bcad248a4368b97f8a14) - 2026-12-03
+* [Commit] [perf(rpc): read fee history from headers when rewards are omitted (#16572)](https://github.com/NethermindEth/nethermind/commit/9c2021c0344ed571dff03e0b6f0573403daf8514) - 2026-12-03
+* [Commit] [perf(tracing): seed indexed calls and storage ranges from transaction prefixes (#16573)](https://github.com/NethermindEth/nethermind/commit/a47a2192ff3ead19e1658c10e57683100fe7319e) - 2026-12-03
+* [Commit] [perf(consensus): reduce inclusion list validation work (#16579)](https://github.com/NethermindEth/nethermind/commit/bf5d76ba6f1eef3d9e955e1cfe154e5550627b01) - 2026-12-03
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

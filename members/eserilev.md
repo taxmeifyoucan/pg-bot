@@ -74,6 +74,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Pull Request] [Ignore gossip envelopes for payloads already in fork choice](https://github.com/sigp/lighthouse/pull/10722) - 2026-12-02
 * [Pull Request] [Focil frames devnet 0](https://github.com/sigp/lighthouse/pull/10721) - 2026-12-02
 * [Pull Request] [Don't penalize peers for gossip blocks with bad state root](https://github.com/sigp/lighthouse/pull/10720) - 2026-12-02
+* [Review] [Review on: Ignore equivocating partial data column headers](https://github.com/sigp/lighthouse/pull/10717#pullrequestreview-6168753515) - 2026-12-03
+* [Review] [Review on: Sync: Check Gloas columns for correct slot](https://github.com/sigp/lighthouse/pull/10707#pullrequestreview-6169588473) - 2026-12-03
+* [Review] [Review on: Extend Gloas test coverage for data-column gossip validation and fetch-blobs](https://github.com/sigp/lighthouse/pull/10627#pullrequestreview-6169185034) - 2026-12-03
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

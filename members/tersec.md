@@ -125,6 +125,16 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: return one blob per requested versioned hash in getBlobs](https://github.com/status-im/nimbus-eth2/pull/9480#pullrequestreview-6157229922) - 2026-12-02
 * [Review] [Review on: Serve DataColumnSidecarsByRange in (slot, column_index) order](https://github.com/status-im/nimbus-eth2/pull/9490#pullrequestreview-6156203814) - 2026-12-02
 * [Review] [Review on: fixes](https://github.com/status-im/nimbus-eth2/pull/9501#pullrequestreview-6155969414) - 2026-12-02
+* [Review] [Review on: Serve light client updates for consecutive periods only](https://github.com/status-im/nimbus-eth2/pull/9505#pullrequestreview-6162666696) - 2026-12-03
+* [Review] [Review on: Key data column first-seen check by slot, proposer and index](https://github.com/status-im/nimbus-eth2/pull/9510#pullrequestreview-6162646487) - 2026-12-03
+* [Review] [Review on: Keep slashing protection for an imported key whose source exceeds its target](https://github.com/status-im/nimbus-eth2/pull/9507#pullrequestreview-6162658382) - 2026-12-03
+* [Review] [Review on: Keep a maximum source epoch of 0 when importing slashing protection](https://github.com/status-im/nimbus-eth2/pull/9506#pullrequestreview-6162660923) - 2026-12-03
+* [Review] [Review on: Keep BLS to execution changes seen when the pool drops them](https://github.com/status-im/nimbus-eth2/pull/9511#pullrequestreview-6162634905) - 2026-12-03
+* [Review] [Review on: Return the whole slashing reward of the proposer from slash_validator](https://github.com/status-im/nimbus-eth2/pull/9508#pullrequestreview-6162654536) - 2026-12-03
+* [Pull Request] [target Nim 2.4.x as next Nim version](https://github.com/status-im/nimbus-eth2/pull/9532) - 2026-12-03
+* [Pull Request] [rm inclusion list pool](https://github.com/status-im/nimbus-eth2/pull/9531) - 2026-12-03
+* [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6162672992) - 2026-12-03
+* [Review] [Review on: Use fork-time dependent root for Gloas fork epoch PTC duties](https://github.com/status-im/nimbus-eth2/pull/9500#pullrequestreview-6162669614) - 2026-12-03
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

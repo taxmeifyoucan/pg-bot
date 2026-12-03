@@ -71,6 +71,14 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Load spec test states in place](https://github.com/status-im/nimbus-eth2/pull/9496) - 2026-11-30
 * [Review] [Review on: Load spec test states in place](https://github.com/status-im/nimbus-eth2/pull/9496#pullrequestreview-6151289180) - 2026-12-02
 * [Pull Request] [Look up finalized blocks at or before a slot with one query](https://github.com/status-im/nimbus-eth2/pull/9502) - 2026-12-02
+* [Pull Request] [Don't request status roots at or before our finality](https://github.com/status-im/nimbus-eth2/pull/9534) - 2026-12-03
+* [Pull Request] [Require 0x hex in network config files](https://github.com/status-im/nimbus-eth2/pull/9533) - 2026-12-03
+* [Pull Request] [Reject malformed hex in command line and config file values](https://github.com/status-im/nimbus-eth2/pull/9530) - 2026-12-03
+* [Review] [Review on: Storage for blinded envelope](https://github.com/status-im/nimbus-eth2/pull/9454#pullrequestreview-6176736789) - 2026-12-03
+* [Pull Request] [Switch state fork in getState with plain constructor](https://github.com/status-im/nimbus-eth2/pull/9519) - 2026-12-03
+* [Pull Request] [Don't request the genesis block by root](https://github.com/status-im/nimbus-eth2/pull/9529) - 2026-12-03
+* [Pull Request] [Require 0x hex in REST parameters and slashing interchange](https://github.com/status-im/nimbus-eth2/pull/9520) - 2026-12-03
+* [Pull Request] [Avoid state copies from a ref in tests](https://github.com/status-im/nimbus-eth2/pull/9517) - 2026-12-03
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -103,6 +111,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Add EIP: SSZ Keccak Merkleization (#12774)](https://github.com/ethereum/EIPs/commit/93a956de60046a8d26f3920b4aba3c73df6d9781) - 2026-11-30
 * [Commit] [Update EIP-7495: Move to Last Call (#12777)](https://github.com/ethereum/EIPs/commit/5502c342ea7455afb38fcdd6a2980464c80ce07f) - 2026-11-30
 * [Commit] [Update EIP-7916: Move to Last Call (#12778)](https://github.com/ethereum/EIPs/commit/544d66abcd69af060e0c9fa1cfbb45cdbababeb6) - 2026-11-30
+* [Review] [Review on: Update EIP-7594: Fix typo](https://github.com/ethereum/EIPs/pull/10359#pullrequestreview-6169920902) - 2026-12-03
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

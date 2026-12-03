@@ -37,6 +37,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Pull Request] [Address interface drift on graal static libs](https://github.com/besu-eth/besu-native/pull/332) - 2026-12-02
 * [Pull Request] [Remove constantine from build](https://github.com/besu-eth/besu-native/pull/331) - 2026-12-02
+* [Commit] [address interface drift on graal static libs (#332)](https://github.com/besu-eth/besu-native/commit/6c0abd78e07405bc7e6f03b4d8d1b1fd97dc4f85) - 2026-12-03
+* [Commit] [remove constantine from the besu-native build (#331)](https://github.com/besu-eth/besu-native/commit/ddb4a14638bbdd4f870ef6df54b902a8ce8dced6) - 2026-12-03
 ## Q3 2026
 
 
