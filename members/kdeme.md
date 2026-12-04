@@ -183,6 +183,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [engine_api: older newPayload and getPayloadV3 reject payloads of a la… (#5245)](https://github.com/status-im/nimbus-eth1/commit/b2b4c8c7b85c3a7f14c0222aa9fd56e21bf291ad) - 2026-12-02
 * [Pull Request] [eth: limit transactions and hashes per tx gossip message](https://github.com/status-im/nimbus-eth1/pull/5253) - 2026-12-03
 * [Pull Request] [eth: add tx gossip metrics](https://github.com/status-im/nimbus-eth1/pull/5250) - 2026-12-03
+* [Review] [Review on: Return false for a block proof whose epoch or slot is out of range](https://github.com/status-im/nimbus-eth1/pull/5254#pullrequestreview-6185947279) - 2026-12-04
+* [Pull Request] [eth: skip pooled transactions before queuing a Transactions packet](https://github.com/status-im/nimbus-eth1/pull/5256) - 2026-12-04
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22
@@ -192,6 +194,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 [ethereum/portal-network-specs](https://github.com/ethereum/portal-network-specs)
 * [Review] [Review on: Fix relative links in legacy specs and the uTP link](https://github.com/ethereum/portal-network-specs/pull/417#pullrequestreview-5626026347) - 2026-10-23
 * [Review] [Review on: jsonrpc: fix hexString and uint256 patterns](https://github.com/ethereum/portal-network-specs/pull/419#pullrequestreview-6014220467) - 2026-11-22
+* [Review] [Review on: Add the Gloas proof of HistoricalSummariesWithProof](https://github.com/ethereum/portal-network-specs/pull/420#pullrequestreview-6185940278) - 2026-12-04
 ## Q3 2026
 
 

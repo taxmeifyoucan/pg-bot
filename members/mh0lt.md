@@ -45,6 +45,7 @@ Team: Erigon
 * [Commit] [execution: wire BlockState through taskVersion and IntraBlockState (state separation 3/6) (#27224)](https://github.com/erigontech/erigon/commit/b9167455c428c27803542c73e181d1cf6a201683) - 2026-12-03
 * [Commit] [execution: introduce BlockState store owned by the block executor (state separation 2/6) (#27223)](https://github.com/erigontech/erigon/commit/be46e700ea24fc3e23623abab0451bc144575770) - 2026-12-03
 * [Commit] [execution/state: bind the block version map at construction (state separation 1/6) (#27219)](https://github.com/erigontech/erigon/commit/0348dde5ab277b812d3640d241a39242b6337dbe) - 2026-12-03
+* [Commit] [docs: pending block processing (pre-confirmations) design proposal (#27132)](https://github.com/erigontech/erigon/commit/f606e303505db67ccfabffc2e33a56e043c87564) - 2026-12-04
 ## Q3 2026
 
 

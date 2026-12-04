@@ -110,6 +110,7 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Pull Request] [Require bids to match proposer preferences on selection](https://github.com/ethereum/consensus-specs/pull/5916) - 2026-12-02
 
 * [Review] [Review on: Require bids to match proposer preferences on selection](https://github.com/ethereum/consensus-specs/pull/5916#pullrequestreview-6163904728) - 2026-12-03
+* [Commit] [Require bids to match proposer preferences on selection (#5916)](https://github.com/ethereum/consensus-specs/commit/d84f72633aaace82e17f1bc638b074c33625b464) - 2026-12-03
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504) - 2026-12-02
 * [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6164584464) - 2026-12-03

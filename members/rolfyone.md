@@ -330,6 +330,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Pull Request] [Derive PQ validator keys from a mnemonic with ERC-8517](https://github.com/Consensys-Incorporated/teku/pull/11848) - 2026-12-02
 * [Commit] [Make OtlpTelemetryEventsTest deterministic (#11864)](https://github.com/Consensys-Incorporated/teku/commit/7ebd3225f26697b1f1eca85ddfae0fd20fa6f402) - 2026-12-03
 * [Commit] [Remove dead clause from interchange version check (#11806)](https://github.com/Consensys-Incorporated/teku/commit/5a5aa291928fb9678ddf66beb4e7be170515df2b) - 2026-12-03
+* [Review] [Review on: Add the schema-aware state diff engine and versioned codec](https://github.com/Consensys-Incorporated/teku/pull/11866#pullrequestreview-6184823772) - 2026-12-04
+* [Review] [Review on: add gossip data column sidecar test executor](https://github.com/Consensys-Incorporated/teku/pull/11824#pullrequestreview-6181776529) - 2026-12-04
+* [Pull Request] [Serve list config values and skip light client data under PQ](https://github.com/Consensys-Incorporated/teku/pull/11874) - 2026-12-04
+* [Review] [Review on: Load ERC-8519 PQ keystores from --validator-keys](https://github.com/Consensys-Incorporated/teku/pull/11873#pullrequestreview-6180570642) - 2026-12-03
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

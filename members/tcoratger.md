@@ -398,6 +398,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Update EIP-7778: state the EIP-3529 refund cap in the user formula](https://github.com/ethereum/EIPs/pull/12800) - 2026-12-03
 * [Pull Request] [Update EIP-8282: Use the EIP-8037 system call gas limit](https://github.com/ethereum/EIPs/pull/12796) - 2026-12-03
 * [Pull Request] [Update EIP-7997: Say short calldata halts out of gas](https://github.com/ethereum/EIPs/pull/12795) - 2026-12-03
+* [Pull Request] [Update EIP-7805: Check bid IL bits on the bid's parent branch](https://github.com/ethereum/EIPs/pull/12806) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5461324537) - 2026-10-08
 
@@ -439,6 +440,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Skip unknown indices in get_validators_custody_requirement](https://github.com/ethereum/consensus-specs/pull/5918) - 2026-12-03
 * [Pull Request] [Fix weak subjectivity check for a state at the epoch start](https://github.com/ethereum/consensus-specs/pull/5920) - 2026-12-03
 * [Commit] [Skip unknown indices in get_validators_custody_requirement (#5918)](https://github.com/ethereum/consensus-specs/commit/029d4c8c8af013371d7504862517b7f99787ef19) - 2026-12-03
+* [Pull Request] [Allow gaps in light client updates by range](https://github.com/ethereum/consensus-specs/pull/5928) - 2026-12-04
+* [Pull Request] [Read dependent root below the anchor from its state](https://github.com/ethereum/consensus-specs/pull/5926) - 2026-12-04
+* [Pull Request] [Specify the ssz_snappy encoding of a zero-length payload](https://github.com/ethereum/consensus-specs/pull/5925) - 2026-12-04
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add examples for forkchoiceUpdatedV4/V5 and newPayloadV6](https://github.com/ethereum/execution-apis/pull/1007) - 2026-11-21
 * [Pull Request] [Engine: fix the case of inclusionListTransactions in bogota.md](https://github.com/ethereum/execution-apis/pull/1006) - 2026-11-21
@@ -506,6 +510,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [callTracer: which frame reports an EIP-7708 transfer log?](https://github.com/ethereum/execution-apis/issues/1050) - 2026-12-02
 * [Pull Request] [Bound default block numbers and times of eth_simulateV1 to uint64](https://github.com/ethereum/execution-apis/pull/1055) - 2026-12-02
 * [Pull Request] [Define the eth_feeHistory reward percentile exactly](https://github.com/ethereum/execution-apis/pull/1054) - 2026-12-02
+* [Pull Request] [debug: fix the callTracer examples of trace.yaml](https://github.com/ethereum/execution-apis/pull/1058) - 2026-12-04
+* [Pull Request] [debug: drop the logs of every failed callTracer frame](https://github.com/ethereum/execution-apis/pull/1057) - 2026-12-04
+* [Pull Request] [eth: reject getStorageValues requests without storage keys](https://github.com/ethereum/execution-apis/pull/1056) - 2026-12-04
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [fix(tests): allow ACCEPTED for the resent payload in out_of_order_payload_delivery](https://github.com/ethereum/execution-specs/pull/4045) - 2026-11-21
 * [Issue] [BLOBBASEFEE is unspecified when the blob base fee is 2**256 or more](https://github.com/ethereum/execution-specs/issues/4044) - 2026-11-20
@@ -533,6 +540,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Caplin: blobs endpoint returns duplicate blobs when a block repeats a KZG commitment](https://github.com/erigontech/erigon/issues/26833) - 2026-11-25
 * [Pull Request] [rpc/jsonrpc, rpc/rpchelper: return null for unresolved safe and finalized blocks](https://github.com/erigontech/erigon/pull/27237) - 2026-12-02
 * [Pull Request] [rpc/jsonrpc: zero the blob base fee in eth_simulateV1 without validation](https://github.com/erigontech/erigon/pull/27238) - 2026-12-02
+* [Pull Request] [rpc/jsonrpc: accept short storage keys in eth_getStorageValues](https://github.com/erigontech/erigon/pull/27297) - 2026-12-04
+* [Review] [Review on: rpc/jsonrpc: accept short storage keys in eth_getStorageValues](https://github.com/erigontech/erigon/pull/27297#pullrequestreview-6188239735) - 2026-12-04
+* [Review] [Review on: execution/engineapi: return null from engine_getBlobsV2 and V3 while syncing](https://github.com/erigontech/erigon/pull/27269#pullrequestreview-6188184030) - 2026-12-04
+* [Commit] [rpc/jsonrpc: return empty arrays for an empty fee history (#27235)](https://github.com/erigontech/erigon/commit/bc09e0d909d7901b95711365c5432ac1bef13e1c) - 2026-12-04
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
@@ -542,16 +553,24 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: eth/catalyst: return null from engine_getBlobsV2 and V3 while syncing](https://github.com/ethereum/go-ethereum/pull/36294#pullrequestreview-6175134795) - 2026-12-03
 * [Pull Request] [beacon/types: verify light client payload headers per block fork](https://github.com/ethereum/go-ethereum/pull/36289) - 2026-12-03
 * [Pull Request] [beacon/light: verify sync committee signatures under the signature slot fork](https://github.com/ethereum/go-ethereum/pull/36288) - 2026-12-03
+* [Pull Request] [eth/protocols/eth: keep complete receipt lists on empty continuation](https://github.com/ethereum/go-ethereum/pull/36309) - 2026-12-04
+* [Pull Request] [internal/ethapi: accept short storage keys in eth_getStorageValues](https://github.com/ethereum/go-ethereum/pull/36304) - 2026-12-04
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/NethermindEth/nethermind/issues/16255) - 2026-11-21
 
 * [Pull Request] [fix(evm): saturate the pre-EIP-2565 MODEXP price instead of wrapping](https://github.com/NethermindEth/nethermind/pull/16471) - 2026-11-28
 * [Issue] [System calls leave an empty precompile account after a zero-value CALL (EIP-158 off in system transactions)](https://github.com/NethermindEth/nethermind/issues/16497) - 2026-11-29
 * [Pull Request] [Snap sync: accept an account range proof of absence](https://github.com/NethermindEth/nethermind/pull/16630) - 2026-12-03
+* [Pull Request] [fix(tracing): decode callTracer revert reasons from the revert data](https://github.com/NethermindEth/nethermind/pull/16638) - 2026-12-04
+* [Review] [Review on: fix(tracing): decode callTracer revert reasons from the revert data](https://github.com/NethermindEth/nethermind/pull/16638#pullrequestreview-6188300131) - 2026-12-04
+* [Review] [Review on: fix(simulate): use a zero blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/16603#pullrequestreview-6175392808) - 2026-12-03
+* [Pull Request] [fix(network): accept an empty eth/70 receipts continuation as no data](https://github.com/NethermindEth/nethermind/pull/16636) - 2026-12-04
+* [Commit] [fix(evm): saturate the pre-EIP-2565 MODEXP price instead of wrapping (#16471)](https://github.com/NethermindEth/nethermind/commit/1ab77b10c1d54c39e6c2513c1debe7fa2691d32f) - 2026-12-04
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 
 * [Pull Request] [Return false for a block proof whose epoch or slot is out of range](https://github.com/status-im/nimbus-eth1/pull/5254) - 2026-12-03
+* [Commit] [Return false for a block proof whose epoch or slot is out of range (#5254)](https://github.com/status-im/nimbus-eth1/commit/a48ab3509ce428724ccd5f9c28d689b1eef01e92) - 2026-12-04
 [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
 * [Issue] [Builder bid signature and parent hash are not verified](https://github.com/ChainSafe/lodestar/issues/10709) - 2026-11-22
 
@@ -571,6 +590,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [fix: return slashing protection data only for deleted or not_active keys (#10924)](https://github.com/ChainSafe/lodestar/commit/06e42737f0653006321b9c5fdd3559b64dea4e2b) - 2026-12-03
 * [Commit] [fix: reject gossip blocks whose parent conflicts with finalization (#10913)](https://github.com/ChainSafe/lodestar/commit/32dccbc012762f85853d8aa4716aa154125f3605) - 2026-12-03
 * [Commit] [fix: reject the zero fee recipient in the keymanager API (#10925)](https://github.com/ChainSafe/lodestar/commit/9389657295ee4880312e93b391e1cfc8b0635f17) - 2026-12-03
+* [Pull Request] [fix: apply the `slot=0` filter of block headers with a parent root](https://github.com/ChainSafe/lodestar/pull/10969) - 2026-12-04
+* [Commit] [fix: apply the `slot=0` filter of block headers with a parent root (#10969)](https://github.com/ChainSafe/lodestar/commit/cb75242aef9f4834ef9a9e7fbd2a8d91e90cba0a) - 2026-12-04
+* [Commit] [fix: era file name at the capella fork boundary (#10909)](https://github.com/ChainSafe/lodestar/commit/8d892176dcaec66668f717bef64fc856ef7e0c2a) - 2026-12-03
 [grandinetech/grandine](https://github.com/grandinetech/grandine)
 * [Issue] [PTC duties at the Gloas fork epoch: dependent_root and availability](https://github.com/grandinetech/grandine/issues/1065) - 2026-11-22
 
@@ -593,6 +615,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Advance the attestation target state to the target epoch](https://github.com/grandinetech/grandine/pull/1099) - 2026-12-03
 * [Pull Request] [Leave out slashings of validators already slashed in the same block](https://github.com/grandinetech/grandine/pull/1098) - 2026-12-02
 * [Issue] [Slasher pruning deletes the wrong rows: delete_range over little-endian epoch keys](https://github.com/grandinetech/grandine/issues/1109) - 2026-12-03
+* [Pull Request] [Pack previous-epoch attestations until the end of the next epoch](https://github.com/grandinetech/grandine/pull/1110) - 2026-12-04
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 
@@ -634,6 +657,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Keymanager DELETE can return slashing data before an in-flight proposal is recorded](https://github.com/status-im/nimbus-eth2/issues/9521) - 2026-12-03
 * [Issue] [--weak-subjectivity-checkpoint fails a doAssert for every valid checkpoint](https://github.com/status-im/nimbus-eth2/issues/9518) - 2026-12-03
 * [Issue] [Fulu: sample max(SAMPLES_PER_SLOT, custody_group_count) custody groups](https://github.com/status-im/nimbus-eth2/issues/9512) - 2026-12-03
+* [Pull Request] [Drop the period-after committee from sync subnets at a period start](https://github.com/status-im/nimbus-eth2/pull/9548) - 2026-12-04
+* [Pull Request] [Implement the parent_root filter of getBlockHeaders](https://github.com/status-im/nimbus-eth2/pull/9542) - 2026-12-04
+* [Issue] [Fulu action tracker predicts next-epoch proposers from an unadvanced head state](https://github.com/status-im/nimbus-eth2/issues/9546) - 2026-12-04
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/Consensys-Incorporated/teku/issues/11749) - 2026-11-25
 * [Issue] [Gloas: replace the first-bid-per-builder gossip rule with the builder bid limit](https://github.com/Consensys-Incorporated/teku/issues/11748) - 2026-11-25
@@ -657,6 +683,11 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Reject gossiped sidecars whose parent block is known invalid (#11863)](https://github.com/Consensys-Incorporated/teku/commit/1b777fb26e9a8ef443e9e0e30ef4ea0c6c578e35) - 2026-12-03
 * [Commit] [Answer DataColumnSidecarsByRange requests with no columns with an empty response (#11833)](https://github.com/Consensys-Incorporated/teku/commit/a42c4fce3807162f8bbf566ab6a8896059881159) - 2026-12-03
 * [Commit] [Advance the validator index cache by the scanned state, not the cache size (#11846)](https://github.com/Consensys-Incorporated/teku/commit/3f4eee60c8f608bf4bd85d0a5059f87bdb6502b5) - 2026-12-03
+* [Pull Request] [Clear cached effective balances when a validator is slashed](https://github.com/Consensys-Incorporated/teku/pull/11878) - 2026-12-04
+* [Pull Request] [Apply the parent_root filter of GET /eth/v1/beacon/headers](https://github.com/Consensys-Incorporated/teku/pull/11876) - 2026-12-04
+* [Issue] [Effective-balance list cache is not cleared when a validator is slashed](https://github.com/Consensys-Incorporated/teku/issues/11877) - 2026-12-04
+* [Issue] [GET /eth/v1/beacon/headers ignores parent_root and returns an empty list](https://github.com/Consensys-Incorporated/teku/issues/11875) - 2026-12-04
+* [Commit] [Size the attester slashing seen set for the largest slashing (#11857)](https://github.com/Consensys-Incorporated/teku/commit/abafb8e4baee2efdcb5844a71e0c460ee4131da0) - 2026-12-04
 [sigp/lighthouse](https://github.com/sigp/lighthouse)
 * [Issue] [Checkpoint sync stores empty data column sidecars for a Fulu anchor given an empty blob list](https://github.com/sigp/lighthouse/issues/10660) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/sigp/lighthouse/issues/10663) - 2026-11-25
@@ -672,6 +703,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Light client finality update gossip skips the finalized-slot IGNORE rule](https://github.com/sigp/lighthouse/issues/10676) - 2026-11-28
 * [Pull Request] [Return no light client updates for a range past the last period](https://github.com/sigp/lighthouse/pull/10726) - 2026-12-02
 * [Pull Request] [Serve light client updates for consecutive periods only](https://github.com/sigp/lighthouse/pull/10725) - 2026-12-02
+* [Pull Request] [Read Gloas fork epoch PTCs from the attested block's state](https://github.com/sigp/lighthouse/pull/10753) - 2026-12-04
+* [Pull Request] [Only return a child of parent_root from the headers endpoint](https://github.com/sigp/lighthouse/pull/10747) - 2026-12-04
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [Pre-Electra weak subjectivity period: the max with the top-up epochs can exceed the attack time](https://github.com/OffchainLabs/prysm/issues/17935) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/OffchainLabs/prysm/issues/17934) - 2026-11-25
@@ -705,6 +738,22 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Electra attestation with nonzero data.index is ignored, not rejected, when the voted block is unknown](https://github.com/OffchainLabs/prysm/issues/17972) - 2026-12-03
 * [Issue] [PeerDAS: columns published on fewer subnets than subscribed, and custody count advertised late, after a custody increase](https://github.com/OffchainLabs/prysm/issues/17970) - 2026-12-03
 * [Commit] [Process proposer slashings first in block rewards (#17965)](https://github.com/OffchainLabs/prysm/commit/f954460babda2f4df2259a76abf618561785fba7) - 2026-12-03
+* [Pull Request] [Reject committee requests beyond the next epoch of the state](https://github.com/OffchainLabs/prysm/pull/17997) - 2026-12-04
+* [Pull Request] [Register next-period sync subnets relative to the current epoch](https://github.com/OffchainLabs/prysm/pull/17995) - 2026-12-04
+* [Pull Request] [Consider a light client update only when its signature slot is in its attested period](https://github.com/OffchainLabs/prysm/pull/17963) - 2026-12-04
+* [Review] [Review on: Compute block rewards on the parent's post-state](https://github.com/OffchainLabs/prysm/pull/17967#pullrequestreview-6188163265) - 2026-12-04
+* [Pull Request] [Apply epoch updates before computing attestation rewards](https://github.com/OffchainLabs/prysm/pull/17966) - 2026-12-04
+* [Pull Request] [Report the finalized block's optimistic status in finalized_checkpoint events](https://github.com/OffchainLabs/prysm/pull/17991) - 2026-12-04
+* [Pull Request] [Apply the slot filter of GetBlockHeaders together with parent_root](https://github.com/OffchainLabs/prysm/pull/17989) - 2026-12-04
+* [Pull Request] [Credit the sync aggregate proposer reward per participating seat](https://github.com/OffchainLabs/prysm/pull/17964) - 2026-12-04
+* [Issue] [Committees endpoint answers epochs beyond the state's shuffling lookahead](https://github.com/OffchainLabs/prysm/issues/17996) - 2026-12-04
+* [Issue] [Sync committee duties register next-period subnets one period too far](https://github.com/OffchainLabs/prysm/issues/17994) - 2026-12-04
+* [Issue] [finalized_checkpoint event reports the head's execution_optimistic instead of the finalized block's](https://github.com/OffchainLabs/prysm/issues/17990) - 2026-12-04
+* [Issue] [GET /eth/v1/beacon/headers ignores slot when parent_root is given](https://github.com/OffchainLabs/prysm/issues/17988) - 2026-12-04
+* [Commit] [Consider a light client update only when its signature slot is in its attested period (#17963)](https://github.com/OffchainLabs/prysm/commit/c05d069f999dde17c34d2d37c54237fcad79f00d) - 2026-12-04
+* [Commit] [Refuse the zero fee recipient in the keymanager API (#17984)](https://github.com/OffchainLabs/prysm/commit/8862d58cae847cc08055954556ace1551bb736ff) - 2026-12-04
+* [Commit] [Apply epoch updates before computing attestation rewards (#17966)](https://github.com/OffchainLabs/prysm/commit/12628a5098486e634c775a29413fc428a80c1e0b) - 2026-12-04
+* [Commit] [Credit the sync aggregate proposer reward per participating seat (#17964)](https://github.com/OffchainLabs/prysm/commit/762e9169a4a1d3231589c0ac91313ac0cd59e647) - 2026-12-04
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
@@ -721,6 +770,17 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Treat getPayloadBodiesByRange start and count as unsigned](https://github.com/besu-eth/besu/pull/12134) - 2026-12-02
 * [Commit] [Reject range proofs whose first key precedes the start key (#12126)](https://github.com/besu-eth/besu/commit/0a250b922cd2cb82edeb76726b0d0aef10a8626f) - 2026-12-03
 * [Commit] [Return -38003 for fcU V4 attributes without slotNumber or targetGasLimit (#12076)](https://github.com/besu-eth/besu/commit/be87c3a1201726b8a0e2efba00133da4263c8820) - 2026-12-03
+* [Pull Request] [Read the eth_simulateV1 difficulty override as a hex quantity](https://github.com/besu-eth/besu/pull/12178) - 2026-12-04
+* [Review] [Review on: Treat getPayloadBodiesByRange start and count as unsigned](https://github.com/besu-eth/besu/pull/12134#pullrequestreview-6188365762) - 2026-12-04
+* [Pull Request] [Reject negative numbers for getPayloadBodiesByRange start and count](https://github.com/besu-eth/besu/pull/12177) - 2026-12-04
+* [Pull Request] [Omit callTracer revertReason for undecodable root CREATE reverts](https://github.com/besu-eth/besu/pull/12172) - 2026-12-04
+* [Pull Request] [Keep NEIGHBORS packets within 1280 bytes](https://github.com/besu-eth/besu/pull/12147) - 2026-12-03
+* [Pull Request] [Compare eth/69 block range numbers as unsigned](https://github.com/besu-eth/besu/pull/12171) - 2026-12-04
+* [Pull Request] [Return null latestValidHash on a versioned hashes mismatch](https://github.com/besu-eth/besu/pull/12132) - 2026-12-04
+* [Issue] [eth/70 receipt download keeps a partial receipt list after the completed list fails the receipts root](https://github.com/besu-eth/besu/issues/12170) - 2026-12-04
+* [Commit] [fix: include the blob gas cost in the 2^256 upfront cost check (#12077)](https://github.com/besu-eth/besu/commit/31385c3d5cabbee99b196b86842670efd647b3dc) - 2026-12-04
+* [Commit] [Treat getPayloadBodiesByRange start and count as unsigned (#12134)](https://github.com/besu-eth/besu/commit/abca8d1764e24412248b46573966b75d2cb99fb8) - 2026-12-04
+* [Commit] [Return null latestValidHash on a versioned hashes mismatch (#12132)](https://github.com/besu-eth/besu/commit/2fca168e33f4bcbc1e21c703b29a425f68e5f041) - 2026-12-04
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
 * [Commit] [fix(engine): require targetGasLimit in fcU V4 attributes (#28839)](https://github.com/paradigmxyz/reth/commit/c962e252e1ed9cc5c5dd1ffaba75e480e9a96b89) - 2026-11-29
@@ -738,9 +798,12 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [e2store: reject an entry whose data ends before its length](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4465) - 2026-12-03
 * [Pull Request] [e2store: count era1 block index offsets from the index entry](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4464) - 2026-12-03
 
+* [Pull Request] [Blob network wrapper version (tx)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4468) - 2026-12-04
+* [Pull Request] [Authorization recovery bounds (util)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4467) - 2026-12-04
 [ethereum/portal-network-specs](https://github.com/ethereum/portal-network-specs)
 * [Pull Request] [Add the Gloas proof of HistoricalSummariesWithProof](https://github.com/ethereum/portal-network-specs/pull/420) - 2026-12-03
 
+* [Commit] [Add the Gloas proof of HistoricalSummariesWithProof (#420)](https://github.com/ethereum/portal-network-specs/commit/d0d6678904c6ef9547e5183ecbf5aabea602bd62) - 2026-12-04
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Keep the yamux send window an unsigned 32-bit quantity](https://github.com/libp2p/jvm-libp2p/pull/558) - 2026-12-03
 * [Pull Request] [Drop the previous IP of a reconnecting peer from the P6 colocation set](https://github.com/libp2p/jvm-libp2p/pull/557) - 2026-12-03
@@ -749,6 +812,11 @@ Github: [@tcoratger](https://github.com/tcoratger)
 
 [crate-crypto/rust-eth-kzg](https://github.com/crate-crypto/rust-eth-kzg)
 * [Pull Request] [fix: truncate the recovered polynomial like the spec](https://github.com/crate-crypto/rust-eth-kzg/pull/436) - 2026-12-03
+
+[ethereumjs/ultralight](https://github.com/ethereumjs/ultralight)
+* [Pull Request] [Set the ephemeral header payload limit to 256](https://github.com/ethereumjs/ultralight/pull/799) - 2026-12-03
+* [Pull Request] [Return false for proof slots outside the historical roots and summaries](https://github.com/ethereumjs/ultralight/pull/798) - 2026-12-03
+* [Pull Request] [Reject post-Capella headers whose proof does not verify](https://github.com/ethereumjs/ultralight/pull/797) - 2026-12-03
 ## Q3 2026
 
 

@@ -63,6 +63,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Commit] [Update CHANGELOG after 26.11.1 release (#11801)](https://github.com/Consensys-Incorporated/teku/commit/49f700f3f387f90599f699f15c579c392f07dcb7) - 2026-11-30
 * [Pull Request] [Score invalid messages on every gossip topic](https://github.com/Consensys-Incorporated/teku/pull/11835) - 2026-12-02
 * [Review] [Review on: Reject Builder API bids from a builder the parent payload exits](https://github.com/Consensys-Incorporated/teku/pull/11812#pullrequestreview-6148861828) - 2026-12-02
+* [Pull Request] [Reject Builder API bids from a builder the parent payload exits](https://github.com/Consensys-Incorporated/teku/pull/11812) - 2026-12-04
+* [Commit] [Reject Builder API bids from a builder the parent payload exits (#11812)](https://github.com/Consensys-Incorporated/teku/commit/aaf869a27e393217fe1a205c03f3025fd86f9f72) - 2026-12-04
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

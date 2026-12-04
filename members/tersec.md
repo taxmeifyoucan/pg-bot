@@ -135,6 +135,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [rm inclusion list pool](https://github.com/status-im/nimbus-eth2/pull/9531) - 2026-12-03
 * [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6162672992) - 2026-12-03
 * [Review] [Review on: Use fork-time dependent root for Gloas fork epoch PTC duties](https://github.com/status-im/nimbus-eth2/pull/9500#pullrequestreview-6162669614) - 2026-12-03
+* [Review] [Review on: Compute validator custody requirement from effective balances](https://github.com/status-im/nimbus-eth2/pull/9513#pullrequestreview-6188784637) - 2026-12-04
+* [Pull Request] [Revert "Don't request the genesis block by root"](https://github.com/status-im/nimbus-eth2/pull/9541) - 2026-12-04
+* [Review] [Review on: fixes](https://github.com/status-im/nimbus-eth2/pull/9501#pullrequestreview-6186625235) - 2026-12-04
+* [Pull Request] [Revert "Don't request status roots at or before our finality"](https://github.com/status-im/nimbus-eth2/pull/9540) - 2026-12-04
+* [Pull Request] [rm INCLUSION_LIST_DUE_BPS from TimeParams](https://github.com/status-im/nimbus-eth2/pull/9538) - 2026-12-04
+* [Pull Request] [rm inclusion list helpers](https://github.com/status-im/nimbus-eth2/pull/9535) - 2026-12-04
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

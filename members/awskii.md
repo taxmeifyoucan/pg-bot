@@ -871,6 +871,36 @@ Team: Erigon
 * [Commit] [db/snapshotsync: keep the root erigondb.toml under --snap.download.to.block (#27243)](https://github.com/erigontech/erigon/commit/198f8cecb9e71086495a9fe38852b923ccfb95c6) - 2026-12-03
 * [Commit] [cl/blobfetch: redact inner HTTP error text that can echo the API key (#27008)](https://github.com/erigontech/erigon/commit/1db8d38624bc9478fdb140f702d88add495cbcd7) - 2026-12-03
 * [Commit] [cmd, db/state: select the commitment trie from file names, refuse chaindata of the other trie (#27175)](https://github.com/erigontech/erigon/commit/247a9e17fd929e46e72296079d2f231264bed7b3) - 2026-12-03
+* [Review] [Review on: cl, execution: validate blob gas used in headers and payloads](https://github.com/erigontech/erigon/pull/27204#pullrequestreview-6184843334) - 2026-12-04
+* [Review] [Review on: [r3.8] cl/beacon/builder, cl/beacon/handler: do not hold a winning builder bid for the local collection window](https://github.com/erigontech/erigon/pull/27320#pullrequestreview-6187652506) - 2026-12-04
+* [Review] [Review on: txpool: update EIP-8151 for Bogota devnet-3](https://github.com/erigontech/erigon/pull/27286#pullrequestreview-6185079905) - 2026-12-04
+* [Review] [Review on: cl/phase1/network: keep the attester_slashing limiter and check archive column storage after validation](https://github.com/erigontech/erigon/pull/27272#pullrequestreview-6184905191) - 2026-12-04
+* [Review] [Review on: stagedsync: simplify bad-block return and test unwind retry after rollback](https://github.com/erigontech/erigon/pull/27292#pullrequestreview-6187497349) - 2026-12-04
+* [Review] [Review on: rpc, execution/tracing: faster trace_* and prestateTracer](https://github.com/erigontech/erigon/pull/27295#pullrequestreview-6185136670) - 2026-12-04
+* [Pull Request] [execution/commitment/v3: hash a record's long leaves in one SumMany256 call](https://github.com/erigontech/erigon/pull/27307) - 2026-12-04
+* [Review] [Review on: [r3.8] cl/beacon/handler: check block operations and attestations against the FULL parent state](https://github.com/erigontech/erigon/pull/27319#pullrequestreview-6187570730) - 2026-12-04
+* [Review] [Review on: execution/vm: faster MODEXP for BN254 scalar inverses](https://github.com/erigontech/erigon/pull/27296#pullrequestreview-6185141844) - 2026-12-04
+* [Pull Request] [[r3.9] qa: use a compatible reference for mainnet RPC integration](https://github.com/erigontech/erigon/pull/27323) - 2026-12-04
+* [Review] [Review on: execution/stagedsync, db/rawdb: key TxLookup by block range, so prune is cheap](https://github.com/erigontech/erigon/pull/27312#pullrequestreview-6187639394) - 2026-12-04
+* [Review] [Review on: cl/phase1/forkchoice: reuse beacon-state copy buffers for checkpoint builds and gossip validation](https://github.com/erigontech/erigon/pull/27167#pullrequestreview-6187488401) - 2026-12-04
+* [Review] [Review on: db/kv, db/rawdb: stop assuming that domain values tables are DupSort](https://github.com/erigontech/erigon/pull/27276#pullrequestreview-6184981544) - 2026-12-04
+* [Review] [Review on: db/state: put step first in domain values keys, so prune is cheap](https://github.com/erigontech/erigon/pull/27249#pullrequestreview-6184933458) - 2026-12-04
+* [Review] [Review on: [r3.9] cl/beacon/builder, cl/beacon/handler: do not hold a winning builder bid for the local collection window](https://github.com/erigontech/erigon/pull/27317#pullrequestreview-6186358880) - 2026-12-04
+* [Review] [Review on: [r3.9] cl/beacon/handler: check block operations and attestations against the FULL parent state](https://github.com/erigontech/erigon/pull/27316#pullrequestreview-6186335943) - 2026-12-04
+* [Pull Request] [db/snapshotsync/freezeblocks: fix the DumpTxs cursor-error path and the one-slot body](https://github.com/erigontech/erigon/pull/27322) - 2026-12-04
+* [Review] [Review on: execution/vm: faster BN254 point addition](https://github.com/erigontech/erigon/pull/27294#pullrequestreview-6185113401) - 2026-12-04
+* [Pull Request] [[r3.9] common/dbg: enable mempool warmup by default](https://github.com/erigontech/erigon/pull/27321) - 2026-12-04
+* [Issue] [cl/beacon/builder: httpCall reads relay responses without a size limit](https://github.com/erigontech/erigon/issues/27318) - 2026-12-04
+* [Issue] [db/snapshotsync/freezeblocks: DumpTxs does not check txn rows and senders against the body](https://github.com/erigontech/erigon/issues/27310) - 2026-12-04
+* [Commit] [common/dbg: enable mempool warmup by default (#27311)](https://github.com/erigontech/erigon/commit/6474d4b611ffe559e5a93db837a7280622988b98) - 2026-12-04
+* [Commit] [db/state, db/test: pin merged history retirement order in tests (#27304)](https://github.com/erigontech/erigon/commit/26ae2c836c47ecbef92e3e91feb39667ee557e00) - 2026-12-04
+* [Commit] [qa: use a compatible reference for mainnet RPC integration (#27309)](https://github.com/erigontech/erigon/commit/2fa2a17f82b169a82724014127e39c274211ace6) - 2026-12-04
+* [Commit] [db/snapshotsync: check Caplin segment files on the opened descriptor (#27263)](https://github.com/erigontech/erigon/commit/7ecbf7769ce9b2d8159e1221eacef968d41c94d8) - 2026-12-04
+* [Commit] [cl/persistence, db/integrity: validate canonical SSZ in Caplin block snapshots (#27303)](https://github.com/erigontech/erigon/commit/63f18e9692ca74998278e97e81c9bf69b6f9e83e) - 2026-12-04
+* [Commit] [cl/beacon/handler: reject an empty validator index list for attester duties (#27257)](https://github.com/erigontech/erigon/commit/39eccf72829c5465eaacbaa649051186f8009226) - 2026-12-04
+* [Commit] [db/integrity: shared Caplin segment checks for CaplinBlobSidecars (#27265)](https://github.com/erigontech/erigon/commit/911457baf136f2a99f4155c3bf108027da2a2fa2) - 2026-12-04
+* [Commit] [db/state: retire merged history inputs before the inverted index cleanup (#27260)](https://github.com/erigontech/erigon/commit/82bed5acb8e6ac7c2a014b7b9f4cc034537866f9) - 2026-12-04
+* [Commit] [cl/beacon/handler: build recent committees from the requested state (#27007)](https://github.com/erigontech/erigon/commit/530f91dcfd4e779f15efbc8b1bd282734822e273) - 2026-12-04
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

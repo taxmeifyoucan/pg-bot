@@ -46,6 +46,7 @@ Team: Geth
 * [Review] [Review on: Update EIP-7688: Move to Last Call](https://github.com/ethereum/EIPs/pull/12780#pullrequestreview-6117298027) - 2026-11-30
 * [Review] [Review on: Update EIP-7495: Move to Last Call](https://github.com/ethereum/EIPs/pull/12777#pullrequestreview-6117191819) - 2026-11-30
 * [Review] [Review on: Update EIP-7916: Move to Last Call](https://github.com/ethereum/EIPs/pull/12778#pullrequestreview-6117189615) - 2026-11-30
+* [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6183760104) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 

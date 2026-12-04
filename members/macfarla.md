@@ -387,6 +387,21 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Pull Request] [Check new files for legacy copyright headers](https://github.com/besu-eth/besu/pull/12144) - 2026-12-03
 * [Review] [Review on: fix BFT transactiongaslimit override dropping Amsterdam EIP-8037 caps](https://github.com/besu-eth/besu/pull/12010#pullrequestreview-6163722695) - 2026-12-03
 * [Commit] [Run docker workflows on ubuntu-latest like the rest of CI (#12118)](https://github.com/besu-eth/besu/commit/b2d2707724b3238dce8db9e2c96a5c8dc91bef79) - 2026-12-03
+* [Review] [Review on: Treat getPayloadBodiesByRange start and count as unsigned](https://github.com/besu-eth/besu/pull/12134#pullrequestreview-6182960330) - 2026-12-04
+* [Review] [Review on: Follow the e2store record header and skip unknown types in Era1Reader](https://github.com/besu-eth/besu/pull/12142#pullrequestreview-6182917113) - 2026-12-04
+* [Review] [Review on: Return null from block getters for an unresolved safe or finalized tag](https://github.com/besu-eth/besu/pull/12138#pullrequestreview-6182907788) - 2026-12-04
+* [Review] [Review on: Reject a difficulty override after the merge in eth_simulateV1](https://github.com/besu-eth/besu/pull/12137#pullrequestreview-6182923349) - 2026-12-04
+* [Review] [Review on: Price the blob gas of later eth_simulateV1 blocks from their excess](https://github.com/besu-eth/besu/pull/12136#pullrequestreview-6182935203) - 2026-12-04
+* [Review] [Review on: Count an unnumbered eth_simulateV1 block once in the block limit](https://github.com/besu-eth/besu/pull/12135#pullrequestreview-6182894881) - 2026-12-04
+* [Review] [Review on: Compute the genesis blob base fee in eth_feeHistory from its excess blob gas](https://github.com/besu-eth/besu/pull/12133#pullrequestreview-6183427023) - 2026-12-04
+* [Review] [Review on: fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077#pullrequestreview-6187267957) - 2026-12-04
+* [Review] [Review on: Keep newPayload BALs on disk during backward sync](https://github.com/besu-eth/besu/pull/12086#pullrequestreview-6180963079) - 2026-12-04
+* [Review] [Review on: Keep NEIGHBORS packets within 1280 bytes](https://github.com/besu-eth/besu/pull/12147#pullrequestreview-6182630564) - 2026-12-04
+* [Review] [Review on: Return null latestValidHash on a versioned hashes mismatch](https://github.com/besu-eth/besu/pull/12132#pullrequestreview-6182644227) - 2026-12-04
+* [Pull Request] [Run the BFT soak test on the repository's default branch](https://github.com/besu-eth/besu/pull/12169) - 2026-12-04
+* [Review] [Review on: Check new files for legacy copyright headers](https://github.com/besu-eth/besu/pull/12144#pullrequestreview-6180777104) - 2026-12-03
+* [Review] [Review on: ci: remove the fast checks, every run of CI runs every suite](https://github.com/besu-eth/besu/pull/12157#pullrequestreview-6180635372) - 2026-12-03
+* [Commit] [Raise KZG background-load test timeout to cover CI load times (#12121)](https://github.com/besu-eth/besu/commit/b82979f818027a780a24383aecaa3f032246124f) - 2026-12-04
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01
@@ -398,6 +413,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Address interface drift on graal static libs](https://github.com/besu-eth/besu-native/pull/332#pullrequestreview-6161506064) - 2026-12-03
 * [Review] [Review on: Remove constantine from build](https://github.com/besu-eth/besu-native/pull/331#pullrequestreview-6161466790) - 2026-12-03
 * [Review] [Review on: bump actions to their latest rev/SHA versions](https://github.com/besu-eth/besu-native/pull/322#pullrequestreview-6161437896) - 2026-12-03
+* [Review] [Review on: API hardening of gnark EIP-2537 and EIP-196 precompile implementations](https://github.com/besu-eth/besu-native/pull/333#pullrequestreview-6181877354) - 2026-12-04
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: clients/besu: run the version check without the flight recording](https://github.com/ethereum/hive/pull/1664#pullrequestreview-5948945058) - 2026-11-18
 ## Q3 2026

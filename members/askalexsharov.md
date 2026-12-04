@@ -1516,6 +1516,27 @@ Team: Erigon
 * [Commit] [execution/cache: cut race-test RAM of the many-round cache tests (#27182)](https://github.com/erigontech/erigon/commit/315b013aa29ac80a851dd698b905c4157292dcfc) - 2026-12-03
 * [Commit] [execution/commitment/nibbles: CommonPrefixLen 8 bytes at a time (#27176)](https://github.com/erigontech/erigon/commit/2f96bed1bbd16b48b6ac31bd2f13bb42659805df) - 2026-12-03
 * [Commit] [execution/commitment: pack and unpack v3 paths 8 nibbles at a time (#27177)](https://github.com/erigontech/erigon/commit/8f836fd71b775c8239cf77fc4da2616caae69ab8) - 2026-12-03
+* [Review] [Review on: cl, execution: validate blob gas used in headers and payloads](https://github.com/erigontech/erigon/pull/27204#pullrequestreview-6181381007) - 2026-12-04
+* [Review] [Review on: execution/tracing: bound the call data callTracer keeps per transaction](https://github.com/erigontech/erigon/pull/27215#pullrequestreview-6181664007) - 2026-12-04
+* [Review] [Review on: txpool: update EIP-8151 for Bogota devnet-3](https://github.com/erigontech/erigon/pull/27286#pullrequestreview-6181383477) - 2026-12-04
+* [Review] [Review on: cl/phase1/forkchoice: verify attester slashing signatures outside the write lock](https://github.com/erigontech/erigon/pull/27076#pullrequestreview-6182941985) - 2026-12-04
+* [Pull Request] [rpc, execution/tracing: faster trace_* and prestateTracer](https://github.com/erigontech/erigon/pull/27295) - 2026-12-04
+* [Review] [Review on: rpc, execution/tracing: faster trace_* and prestateTracer](https://github.com/erigontech/erigon/pull/27295#pullrequestreview-6185290118) - 2026-12-04
+* [Pull Request] [execution/vm: faster MODEXP for BN254 scalar inverses](https://github.com/erigontech/erigon/pull/27296) - 2026-12-04
+* [Pull Request] [execution/stagedsync, db/rawdb: key TxLookup by block range, so prune is cheap](https://github.com/erigontech/erigon/pull/27312) - 2026-12-04
+* [Review] [Review on: execution/stagedsync, db/rawdb: key TxLookup by block range, so prune is cheap](https://github.com/erigontech/erigon/pull/27312#pullrequestreview-6185150794) - 2026-12-04
+* [Review] [Review on: cl/phase1/forkchoice: reuse beacon-state copy buffers for checkpoint builds and gossip validation](https://github.com/erigontech/erigon/pull/27167#pullrequestreview-6182084151) - 2026-12-04
+* [Review] [Review on: db/kv, db/rawdb: stop assuming that domain values tables are DupSort](https://github.com/erigontech/erigon/pull/27276#pullrequestreview-6185284947) - 2026-12-04
+* [Review] [Review on: db/state: put step first in domain values keys, so prune is cheap](https://github.com/erigontech/erigon/pull/27249#pullrequestreview-6181531064) - 2026-12-04
+* [Review] [Review on: [r3.9] cl/beacon/builder, cl/beacon/handler: do not hold a winning builder bid for the local collection window](https://github.com/erigontech/erigon/pull/27317#pullrequestreview-6186103657) - 2026-12-04
+* [Pull Request] [execution/vm: faster BN254 point addition](https://github.com/erigontech/erigon/pull/27294) - 2026-12-04
+* [Review] [Review on: execution/vm: faster BN254 point addition](https://github.com/erigontech/erigon/pull/27294#pullrequestreview-6185289455) - 2026-12-04
+* [Commit] [execution/stagedsync: count in-pool re-runs in repeat% and discards (#26048)](https://github.com/erigontech/erigon/commit/8b838a17d8f8df3519c2d36958a4d91b018a54ad) - 2026-12-04
+* [Commit] [execution/vm: faster BN254 point addition (#27294)](https://github.com/erigontech/erigon/commit/bd0ef2b4dedb678c50202cfc102b8beabca5c1c0) - 2026-12-04
+* [Commit] [execution: bring back tests removed by the state refactor (#27275)](https://github.com/erigontech/erigon/commit/612236ff7aab7fccfb39cc0f86bdc617b43b82b4) - 2026-12-04
+* [Commit] [cmd, node, execution: keep the torrent config out of ethconfig (#27274)](https://github.com/erigontech/erigon/commit/769f4de671995f1bcb95fe9792b46e572cb7b0f5) - 2026-12-04
+* [Commit] [execution/vm: faster MODEXP for BN254 scalar inverses (#27296)](https://github.com/erigontech/erigon/commit/c423553fca0000386bd3a14ff1f3eaa564bca1af) - 2026-12-04
+* [Commit] [txnprovider/txpool: count a batch's earlier blobs in blob limits (#25354)](https://github.com/erigontech/erigon/commit/999581ed53c87d65326d4e09aea7f10156d36a0d) - 2026-12-04
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

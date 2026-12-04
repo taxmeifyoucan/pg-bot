@@ -79,6 +79,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Don't request the genesis block by root](https://github.com/status-im/nimbus-eth2/pull/9529) - 2026-12-03
 * [Pull Request] [Require 0x hex in REST parameters and slashing interchange](https://github.com/status-im/nimbus-eth2/pull/9520) - 2026-12-03
 * [Pull Request] [Avoid state copies from a ref in tests](https://github.com/status-im/nimbus-eth2/pull/9517) - 2026-12-03
+* [Pull Request] [Use ssz's JSON handling for bit fields in REST](https://github.com/status-im/nimbus-eth2/pull/9544) - 2026-12-04
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -90,6 +91,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Skip aggregates whose public keys add up to infinity (#5906)](https://github.com/ethereum/consensus-specs/commit/ca48394df4e920ccafc056351a6432066e65b1ba) - 2026-12-01
 * [Commit] [Reject aggregate public keys at infinity in `FastAggregateVerify` (#5905)](https://github.com/ethereum/consensus-specs/commit/6fe6bab28af7145ca8f07ec74742ccc4e607e16f) - 2026-12-01
 * [Commit] [Ignore gossip messages for far-future slots without overflow (#5895)](https://github.com/ethereum/consensus-specs/commit/ee690844c8e5ca590dcb1e5f4388b71a7e25ed74) - 2026-11-30
+* [Review] [Review on: Allow gaps in light client updates by range](https://github.com/ethereum/consensus-specs/pull/5928#pullrequestreview-6188169721) - 2026-12-04
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7495: Clarify inactive field merkleization](https://github.com/ethereum/EIPs/pull/12419#pullrequestreview-5406836527) - 2026-10-04
 * [Review] [Review on: Update EIP-8116: Define gasUsed and RPC cumulativeGasUsed](https://github.com/ethereum/EIPs/pull/12430#pullrequestreview-5420739697) - 2026-10-05

@@ -84,6 +84,8 @@ Team: Erigon
 * [Review] [Review on: .github/workflows: add eth_subscribe to RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/26361#pullrequestreview-5935961329) - 2026-11-17
 * [Commit] [ci: unset ERIGON_ASSERT for seg du in sync-from-scratch workflows (#26453)](https://github.com/erigontech/erigon/commit/3e201075dc65fce4ff6f15461a591c10acc603e7) - 2026-11-17
 * [Pull Request] [qa-tests: fallback to default reference directories in workflows](https://github.com/erigontech/erigon/pull/27273) - 2026-12-03
+* [Review] [Review on: [r3.9] qa: use a compatible reference for mainnet RPC integration](https://github.com/erigontech/erigon/pull/27323#pullrequestreview-6187288204) - 2026-12-04
+* [Commit] [qa-tests: fallback to default reference directories in workflows (#27273)](https://github.com/erigontech/erigon/commit/b3b0c667f3bc172f69ea7bc5cf4391f9c53581ff) - 2026-12-04
 ## Q3 2026
 
 

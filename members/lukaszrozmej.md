@@ -1310,6 +1310,32 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(zkevm): push CALLER, ADDRESS and COINBASE from kept limbs (#16559)](https://github.com/NethermindEth/nethermind/commit/341e3284093c79f7173c2b1056487f7e31ec9f3f) - 2026-12-03
 * [Commit] [perf(zkevm): run DELEGATECALL and CALLCODE to a precompile in the caller (#16558)](https://github.com/NethermindEth/nethermind/commit/a20469845b900c85359623b17535e2305da13a35) - 2026-12-03
 * [Commit] [perf(zkevm): skip the entry gas sign test before an untraced checked body (#16557)](https://github.com/NethermindEth/nethermind/commit/44b1accfefa5c82f978a60dfdf2f7e441372de8f) - 2026-12-03
+* [Review] [Review on: perf(evm): reduce storage lookups for SLOAD and SSTORE](https://github.com/NethermindEth/nethermind/pull/16634#pullrequestreview-6186933067) - 2026-12-04
+* [Review] [Review on: ci(zkevm): run only the Sepolia batches of the pinned tests-zkevm release](https://github.com/NethermindEth/nethermind/pull/16626#pullrequestreview-6186938338) - 2026-12-04
+* [Review] [Review on: fix(auth): handle JWT timestamp edge cases in the HS256 fast path](https://github.com/NethermindEth/nethermind/pull/16628#pullrequestreview-6186937225) - 2026-12-04
+* [Review] [Review on: perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621#pullrequestreview-6186939493) - 2026-12-04
+* [Review] [Review on: fix(tracing): decode callTracer revert reasons from the revert data](https://github.com/NethermindEth/nethermind/pull/16638#pullrequestreview-6186929369) - 2026-12-04
+* [Review] [Review on: fix(rpc): resolve an overridden precompile without recording an account access](https://github.com/NethermindEth/nethermind/pull/16637#pullrequestreview-6186930508) - 2026-12-04
+* [Pull Request] [test(txpool): run the blocked receipt on a dedicated thread in the dispose test](https://github.com/NethermindEth/nethermind/pull/16642) - 2026-12-04
+* [Pull Request] [perf(evm): add an untraced fast path for MCOPY](https://github.com/NethermindEth/nethermind/pull/16641) - 2026-12-04
+* [Review] [Review on: perf(evm): add an untraced fast path for MCOPY](https://github.com/NethermindEth/nethermind/pull/16641#pullrequestreview-6187931748) - 2026-12-04
+* [Pull Request] [perf(state): read back the last written storage slot without a hash lookup](https://github.com/NethermindEth/nethermind/pull/16640) - 2026-12-04
+* [Review] [Review on: perf(state): read back the last written storage slot without a hash lookup](https://github.com/NethermindEth/nethermind/pull/16640#pullrequestreview-6187932568) - 2026-12-04
+* [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/16633#pullrequestreview-6186934072) - 2026-12-04
+* [Pull Request] [fix(txpool): size the sidecar rejection markers like the current block cache](https://github.com/NethermindEth/nethermind/pull/16639) - 2026-12-04
+* [Review] [Review on: fix(txpool): size the sidecar rejection markers like the current block cache](https://github.com/NethermindEth/nethermind/pull/16639#pullrequestreview-6185989904) - 2026-12-04
+* [Review] [Review on: feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629#pullrequestreview-6186936053) - 2026-12-04
+* [Review] [Review on: perf(zkevm): compute EXP on the bigint delegation in the Airbender guest](https://github.com/NethermindEth/nethermind/pull/16620#pullrequestreview-6170100913) - 2026-12-03
+* [Review] [Review on: feat(rpc): limit installed filters per client](https://github.com/NethermindEth/nethermind/pull/16251#pullrequestreview-6187027326) - 2026-12-04
+* [Review] [Review on: fix(beacon): size the libp2p pubsub send and receive limits for max-size gossip](https://github.com/NethermindEth/nethermind/pull/16422#pullrequestreview-6186950750) - 2026-12-04
+* [Review] [Review on: fix(simulate): use a zero blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/16603#pullrequestreview-6186942722) - 2026-12-04
+* [Review] [Review on: fix: stabilize DefaultListener_FallsBackToIpv4WhenWidenedBindFails](https://github.com/NethermindEth/nethermind/pull/16635#pullrequestreview-6186931967) - 2026-12-04
+* [Pull Request] [perf(zkevm): size the KECCAK256 memo of the guest handlers at 2^19 entries](https://github.com/NethermindEth/nethermind/pull/16616) - 2026-12-04
+* [Review] [Review on: perf(zkevm): size the KECCAK256 memo of the guest handlers at 2^19 entries](https://github.com/NethermindEth/nethermind/pull/16616#pullrequestreview-6170066796) - 2026-12-03
+* [Review] [Review on: perf(zkevm): compute EXP on arith256 in the ZisK guest](https://github.com/NethermindEth/nethermind/pull/16613#pullrequestreview-6170061270) - 2026-12-03
+* [Commit] [perf(zkevm): size the KECCAK256 memo of the guest handlers at 2^19 entries (#16616)](https://github.com/NethermindEth/nethermind/commit/91eb99059ca1bd680c99071bda1b7c0cafb6cd8a) - 2026-12-04
+* [Commit] [perf(zkevm): compute EXP on arith256 in the ZisK guest (#16613)](https://github.com/NethermindEth/nethermind/commit/0ce3b5cd996220301e09947a6a89f8c116736b7c) - 2026-12-04
+* [Commit] [perf(zkevm): run RIPEMD-160 calls in the caller (#16563)](https://github.com/NethermindEth/nethermind/commit/35ea8ad1101b667c224c805a8bc19120b0e89f2a) - 2026-12-04
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

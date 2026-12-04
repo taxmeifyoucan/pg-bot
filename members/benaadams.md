@@ -638,6 +638,12 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf(rpc): read fee history from headers when rewards are omitted (#16572)](https://github.com/NethermindEth/nethermind/commit/9c2021c0344ed571dff03e0b6f0573403daf8514) - 2026-12-03
 * [Commit] [perf(tracing): seed indexed calls and storage ranges from transaction prefixes (#16573)](https://github.com/NethermindEth/nethermind/commit/a47a2192ff3ead19e1658c10e57683100fe7319e) - 2026-12-03
 * [Commit] [perf(consensus): reduce inclusion list validation work (#16579)](https://github.com/NethermindEth/nethermind/commit/bf5d76ba6f1eef3d9e955e1cfe154e5550627b01) - 2026-12-03
+* [Pull Request] [perf(evm): reduce storage lookups for SLOAD and SSTORE](https://github.com/NethermindEth/nethermind/pull/16634) - 2026-12-04
+* [Review] [Review on: perf(evm): reduce storage lookups for SLOAD and SSTORE](https://github.com/NethermindEth/nethermind/pull/16634#pullrequestreview-6181798851) - 2026-12-04
+* [Review] [Review on: perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621#pullrequestreview-6170029003) - 2026-12-03
+* [Review] [Review on: feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629#pullrequestreview-6181423851) - 2026-12-04
+* [Review] [Review on: perf(zkevm): compute EXP on the bigint delegation in the Airbender guest](https://github.com/NethermindEth/nethermind/pull/16620#pullrequestreview-6173976889) - 2026-12-03
+* [Review] [Review on: perf(zkevm): size the KECCAK256 memo of the guest handlers at 2^19 entries](https://github.com/NethermindEth/nethermind/pull/16616#pullrequestreview-6173975519) - 2026-12-03
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

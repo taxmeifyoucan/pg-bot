@@ -263,6 +263,9 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc/jsonrpc, db, execution/types: hash a block's txns in one batch for eth_getBlockByNumber and eth_getBlockByHash (#26996)](https://github.com/erigontech/erigon/commit/1ac2655c987e54ad69ad14906d08c763eecb314a) - 2026-12-02
 * [Commit] [rpc/jsonrpc, rpc/rpchelper: ignore system call logs in eth_simulateV1 (#27230)](https://github.com/erigontech/erigon/commit/6196410ec7a4ec9eb9becfb8ecff08f7f0aed208) - 2026-12-03
 * [Commit] [rpc/jsonrpc: hash a block's txns in one batch for eth_getBlockReceipts (#27212)](https://github.com/erigontech/erigon/commit/005461b07d6c6089405bbcaac046ac50731e1d7d) - 2026-12-03
+* [Review] [Review on: execution/tracing/tracers/js: check tracer properties in order and name the failing one](https://github.com/erigontech/erigon/pull/27206#pullrequestreview-6187558116) - 2026-12-04
+* [Review] [Review on: execution/protocol/misc: keep base fee delta product at full precision](https://github.com/erigontech/erigon/pull/27231#pullrequestreview-6187796270) - 2026-12-04
+* [Review] [Review on: rpc/jsonrpc: reject unknown members in the trace_call override wrapper](https://github.com/erigontech/erigon/pull/27205#pullrequestreview-6186764999) - 2026-12-04
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -369,6 +372,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [integration: debug_trace* expect the error and zero gasCost on an exceptionally halting step (#671)](https://github.com/erigontech/rpc-tests/commit/19b602626e0dfb55f2171e0c64d04424204a4488) - 2026-11-26
 * [Pull Request] [integration: debug_traceCall test_51 uses only block override keys that the spec defines](https://github.com/erigontech/rpc-tests/pull/672) - 2026-12-01
 * [Commit] [integration: debug_traceCall test_51 uses only block override keys that the spec defines (#672)](https://github.com/erigontech/rpc-tests/commit/59b8eb6864ffc871bb64fed52183e9f855163843) - 2026-12-01
+* [Pull Request] [integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data](https://github.com/erigontech/rpc-tests/pull/673) - 2026-12-04
+* [Commit] [integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data (#673)](https://github.com/erigontech/rpc-tests/commit/c38166d06eefebdf796b0feb93f334906cc101c1) - 2026-12-04
 ## Q3 2026
 
 

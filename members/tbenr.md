@@ -188,6 +188,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Pull Request] [Expose SSZ supernode layouts and unpack single-value views](https://github.com/Consensys-Incorporated/teku/pull/11840) - 2026-12-03
 * [Review] [Review on: Expose SSZ supernode layouts and unpack single-value views](https://github.com/Consensys-Incorporated/teku/pull/11840#pullrequestreview-6168055895) - 2026-12-03
 * [Commit] [Expose SSZ supernode layouts and unpack single-value views (#11840)](https://github.com/Consensys-Incorporated/teku/commit/1ad7ef122ae69d6119d089bc1e987415962bbfcf) - 2026-12-03
+* [Review] [Review on: Add the schema-aware state diff engine and versioned codec](https://github.com/Consensys-Incorporated/teku/pull/11866#pullrequestreview-6187755304) - 2026-12-04
+* [Review] [Review on: Score invalid messages on every gossip topic](https://github.com/Consensys-Incorporated/teku/pull/11835#pullrequestreview-6187866626) - 2026-12-04
+* [Review] [Review on: Reject Builder API bids from a builder the parent payload exits](https://github.com/Consensys-Incorporated/teku/pull/11812#pullrequestreview-6185724212) - 2026-12-04
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 
@@ -211,6 +214,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Pull Request] [Close a QUIC stream once both sides have finished writing](https://github.com/libp2p/jvm-libp2p/pull/548) - 2026-10-23
 
 * [Review] [Review on: Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551#pullrequestreview-5918591275) - 2026-11-16
+* [Review] [Review on: Ignore stream callbacks for a peer that was already dropped](https://github.com/libp2p/jvm-libp2p/pull/559#pullrequestreview-6187047202) - 2026-12-04
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Read longs and ints in ArrayWrappingBytes through VarHandles](https://github.com/Consensys-Incorporated/tuweni/pull/78) - 2026-11-05
 ## Q3 2026

@@ -22,6 +22,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Fix, remove sync assertion on debug statement.](https://github.com/status-im/nimbus-eth2/pull/9425) - 2026-11-02
 * [Pull Request] [Fix issue when peers get penalized for empty response on unknown roots.](https://github.com/status-im/nimbus-eth2/pull/9427) - 2026-11-03
 * [Pull Request] [Trusted sync in chunks](https://github.com/status-im/nimbus-eth2/pull/9434) - 2026-11-11
+* [Pull Request] [Syncer should not request genesis blocks.](https://github.com/status-im/nimbus-eth2/pull/9545) - 2026-12-04
 ## Q3 2026
 
 

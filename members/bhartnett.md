@@ -91,6 +91,8 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Grow ConcurrentLruCache cache gradually](https://github.com/status-im/nimbus-eth1/pull/5248) - 2026-12-03
 * [Commit] [Transient storage journal (#5249)](https://github.com/status-im/nimbus-eth1/commit/8250bb58d68ef3c480cb9cb962d2e716d84db2e0) - 2026-12-03
 * [Commit] [Grow ConcurrentLruCache cache gradually (#5248)](https://github.com/status-im/nimbus-eth1/commit/c6fcd94933f74659138ee106a43a15e7f9a286f6) - 2026-12-03
+* [Pull Request] [Use malloc instead of allocating on the nim shared heap](https://github.com/status-im/nimbus-eth1/pull/5255) - 2026-12-04
+* [Commit] [Store contract code with its jumpdest bitmap (#5228)](https://github.com/status-im/nimbus-eth1/commit/b0561af62d85b03a4648a098e0ac0c0db8ec6d5e) - 2026-12-04
 ## Q3 2026
 
 

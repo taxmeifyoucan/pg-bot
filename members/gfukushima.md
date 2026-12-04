@@ -54,6 +54,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Review] [Review on: add gossip data column sidecar test executor](https://github.com/Consensys-Incorporated/teku/pull/11824#pullrequestreview-6163431783) - 2026-12-03
 * [Review] [Review on: Fix data column sidecar reject case](https://github.com/Consensys-Incorporated/teku/pull/11819#pullrequestreview-6161544054) - 2026-12-03
 * [Commit] [Fix data column sidecar reject case (#11819)](https://github.com/Consensys-Incorporated/teku/commit/e50edb4ca137ecfeb43a17c526b0cc31ef9362b6) - 2026-12-03
+* [Commit] [add gossip data column sidecar test executor (#11824)](https://github.com/Consensys-Incorporated/teku/commit/79b13f343cd1ede2ee011e0df04c4b58c02e59b0) - 2026-12-04
 ## Q3 2026
 
 

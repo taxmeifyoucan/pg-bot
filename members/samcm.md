@@ -201,6 +201,33 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [chore(daisugi-devnet-0): merge master into release/daisugi-devnet-0](https://github.com/ethpandaops/xatu/pull/1031) - 2026-12-02
 * [Pull Request] [chore(bogota-devnet-2): merge master into release/bogota-devnet-2](https://github.com/ethpandaops/xatu/pull/1030) - 2026-12-02
 * [Commit] [Merge pull request #1040 from ethpandaops/fix/cannon-duplicate-blob-commitments](https://github.com/ethpandaops/xatu/commit/211b6af7cac6c258ed163d95e114927ad1e192f4) - 2026-12-03
+* [Pull Request] [fix(cannon): start state-read datasets at block 1 on a fresh chain](https://github.com/ethpandaops/xatu/pull/1067) - 2026-12-04
+* [Pull Request] [fix(rpcbootstrap): take the Status fork ID from the bootstrap node's eth_config](https://github.com/ethpandaops/xatu/pull/1066) - 2026-12-04
+* [Pull Request] [chore(pq-devnet-1): merge master into release/pq-devnet-1](https://github.com/ethpandaops/xatu/pull/1064) - 2026-12-04
+* [Pull Request] [chore(pq-devnet-2): merge master into release/pq-devnet-2](https://github.com/ethpandaops/xatu/pull/1065) - 2026-12-04
+* [Pull Request] [chore(glamsterdam-devnet-8): merge master into release/glamsterdam-devnet-8](https://github.com/ethpandaops/xatu/pull/1063) - 2026-12-04
+* [Pull Request] [chore(daisugi-devnet-0): merge master into release/daisugi-devnet-0](https://github.com/ethpandaops/xatu/pull/1062) - 2026-12-04
+* [Pull Request] [chore(bogota-devnet-2): merge master into release/bogota-devnet-2](https://github.com/ethpandaops/xatu/pull/1061) - 2026-12-04
+* [Pull Request] [fix(cannon): collect everything between genesis and the first finality](https://github.com/ethpandaops/xatu/pull/1060) - 2026-12-04
+* [Pull Request] [fix(sentry): skip blinded proposals instead of panicking](https://github.com/ethpandaops/xatu/pull/1059) - 2026-12-04
+* [Pull Request] [fix(coordinator): hand out fresh execution node records first](https://github.com/ethpandaops/xatu/pull/1058) - 2026-12-04
+* [Pull Request] [chore(bogota-devnet-2): merge master into release/bogota-devnet-2](https://github.com/ethpandaops/xatu/pull/1051) - 2026-12-04
+* [Pull Request] [chore(daisugi-devnet-0): merge master into release/daisugi-devnet-0](https://github.com/ethpandaops/xatu/pull/1052) - 2026-12-04
+* [Pull Request] [chore(pq-devnet-1): merge master into release/pq-devnet-1](https://github.com/ethpandaops/xatu/pull/1054) - 2026-12-04
+* [Pull Request] [chore(glamsterdam-devnet-8): merge master into release/glamsterdam-devnet-8](https://github.com/ethpandaops/xatu/pull/1053) - 2026-12-04
+* [Pull Request] [ci: create devnet release branches as the ethpandaops-ci App, from the previous devnet](https://github.com/ethpandaops/xatu/pull/1050) - 2026-12-04
+* [Review] [Review on: ci: create devnet release branches as the ethpandaops-ci App, from the previous devnet](https://github.com/ethpandaops/xatu/pull/1050#pullrequestreview-6183425221) - 2026-12-04
+* [Pull Request] [build: publish the xatu+cryo image for arm64 too](https://github.com/ethpandaops/xatu/pull/1049) - 2026-12-04
+* [Pull Request] [feat(frametx): decode PROOF-frame transactions](https://github.com/ethpandaops/xatu/pull/1048) - 2026-12-03
+* [Commit] [Merge pull request #1067 from ethpandaops/fix/cannon-state-read-genesis](https://github.com/ethpandaops/xatu/commit/e73b9eb6da843f8744dee93bdc39fea203cdae78) - 2026-12-04
+* [Commit] [Merge pull request #1066 from ethpandaops/fix/el-fork-id-from-eth-config-go](https://github.com/ethpandaops/xatu/commit/5a95172303a4e3e9c48065b19c5f5fc04f7e87c3) - 2026-12-04
+* [Commit] [Merge pull request #1060 from ethpandaops/fix/cannon-pre-finality-gap](https://github.com/ethpandaops/xatu/commit/1e0ebb42eb8616fc190f4925027c5834336eeeb0) - 2026-12-04
+* [Commit] [Merge pull request #1059 from ethpandaops/fix/sentry-blinded-proposal](https://github.com/ethpandaops/xatu/commit/3981bef09bb57a633b53cd0498b47c11d03b6449) - 2026-12-04
+* [Commit] [Merge pull request #1058 from ethpandaops/fix/coordinator-fresh-peers-go](https://github.com/ethpandaops/xatu/commit/1f9823c5da164b64f842233552872c6d5f2183cd) - 2026-12-04
+* [Commit] [Merge pull request #1050 from ethpandaops/devnet-branches-app-token](https://github.com/ethpandaops/xatu/commit/15569e2f01a52c233b40a5878153579c4b746061) - 2026-12-04
+* [Commit] [ci: a read error doesn't stop the other devnet branches](https://github.com/ethpandaops/xatu/commit/aa35fc71986351fd51a4ccea18701e53db5127ab) - 2026-12-04
+* [Commit] [ci: create devnet release branches as the ethpandaops-ci App, from the previous devnet](https://github.com/ethpandaops/xatu/commit/991c3738e42ccb15a78494ec23e86822b4f55033) - 2026-12-04
+* [Commit] [Merge pull request #1049 from ethpandaops/feat/cryo-arm64](https://github.com/ethpandaops/xatu/commit/52f13ef8b02af229f86113511b792b7862a1afb7) - 2026-12-04
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

@@ -96,6 +96,7 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Pull Request] [fixup/11: struct fields and pieces on RISC-V, handler calls and stack layout on riscv32](https://github.com/NethermindEth/dotnet-riscv/pull/47) - 2026-11-23
 * [Commit] [Merge pull request #47 from NethermindEth/fix/struct-pieces-and-handler-calls](https://github.com/NethermindEth/dotnet-riscv/commit/e9cda7f4b323c41767fab869cdfb04cd106b3114) - 2026-11-24
 * [Commit] [Merge pull request #49 from NethermindEth/perf/riscv64-zisk-inline-calls](https://github.com/NethermindEth/dotnet-riscv/commit/931a3a5320acc095b579200373d550bd0ec43a43) - 2026-12-03
+* [Commit] [Merge pull request #48 from NethermindEth/perf/riscv64-shift-count-cast](https://github.com/NethermindEth/dotnet-riscv/commit/47fc3eaa0f634c34dd4aea701bc632c80c625df5) - 2026-12-04
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Commit] [Merge pull request #43 from NethermindEth/zisk-bitmanip-extensions](https://github.com/NethermindEth/bflat-riscv64/commit/0eefff0d1a6d9ddefe4e63758d41436be6c4617a) - 2026-10-02
 * [Commit] [Merge pull request #44 from NethermindEth/tls-get-addr-leaf](https://github.com/NethermindEth/bflat-riscv64/commit/e2d3461a945088c9e17b4eada2e5ecff52c63982) - 2026-10-02
@@ -181,6 +182,7 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Pull Request] [verify: prove the modules for riscv64 and riscv32, and what WP skipped](https://github.com/NethermindEth/bflat-riscv64/pull/86) - 2026-11-30
 * [Commit] [Merge pull request #87 from NethermindEth/ci/bflat-ts-retry](https://github.com/NethermindEth/bflat-riscv64/commit/bc46a3d87b28bf1401908633c007d7690fa88928) - 2026-12-01
 * [Commit] [ci: wait for the bflat-ts run to answer instead of failing on 404](https://github.com/NethermindEth/bflat-riscv64/commit/f127f35fe7e909893f8137a357274f964a07f3c1) - 2026-12-01
+* [Pull Request] [variant: Take both targets from the dotnet-riscv release 11.0.102-upstream-perf.r444](https://github.com/NethermindEth/bflat-riscv64/pull/88) - 2026-12-04
 ## Q3 2026
 
 

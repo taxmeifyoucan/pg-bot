@@ -15,6 +15,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: chore(deps): update RocksDB package](https://github.com/NethermindEth/nethermind/pull/14617#pullrequestreview-5506636507) - 2026-10-13
 * [Pull Request] [fix(light-client): discover call state in batched speculative passes](https://github.com/NethermindEth/nethermind/pull/16631) - 2026-12-03
 * [Review] [Review on: fix(light-client): discover call state in batched speculative passes](https://github.com/NethermindEth/nethermind/pull/16631#pullrequestreview-6179905188) - 2026-12-03
+* [Commit] [fix(light-client): discover call state in batched speculative passes (#16631)](https://github.com/NethermindEth/nethermind/commit/e6ace7b1d6ff82c32a014d68e8438f8e13a748d9) - 2026-12-04
 ## Q3 2026
 
 

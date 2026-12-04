@@ -90,6 +90,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [feat: implement FOCIL omission claims for the frames devnet](https://github.com/ChainSafe/lodestar/pull/10864) - 2026-12-01
 * [Review] [Review on: fix(builder): reject a builder bid deadline before the payload attestation deadline](https://github.com/ChainSafe/lodestar/pull/10811#pullrequestreview-6142595209) - 2026-12-02
 * [Pull Request] [chore: merge unstable into pq-devnet-1](https://github.com/ChainSafe/lodestar/pull/10956) - 2026-12-03
+* [Review] [Review on: fix(sync): evict rejected signed inputs on range retries](https://github.com/ChainSafe/lodestar/pull/10958#pullrequestreview-6185470365) - 2026-12-04
+* [Pull Request] [fix: persist metadata seq number across restarts](https://github.com/ChainSafe/lodestar/pull/10968) - 2026-12-04
+* [Pull Request] [fix: delay rate limited reqresp requests instead of banning the peer](https://github.com/ChainSafe/lodestar/pull/10967) - 2026-12-04
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

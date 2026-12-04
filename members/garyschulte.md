@@ -27,6 +27,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Review] [Review on: Align evmtool block-test and engine-test with the client runner spec](https://github.com/besu-eth/besu/pull/11842#pullrequestreview-5965324751) - 2026-11-18
 * [Review] [Review on: Add a JMH benchmark for RocksDB gets of present and absent keys](https://github.com/besu-eth/besu/pull/11988#pullrequestreview-5987158019) - 2026-11-20
 * [Review] [Review on: Run forkchoiceUpdated on the current head without waiting for newPayload](https://github.com/besu-eth/besu/pull/11954#pullrequestreview-6032172588) - 2026-11-24
+* [Review] [Review on: Raise KZG background-load test timeout to cover CI load times](https://github.com/besu-eth/besu/pull/12121#pullrequestreview-6182708856) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558#pullrequestreview-5432630857) - 2026-10-06
 
@@ -39,6 +40,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Pull Request] [Remove constantine from build](https://github.com/besu-eth/besu-native/pull/331) - 2026-12-02
 * [Commit] [address interface drift on graal static libs (#332)](https://github.com/besu-eth/besu-native/commit/6c0abd78e07405bc7e6f03b4d8d1b1fd97dc4f85) - 2026-12-03
 * [Commit] [remove constantine from the besu-native build (#331)](https://github.com/besu-eth/besu-native/commit/ddb4a14638bbdd4f870ef6df54b902a8ce8dced6) - 2026-12-03
+* [Pull Request] [API hardening of gnark EIP-2537 and EIP-196 precompile implementations](https://github.com/besu-eth/besu-native/pull/333) - 2026-12-04
+* [Commit] [API hardening of gnark EIP-2537 and EIP-196 precompile implementations (#333)](https://github.com/besu-eth/besu-native/commit/77146853dfd33181cbdadea61cda0f17602982e8) - 2026-12-04
 ## Q3 2026
 
 

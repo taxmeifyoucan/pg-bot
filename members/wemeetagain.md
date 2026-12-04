@@ -271,6 +271,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: update fork choice callers for state transition diagnostics](https://github.com/ChainSafe/lodestar/pull/10942#pullrequestreview-6176801202) - 2026-12-03
 * [Commit] [fix: report native state transition error details (#10872)](https://github.com/ChainSafe/lodestar/commit/75ec65526aa2c08b4c89e6ed998dd5ee388aac59) - 2026-12-03
 * [Commit] [fix: drop unused allocator parameter in process_block bench (#10905)](https://github.com/ChainSafe/lodestar/commit/8a7b42b48d6ec11d75a7297007fe5c3fb6cbf9da) - 2026-12-02
+* [Pull Request] [fix: retain peer scores through reconnection cooldown](https://github.com/ChainSafe/lodestar/pull/10959) - 2026-12-03
+* [Pull Request] [fix(sync): evict rejected signed inputs on range retries](https://github.com/ChainSafe/lodestar/pull/10958) - 2026-12-03
+* [Pull Request] [chore: download test data with Zig and share it between checkouts](https://github.com/ChainSafe/lodestar/pull/10904) - 2026-12-03
+* [Review] [Review on: chore: download test data with Zig and share it between checkouts](https://github.com/ChainSafe/lodestar/pull/10904#pullrequestreview-6181749345) - 2026-12-04
+* [Review] [Review on: fix(era): return errors for malformed era index data](https://github.com/ChainSafe/lodestar/pull/10919#pullrequestreview-6181926025) - 2026-12-04
+* [Pull Request] [fix(network): reserve a pending inbound upgrade slot for a second IP](https://github.com/ChainSafe/lodestar/pull/10962) - 2026-12-03
+* [Pull Request] [fix(network): rank active subnet peers by usable subscriptions and preserve the outbound minimum](https://github.com/ChainSafe/lodestar/pull/10961) - 2026-12-03
+* [Commit] [fix(network): score gossip topics across scheduled fork boundaries (#10947)](https://github.com/ChainSafe/lodestar/commit/ab28ad52c3d57cd1b45e85361dd46076e5b6ed3e) - 2026-12-04
+* [Commit] [fix(sync): preserve retry deadlines on range downloads (#10946)](https://github.com/ChainSafe/lodestar/commit/81778521fa51318f708ac415b48a353f14c2a434) - 2026-12-04
+* [Commit] [fix(validator): validate checkpoint epochs before signing attestations (#10944)](https://github.com/ChainSafe/lodestar/commit/a2070655898a35a8fac32a895bea957f62ff81b1) - 2026-12-04
+* [Commit] [fix(sync): enforce the blob schedule on blocks received by range (#10948)](https://github.com/ChainSafe/lodestar/commit/5b89ed12489514926fd1fef330bfdec1da75a781) - 2026-12-04
+* [Commit] [chore: download test data with Zig and share it between checkouts (#10904)](https://github.com/ChainSafe/lodestar/commit/02fd094efd22080d89b19a19af368d0c3d2ac4bf) - 2026-12-03
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

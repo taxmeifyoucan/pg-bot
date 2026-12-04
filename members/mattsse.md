@@ -929,6 +929,7 @@ Team: Reth
 * [Commit] [test(rpc): check RPC methods against the gas cap (#28960)](https://github.com/paradigmxyz/reth/commit/ac015caf878789c1398c8e2b48496ded1113d66a) - 2026-12-03
 * [Commit] [fix(rpc): check traced headers against parent (#28959)](https://github.com/paradigmxyz/reth/commit/dba911b8bed24d2626ac5fda94f60b291214a63e) - 2026-12-03
 * [Commit] [feat: schedule Hoodi Amsterdam activation (#28782)](https://github.com/paradigmxyz/reth/commit/c992d7be6b7aa5307a5e1bbd9d4eea574843b2a2) - 2026-12-03
+* [Pull Request] [refactor(net): trim networking dependencies](https://github.com/paradigmxyz/reth/pull/28991) - 2026-12-04
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

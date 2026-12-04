@@ -185,6 +185,17 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: refactor: pull up head state in BeaconChain for FCR](https://github.com/ChainSafe/lodestar/pull/10921#pullrequestreview-6169488348) - 2026-12-03
 * [Commit] [fix: count equivocators and drop boost in pre-gloas isHeadWeak/isParentStrong (#10912)](https://github.com/ChainSafe/lodestar/commit/652c9fd492d320b76e9b74f46bc65d4c5c40020f) - 2026-12-03
 * [Commit] [fix: keep includable voluntary exits in op pool (#10915)](https://github.com/ChainSafe/lodestar/commit/87a87da1752527634e38651c881dcd24c7f28472) - 2026-12-03
+* [Review] [Review on: refactor: pull up head state in BeaconChain for FCR](https://github.com/ChainSafe/lodestar/pull/10921#pullrequestreview-6171090392) - 2026-12-03
+* [Pull Request] [fix: keep failed shuffling regen in ShufflingCache](https://github.com/ChainSafe/lodestar/pull/10970) - 2026-12-04
+* [Review] [Review on: fix: keep failed shuffling regen in ShufflingCache](https://github.com/ChainSafe/lodestar/pull/10970#pullrequestreview-6185085109) - 2026-12-04
+* [Review] [Review on: fix(network): query discovery for outstanding custody groups](https://github.com/ChainSafe/lodestar/pull/10957#pullrequestreview-6185961423) - 2026-12-04
+* [Review] [Review on: fix: check overflow in computeStartSlotAtEpoch and computeEndSlotAtEpoch](https://github.com/ChainSafe/lodestar/pull/10932#pullrequestreview-6187089364) - 2026-12-04
+* [Review] [Review on: chore: avoid cloning cached state in computeUnrealizedCheckpoints](https://github.com/ChainSafe/lodestar/pull/10885#pullrequestreview-6170864722) - 2026-12-03
+* [Review] [Review on: fix(sync): enforce the blob schedule on blocks received by range](https://github.com/ChainSafe/lodestar/pull/10948#pullrequestreview-6182723297) - 2026-12-04
+* [Pull Request] [perf: skip validator and balance preload on native checkpoint reload](https://github.com/ChainSafe/lodestar/pull/10972) - 2026-12-04
+* [Review] [Review on: fix(network): score gossip topics across scheduled fork boundaries](https://github.com/ChainSafe/lodestar/pull/10947#pullrequestreview-6185933220) - 2026-12-04
+* [Commit] [chore: avoid cloning cached state in computeUnrealizedCheckpoints (#10885)](https://github.com/ChainSafe/lodestar/commit/6f6f023ffdf6340153cd3f5e4440b9e60feadd6f) - 2026-12-04
+* [Commit] [perf: skip validator and balance preload on native checkpoint reload (#10972)](https://github.com/ChainSafe/lodestar/commit/8fca104f0d1f594f37dd286be522155f02a2e728) - 2026-12-04
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

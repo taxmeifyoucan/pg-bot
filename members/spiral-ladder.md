@@ -132,6 +132,16 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: test: fix inverted `hasBlock()` in `MockBlockInput`](https://github.com/ChainSafe/lodestar/pull/10814#pullrequestreview-6081993177) - 2026-11-27
 * [Review] [Review on: chore: download test data with Zig and share it between checkouts](https://github.com/ChainSafe/lodestar/pull/10904#pullrequestreview-6167250964) - 2026-12-03
 * [Commit] [fix: compare merkle root without Buffer.equals in verifyMerkleBranch (#10934)](https://github.com/ChainSafe/lodestar/commit/8e668b372b8f7de5d331e787c8f4d4121b852fcf) - 2026-12-03
+* [Pull Request] [fix: check overflow in computeStartSlotAtEpoch and computeEndSlotAtEpoch](https://github.com/ChainSafe/lodestar/pull/10932) - 2026-12-03
+* [Review] [Review on: fix: check overflow in computeStartSlotAtEpoch and computeEndSlotAtEpoch](https://github.com/ChainSafe/lodestar/pull/10932#pullrequestreview-6171113020) - 2026-12-03
+* [Review] [Review on: chore: avoid cloning cached state in computeUnrealizedCheckpoints](https://github.com/ChainSafe/lodestar/pull/10885#pullrequestreview-6183435646) - 2026-12-04
+* [Review] [Review on: fix(sync): preserve retry deadlines on range downloads](https://github.com/ChainSafe/lodestar/pull/10946#pullrequestreview-6182774650) - 2026-12-04
+* [Review] [Review on: fix(validator): validate checkpoint epochs before signing attestations](https://github.com/ChainSafe/lodestar/pull/10944#pullrequestreview-6183263866) - 2026-12-04
+* [Review] [Review on: fix(sync): enforce the blob schedule on blocks received by range](https://github.com/ChainSafe/lodestar/pull/10948#pullrequestreview-6182527982) - 2026-12-04
+* [Review] [Review on: fix(network): score gossip topics across scheduled fork boundaries](https://github.com/ChainSafe/lodestar/pull/10947#pullrequestreview-6182762203) - 2026-12-04
+* [Review] [Review on: chore: pin sha256 of downloaded test fixture archives](https://github.com/ChainSafe/lodestar/pull/10965#pullrequestreview-6182271349) - 2026-12-04
+* [Pull Request] [test(ssz): share tree view clone and serialize tests](https://github.com/ChainSafe/lodestar/pull/10963) - 2026-12-04
+* [Review] [Review on: test(ssz): share tree view clone and serialize tests](https://github.com/ChainSafe/lodestar/pull/10963#pullrequestreview-6181415316) - 2026-12-04
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

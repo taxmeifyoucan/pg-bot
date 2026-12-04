@@ -324,6 +324,15 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Review] [Review on: Fetch OperationTracer from TxValues instead of passing it around](https://github.com/besu-eth/besu/pull/12127#pullrequestreview-6168095790) - 2026-12-03
 * [Review] [Review on: SNAP2: keep the back-fill off syncing peers](https://github.com/besu-eth/besu/pull/12064#pullrequestreview-6177800739) - 2026-12-03
 * [Review] [Review on: Return pre-transaction account state from debug_accountAt](https://github.com/besu-eth/besu/pull/11950#pullrequestreview-6168124426) - 2026-12-03
+* [Pull Request] [[4/5] Optimistic processor handoff: refresh settled read/write sets first, on three workers, with seeds on load](https://github.com/besu-eth/besu/pull/12179) - 2026-12-04
+* [Pull Request] [[3/5] Optimistic processor handoff: refresh a chain member on its predecessor's latest result](https://github.com/besu-eth/besu/pull/12176) - 2026-12-04
+* [Review] [Review on: [2/5] Optimistic processor handoff: run transactions again on the values the block changed](https://github.com/besu-eth/besu/pull/12054#pullrequestreview-6186678838) - 2026-12-04
+* [Review] [Review on: Fetch OperationTracer from TxValues instead of passing it around](https://github.com/besu-eth/besu/pull/12127#pullrequestreview-6176901766) - 2026-12-03
+* [Review] [Review on: Clear empty accounts after a system call](https://github.com/besu-eth/besu/pull/12105#pullrequestreview-6187175944) - 2026-12-04
+* [Review] [Review on: SNAP2: Write the back-filled blocks past the write-ahead log](https://github.com/besu-eth/besu/pull/12107#pullrequestreview-6186401740) - 2026-12-04
+* [Pull Request] [Keep newPayload BALs on disk during backward sync](https://github.com/besu-eth/besu/pull/12086) - 2026-12-04
+* [Commit] [[2/5] Optimistic processor handoff: run transactions again on the values the block changed (#12054)](https://github.com/besu-eth/besu/commit/41343a29f3611c262cd5bd2eb50b133eceaa05e6) - 2026-12-04
+* [Commit] [Keep newPayload BALs on disk during backward sync (#12086)](https://github.com/besu-eth/besu/commit/caa198b286c53eaf9c5a1673813dbfec2ba856ce) - 2026-12-04
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

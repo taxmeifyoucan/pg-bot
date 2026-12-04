@@ -77,6 +77,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Ignore equivocating partial data column headers](https://github.com/sigp/lighthouse/pull/10717#pullrequestreview-6168753515) - 2026-12-03
 * [Review] [Review on: Sync: Check Gloas columns for correct slot](https://github.com/sigp/lighthouse/pull/10707#pullrequestreview-6169588473) - 2026-12-03
 * [Review] [Review on: Extend Gloas test coverage for data-column gossip validation and fetch-blobs](https://github.com/sigp/lighthouse/pull/10627#pullrequestreview-6169185034) - 2026-12-03
+* [Review] [Review on: Ensure the received column has the same length as a cached partial](https://github.com/sigp/lighthouse/pull/10709#pullrequestreview-6187956606) - 2026-12-04
+* [Review] [Review on: Enable partial columns by default in `ChainConfig` and `NetworkConfig`](https://github.com/sigp/lighthouse/pull/10673#pullrequestreview-6185548956) - 2026-12-04
+* [Review] [Review on: Penalize sending invalid data column sidecar variants during backfill sync](https://github.com/sigp/lighthouse/pull/10696#pullrequestreview-6185408189) - 2026-12-04
+* [Pull Request] [Remove FOCIL](https://github.com/sigp/lighthouse/pull/10751) - 2026-12-04
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

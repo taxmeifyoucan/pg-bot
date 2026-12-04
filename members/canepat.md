@@ -51,6 +51,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [eez: run the sequencer beside its L1 in one process](https://github.com/erigontech/erigon/pull/27211) - 2026-12-02
 * [Review] [Review on: eez: run the sequencer beside its L1 in one process](https://github.com/erigontech/erigon/pull/27211#pullrequestreview-6155930049) - 2026-12-02
 * [Pull Request] [p2p: release what a failed Server.Start opened, bind discovery apart for port 0](https://github.com/erigontech/erigon/pull/27287) - 2026-12-03
+* [Review] [Review on: eez: attest settlement windows as a validator/prover](https://github.com/erigontech/erigon/pull/27234#pullrequestreview-6186409795) - 2026-12-04
+* [Commit] [p2p: release what a failed Server.Start opened, bind discovery apart for port 0 (#27287)](https://github.com/erigontech/erigon/commit/f50c0a5d7062ca803d0b33ea64ed5717aa956afe) - 2026-12-04
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: rpc_pattern_gen: eth_getLogs filter families and or-lists, profiles drawn from the window](https://github.com/erigontech/rpc-tests/pull/624#pullrequestreview-5556942658) - 2026-10-17
 * [Review] [Review on: rpc_pattern_gen: gzip the output tar when --out ends in .tar.gz or .tgz](https://github.com/erigontech/rpc-tests/pull/625#pullrequestreview-5556945322) - 2026-10-17

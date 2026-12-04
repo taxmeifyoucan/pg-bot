@@ -157,6 +157,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Update error-prone to 2.53.0 (#11827)](https://github.com/Consensys-Incorporated/teku/commit/a4b945c38cb115f4131d0d58fd096fe51f05786a) - 2026-12-02
 * [Commit] [Update third-party dependencies (#11823)](https://github.com/Consensys-Incorporated/teku/commit/e4d2b3b6b49b6cc8d211d2ce33f5d50c5e53336e) - 2026-12-02
 * [Review] [Review on: Advance the validator index cache by the scanned state, not the cache size](https://github.com/Consensys-Incorporated/teku/pull/11846#pullrequestreview-6167563342) - 2026-12-03
+* [Review] [Review on: Size the attester slashing seen set for the largest slashing](https://github.com/Consensys-Incorporated/teku/pull/11857#pullrequestreview-6182535309) - 2026-12-04
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -187,6 +188,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Issue] [FloodRouter has no frame size or RPC limits](https://github.com/libp2p/jvm-libp2p/issues/554) - 2026-12-01
 * [Commit] [Bound remote topic subscriptions by default (#552)](https://github.com/libp2p/jvm-libp2p/commit/0a823be850cc955f589e7f85b3e5bd6675ed6c4a) - 2026-12-02
 * [Commit] [Ignore PRUNE for topics we have not joined and bound the backoff map (#553)](https://github.com/libp2p/jvm-libp2p/commit/729cd2abe0ea54e304b0d6f85af7e632433a9985) - 2026-12-01
+* [Pull Request] [Ignore stream callbacks for a peer that was already dropped](https://github.com/libp2p/jvm-libp2p/pull/559) - 2026-12-04
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

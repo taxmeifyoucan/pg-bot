@@ -151,6 +151,10 @@ Github: [@matkt](https://github.com/matkt)
 * [Issue] [EIP-8141: PROOF frames and verifier precompiles](https://github.com/besu-eth/besu/issues/12110) - 2026-12-01
 * [Issue] [EIP-8141: mempool support for smart wallet senders](https://github.com/besu-eth/besu/issues/12112) - 2026-12-01
 * [Issue] [EIP-8141: leanSPHINCS verifier with lean-pq](https://github.com/besu-eth/besu/issues/12111) - 2026-12-01
+* [Review] [Review on: Make deep chain reorgs linear, bounded in memory and committed in chunks](https://github.com/besu-eth/besu/pull/11586#pullrequestreview-6187621635) - 2026-12-04
+* [Review] [Review on: Roll the head world state in batches and move deep fork choices in the background](https://github.com/besu-eth/besu/pull/11585#pullrequestreview-6187621235) - 2026-12-04
+* [Review] [Review on: [2/5] Optimistic processor handoff: run transactions again on the values the block changed](https://github.com/besu-eth/besu/pull/12054#pullrequestreview-6184225943) - 2026-12-04
+* [Review] [Review on: SNAP2: Write the back-filled blocks past the write-ahead log](https://github.com/besu-eth/besu/pull/12107#pullrequestreview-6184886333) - 2026-12-04
 ## Q3 2026
 
 

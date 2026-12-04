@@ -119,6 +119,7 @@ Team: Reth
 * [Pull Request] [chore(deps): bump evm2 to 1.0.0](https://github.com/paradigmxyz/reth/pull/28962) - 2026-12-03
 * [Pull Request] [chore(ci): remove cyclops-audit workflow](https://github.com/paradigmxyz/reth/pull/28965) - 2026-12-03
 * [Commit] [chore(ci): remove cyclops-audit workflow (#28965)](https://github.com/paradigmxyz/reth/commit/0d56613830f66a8482246887f9915980e1facf00) - 2026-12-03
+* [Commit] [chore(deps): bump evm2 to 1.0.0 (#28962)](https://github.com/paradigmxyz/reth/commit/7798d6022156b288fe0ca90e985c6d840533126f) - 2026-12-04
 [bluealloy/revm](https://github.com/bluealloy/revm)
 * [Review] [Review on: refactor(bytecode): avoid refcounting empty bytecode](https://github.com/bluealloy/revm/pull/3963#pullrequestreview-5444951270) - 2026-10-07
 

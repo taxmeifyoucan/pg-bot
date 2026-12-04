@@ -606,6 +606,30 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: return `not_found` when deleting keys without slashing protection history (#10931)](https://github.com/ChainSafe/lodestar/commit/04f41d12f7cfb63421837e571a804c6ab1a6a5ef) - 2026-12-03
 * [Commit] [chore: bump ssz to 1.9.2 (#10918)](https://github.com/ChainSafe/lodestar/commit/641ffdb07b5a87881b62a440d2be274c354d89a8) - 2026-12-03
 * [Commit] [fix: reject proposer slashings with unknown proposer index (#10908)](https://github.com/ChainSafe/lodestar/commit/a046f269a1b84a990e54155e15f54e7866e363ea) - 2026-12-03
+* [Review] [Review on: fix: recompute the native fork choice head on every slot tick](https://github.com/ChainSafe/lodestar/pull/10971#pullrequestreview-6187260415) - 2026-12-04
+* [Pull Request] [fix: handle negative attestation and sync committee rewards](https://github.com/ChainSafe/lodestar/pull/10973) - 2026-12-04
+* [Review] [Review on: fix: handle negative attestation and sync committee rewards](https://github.com/ChainSafe/lodestar/pull/10973#pullrequestreview-6188689120) - 2026-12-04
+* [Review] [Review on: fix: start a native fork choice Gloas genesis anchor as valid](https://github.com/ChainSafe/lodestar/pull/10966#pullrequestreview-6187216820) - 2026-12-04
+* [Review] [Review on: test(builder): cover the builder API in the nightly smoke test](https://github.com/ChainSafe/lodestar/pull/10755#pullrequestreview-6187367647) - 2026-12-04
+* [Review] [Review on: fix: verify the execution block hash of a payload before bidding](https://github.com/ChainSafe/lodestar/pull/10893#pullrequestreview-6187831072) - 2026-12-04
+* [Review] [Review on: fix: retain peer scores through reconnection cooldown](https://github.com/ChainSafe/lodestar/pull/10959#pullrequestreview-6186882385) - 2026-12-04
+* [Review] [Review on: fix: keep failed shuffling regen in ShufflingCache](https://github.com/ChainSafe/lodestar/pull/10970#pullrequestreview-6187591505) - 2026-12-04
+* [Review] [Review on: fix(network): query discovery for outstanding custody groups](https://github.com/ChainSafe/lodestar/pull/10957#pullrequestreview-6187591173) - 2026-12-04
+* [Review] [Review on: fix: use checkpoint state balances when epoch boundary slot is skipped](https://github.com/ChainSafe/lodestar/pull/10937#pullrequestreview-6181798864) - 2026-12-04
+* [Review] [Review on: fix(fork-choice): clear non-viable best-child links](https://github.com/ChainSafe/lodestar/pull/10929#pullrequestreview-6181818430) - 2026-12-04
+* [Review] [Review on: fix: advertise custody update slot as `earliest_available_slot`](https://github.com/ChainSafe/lodestar/pull/10916#pullrequestreview-6181788564) - 2026-12-04
+* [Review] [Review on: fix: apply the `slot=0` filter of block headers with a parent root](https://github.com/ChainSafe/lodestar/pull/10969#pullrequestreview-6187388628) - 2026-12-04
+* [Review] [Review on: chore: avoid cloning cached state in computeUnrealizedCheckpoints](https://github.com/ChainSafe/lodestar/pull/10885#pullrequestreview-6186892041) - 2026-12-04
+* [Review] [Review on: fix(sync): preserve retry deadlines on range downloads](https://github.com/ChainSafe/lodestar/pull/10946#pullrequestreview-6186971275) - 2026-12-04
+* [Review] [Review on: fix(validator): check the fee recipient before signing proposals](https://github.com/ChainSafe/lodestar/pull/10964#pullrequestreview-6181790701) - 2026-12-04
+* [Review] [Review on: fix(validator): validate checkpoint epochs before signing attestations](https://github.com/ChainSafe/lodestar/pull/10944#pullrequestreview-6186944444) - 2026-12-04
+* [Review] [Review on: fix(sync): enforce the blob schedule on blocks received by range](https://github.com/ChainSafe/lodestar/pull/10948#pullrequestreview-6186921091) - 2026-12-04
+* [Review] [Review on: perf: skip validator and balance preload on native checkpoint reload](https://github.com/ChainSafe/lodestar/pull/10972#pullrequestreview-6186819881) - 2026-12-04
+* [Review] [Review on: test(ssz): share tree view clone and serialize tests](https://github.com/ChainSafe/lodestar/pull/10963#pullrequestreview-6181850293) - 2026-12-04
+* [Review] [Review on: chore: download test data with Zig and share it between checkouts](https://github.com/ChainSafe/lodestar/pull/10904#pullrequestreview-6180402196) - 2026-12-03
+* [Review] [Review on: fix(era): return errors for malformed era index data](https://github.com/ChainSafe/lodestar/pull/10919#pullrequestreview-6181817676) - 2026-12-04
+* [Review] [Review on: fix: skip attestation data cache when committee index is unreadable](https://github.com/ChainSafe/lodestar/pull/10939#pullrequestreview-6181392811) - 2026-12-04
+* [Commit] [fix: count validators missing from finalized state as zero for custody (#10907)](https://github.com/ChainSafe/lodestar/commit/e3df4bd1106b4b8698e492d697ea1750e9e99e6b) - 2026-12-03
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

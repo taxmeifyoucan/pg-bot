@@ -825,6 +825,11 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: perf(producer): build payload improvements incrementally](https://github.com/NethermindEth/nethermind/pull/16586#pullrequestreview-6162093059) - 2026-12-03
 * [Review] [Review on: perf(tracing): reuse prepared state and JavaScript runtimes across independent calls](https://github.com/NethermindEth/nethermind/pull/16571#pullrequestreview-6162145980) - 2026-12-03
 * [Review] [Review on: fix(rpc): apply precompile state overrides on EIP-7928 blocks in debug and trace calls](https://github.com/NethermindEth/nethermind/pull/16600#pullrequestreview-6161940483) - 2026-12-03
+* [Review] [Review on: perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621#pullrequestreview-6173511885) - 2026-12-03
+* [Review] [Review on: perf(zkevm): compute EXP on the bigint delegation in the Airbender guest](https://github.com/NethermindEth/nethermind/pull/16620#pullrequestreview-6173583856) - 2026-12-03
+* [Review] [Review on: perf(zkevm): size the KECCAK256 memo of the guest handlers at 2^19 entries](https://github.com/NethermindEth/nethermind/pull/16616#pullrequestreview-6173583979) - 2026-12-03
+* [Review] [Review on: perf(zkevm): run RIPEMD-160 calls in the caller](https://github.com/NethermindEth/nethermind/pull/16563#pullrequestreview-6173787794) - 2026-12-03
+* [Pull Request] [feat(evm): add nevm, the embeddable Nethermind EVM package](https://github.com/NethermindEth/nethermind/pull/16632) - 2026-12-03
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

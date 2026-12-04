@@ -46,10 +46,13 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Ignore execution payload bids a proposer cannot select](https://github.com/ethereum/consensus-specs/pull/5803#pullrequestreview-6077619745) - 2026-11-26
 * [Review] [Review on: Update all dependencies](https://github.com/ethereum/consensus-specs/pull/5897#pullrequestreview-6107071156) - 2026-11-30
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6127440411) - 2026-12-01
+* [Pull Request] [Remove EIP-7805 from Heze](https://github.com/ethereum/consensus-specs/pull/5927) - 2026-12-04
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: feat: add Bogota to the REST + SSZ engine spec](https://github.com/ethereum/execution-apis/pull/920#pullrequestreview-5441369877) - 2026-10-07
 
 * [Review] [Review on: ✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956#pullrequestreview-5829260846) - 2026-11-09
+* [Pull Request] [Remove EIP-7805 from Bogota](https://github.com/ethereum/execution-apis/pull/1059) - 2026-12-04
+* [Review] [Review on: ✨ feat(engine): engine_updatePaylaodV1](https://github.com/ethereum/execution-apis/pull/985#pullrequestreview-6187141099) - 2026-12-04
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/pull/12470) - 2026-10-09
 

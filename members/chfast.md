@@ -384,6 +384,9 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [crypto: Rename ProjPoint to JacobianPoint (#1882)](https://github.com/ipsilon/evmone/commit/04408c0c882f218c8f5915a77b85e7c96e958860) - 2026-12-03
 * [Commit] [ci: Run fuzzing on a 4-CPU CircleCI machine and collect its coverage (#1883)](https://github.com/ipsilon/evmone/commit/6c755ee16d37e5a145938c0bd58cd3112314920b) - 2026-12-03
 * [Commit] [crypto: Rename ModArith conversions to to_internal() and from_internal() (#1666)](https://github.com/ipsilon/evmone/commit/2dca512a884196c2c6eb897239f2f52ec17592c1) - 2026-12-03
+* [Pull Request] [crypto: Multiply Fq6 elements by gamma with one operator](https://github.com/ipsilon/evmone/pull/1886) - 2026-12-04
+* [Pull Request] [crypto: Index extension field elements and build them from coefficients](https://github.com/ipsilon/evmone/pull/1885) - 2026-12-04
+* [Commit] [crypto: Index extension field elements and build them from coefficients (#1885)](https://github.com/ipsilon/evmone/commit/bffb7c446830134d333db0624798c37846e43bb3) - 2026-12-04
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

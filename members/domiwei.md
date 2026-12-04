@@ -524,6 +524,13 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/phase1/network/gossip, cl/phase1/network/services: relay deferred Gloas data column sidecars after validation (#27119)](https://github.com/erigontech/erigon/commit/60a5498737cab1fe691eeea4dcb9eeaba4a349b6) - 2026-12-03
 * [Commit] [cl: store the validator registry in copy-on-write chunks (#26834)](https://github.com/erigontech/erigon/commit/547f83456e56278d2d5748f0738654d60d10df26) - 2026-12-03
 * [Commit] [cl/phase1/network/services, cl/phase1/forkchoice: check slot, signer and signature before queueing envelopes for unknown blocks (#26928)](https://github.com/erigontech/erigon/commit/1a045acca4cc5aabb00031e5be71c0f14af5cd27) - 2026-12-03
+* [Review] [Review on: [r3.8] cl/beacon/builder, cl/beacon/handler: do not hold a winning builder bid for the local collection window](https://github.com/erigontech/erigon/pull/27320#pullrequestreview-6188259378) - 2026-12-04
+* [Review] [Review on: cl/phase1/network: keep the attester_slashing limiter and check archive column storage after validation](https://github.com/erigontech/erigon/pull/27272#pullrequestreview-6187647411) - 2026-12-04
+* [Review] [Review on: cl/phase1/forkchoice: verify attester slashing signatures outside the write lock](https://github.com/erigontech/erigon/pull/27076#pullrequestreview-6187632972) - 2026-12-04
+* [Review] [Review on: [r3.8] cl/beacon/handler: return 404 when the block id of a blobs request is not found (#25905)](https://github.com/erigontech/erigon/pull/27313#pullrequestreview-6188141800) - 2026-12-04
+* [Review] [Review on: [r3.8] cl/beacon/handler: check block operations and attestations against the FULL parent state](https://github.com/erigontech/erigon/pull/27319#pullrequestreview-6187926562) - 2026-12-04
+* [Pull Request] [[r3.9] cl/phase1/network/services, cl/phase1/forkchoice: check slot, signer and signature before queueing envelopes for unknown blocks](https://github.com/erigontech/erigon/pull/27325) - 2026-12-04
+* [Pull Request] [[r3.8] cl/phase1/network/services, cl/phase1/forkchoice: check slot, signer and signature before queueing envelopes for unknown blocks](https://github.com/erigontech/erigon/pull/27326) - 2026-12-04
 ## Q3 2026
 
 

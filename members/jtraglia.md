@@ -127,6 +127,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Skip unknown indices in get_validators_custody_requirement](https://github.com/ethereum/consensus-specs/pull/5918#pullrequestreview-6160815936) - 2026-12-02
 * [Commit] [Increase builder PQ registration request limit to 1024 (#5924)](https://github.com/ethereum/consensus-specs/commit/070cfc8d5c40a2001a360b8f859269e29b50bada) - 2026-12-03
 * [Commit] [Skip reftests directory in codespell (#5923)](https://github.com/ethereum/consensus-specs/commit/8848d512a5cb9ed89993168cd81a23cd7af2e80b) - 2026-12-03
+* [Review] [Review on: Require bids to match proposer preferences on selection](https://github.com/ethereum/consensus-specs/pull/5916#pullrequestreview-6180426494) - 2026-12-03
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

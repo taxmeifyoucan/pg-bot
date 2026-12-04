@@ -28,6 +28,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [playbooks: add fast-forward-deep-reorg](https://github.com/ethpandaops/assertoor/pull/254) - 2026-12-02
+* [Commit] [Merge pull request #254 from ethpandaops/fast-forward-deep-reorg](https://github.com/ethpandaops/assertoor/commit/e85a78bac995ef25c510c3e8e01f0a938c9a7cfe) - 2026-12-04
 ## Q3 2026
 
 

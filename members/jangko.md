@@ -92,11 +92,13 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Commit] [System Call follow EIP-7702 delegation designator (#5186)](https://github.com/status-im/nimbus-eth1/commit/6b0332e5cb8b4aaa3e2d336401e2973e11a95613) - 2026-11-25
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/5227) - 2026-11-26
 * [Commit] [Bump nim-eth (#5227)](https://github.com/status-im/nimbus-eth1/commit/3470516047937f2edde15b0e2818ca28345b8d42) - 2026-11-27
+* [Commit] [bogota-devnet-1 (#5005)](https://github.com/status-im/nimbus-eth1/commit/e7c35434f852601a62d833bd94d62df068f4b14e) - 2026-12-04
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Issue] [bug(tests): test_gas_limit_cap_counts_keyed_nonce_access_transaction generates wrong intrinsic](https://github.com/ethereum/execution-specs/issues/4120) - 2026-12-03
+* [Issue] [missing EIP-8298 test case: deploy, adopt, getcode in bogota-devnet@2.0.0](https://github.com/ethereum/execution-specs/issues/4124) - 2026-12-04
 ## Q3 2026
 
 

@@ -495,6 +495,17 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: perf(zkevm): compute EXP on arith256 in the ZisK guest](https://github.com/NethermindEth/nethermind/pull/16613#pullrequestreview-6168496187) - 2026-12-03
 * [Commit] [fix(txpool): do not cache an account read that overlaps an eviction (#16611)](https://github.com/NethermindEth/nethermind/commit/f7db1cbf01a6409014a946671f5472b4018421a7) - 2026-12-03
 * [Commit] [fix(rpc): apply precompile state overrides on EIP-7928 blocks in debug and trace calls (#16600)](https://github.com/NethermindEth/nethermind/commit/4f5cddbe11b91534063dba9f5bf053d4821336eb) - 2026-12-03
+* [Review] [Review on: perf(evm): reduce storage lookups for SLOAD and SSTORE](https://github.com/NethermindEth/nethermind/pull/16634#pullrequestreview-6187154642) - 2026-12-04
+* [Review] [Review on: fix(auth): handle JWT timestamp edge cases in the HS256 fast path](https://github.com/NethermindEth/nethermind/pull/16628#pullrequestreview-6185981213) - 2026-12-04
+* [Review] [Review on: perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621#pullrequestreview-6171180513) - 2026-12-03
+* [Review] [Review on: fix(tracing): decode callTracer revert reasons from the revert data](https://github.com/NethermindEth/nethermind/pull/16638#pullrequestreview-6186388069) - 2026-12-04
+* [Pull Request] [fix(rpc): resolve an overridden precompile without recording an account access](https://github.com/NethermindEth/nethermind/pull/16637) - 2026-12-04
+* [Review] [Review on: fix(evm): saturate the pre-EIP-2565 MODEXP price instead of wrapping](https://github.com/NethermindEth/nethermind/pull/16471#pullrequestreview-6187862082) - 2026-12-04
+* [Review] [Review on: fix(healthchecks): prevent startup disk threshold from falling below shutdown threshold](https://github.com/NethermindEth/nethermind/pull/16475#pullrequestreview-6187860664) - 2026-12-04
+* [Review] [Review on: fix(txpool): size the sidecar rejection markers like the current block cache](https://github.com/NethermindEth/nethermind/pull/16639#pullrequestreview-6187605268) - 2026-12-04
+* [Review] [Review on: feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629#pullrequestreview-6186363104) - 2026-12-04
+* [Review] [Review on: perf(zkevm): compute EXP on the bigint delegation in the Airbender guest](https://github.com/NethermindEth/nethermind/pull/16620#pullrequestreview-6187341253) - 2026-12-04
+* [Review] [Review on: fix: stabilize DefaultListener_FallsBackToIpv4WhenWidenedBindFails](https://github.com/NethermindEth/nethermind/pull/16635#pullrequestreview-6185534872) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

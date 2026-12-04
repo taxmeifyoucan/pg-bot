@@ -48,6 +48,7 @@ Github: [@chong-he](https://github.com/chong-he)
 * [Pull Request] [Add logs about Gloas payload bids](https://github.com/sigp/lighthouse/pull/10474) - 2026-11-25
 * [Pull Request] [Perform one scan per block instead of lookup all possible columns](https://github.com/sigp/lighthouse/pull/10706) - 2026-12-01
 * [Review] [Review on: Empty the light client update finality branch when the finalized block is missing](https://github.com/sigp/lighthouse/pull/10682#pullrequestreview-6123452821) - 2026-12-01
+* [Pull Request] [Update pin-project-lite in Cargo.lock](https://github.com/sigp/lighthouse/pull/10732) - 2026-12-04
 ## Q3 2026
 
 

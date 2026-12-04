@@ -32,6 +32,7 @@ Team: [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum/pulls?q=is%
 * [Commit] [go.mod, crypto, cmd/keeper: use zisk's keccak precompile (#36120)](https://github.com/ethereum/go-ethereum/commit/c379c78165662b2605e782b1616bbbc004843c8c) - 2026-11-24
 * [Pull Request] [rlp/rlpgen: load types from source instead of export data](https://github.com/ethereum/go-ethereum/pull/36274) - 2026-12-01
 * [Commit] [rlp/rlpgen: load types from source instead of export data (#36274)](https://github.com/ethereum/go-ethereum/commit/2b9fa270d9a5fd2fd16cf8ae863c29b31697c80d) - 2026-12-01
+* [Pull Request] [internal/memlimit, metrics: fix FreeBSD tests after v1.17.11 release](https://github.com/ethereum/go-ethereum/pull/36312) - 2026-12-04
 ## Q3 2026
 
 
