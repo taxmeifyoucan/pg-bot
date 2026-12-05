@@ -16,6 +16,8 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [fix(light-client): discover call state in batched speculative passes](https://github.com/NethermindEth/nethermind/pull/16631) - 2026-12-03
 * [Review] [Review on: fix(light-client): discover call state in batched speculative passes](https://github.com/NethermindEth/nethermind/pull/16631#pullrequestreview-6179905188) - 2026-12-03
 * [Commit] [fix(light-client): discover call state in batched speculative passes (#16631)](https://github.com/NethermindEth/nethermind/commit/e6ace7b1d6ff82c32a014d68e8438f8e13a748d9) - 2026-12-04
+* [Pull Request] [ci(release): publish the light client image with each Nethermind release](https://github.com/NethermindEth/nethermind/pull/16644) - 2026-12-04
+* [Review] [Review on: ci(release): publish the light client image with each Nethermind release](https://github.com/NethermindEth/nethermind/pull/16644#pullrequestreview-6189284642) - 2026-12-04
 ## Q3 2026
 
 

@@ -83,6 +83,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aprestonvan
 * [Commit] [helpers: fix sync committee cache key collision across periods (#17835)](https://github.com/OffchainLabs/prysm/commit/1a402ada835a0e50889e8feb5800de47ce237e72) - 2026-12-03
 * [Commit] [validator/rpc: do not write the web auth token to logs (#17831)](https://github.com/OffchainLabs/prysm/commit/cc3e27bb055cfaac64564e009801a76a47b614ac) - 2026-12-03
 * [Commit] [rpc: only delete stale attestations from the pool during block production (#17825)](https://github.com/OffchainLabs/prysm/commit/aefd9afda94c21974f92c49903f909cafb41f27e) - 2026-12-03
+* [Pull Request] [Validator client: keep serving the sync committee duties of exited validators](https://github.com/OffchainLabs/prysm/pull/17998) - 2026-12-04
+* [Commit] [Update changelog for v7.3.3 (#17981)](https://github.com/OffchainLabs/prysm/commit/bbacce3e98cfaf6a344259bb88b4dae6a17a566d) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: rm Kasey](https://github.com/protocolguild/documentation/pull/554#pullrequestreview-5461266019) - 2026-10-08
 ## Q3 2026

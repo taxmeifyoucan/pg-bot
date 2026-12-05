@@ -110,6 +110,7 @@ Github: [@satushh](https://github.com/satushh)
 * [Commit] [Only sign for managed keys with the Web3Signer keymanager (#17951)](https://github.com/OffchainLabs/prysm/commit/0c5f3ac86adf82f926cf4ee71a132de0e949f67f) - 2026-12-03
 * [Commit] [Put the surrounding attestation first in slasher surround slashings (#17950)](https://github.com/OffchainLabs/prysm/commit/16926306483911d1ea7fa7d9127217941a69dc8f) - 2026-12-03
 * [Commit] [Remove the deprecated /prysm/v1/beacon/blobs endpoint (#17948)](https://github.com/OffchainLabs/prysm/commit/efb55bbd67ef898ef4994007f7ab529912deb209) - 2026-12-03
+* [Review] [Review on: Revert "FOCIL: Add types and config (#17741)"](https://github.com/OffchainLabs/prysm/pull/17993#pullrequestreview-6189186973) - 2026-12-04
 ## Q3 2026
 
 

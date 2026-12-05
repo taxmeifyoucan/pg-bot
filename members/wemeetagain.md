@@ -283,6 +283,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix(validator): validate checkpoint epochs before signing attestations (#10944)](https://github.com/ChainSafe/lodestar/commit/a2070655898a35a8fac32a895bea957f62ff81b1) - 2026-12-04
 * [Commit] [fix(sync): enforce the blob schedule on blocks received by range (#10948)](https://github.com/ChainSafe/lodestar/commit/5b89ed12489514926fd1fef330bfdec1da75a781) - 2026-12-04
 * [Commit] [chore: download test data with Zig and share it between checkouts (#10904)](https://github.com/ChainSafe/lodestar/commit/02fd094efd22080d89b19a19af368d0c3d2ac4bf) - 2026-12-03
+* [Pull Request] [refactor: remove the network.useWorker option](https://github.com/ChainSafe/lodestar/pull/10983) - 2026-12-04
+* [Review] [Review on: fix: handle negative attestation and sync committee rewards](https://github.com/ChainSafe/lodestar/pull/10973#pullrequestreview-6190950796) - 2026-12-04
+* [Review] [Review on: fix: do not accumulate `peersToConnect` across discovery heartbeats](https://github.com/ChainSafe/lodestar/pull/10977#pullrequestreview-6192114503) - 2026-12-04
+* [Review] [Review on: fix: recompute the native fork choice head on every slot tick](https://github.com/ChainSafe/lodestar/pull/10971#pullrequestreview-6192036257) - 2026-12-04
+* [Review] [Review on: chore: bump ssz to 1.9.3](https://github.com/ChainSafe/lodestar/pull/10975#pullrequestreview-6191989404) - 2026-12-04
+* [Review] [Review on: fix(validator): check the fee recipient before signing proposals](https://github.com/ChainSafe/lodestar/pull/10964#pullrequestreview-6191970722) - 2026-12-04
+* [Review] [Review on: fix: handle discovered ENRs with an invalid public key](https://github.com/ChainSafe/lodestar/pull/10976#pullrequestreview-6191928620) - 2026-12-04
+* [Review] [Review on: test: add discv5 interop tests against go-ethereum and sigp/discv5](https://github.com/ChainSafe/lodestar/pull/10936#pullrequestreview-6191376420) - 2026-12-04
+* [Review] [Review on: test(ssz): share tree view clone and serialize tests](https://github.com/ChainSafe/lodestar/pull/10963#pullrequestreview-6191024555) - 2026-12-04
+* [Commit] [refactor: remove the network.useWorker option (#10983)](https://github.com/ChainSafe/lodestar/commit/861fc0baea3948a9bf749da48971ac30fa003be9) - 2026-12-04
+* [Commit] [fix(network): query discovery for outstanding custody groups (#10957)](https://github.com/ChainSafe/lodestar/commit/6f143a5c786cbb684071a3edf7acb75650dbb471) - 2026-12-04
+* [Commit] [fix: retain peer scores through reconnection cooldown (#10959)](https://github.com/ChainSafe/lodestar/commit/5e72bf75c70cb6fef836c7b6f72e8b23ad87114e) - 2026-12-04
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

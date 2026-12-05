@@ -21,6 +21,8 @@ Team: Robust Incentives Group (RIG)
 * [Pull Request] [Add EIP: Dynamic individual consolidation incentive](https://github.com/ethereum/EIPs/pull/12673) - 2026-11-18
 
 * [Commit] [Add EIP: Dynamic individual consolidation incentive](https://github.com/ethereum/EIPs/commit/86a8607dec7850244674e2bccc88e89c184172e2) - 2026-11-23
+* [Pull Request] [Add EIP: Finality participation cap](https://github.com/ethereum/EIPs/pull/12809) - 2026-12-04
+* [Review] [Review on: Add EIP: Finality participation cap](https://github.com/ethereum/EIPs/pull/12809#pullrequestreview-6194583509) - 2026-12-04
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix EIP-8453 spec generation and finality voting](https://github.com/ethereum/consensus-specs/pull/5855) - 2026-11-23
 * [Pull Request] [Specify attester and proposer incentives for EIP-8453](https://github.com/ethereum/consensus-specs/pull/5856) - 2026-11-23

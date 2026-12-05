@@ -46,6 +46,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [fix(otlp): accept cross-client CL wire 0.5 lifecycles](https://github.com/ethpandaops/xatu/pull/1047) - 2026-12-03
 * [Pull Request] [fix(otlp): accept wire 0.5 CL decode on either side of queue submission](https://github.com/ethpandaops/xatu/pull/1038) - 2026-12-03
 * [Pull Request] [feat(otlp): ingest P2P stream and Req/Resp bandwidth](https://github.com/ethpandaops/xatu/pull/1055) - 2026-12-04
+* [Pull Request] [fix(proto): preserve generated ClickHouse query field numbers](https://github.com/ethpandaops/xatu/pull/1074) - 2026-12-04
+* [Pull Request] [feat(otlp): accept PQ measurement wire 0.6](https://github.com/ethpandaops/xatu/pull/1068) - 2026-12-04
 ## Q3 2026
 
 

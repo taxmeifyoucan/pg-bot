@@ -387,6 +387,19 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [crypto: Multiply Fq6 elements by gamma with one operator](https://github.com/ipsilon/evmone/pull/1886) - 2026-12-04
 * [Pull Request] [crypto: Index extension field elements and build them from coefficients](https://github.com/ipsilon/evmone/pull/1885) - 2026-12-04
 * [Commit] [crypto: Index extension field elements and build them from coefficients (#1885)](https://github.com/ipsilon/evmone/commit/bffb7c446830134d333db0624798c37846e43bb3) - 2026-12-04
+* [Pull Request] [evm: Check the call depth against a constant](https://github.com/ipsilon/evmone/pull/1889) - 2026-12-04
+* [Pull Request] [crypto: Add G2 points with the generic ecc::add()](https://github.com/ipsilon/evmone/pull/1892) - 2026-12-04
+* [Pull Request] [crypto: Evaluate the Miller loop doubling lines at P](https://github.com/ipsilon/evmone/pull/1891) - 2026-12-04
+* [Pull Request] [ci: Build only the tested targets on RISC-V](https://github.com/ipsilon/evmone/pull/1890) - 2026-12-04
+* [Pull Request] [crypto: Return the Miller loop lines as values](https://github.com/ipsilon/evmone/pull/1888) - 2026-12-04
+* [Pull Request] [build: Disable the GCC IPA-CP cloning in pairing.cpp](https://github.com/ipsilon/evmone/pull/1887) - 2026-12-04
+* [Commit] [evm: Check the call depth against a constant (#1889)](https://github.com/ipsilon/evmone/commit/d97e95ca1707a77ff6a8b564cb81ced4f5c3236c) - 2026-12-04
+* [Commit] [crypto: Add G2 points with the generic ecc::add() (#1892)](https://github.com/ipsilon/evmone/commit/bdd69127cdb60e97d2f4a0855688857747619b75) - 2026-12-04
+* [Commit] [crypto: Evaluate the Miller loop doubling lines at P (#1891)](https://github.com/ipsilon/evmone/commit/4d707c0baa795b48f3cf04b36eb3630eeb55135a) - 2026-12-04
+* [Commit] [ci: Build only the tested targets on RISC-V (#1890)](https://github.com/ipsilon/evmone/commit/06467e2bc603f1333fc14febedcefe1d63cd3192) - 2026-12-04
+* [Commit] [crypto: Return the Miller loop lines as values (#1888)](https://github.com/ipsilon/evmone/commit/fc70b97f829b7a8d24217479dd3a848dc81496b4) - 2026-12-04
+* [Commit] [build: Disable the GCC IPA-CP cloning in pairing.cpp (#1887)](https://github.com/ipsilon/evmone/commit/454148b13f1d51fd6461950dfb7f940f7fb0c5e9) - 2026-12-04
+* [Commit] [crypto: Multiply Fq6 elements by gamma with one operator (#1886)](https://github.com/ipsilon/evmone/commit/34a362e56b90ba557888dfe6c0062571e93b6f6a) - 2026-12-04
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -419,6 +432,9 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [fix(test-benchmark): benchmark EXP with chained dense exponents](https://github.com/ethereum/execution-specs/pull/4119) - 2026-12-03
 * [Pull Request] [fix(test-benchmark): benchmark shifts with random values](https://github.com/ethereum/execution-specs/pull/4116) - 2026-12-03
 * [Commit] [fix(test-benchmark): benchmark shifts with random values (#4116)](https://github.com/ethereum/execution-specs/commit/2d92885e23f40070289dbc69a4720d207850428f) - 2026-12-03
+* [Pull Request] [feat(test-benchmark): let attack_block be an iterable of blocks](https://github.com/ethereum/execution-specs/pull/4129) - 2026-12-04
+* [Pull Request] [fix(test-benchmark): benchmark memory access at stepping offsets](https://github.com/ethereum/execution-specs/pull/4126) - 2026-12-04
+* [Commit] [fix(test-benchmark): benchmark MCOPY with overlapping ranges (#4122)](https://github.com/ethereum/execution-specs/commit/34746b506b84d656a709c09cd7d23d0ef9e749f8) - 2026-12-04
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

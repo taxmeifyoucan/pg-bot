@@ -141,6 +141,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Revert "Don't request status roots at or before our finality"](https://github.com/status-im/nimbus-eth2/pull/9540) - 2026-12-04
 * [Pull Request] [rm INCLUSION_LIST_DUE_BPS from TimeParams](https://github.com/status-im/nimbus-eth2/pull/9538) - 2026-12-04
 * [Pull Request] [rm inclusion list helpers](https://github.com/status-im/nimbus-eth2/pull/9535) - 2026-12-04
+* [Pull Request] [rm Heze gossip topic subscription](https://github.com/status-im/nimbus-eth2/pull/9549) - 2026-12-04
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

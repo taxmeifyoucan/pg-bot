@@ -98,6 +98,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Pull Request] [updating apis to use balance instead of effective balance for withdrawal status ](https://github.com/OffchainLabs/prysm/pull/17987) - 2026-12-03
 * [Pull Request] [fixing constant for KZG cell proof SSZ list limit](https://github.com/OffchainLabs/prysm/pull/17986) - 2026-12-03
 * [Review] [Review on: Update changelog for v7.3.3](https://github.com/OffchainLabs/prysm/pull/17981#pullrequestreview-6179195318) - 2026-12-03
+* [Review] [Review on: Update the Gloas fork upgrade to the latest spec](https://github.com/OffchainLabs/prysm/pull/18000#pullrequestreview-6195447216) - 2026-12-04
+* [Pull Request] [fix queued PTC votes applied after their  slot](https://github.com/OffchainLabs/prysm/pull/18002) - 2026-12-04
+* [Pull Request] [clear cache from backfill for disconnected peers](https://github.com/OffchainLabs/prysm/pull/18001) - 2026-12-04
+* [Commit] [fixing constant for KZG cell proof SSZ list limit (#17986)](https://github.com/OffchainLabs/prysm/commit/de81c7c8a11145e20048f9c1ebb38e43c3a9bf6e) - 2026-12-04
 ## Q3 2026
 
 

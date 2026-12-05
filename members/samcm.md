@@ -228,6 +228,37 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [ci: a read error doesn't stop the other devnet branches](https://github.com/ethpandaops/xatu/commit/aa35fc71986351fd51a4ccea18701e53db5127ab) - 2026-12-04
 * [Commit] [ci: create devnet release branches as the ethpandaops-ci App, from the previous devnet](https://github.com/ethpandaops/xatu/commit/991c3738e42ccb15a78494ec23e86822b4f55033) - 2026-12-04
 * [Commit] [Merge pull request #1049 from ethpandaops/feat/cryo-arm64](https://github.com/ethpandaops/xatu/commit/52f13ef8b02af229f86113511b792b7862a1afb7) - 2026-12-04
+* [Pull Request] [refactor(run): run every service on one runtime](https://github.com/ethpandaops/xatu/pull/1090) - 2026-12-05
+* [Pull Request] [fix(sentry-logs): take event date_time from the log line's timestamp](https://github.com/ethpandaops/xatu/pull/1093) - 2026-12-05
+* [Pull Request] [test(sentry): give Wallclock a clock seam and drop real sleeps](https://github.com/ethpandaops/xatu/pull/1092) - 2026-12-05
+* [Pull Request] [refactor: replace control-flow macros and the cannon dataset match tables](https://github.com/ethpandaops/xatu/pull/1091) - 2026-12-05
+* [Pull Request] [refactor: split the Sentry struct, blockarchive, cannon deriver tables and observability](https://github.com/ethpandaops/xatu/pull/1089) - 2026-12-05
+* [Pull Request] [refactor: consolidate shared Ethereum code into xatu-ethereum](https://github.com/ethpandaops/xatu/pull/1087) - 2026-12-05
+* [Pull Request] [refactor(ethereum): move rpcbootstrap onto alloy](https://github.com/ethpandaops/xatu/pull/1088) - 2026-12-05
+* [Pull Request] [fix(sentry-logs): convert whole-number metrics with to_float; release sentry-logs alone from sentry-logs-* tags](https://github.com/ethpandaops/xatu/pull/1086) - 2026-12-05
+* [Pull Request] [sentry: wait for queue room when enqueuing a txpool snapshot](https://github.com/ethpandaops/xatu/pull/1084) - 2026-12-05
+* [Pull Request] [cannon: compute validator status from the beacon-API spec rule](https://github.com/ethpandaops/xatu/pull/1085) - 2026-12-05
+* [Pull Request] [discovery, mimicry: derive a devnet's EL fork ID from its fork schedule](https://github.com/ethpandaops/xatu/pull/1083) - 2026-12-05
+* [Pull Request] [cannon: write a Gloas payload only when the next block builds on it](https://github.com/ethpandaops/xatu/pull/1081) - 2026-12-05
+* [Pull Request] [sentry: skip removals only after the execution client was unreachable](https://github.com/ethpandaops/xatu/pull/1082) - 2026-12-05
+* [Pull Request] [fix(coordinator): withhold released execution records from their client for 30 minutes](https://github.com/ethpandaops/xatu/pull/1079) - 2026-12-05
+* [Pull Request] [fix(server): withhold released execution records from their client for 30 minutes](https://github.com/ethpandaops/xatu/pull/1080) - 2026-12-05
+* [Pull Request] [perf: cut CPU and memory on the consumoor, server, sentry and cannon hot paths](https://github.com/ethpandaops/xatu/pull/1078) - 2026-12-04
+* [Pull Request] [fix: Postgres env fallbacks and Kafka producer queue sizing](https://github.com/ethpandaops/xatu/pull/1077) - 2026-12-04
+* [Pull Request] [fix(frametx): PROOF frames are mode 3 at EIP-8141 75fa26cc](https://github.com/ethpandaops/xatu/pull/1076) - 2026-12-04
+* [Pull Request] [feat: Rust implementation of every component, with Rust CI and releases](https://github.com/ethpandaops/xatu/pull/1029) - 2026-12-04
+* [Pull Request] [chore(pq-devnet-2): merge master into release/pq-devnet-2](https://github.com/ethpandaops/xatu/pull/1073) - 2026-12-04
+* [Pull Request] [chore(pq-devnet-1): merge master into release/pq-devnet-1](https://github.com/ethpandaops/xatu/pull/1072) - 2026-12-04
+* [Pull Request] [chore(glamsterdam-devnet-8): merge master into release/glamsterdam-devnet-8](https://github.com/ethpandaops/xatu/pull/1071) - 2026-12-04
+* [Pull Request] [chore(daisugi-devnet-0): merge master into release/daisugi-devnet-0](https://github.com/ethpandaops/xatu/pull/1070) - 2026-12-04
+* [Pull Request] [chore(bogota-devnet-2): merge master into release/bogota-devnet-2](https://github.com/ethpandaops/xatu/pull/1069) - 2026-12-04
+* [Commit] [Merge pull request #1093 from ethpandaops/fix/sentry-logs-log-timestamp](https://github.com/ethpandaops/xatu/commit/a8977f959ce97efa86c010f191e7c115947790af) - 2026-12-05
+* [Commit] [Merge pull request #1086 from ethpandaops/fix/sentry-logs-float-conversion](https://github.com/ethpandaops/xatu/commit/24d39e1f7381088e7f82380e9d3574b863530849) - 2026-12-05
+* [Commit] [Merge pull request #1084 from ethpandaops/fix/mempool-queue-backpressure](https://github.com/ethpandaops/xatu/commit/179eccc5fe3f688ec422957f6ca9f6b1c71cf8d2) - 2026-12-05
+* [Commit] [Merge pull request #1080 from ethpandaops/fix/coordinator-cooldown](https://github.com/ethpandaops/xatu/commit/814a1f6c8848eb67ccd4e70ec909e7557fceb5df) - 2026-12-05
+* [Commit] [Merge pull request #1078 from ethpandaops/perf/rust-on-master](https://github.com/ethpandaops/xatu/commit/f0130d8742ca99e9d9e81f7064278223fb6d498b) - 2026-12-05
+* [Commit] [Merge pull request #1077 from ethpandaops/fix/pg-env-kafka-queue](https://github.com/ethpandaops/xatu/commit/1a6e4b46b2d0902ce90e9167f1c7e749f42ef075) - 2026-12-04
+* [Commit] [Merge pull request #1029 from ethpandaops/feat/rust](https://github.com/ethpandaops/xatu/commit/3a9b01df2f2cd4ebf39581a997eaeef007eabd6f) - 2026-12-04
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

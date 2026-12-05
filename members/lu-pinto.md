@@ -59,6 +59,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Alu
 * [Pull Request] [Fetch OperationTracer from TxValues instead of passing it around](https://github.com/besu-eth/besu/pull/12127) - 2026-12-02
 * [Review] [Review on: Make calls without value cheaper](https://github.com/besu-eth/besu/pull/11872#pullrequestreview-6175174984) - 2026-12-03
 * [Review] [Review on: Fetch OperationTracer from TxValues instead of passing it around](https://github.com/besu-eth/besu/pull/12127#pullrequestreview-6169269375) - 2026-12-03
+* [Review] [Review on: Make calls without value cheaper](https://github.com/besu-eth/besu/pull/11872#pullrequestreview-6192367152) - 2026-12-04
+* [Review] [Review on: Add AGENTS.md and spec reference and evidence sections to the PR template](https://github.com/besu-eth/besu/pull/12140#pullrequestreview-6192847179) - 2026-12-04
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8037: Move to Review](https://github.com/ethereum/EIPs/pull/12717) - 2026-11-25
 ## Q3 2026

@@ -33,6 +33,12 @@ Team: [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum/pulls?q=is%
 * [Pull Request] [rlp/rlpgen: load types from source instead of export data](https://github.com/ethereum/go-ethereum/pull/36274) - 2026-12-01
 * [Commit] [rlp/rlpgen: load types from source instead of export data (#36274)](https://github.com/ethereum/go-ethereum/commit/2b9fa270d9a5fd2fd16cf8ae863c29b31697c80d) - 2026-12-01
 * [Pull Request] [internal/memlimit, metrics: fix FreeBSD tests after v1.17.11 release](https://github.com/ethereum/go-ethereum/pull/36312) - 2026-12-04
+* [Pull Request] [cmd/keeper: grow the stack to its working size at the start of main](https://github.com/ethereum/go-ethereum/pull/36321) - 2026-12-04
+* [Pull Request] [core/state: size the access list for the addresses Prepare adds](https://github.com/ethereum/go-ethereum/pull/36320) - 2026-12-04
+* [Pull Request] [core/stateless: keep the witness trie nodes in a map by hash](https://github.com/ethereum/go-ethereum/pull/36319) - 2026-12-04
+* [Pull Request] [rlp, core/types, core/stateless: generate RLP decoders to avoid using reflection](https://github.com/ethereum/go-ethereum/pull/36318) - 2026-12-04
+* [Pull Request] [core/history: build the prune-point table on first use](https://github.com/ethereum/go-ethereum/pull/36315) - 2026-12-04
+* [Commit] [internal/memlimit, metrics: fix FreeBSD tests after v1.17.11 release (#36312)](https://github.com/ethereum/go-ethereum/commit/e0b7db153829b36517929ffea3f334bf8a369ecb) - 2026-12-04
 ## Q3 2026
 
 

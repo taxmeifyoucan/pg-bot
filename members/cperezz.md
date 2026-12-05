@@ -21,6 +21,7 @@ Github: [@cperezz](https://github.com/cperezz)
 * [Review] [Review on: Update EIP-8298: Defer code change, adopt only from own code](https://github.com/ethereum/EIPs/pull/12716#pullrequestreview-6114178122) - 2026-11-30
 * [Pull Request] [Update EIP-8298: note the code lookup for nodes that apply BALs](https://github.com/ethereum/EIPs/pull/12782) - 2026-11-30
 * [Commit] [Update EIP-8298: note the code lookup for nodes that apply BALs](https://github.com/ethereum/EIPs/commit/c902be284ac977106419e68c0816b9bbf7663909) - 2026-11-30
+* [Commit] [Update EIP-8298: Defer code change, adopt only from own code](https://github.com/ethereum/EIPs/commit/06f4e92ed06a8a123e39df4e437119583b621e86) - 2026-12-04
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [PBT migration: BAL follower stalls after an anchor import](https://github.com/NethermindEth/nethermind/issues/14259) - 2026-10-05
 

@@ -1537,6 +1537,42 @@ Team: Erigon
 * [Commit] [cmd, node, execution: keep the torrent config out of ethconfig (#27274)](https://github.com/erigontech/erigon/commit/769f4de671995f1bcb95fe9792b46e572cb7b0f5) - 2026-12-04
 * [Commit] [execution/vm: faster MODEXP for BN254 scalar inverses (#27296)](https://github.com/erigontech/erigon/commit/c423553fca0000386bd3a14ff1f3eaa564bca1af) - 2026-12-04
 * [Commit] [txnprovider/txpool: count a batch's earlier blobs in blob limits (#25354)](https://github.com/erigontech/erigon/commit/999581ed53c87d65326d4e09aea7f10156d36a0d) - 2026-12-04
+* [Review] [Review on: p2p: keep the connection the lower node ID dialled](https://github.com/erigontech/erigon/pull/27330#pullrequestreview-6200847523) - 2026-12-05
+* [Pull Request] [execution, rpc: address review points of the state-separation stack](https://github.com/erigontech/erigon/pull/27365) - 2026-12-05
+* [Review] [Review on: db/integrity: check body txns and senders in HeaderNoGaps](https://github.com/erigontech/erigon/pull/27331#pullrequestreview-6199930139) - 2026-12-05
+* [Review] [Review on: rpc/jsonrpc, docs: report the failing trace_callMany item's index in error.data](https://github.com/erigontech/erigon/pull/27228#pullrequestreview-6200431341) - 2026-12-05
+* [Pull Request] [db/state: faster file-build wait and chunk test check](https://github.com/erigontech/erigon/pull/27363) - 2026-12-05
+* [Review] [Review on: db/state: faster file-build wait and chunk test check](https://github.com/erigontech/erigon/pull/27363#pullrequestreview-6200706278) - 2026-12-05
+* [Review] [Review on: rpc: apply state overrides through one declarative base reader [retire IBS 2/4]](https://github.com/erigontech/erigon/pull/27350#pullrequestreview-6200400285) - 2026-12-05
+* [Review] [Review on: execution, rpc: construct per-tx state instead of a reused IBS [retire IBS 1/4]](https://github.com/erigontech/erigon/pull/27349#pullrequestreview-6200396745) - 2026-12-05
+* [Review] [Review on: execution, rpc: per-phase construction + delete SetTxContext [retire IBS 3/4]](https://github.com/erigontech/erigon/pull/27351#pullrequestreview-6200397313) - 2026-12-05
+* [Review] [Review on: execution/exec: consolidate execTask/taskVersion into TxTask [consolidate TxTask]](https://github.com/erigontech/erigon/pull/27352#pullrequestreview-6200397722) - 2026-12-05
+* [Review] [Review on: execution/exec: extract BlockContext + stateless workers [make workers stateless]](https://github.com/erigontech/erigon/pull/27353#pullrequestreview-6200401776) - 2026-12-05
+* [Review] [Review on: execution: rename the TransactionState receiver ibs -> ts [retire IBS 4/4]](https://github.com/erigontech/erigon/pull/27354#pullrequestreview-6200242438) - 2026-12-05
+* [Review] [Review on: cmd/rlpdump: avoid printing position labels at EOF and EOL](https://github.com/erigontech/erigon/pull/27364#pullrequestreview-6200666835) - 2026-12-05
+* [Review] [Review on: [r3.9] rpc/jsonrpc, db, execution/types: hash a block's txns in one batch for eth_getBlockByNumber and eth_getBlockByHash](https://github.com/erigontech/erigon/pull/27343#pullrequestreview-6200429897) - 2026-12-05
+* [Review] [Review on: db/migrations, node: convert domain values of an existing chaindata](https://github.com/erigontech/erigon/pull/27277#pullrequestreview-6185290701) - 2026-12-04
+* [Review] [Review on: [r3.8] cl/phase1/network/services, cl/phase1/forkchoice: check slot, signer and signature before queueing envelopes for unknown blocks](https://github.com/erigontech/erigon/pull/27326#pullrequestreview-6200306042) - 2026-12-05
+* [Review] [Review on: rpc/jsonrpc: run trace_block rewards in the overridden block context](https://github.com/erigontech/erigon/pull/27232#pullrequestreview-6200457420) - 2026-12-05
+* [Review] [Review on: rpc/jsonrpc: reject unknown members in the trace_call override wrapper](https://github.com/erigontech/erigon/pull/27205#pullrequestreview-6200445883) - 2026-12-05
+* [Pull Request] [db/kv, db/rawdb: stop assuming that domain values tables are DupSort](https://github.com/erigontech/erigon/pull/27276) - 2026-12-05
+* [Review] [Review on: [r3.9] cl/phase1/network/services, cl/phase1/forkchoice: check slot, signer and signature before queueing envelopes for unknown blocks](https://github.com/erigontech/erigon/pull/27325#pullrequestreview-6200306195) - 2026-12-05
+* [Review] [Review on: execution/commitment/v3: hash a record's long leaves in one SumMany256 call](https://github.com/erigontech/erigon/pull/27307#pullrequestreview-6199724494) - 2026-12-05
+* [Review] [Review on: build(deps): bump dompurify from 3.4.17 to 3.5.1 in /docs/site](https://github.com/erigontech/erigon/pull/27302#pullrequestreview-6199907463) - 2026-12-05
+* [Review] [Review on: [r3.9] qa: use a compatible reference for mainnet RPC integration](https://github.com/erigontech/erigon/pull/27323#pullrequestreview-6199542761) - 2026-12-05
+* [Pull Request] [execution/vm, go.mod: use uint256.ExpMod for MODEXP with small exponents](https://github.com/erigontech/erigon/pull/27360) - 2026-12-05
+* [Review] [Review on: execution/vm, go.mod: use uint256.ExpMod for MODEXP with small exponents](https://github.com/erigontech/erigon/pull/27360#pullrequestreview-6199977975) - 2026-12-05
+* [Review] [Review on: db/state: pair history-only merges with their inverted index](https://github.com/erigontech/erigon/pull/27306#pullrequestreview-6184420291) - 2026-12-04
+* [Pull Request] [go.mod: bump uint256 to master](https://github.com/erigontech/erigon/pull/27359) - 2026-12-05
+* [Review] [Review on: db/snapshotsync/freezeblocks: fix the DumpTxs cursor-error path and the one-slot body](https://github.com/erigontech/erigon/pull/27322#pullrequestreview-6199559479) - 2026-12-05
+* [Review] [Review on: [r3.9] common/dbg: enable mempool warmup by default](https://github.com/erigontech/erigon/pull/27321#pullrequestreview-6199541789) - 2026-12-05
+* [Pull Request] [db/state: keep old receipts readable after an interrupted stage_custom_trace](https://github.com/erigontech/erigon/pull/27358) - 2026-12-05
+* [Pull Request] [db/state, db/kv/prune: prune index keys tables with DeleteRange](https://github.com/erigontech/erigon/pull/27300) - 2026-12-05
+* [Review] [Review on: db/state, db/kv/prune: prune index keys tables with DeleteRange](https://github.com/erigontech/erigon/pull/27300#pullrequestreview-6185327255) - 2026-12-04
+* [Pull Request] [rpc/jsonrpc: don't fail pruned-history tests on slow machines](https://github.com/erigontech/erigon/pull/27357) - 2026-12-05
+* [Commit] [db/state: put step first in domain values keys, so prune is cheap (#27249)](https://github.com/erigontech/erigon/commit/ac19df210379f6c27d7a98857f346496d1c8e482) - 2026-12-05
+* [Commit] [db/kv, db/rawdb: stop assuming that domain values tables are DupSort (#27276)](https://github.com/erigontech/erigon/commit/09d6ede92f1d0c64c4fa0dbecfde1070c34aa827) - 2026-12-05
+* [Commit] [db/state, db/kv/prune: prune index keys tables with DeleteRange (#27300)](https://github.com/erigontech/erigon/commit/f233ad025ffe5499623d46e0a172fa12513a3846) - 2026-12-05
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

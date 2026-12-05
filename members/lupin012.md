@@ -266,6 +266,12 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Review] [Review on: execution/tracing/tracers/js: check tracer properties in order and name the failing one](https://github.com/erigontech/erigon/pull/27206#pullrequestreview-6187558116) - 2026-12-04
 * [Review] [Review on: execution/protocol/misc: keep base fee delta product at full precision](https://github.com/erigontech/erigon/pull/27231#pullrequestreview-6187796270) - 2026-12-04
 * [Review] [Review on: rpc/jsonrpc: reject unknown members in the trace_call override wrapper](https://github.com/erigontech/erigon/pull/27205#pullrequestreview-6186764999) - 2026-12-04
+* [Pull Request] [rpc/jsonrpc, docs: report the failing trace_callMany item's index in error.data](https://github.com/erigontech/erigon/pull/27228) - 2026-12-05
+* [Pull Request] [[r3.9] rpc/jsonrpc, db, execution/types: hash a block's txns in one batch for eth_getBlockByNumber and eth_getBlockByHash](https://github.com/erigontech/erigon/pull/27343) - 2026-12-04
+* [Pull Request] [[r3.9] rpc/jsonrpc: hash a block's txns in one batch for eth_getBlockReceipts](https://github.com/erigontech/erigon/pull/27344) - 2026-12-04
+* [Commit] [rpc/jsonrpc, docs: report the failing trace_callMany item's index in error.data (#27228)](https://github.com/erigontech/erigon/commit/ca775d70572569a1dc8bac04aa3db33233ffcc1f) - 2026-12-05
+* [Commit] [execution/protocol/misc: keep base fee delta product at full precision (#27231)](https://github.com/erigontech/erigon/commit/ceabe55e8708a130eadbc22e5ecd0806c5bd36bc) - 2026-12-04
+* [Commit] [execution/tracing/tracers/js: check tracer properties in order and name the failing one (#27206)](https://github.com/erigontech/erigon/commit/9967b7f78ce41b81c8588e3489180cc5debf24cd) - 2026-12-04
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

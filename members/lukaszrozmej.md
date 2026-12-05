@@ -1336,6 +1336,32 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(zkevm): size the KECCAK256 memo of the guest handlers at 2^19 entries (#16616)](https://github.com/NethermindEth/nethermind/commit/91eb99059ca1bd680c99071bda1b7c0cafb6cd8a) - 2026-12-04
 * [Commit] [perf(zkevm): compute EXP on arith256 in the ZisK guest (#16613)](https://github.com/NethermindEth/nethermind/commit/0ce3b5cd996220301e09947a6a89f8c116736b7c) - 2026-12-04
 * [Commit] [perf(zkevm): run RIPEMD-160 calls in the caller (#16563)](https://github.com/NethermindEth/nethermind/commit/35ea8ad1101b667c224c805a8bc19120b0e89f2a) - 2026-12-04
+* [Review] [Review on: fix(sync): rank trie-node peers and keep absence checks off writes](https://github.com/NethermindEth/nethermind/pull/16654#pullrequestreview-6195013530) - 2026-12-04
+* [Review] [Review on: perf(evm): copy CREATE initcode directly into its execution buffer](https://github.com/NethermindEth/nethermind/pull/16651#pullrequestreview-6195018166) - 2026-12-04
+* [Pull Request] [perf(snap): copy served access lists only up to the bytes left](https://github.com/NethermindEth/nethermind/pull/16660) - 2026-12-04
+* [Pull Request] [fix(sync): start a fresh snap sync over once when BAL healing fails](https://github.com/NethermindEth/nethermind/pull/16661) - 2026-12-04
+* [Review] [Review on: fix(sync): start a fresh snap sync over once when BAL healing fails](https://github.com/NethermindEth/nethermind/pull/16661#pullrequestreview-6197314052) - 2026-12-04
+* [Review] [Review on: fix(xdc): hold full sync until the pre-pivot bodies for epoch rewards are stored](https://github.com/NethermindEth/nethermind/pull/16627#pullrequestreview-6195024152) - 2026-12-04
+* [Pull Request] [fix(sync): check a root leaf against the range in snap proofs of absence](https://github.com/NethermindEth/nethermind/pull/16659) - 2026-12-04
+* [Review] [Review on: fix(sync): check a root leaf against the range in snap proofs of absence](https://github.com/NethermindEth/nethermind/pull/16659#pullrequestreview-6196086276) - 2026-12-04
+* [Pull Request] [fix(consensus): limit the gas of the prewarm footprints a block keeps](https://github.com/NethermindEth/nethermind/pull/16658) - 2026-12-04
+* [Review] [Review on: chore(deps): update RocksDB to v11.14.0](https://github.com/NethermindEth/nethermind/pull/16657#pullrequestreview-6195868114) - 2026-12-04
+* [Review] [Review on: feat(docgen): generate OpenRPC and supported networks, match docs to the wire](https://github.com/NethermindEth/nethermind/pull/16653#pullrequestreview-6195015427) - 2026-12-04
+* [Review] [Review on: fix: stabilize RecoverAddress_allocates_no_more_than_the_ecdsa_recovery](https://github.com/NethermindEth/nethermind/pull/16618#pullrequestreview-6192036926) - 2026-12-04
+* [Review] [Review on: fix: stabilize A_failing_ancestor_fails_the_run_with_its_own_error](https://github.com/NethermindEth/nethermind/pull/16652#pullrequestreview-6195016790) - 2026-12-04
+* [Review] [Review on: test(txpool): run the blocked receipt on a dedicated thread in the dispose test](https://github.com/NethermindEth/nethermind/pull/16642#pullrequestreview-6191452494) - 2026-12-04
+* [Review] [Review on: fix: stabilize EndpointCheck_ShouldAdmitValidatedNode_WhenBucketPromotesUnvalidatedReplacement](https://github.com/NethermindEth/nethermind/pull/16645#pullrequestreview-6191738482) - 2026-12-04
+* [Review] [Review on: refactor(network)!: remove DotNetty](https://github.com/NethermindEth/nethermind/pull/16614#pullrequestreview-6192038859) - 2026-12-04
+* [Review] [Review on: ci(rpc): restore rpc-comparison nodes from a snapshot when one applies](https://github.com/NethermindEth/nethermind/pull/16650#pullrequestreview-6191735569) - 2026-12-04
+* [Review] [Review on: fix(xdc): bound vote gap number before loading its snapshot](https://github.com/NethermindEth/nethermind/pull/16646#pullrequestreview-6191736837) - 2026-12-04
+* [Pull Request] [perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621) - 2026-12-04
+* [Commit] [fix(consensus): limit the gas of the prewarm footprints a block keeps (#16658)](https://github.com/NethermindEth/nethermind/commit/b41d37a17698c063bcb9338431211687abde2e04) - 2026-12-04
+* [Commit] [perf(evm): add an untraced fast path for MCOPY (#16641)](https://github.com/NethermindEth/nethermind/commit/4c98a526131a607e9cea1418a2474899a826aec4) - 2026-12-04
+* [Commit] [test(txpool): run the blocked receipt on a dedicated thread in the dispose test (#16642)](https://github.com/NethermindEth/nethermind/commit/71667a0355eb2a810eababf2db4c8a3b6bba7969) - 2026-12-04
+* [Commit] [perf(zkevm): compute EXP on the bigint delegation in the Airbender guest (#16620)](https://github.com/NethermindEth/nethermind/commit/20a15711542f297651aacb7c2dc564d1f2077fac) - 2026-12-04
+* [Commit] [fix(txpool): size the sidecar rejection markers like the current block cache (#16639)](https://github.com/NethermindEth/nethermind/commit/5159ee751f67c8700f930bb6e1f83c8557fc3343) - 2026-12-04
+* [Commit] [perf(bal): encode an account that was only touched without sizing or sorting its lists (#16621)](https://github.com/NethermindEth/nethermind/commit/9565b95b3fa78a7a104c45cb3ef0b100766c8324) - 2026-12-04
+* [Commit] [perf(state): read back the last written storage slot without a hash lookup (#16640)](https://github.com/NethermindEth/nethermind/commit/790a9eec90fa00b311d28c8996875ec7b767f140) - 2026-12-04
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

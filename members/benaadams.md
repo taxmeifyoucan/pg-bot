@@ -644,6 +644,24 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629#pullrequestreview-6181423851) - 2026-12-04
 * [Review] [Review on: perf(zkevm): compute EXP on the bigint delegation in the Airbender guest](https://github.com/NethermindEth/nethermind/pull/16620#pullrequestreview-6173976889) - 2026-12-03
 * [Review] [Review on: perf(zkevm): size the KECCAK256 memo of the guest handlers at 2^19 entries](https://github.com/NethermindEth/nethermind/pull/16616#pullrequestreview-6173975519) - 2026-12-03
+* [Review] [Review on: fix(sync): start state sync within the StateNodes window](https://github.com/NethermindEth/nethermind/pull/16656#pullrequestreview-6195733966) - 2026-12-04
+* [Pull Request] [perf(evm): copy CREATE initcode directly into its execution buffer](https://github.com/NethermindEth/nethermind/pull/16651) - 2026-12-04
+* [Review] [Review on: perf(evm): copy CREATE initcode directly into its execution buffer](https://github.com/NethermindEth/nethermind/pull/16651#pullrequestreview-6193224114) - 2026-12-04
+* [Review] [Review on: perf(snap): copy served access lists only up to the bytes left](https://github.com/NethermindEth/nethermind/pull/16660#pullrequestreview-6196161050) - 2026-12-04
+* [Review] [Review on: fix(rule-bot): let headless Claude actually edit, and fail loud when it doesn't](https://github.com/NethermindEth/nethermind/pull/16643#pullrequestreview-6189683449) - 2026-12-04
+* [Review] [Review on: fix(sync): start a fresh snap sync over once when BAL healing fails](https://github.com/NethermindEth/nethermind/pull/16661#pullrequestreview-6196162612) - 2026-12-04
+* [Review] [Review on: fix(sync): check a root leaf against the range in snap proofs of absence](https://github.com/NethermindEth/nethermind/pull/16659#pullrequestreview-6196159667) - 2026-12-04
+* [Review] [Review on: fix(consensus): limit the gas of the prewarm footprints a block keeps](https://github.com/NethermindEth/nethermind/pull/16658#pullrequestreview-6195741610) - 2026-12-04
+* [Review] [Review on: chore(deps): update RocksDB to v11.14.0](https://github.com/NethermindEth/nethermind/pull/16657#pullrequestreview-6195740172) - 2026-12-04
+* [Review] [Review on: feat(docgen): generate OpenRPC and supported networks, match docs to the wire](https://github.com/NethermindEth/nethermind/pull/16653#pullrequestreview-6195732007) - 2026-12-04
+* [Review] [Review on: perf(evm): add an untraced fast path for MCOPY](https://github.com/NethermindEth/nethermind/pull/16641#pullrequestreview-6189681828) - 2026-12-04
+* [Review] [Review on: test(txpool): run the blocked receipt on a dedicated thread in the dispose test](https://github.com/NethermindEth/nethermind/pull/16642#pullrequestreview-6189682592) - 2026-12-04
+* [Review] [Review on: ci(rpc): restore rpc-comparison nodes from a snapshot when one applies](https://github.com/NethermindEth/nethermind/pull/16650#pullrequestreview-6191812540) - 2026-12-04
+* [Review] [Review on: ci(release): publish the light client image with each Nethermind release](https://github.com/NethermindEth/nethermind/pull/16644#pullrequestreview-6189684350) - 2026-12-04
+* [Review] [Review on: fix(xdc): bound vote gap number before loading its snapshot](https://github.com/NethermindEth/nethermind/pull/16646#pullrequestreview-6191810334) - 2026-12-04
+* [Review] [Review on: perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621#pullrequestreview-6189679708) - 2026-12-04
+* [Commit] [perf(evm): copy CREATE initcode directly into its execution buffer (#16651)](https://github.com/NethermindEth/nethermind/commit/7f868247be9f2284992a017705f336fb7a89e4a9) - 2026-12-04
+* [Commit] [perf(evm): reduce storage lookups for SLOAD and SSTORE (#16634)](https://github.com/NethermindEth/nethermind/commit/43d8341fc48d1119cf3affd4a3125e8156f1743b) - 2026-12-04
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

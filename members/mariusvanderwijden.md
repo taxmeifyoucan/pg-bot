@@ -69,6 +69,7 @@ Team: Geth
 * [Review] [Review on: version: start v1.17.12 cycle](https://github.com/ethereum/go-ethereum/pull/36290#pullrequestreview-6166595362) - 2026-12-03
 * [Review] [Review on: internal/memlimit, metrics: fix FreeBSD tests after v1.17.11 release](https://github.com/ethereum/go-ethereum/pull/36312#pullrequestreview-6188849094) - 2026-12-04
 * [Review] [Review on: all: modify OnExitV2 API interface](https://github.com/ethereum/go-ethereum/pull/36310#pullrequestreview-6188591641) - 2026-12-04
+* [Review] [Review on: core: rework the state databsae in chain maker](https://github.com/ethereum/go-ethereum/pull/36311#pullrequestreview-6190055912) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5376973346) - 2026-10-01
 ## Q3 2026

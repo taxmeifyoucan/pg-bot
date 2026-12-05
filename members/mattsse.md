@@ -930,6 +930,13 @@ Team: Reth
 * [Commit] [fix(rpc): check traced headers against parent (#28959)](https://github.com/paradigmxyz/reth/commit/dba911b8bed24d2626ac5fda94f60b291214a63e) - 2026-12-03
 * [Commit] [feat: schedule Hoodi Amsterdam activation (#28782)](https://github.com/paradigmxyz/reth/commit/c992d7be6b7aa5307a5e1bbd9d4eea574843b2a2) - 2026-12-03
 * [Pull Request] [refactor(net): trim networking dependencies](https://github.com/paradigmxyz/reth/pull/28991) - 2026-12-04
+* [Pull Request] [fix(stages): end the transaction range when no transactions remain](https://github.com/paradigmxyz/reth/pull/29006) - 2026-12-04
+* [Review] [Review on: perf(rocksdb): unwind the last history shard directly](https://github.com/paradigmxyz/reth/pull/28982#pullrequestreview-6194673031) - 2026-12-04
+* [Review] [Review on: fix(engine): report invalid transactions over SSZ](https://github.com/paradigmxyz/reth/pull/28995#pullrequestreview-6194300160) - 2026-12-04
+* [Review] [Review on: fix(net): fetch dropped eth/72 blob bodies again](https://github.com/paradigmxyz/reth/pull/28993#pullrequestreview-6193569331) - 2026-12-04
+* [Review] [Review on: fix(net): penalize only the imported sidecar's sender](https://github.com/paradigmxyz/reth/pull/29001#pullrequestreview-6193569102) - 2026-12-04
+* [Review] [Review on: fix(engine): end ranges with a wrong start number](https://github.com/paradigmxyz/reth/pull/28951#pullrequestreview-6189298816) - 2026-12-04
+* [Review] [Review on: fix(rpc): seed block-level call log indices](https://github.com/paradigmxyz/reth/pull/28592#pullrequestreview-6189043701) - 2026-12-04
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

@@ -531,6 +531,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: [r3.8] cl/beacon/handler: check block operations and attestations against the FULL parent state](https://github.com/erigontech/erigon/pull/27319#pullrequestreview-6187926562) - 2026-12-04
 * [Pull Request] [[r3.9] cl/phase1/network/services, cl/phase1/forkchoice: check slot, signer and signature before queueing envelopes for unknown blocks](https://github.com/erigontech/erigon/pull/27325) - 2026-12-04
 * [Pull Request] [[r3.8] cl/phase1/network/services, cl/phase1/forkchoice: check slot, signer and signature before queueing envelopes for unknown blocks](https://github.com/erigontech/erigon/pull/27326) - 2026-12-04
+* [Pull Request] [cl/phase1/network/services: count a signer's pending envelopes from the queue](https://github.com/erigontech/erigon/pull/27338) - 2026-12-04
+* [Review] [Review on: cl/phase1/forkchoice: reuse beacon-state copy buffers for checkpoint builds and gossip validation](https://github.com/erigontech/erigon/pull/27167#pullrequestreview-6190761664) - 2026-12-04
 ## Q3 2026
 
 

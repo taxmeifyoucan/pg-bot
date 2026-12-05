@@ -550,6 +550,9 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [stagedsync: simplify bad-block return and test unwind retry after rollback (#27292)](https://github.com/erigontech/erigon/commit/08469e5aa43c0f05d34f2e37a7e331b0a1274094) - 2026-12-04
 * [Commit] [execution, txpool: implement SETCODEFROM (EIP-8298) for Bogotá devnet 2 (#26570)](https://github.com/erigontech/erigon/commit/59cedaff78e954c724888eab7a65d59a17f27c02) - 2026-12-04
 * [Commit] [kvcache: test that code-only notifications preserve account data (#27291)](https://github.com/erigontech/erigon/commit/1032038d6fae292312cbcb10d703cbdf555eb778) - 2026-12-04
+* [Review] [Review on: execution/commitment/v3: hash a record's long leaves in one SumMany256 call](https://github.com/erigontech/erigon/pull/27307#pullrequestreview-6189141696) - 2026-12-04
+* [Review] [Review on: build(deps): bump dompurify from 3.4.17 to 3.5.1 in /docs/site](https://github.com/erigontech/erigon/pull/27302#pullrequestreview-6186451122) - 2026-12-04
+* [Commit] [txpool: update EIP-8151 for Bogota devnet-3 (#27286)](https://github.com/erigontech/erigon/commit/46f7185138015f817ddc9f54a17a302bdaae27f8) - 2026-12-04
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

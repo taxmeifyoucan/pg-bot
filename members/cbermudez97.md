@@ -30,6 +30,7 @@ Team: [NethermindEth contributions](https://github.com/cbermudez97?org=Nethermin
 * [Pull Request] [ci(sync): pin Lodestar to v1.51.0](https://github.com/NethermindEth/nethermind/pull/16524) - 2026-11-30
 * [Commit] [ci: run benchmark and rpc-comparison jobs on ephemeral gcp-runner VMs (#16460)](https://github.com/NethermindEth/nethermind/commit/fa90074ab1b500b26bf6d2417bf9c51e43c05cb0) - 2026-11-30
 * [Commit] [ci(sync): give each Hoodi PR gate entry its own runner lifecycle (#16424)](https://github.com/NethermindEth/nethermind/commit/bf2b1da751bfded2b0f714b2d34002dadba03b0f) - 2026-11-30
+* [Pull Request] [ci(rpc): restore rpc-comparison nodes from a snapshot when one applies](https://github.com/NethermindEth/nethermind/pull/16650) - 2026-12-04
 ## Q3 2026
 
 

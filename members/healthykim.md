@@ -41,6 +41,7 @@ Github: [@healthykim](https://github.com/healthykim)
 * [Commit] [eth/protocols/eth: validate all receipt blocks against gasUsed (#36105)](https://github.com/ethereum/go-ethereum/commit/142458d3dafaa05f013eee70703b280641780612) - 2026-11-17
 
 * [Pull Request] [p2p: remove id-proof for browser connections](https://github.com/ethereum/go-ethereum/pull/36261) - 2026-11-29
+* [Pull Request] [p2p: allow only one CONNECT request per quic connection, check inbound before TLS](https://github.com/ethereum/go-ethereum/pull/36317) - 2026-12-04
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Add EIP: Post-Quantum PeerDAS and Variable-Size Blobs](https://github.com/ethereum/EIPs/pull/12604#pullrequestreview-6022986580) - 2026-11-23
 * [Review] [Review on: Update EIP-8070: Align engine_getBlobsV4 with the Engine API](https://github.com/ethereum/EIPs/pull/12701#pullrequestreview-6019672538) - 2026-11-23

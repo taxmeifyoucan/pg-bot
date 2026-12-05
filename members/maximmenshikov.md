@@ -37,6 +37,8 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Commit] [build(zkevm): update the guest bflat images to eadcaf8c (#16058)](https://github.com/NethermindEth/nethermind/commit/2eb0a1b19848795f95a1f39a8e7ccb9511c93020) - 2026-11-18
 * [Commit] [perf(zkevm): move the Airbender guest to libairbender 1.0.9, update the bflat images and zkVM runtimes (#16097)](https://github.com/NethermindEth/nethermind/commit/d144b7db6950a1d7e7f5789b71eebf3357533ade) - 2026-11-26
 * [Review] [Review on: fix(ci): pick the RV64 runtime of the OpenVM package in the zkVM A/B](https://github.com/NethermindEth/nethermind/pull/16462#pullrequestreview-6093165247) - 2026-11-27
+* [Pull Request] [build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.10 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649) - 2026-12-04
+* [Review] [Review on: build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.10 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649#pullrequestreview-6191230357) - 2026-12-04
 [nethermindeth/dotnet-riscv](https://github.com/nethermindeth/dotnet-riscv)
 * [Pull Request] [Various patches](https://github.com/NethermindEth/dotnet-riscv/pull/15) - 2026-10-01
 
@@ -183,6 +185,8 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Commit] [Merge pull request #87 from NethermindEth/ci/bflat-ts-retry](https://github.com/NethermindEth/bflat-riscv64/commit/bc46a3d87b28bf1401908633c007d7690fa88928) - 2026-12-01
 * [Commit] [ci: wait for the bflat-ts run to answer instead of failing on 404](https://github.com/NethermindEth/bflat-riscv64/commit/f127f35fe7e909893f8137a357274f964a07f3c1) - 2026-12-01
 * [Pull Request] [variant: Take both targets from the dotnet-riscv release 11.0.102-upstream-perf.r444](https://github.com/NethermindEth/bflat-riscv64/pull/88) - 2026-12-04
+* [Commit] [Merge pull request #88 from NethermindEth/variant/runtime-r444](https://github.com/NethermindEth/bflat-riscv64/commit/144e9282c2c08c98b2897b6a0ce1c5bf26d3bcaf) - 2026-12-04
+* [Commit] [variant: Take both targets from the dotnet-riscv release 11.0.102-upstream-perf.r444](https://github.com/NethermindEth/bflat-riscv64/commit/ad8bdd9e33827ae00d12449b568b9524c250beb7) - 2026-12-04
 ## Q3 2026
 
 

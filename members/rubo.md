@@ -182,6 +182,10 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: refactor(zkevm): move the OpenVM guest to develop-v2.x.0 and drop the MULMOD division hint](https://github.com/NethermindEth/nethermind/pull/16598#pullrequestreview-6166660624) - 2026-12-03
 * [Pull Request] [ci(zkevm): run only the Sepolia batches of the pinned tests-zkevm release](https://github.com/NethermindEth/nethermind/pull/16626) - 2026-12-03
 * [Commit] [refactor(zkevm): move the OpenVM guest to develop-v2.x.0 and drop the MULMOD division hint (#16598)](https://github.com/NethermindEth/nethermind/commit/f1767f0096dfa4c9521790ec61e44735f216f5be) - 2026-12-03
+* [Pull Request] [chore(deps): update RocksDB to v11.14.0](https://github.com/NethermindEth/nethermind/pull/16657) - 2026-12-04
+* [Review] [Review on: refactor(network)!: remove DotNetty](https://github.com/NethermindEth/nethermind/pull/16614#pullrequestreview-6193219058) - 2026-12-04
+* [Commit] [chore(deps): update RocksDB to v11.14.0 (#16657)](https://github.com/NethermindEth/nethermind/commit/ff61c0d67314193fb431fef2ad17dcfab70e9e46) - 2026-12-04
+* [Commit] [ci(zkevm): run only the Sepolia batches of the pinned tests-zkevm release (#16626)](https://github.com/NethermindEth/nethermind/commit/3471ba422c6721e4c87a0c76eb2aa7c4066b231a) - 2026-12-04
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

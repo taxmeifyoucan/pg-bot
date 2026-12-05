@@ -630,6 +630,37 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(era): return errors for malformed era index data](https://github.com/ChainSafe/lodestar/pull/10919#pullrequestreview-6181817676) - 2026-12-04
 * [Review] [Review on: fix: skip attestation data cache when committee index is unreadable](https://github.com/ChainSafe/lodestar/pull/10939#pullrequestreview-6181392811) - 2026-12-04
 * [Commit] [fix: count validators missing from finalized state as zero for custody (#10907)](https://github.com/ChainSafe/lodestar/commit/e3df4bd1106b4b8698e492d697ea1750e9e99e6b) - 2026-12-03
+* [Review] [Review on: chore(builder): do not warn about builder API requests before the builder is initialized](https://github.com/ChainSafe/lodestar/pull/10988#pullrequestreview-6196477995) - 2026-12-04
+* [Pull Request] [fix: dial outbound peers when below the outbound peers ratio](https://github.com/ChainSafe/lodestar/pull/10986) - 2026-12-04
+* [Review] [Review on: fix: dial outbound peers when below the outbound peers ratio](https://github.com/ChainSafe/lodestar/pull/10986#pullrequestreview-6194174660) - 2026-12-04
+* [Review] [Review on: fix: accept data column sidecars for at most two block roots per slot and proposer](https://github.com/ChainSafe/lodestar/pull/10984#pullrequestreview-6193214599) - 2026-12-04
+* [Review] [Review on: refactor: remove the network.useWorker option](https://github.com/ChainSafe/lodestar/pull/10983#pullrequestreview-6192167176) - 2026-12-04
+* [Review] [Review on: feat: use `engine_getBlobsV4` when the execution client supports it](https://github.com/ChainSafe/lodestar/pull/10700#pullrequestreview-6189666913) - 2026-12-04
+* [Pull Request] [fix: do not accumulate `peersToConnect` across discovery heartbeats](https://github.com/ChainSafe/lodestar/pull/10977) - 2026-12-04
+* [Review] [Review on: fix: do not accumulate `peersToConnect` across discovery heartbeats](https://github.com/ChainSafe/lodestar/pull/10977#pullrequestreview-6190966274) - 2026-12-04
+* [Pull Request] [chore: bump ssz to 1.9.3](https://github.com/ChainSafe/lodestar/pull/10975) - 2026-12-04
+* [Review] [Review on: chore: bump ssz to 1.9.3](https://github.com/ChainSafe/lodestar/pull/10975#pullrequestreview-6189509478) - 2026-12-04
+* [Review] [Review on: fix(validator): check the fee recipient before signing proposals](https://github.com/ChainSafe/lodestar/pull/10964#pullrequestreview-6186763159) - 2026-12-04
+* [Pull Request] [fix: handle discovered ENRs with an invalid public key](https://github.com/ChainSafe/lodestar/pull/10976) - 2026-12-04
+* [Review] [Review on: fix: handle discovered ENRs with an invalid public key](https://github.com/ChainSafe/lodestar/pull/10976#pullrequestreview-6190965831) - 2026-12-04
+* [Pull Request] [fix: track peer reconnection cooldown separately from score decay](https://github.com/ChainSafe/lodestar/pull/10978) - 2026-12-04
+* [Review] [Review on: fix: track peer reconnection cooldown separately from score decay](https://github.com/ChainSafe/lodestar/pull/10978#pullrequestreview-6190966774) - 2026-12-04
+* [Pull Request] [fix: validate `parent_root` filter of block headers](https://github.com/ChainSafe/lodestar/pull/10982) - 2026-12-04
+* [Review] [Review on: fix: validate `parent_root` filter of block headers](https://github.com/ChainSafe/lodestar/pull/10982#pullrequestreview-6190968474) - 2026-12-04
+* [Pull Request] [fix: reject invalid gas limit and builder boost factor values](https://github.com/ChainSafe/lodestar/pull/10979) - 2026-12-04
+* [Review] [Review on: fix: reject invalid gas limit and builder boost factor values](https://github.com/ChainSafe/lodestar/pull/10979#pullrequestreview-6190967178) - 2026-12-04
+* [Pull Request] [fix: keep dangling parent columns out of the range sync order check](https://github.com/ChainSafe/lodestar/pull/10981) - 2026-12-04
+* [Review] [Review on: fix: keep dangling parent columns out of the range sync order check](https://github.com/ChainSafe/lodestar/pull/10981#pullrequestreview-6190968063) - 2026-12-04
+* [Pull Request] [fix: decode unscheduled forks in fork schedule api response](https://github.com/ChainSafe/lodestar/pull/10980) - 2026-12-04
+* [Review] [Review on: fix: decode unscheduled forks in fork schedule api response](https://github.com/ChainSafe/lodestar/pull/10980#pullrequestreview-6190967597) - 2026-12-04
+* [Review] [Review on: test(ssz): share tree view clone and serialize tests](https://github.com/ChainSafe/lodestar/pull/10963#pullrequestreview-6189249301) - 2026-12-04
+* [Review] [Review on: fix(fork-choice): clear non-viable best-child links](https://github.com/ChainSafe/lodestar/pull/10929#pullrequestreview-6186589513) - 2026-12-04
+* [Review] [Review on: chore: cleanup agent-facing docs](https://github.com/ChainSafe/lodestar/pull/10974#pullrequestreview-6189483854) - 2026-12-04
+* [Review] [Review on: fix: use checkpoint state balances when epoch boundary slot is skipped](https://github.com/ChainSafe/lodestar/pull/10937#pullrequestreview-6186797459) - 2026-12-04
+* [Commit] [fix: do not accumulate `peersToConnect` across discovery heartbeats (#10977)](https://github.com/ChainSafe/lodestar/commit/0b21c445ed13923ce096b5226bb7321282e5b816) - 2026-12-04
+* [Commit] [chore: bump ssz to 1.9.3 (#10975)](https://github.com/ChainSafe/lodestar/commit/9d8b35c28013bc5adf42a8f0c7bef0870a781ac9) - 2026-12-04
+* [Commit] [fix: handle discovered ENRs with an invalid public key (#10976)](https://github.com/ChainSafe/lodestar/commit/6847f0bdd59a201f10782adaca5b9e3335f6ffea) - 2026-12-04
+* [Commit] [fix: handle negative attestation and sync committee rewards (#10973)](https://github.com/ChainSafe/lodestar/commit/5aa241fdf6e7c27600ca96b90a62d23f22946346) - 2026-12-04
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

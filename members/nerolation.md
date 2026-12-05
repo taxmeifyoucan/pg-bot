@@ -103,6 +103,7 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Pull Request] [FlatDb: set long-finality reorg backstop to EIP-8252 retention window](https://github.com/NethermindEth/nethermind/pull/16457) - 2026-11-27
 
 * [Review] [Review on: FlatDb: set long-finality reorg backstop to EIP-8252 retention window](https://github.com/NethermindEth/nethermind/pull/16457#pullrequestreview-6101696509) - 2026-11-29
+* [Commit] [FlatDb: set long-finality reorg backstop to EIP-8252 retention window (#16457)](https://github.com/NethermindEth/nethermind/commit/9265380039aa29a0988ef8139f634179851825d3) - 2026-12-04
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [feat(prune): retain EIP-8252 reorg state window on full nodes](https://github.com/paradigmxyz/reth/pull/28811) - 2026-11-27
 

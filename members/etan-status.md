@@ -80,6 +80,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Require 0x hex in REST parameters and slashing interchange](https://github.com/status-im/nimbus-eth2/pull/9520) - 2026-12-03
 * [Pull Request] [Avoid state copies from a ref in tests](https://github.com/status-im/nimbus-eth2/pull/9517) - 2026-12-03
 * [Pull Request] [Use ssz's JSON handling for bit fields in REST](https://github.com/status-im/nimbus-eth2/pull/9544) - 2026-12-04
+* [Pull Request] [Collect LC data backfill for finalized epochs](https://github.com/status-im/nimbus-eth2/pull/9553) - 2026-12-05
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 

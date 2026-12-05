@@ -26,6 +26,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Review] [Review on: fix(deps): bump go.opentelemetry.io/otel to v1.47.0](https://github.com/ethpandaops/xatu/pull/976#pullrequestreview-6070567907) - 2026-11-26
 
+* [Review] [Review on: feat(otlp): accept PQ measurement wire 0.6](https://github.com/ethpandaops/xatu/pull/1068#pullrequestreview-6193629112) - 2026-12-04
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [playbooks: add fast-forward-deep-reorg](https://github.com/ethpandaops/assertoor/pull/254) - 2026-12-02
 * [Commit] [Merge pull request #254 from ethpandaops/fast-forward-deep-reorg](https://github.com/ethpandaops/assertoor/commit/e85a78bac995ef25c510c3e8e01f0a938c9a7cfe) - 2026-12-04

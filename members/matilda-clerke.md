@@ -33,6 +33,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AMa
 * [Review] [Review on: Skip javadoc web fonts to shrink the Maven Central bundle](https://github.com/Consensys-Incorporated/teku/pull/11808#pullrequestreview-6124650842) - 2026-12-01
 * [Review] [Review on: Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733#pullrequestreview-6124447188) - 2026-12-01
 * [Review] [Review on: Remove dead clause from interchange version check](https://github.com/Consensys-Incorporated/teku/pull/11806#pullrequestreview-6163816910) - 2026-12-03
+* [Commit] [Verify block headers before EL sidecar recovery (#11733)](https://github.com/Consensys-Incorporated/teku/commit/2a50c34d84092dfb3a8b9d5227ba6a3f779b1c67) - 2026-12-04
 ## Q3 2026
 
 

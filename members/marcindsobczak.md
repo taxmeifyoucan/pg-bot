@@ -506,6 +506,14 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629#pullrequestreview-6186363104) - 2026-12-04
 * [Review] [Review on: perf(zkevm): compute EXP on the bigint delegation in the Airbender guest](https://github.com/NethermindEth/nethermind/pull/16620#pullrequestreview-6187341253) - 2026-12-04
 * [Review] [Review on: fix: stabilize DefaultListener_FallsBackToIpv4WhenWidenedBindFails](https://github.com/NethermindEth/nethermind/pull/16635#pullrequestreview-6185534872) - 2026-12-04
+* [Review] [Review on: fix(rule-bot): let headless Claude actually edit, and fail loud when it doesn't](https://github.com/NethermindEth/nethermind/pull/16643#pullrequestreview-6189863101) - 2026-12-04
+* [Review] [Review on: perf(evm): add an untraced fast path for MCOPY](https://github.com/NethermindEth/nethermind/pull/16641#pullrequestreview-6190163995) - 2026-12-04
+* [Review] [Review on: test(txpool): run the blocked receipt on a dedicated thread in the dispose test](https://github.com/NethermindEth/nethermind/pull/16642#pullrequestreview-6190452590) - 2026-12-04
+* [Review] [Review on: fix: stabilize EndpointCheck_ShouldAdmitValidatedNode_WhenBucketPromotesUnvalidatedReplacement](https://github.com/NethermindEth/nethermind/pull/16645#pullrequestreview-6190626760) - 2026-12-04
+* [Review] [Review on: ci(rpc): restore rpc-comparison nodes from a snapshot when one applies](https://github.com/NethermindEth/nethermind/pull/16650#pullrequestreview-6192348725) - 2026-12-04
+* [Review] [Review on: ci(release): publish the light client image with each Nethermind release](https://github.com/NethermindEth/nethermind/pull/16644#pullrequestreview-6190296727) - 2026-12-04
+* [Review] [Review on: perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621#pullrequestreview-6187344568) - 2026-12-04
+* [Commit] [fix(rpc): resolve an overridden precompile without recording an account access (#16637)](https://github.com/NethermindEth/nethermind/commit/cee21f525b448299745b70164614be443200c615) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

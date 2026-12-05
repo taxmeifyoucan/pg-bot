@@ -66,6 +66,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Review] [Review on: Ignore out of slot standalone PTC votes in fork choice](https://github.com/Consensys-Incorporated/teku/pull/11870#pullrequestreview-6178360195) - 2026-12-03
 * [Pull Request] [11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868) - 2026-12-03
 * [Review] [Review on: 11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868#pullrequestreview-6177426250) - 2026-12-03
+* [Review] [Review on: Implement transactional state diff storage with batched key reads](https://github.com/Consensys-Incorporated/teku/pull/11883#pullrequestreview-6195032305) - 2026-12-04
+* [Pull Request] [add fork aware attester slashing event decoding](https://github.com/Consensys-Incorporated/teku/pull/11885) - 2026-12-04
 ## Q3 2026
 
 

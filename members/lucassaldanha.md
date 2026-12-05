@@ -189,6 +189,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Bound remote topic subscriptions by default (#552)](https://github.com/libp2p/jvm-libp2p/commit/0a823be850cc955f589e7f85b3e5bd6675ed6c4a) - 2026-12-02
 * [Commit] [Ignore PRUNE for topics we have not joined and bound the backoff map (#553)](https://github.com/libp2p/jvm-libp2p/commit/729cd2abe0ea54e304b0d6f85af7e632433a9985) - 2026-12-01
 * [Pull Request] [Ignore stream callbacks for a peer that was already dropped](https://github.com/libp2p/jvm-libp2p/pull/559) - 2026-12-04
+* [Review] [Review on: Ignore stream callbacks for a peer that was already dropped](https://github.com/libp2p/jvm-libp2p/pull/559#pullrequestreview-6199709124) - 2026-12-05
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

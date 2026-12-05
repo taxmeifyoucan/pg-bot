@@ -191,6 +191,16 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Review] [Review on: Add the schema-aware state diff engine and versioned codec](https://github.com/Consensys-Incorporated/teku/pull/11866#pullrequestreview-6187755304) - 2026-12-04
 * [Review] [Review on: Score invalid messages on every gossip topic](https://github.com/Consensys-Incorporated/teku/pull/11835#pullrequestreview-6187866626) - 2026-12-04
 * [Review] [Review on: Reject Builder API bids from a builder the parent payload exits](https://github.com/Consensys-Incorporated/teku/pull/11812#pullrequestreview-6185724212) - 2026-12-04
+* [Pull Request] [Implement transactional state diff storage with batched key reads](https://github.com/Consensys-Incorporated/teku/pull/11883) - 2026-12-04
+* [Review] [Review on: Check proposer signature before importing blocks that skipped gossip validation](https://github.com/Consensys-Incorporated/teku/pull/11882#pullrequestreview-6193718295) - 2026-12-04
+* [Review] [Review on: Don't mark a block root as invalid when only its proposer signature fails](https://github.com/Consensys-Incorporated/teku/pull/11869#pullrequestreview-6190825713) - 2026-12-04
+* [Pull Request] [Reserve V6 schema identifiers for state diff storage](https://github.com/Consensys-Incorporated/teku/pull/11879) - 2026-12-04
+* [Pull Request] [Hash rebuilt state diff supernodes in parallel before the root check](https://github.com/Consensys-Incorporated/teku/pull/11880) - 2026-12-04
+* [Review] [Review on: Hash rebuilt state diff supernodes in parallel before the root check](https://github.com/Consensys-Incorporated/teku/pull/11880#pullrequestreview-6193174055) - 2026-12-04
+* [Review] [Review on: Refresh scoring for all gossip topics so it follows fork digest changes](https://github.com/Consensys-Incorporated/teku/pull/11881#pullrequestreview-6192286807) - 2026-12-04
+* [Commit] [Reserve V6 schema identifiers for state diff storage (#11879)](https://github.com/Consensys-Incorporated/teku/commit/47fba6e1f7d432d8fc6640305e31a3cbf16c6449) - 2026-12-04
+* [Commit] [Hash rebuilt state diff supernodes in parallel before the root check (#11880)](https://github.com/Consensys-Incorporated/teku/commit/efdddcc5629522784471c199761b458e2bd9aae5) - 2026-12-04
+* [Commit] [Add the schema-aware state diff engine and versioned codec (#11866)](https://github.com/Consensys-Incorporated/teku/commit/ef563a83419f1ffa22ffb3d65a5541f89671bfeb) - 2026-12-04
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 
@@ -215,6 +225,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 
 * [Review] [Review on: Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551#pullrequestreview-5918591275) - 2026-11-16
 * [Review] [Review on: Ignore stream callbacks for a peer that was already dropped](https://github.com/libp2p/jvm-libp2p/pull/559#pullrequestreview-6187047202) - 2026-12-04
+* [Pull Request] [Gossip score: keep topic params and caches when equal params are set](https://github.com/libp2p/jvm-libp2p/pull/560) - 2026-12-04
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Read longs and ints in ArrayWrappingBytes through VarHandles](https://github.com/Consensys-Incorporated/tuweni/pull/78) - 2026-11-05
 ## Q3 2026

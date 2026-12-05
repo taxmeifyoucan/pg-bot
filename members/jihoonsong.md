@@ -47,6 +47,7 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Update all dependencies](https://github.com/ethereum/consensus-specs/pull/5897#pullrequestreview-6107071156) - 2026-11-30
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6127440411) - 2026-12-01
 * [Pull Request] [Remove EIP-7805 from Heze](https://github.com/ethereum/consensus-specs/pull/5927) - 2026-12-04
+* [Commit] [Remove EIP-7805 from Heze (#5927)](https://github.com/ethereum/consensus-specs/commit/338943591e46b6d1583bf7185d3bcd972765e980) - 2026-12-04
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: feat: add Bogota to the REST + SSZ engine spec](https://github.com/ethereum/execution-apis/pull/920#pullrequestreview-5441369877) - 2026-10-07
 

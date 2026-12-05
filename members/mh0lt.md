@@ -46,6 +46,13 @@ Team: Erigon
 * [Commit] [execution: introduce BlockState store owned by the block executor (state separation 2/6) (#27223)](https://github.com/erigontech/erigon/commit/be46e700ea24fc3e23623abab0451bc144575770) - 2026-12-03
 * [Commit] [execution/state: bind the block version map at construction (state separation 1/6) (#27219)](https://github.com/erigontech/erigon/commit/0348dde5ab277b812d3640d241a39242b6337dbe) - 2026-12-03
 * [Commit] [docs: pending block processing (pre-confirmations) design proposal (#27132)](https://github.com/erigontech/erigon/commit/f606e303505db67ccfabffc2e33a56e043c87564) - 2026-12-04
+* [Pull Request] [p2p: keep the connection the lower node ID dialled](https://github.com/erigontech/erigon/pull/27330) - 2026-12-04
+* [Pull Request] [rpc: apply state overrides through one declarative base reader [retire IBS 2/4]](https://github.com/erigontech/erigon/pull/27350) - 2026-12-04
+* [Pull Request] [execution, rpc: construct per-tx state instead of a reused IBS [retire IBS 1/4]](https://github.com/erigontech/erigon/pull/27349) - 2026-12-04
+* [Pull Request] [execution, rpc: per-phase construction + delete SetTxContext [retire IBS 3/4]](https://github.com/erigontech/erigon/pull/27351) - 2026-12-04
+* [Pull Request] [execution/exec: consolidate execTask/taskVersion into TxTask [consolidate TxTask]](https://github.com/erigontech/erigon/pull/27352) - 2026-12-04
+* [Pull Request] [execution/exec: extract BlockContext + stateless workers [make workers stateless]](https://github.com/erigontech/erigon/pull/27353) - 2026-12-04
+* [Pull Request] [execution: rename the TransactionState receiver ibs -> ts [retire IBS 4/4]](https://github.com/erigontech/erigon/pull/27354) - 2026-12-04
 ## Q3 2026
 
 

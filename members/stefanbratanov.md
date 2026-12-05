@@ -65,6 +65,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Review] [Review on: Reject Builder API bids from a builder the parent payload exits](https://github.com/Consensys-Incorporated/teku/pull/11812#pullrequestreview-6148861828) - 2026-12-02
 * [Pull Request] [Reject Builder API bids from a builder the parent payload exits](https://github.com/Consensys-Incorporated/teku/pull/11812) - 2026-12-04
 * [Commit] [Reject Builder API bids from a builder the parent payload exits (#11812)](https://github.com/Consensys-Incorporated/teku/commit/aaf869a27e393217fe1a205c03f3025fd86f9f72) - 2026-12-04
+* [Review] [Review on: Reserve V6 schema identifiers for state diff storage](https://github.com/Consensys-Incorporated/teku/pull/11879#pullrequestreview-6192527993) - 2026-12-04
+* [Review] [Review on: Hash rebuilt state diff supernodes in parallel before the root check](https://github.com/Consensys-Incorporated/teku/pull/11880#pullrequestreview-6192415901) - 2026-12-04
+* [Pull Request] [Refresh scoring for all gossip topics so it follows fork digest changes](https://github.com/Consensys-Incorporated/teku/pull/11881) - 2026-12-04
+* [Commit] [Score invalid messages on every gossip topic (#11835)](https://github.com/Consensys-Incorporated/teku/commit/6bdbe5ba7e9483cfc28e1fa39f57d83c57b6ba2f) - 2026-12-04
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

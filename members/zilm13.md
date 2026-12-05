@@ -120,6 +120,13 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Reject gossiped sidecars whose parent block is known invalid](https://github.com/Consensys-Incorporated/teku/pull/11863#pullrequestreview-6174150875) - 2026-12-03
 * [Review] [Review on: Answer DataColumnSidecarsByRange requests with no columns with an empty response](https://github.com/Consensys-Incorporated/teku/pull/11833#pullrequestreview-6172789735) - 2026-12-03
 * [Issue] [Don’t cache proposer signature failures by unsigned block root](https://github.com/Consensys-Incorporated/teku/issues/11867) - 2026-12-03
+* [Review] [Review on: Implement transactional state diff storage with batched key reads](https://github.com/Consensys-Incorporated/teku/pull/11883#pullrequestreview-6195099006) - 2026-12-04
+* [Pull Request] [Fix finalization flags for non-canonical block headers](https://github.com/Consensys-Incorporated/teku/pull/11884) - 2026-12-04
+* [Review] [Review on: Apply the parent_root filter of GET /eth/v1/beacon/headers](https://github.com/Consensys-Incorporated/teku/pull/11876#pullrequestreview-6194714366) - 2026-12-04
+* [Pull Request] [Check proposer signature before importing blocks that skipped gossip validation](https://github.com/Consensys-Incorporated/teku/pull/11882) - 2026-12-04
+* [Review] [Review on: Don't mark a block root as invalid when only its proposer signature fails](https://github.com/Consensys-Incorporated/teku/pull/11869#pullrequestreview-6192076649) - 2026-12-04
+* [Review] [Review on: Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733#pullrequestreview-6192775352) - 2026-12-04
+* [Commit] [Check proposer signature before importing blocks that skipped gossip validation (#11882)](https://github.com/Consensys-Incorporated/teku/commit/d5754e6ce2354c9e6e446a7a10287b7c24122ebd) - 2026-12-04
 ## Q3 2026
 
 

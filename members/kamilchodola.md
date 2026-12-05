@@ -114,6 +114,16 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [fix(flat): heal a removed state branch without reading the storage under its children (#16514)](https://github.com/NethermindEth/nethermind/commit/ba1cda7403373d6abc3866136d9fba5bc7da839f) - 2026-12-03
 * [Commit] [feat(plugins): extend execution and synchronization support (#14820)](https://github.com/NethermindEth/nethermind/commit/9c96649f283987e0501ef41de85e94f7e6e8d3aa) - 2026-12-03
 * [Commit] [refactor(core)!: move OP Stack support out of core (#16345)](https://github.com/NethermindEth/nethermind/commit/a265c6a8c2b55041a97d32a343c0e0b57abffc05) - 2026-12-03
+* [Pull Request] [fix(sync): rank trie-node peers and keep absence checks off writes](https://github.com/NethermindEth/nethermind/pull/16654) - 2026-12-04
+* [Review] [Review on: fix(sync): rank trie-node peers and keep absence checks off writes](https://github.com/NethermindEth/nethermind/pull/16654#pullrequestreview-6194664171) - 2026-12-04
+* [Pull Request] [fix(sync): start state sync within the StateNodes window](https://github.com/NethermindEth/nethermind/pull/16656) - 2026-12-04
+* [Review] [Review on: fix(sync): start state sync within the StateNodes window](https://github.com/NethermindEth/nethermind/pull/16656#pullrequestreview-6195994492) - 2026-12-04
+* [Pull Request] [perf(consensus): index BAL slices on the workers that produced them](https://github.com/NethermindEth/nethermind/pull/16093) - 2026-12-04
+* [Pull Request] [feat(evm): name the external request a frame runs for](https://github.com/NethermindEth/nethermind/pull/15244) - 2026-12-04
+* [Review] [Review on: feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients](https://github.com/NethermindEth/nethermind/pull/16629#pullrequestreview-6186419906) - 2026-12-04
+* [Commit] [EVM: serve registered storage-read calls without a child frame (#16467)](https://github.com/NethermindEth/nethermind/commit/9998607dc910fc9bf0676eaa0ed8fcfc1981ecb4) - 2026-12-04
+* [Commit] [perf(consensus): index BAL slices on the workers that produced them (#16093)](https://github.com/NethermindEth/nethermind/commit/a8992cc8fd5e31a31a012f9a3b5abed520027e34) - 2026-12-04
+* [Commit] [feat(evm): name the external request a frame runs for (#15244)](https://github.com/NethermindEth/nethermind/commit/f22bd03ad1371d5203973a666c1b9f0f14d6fc68) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

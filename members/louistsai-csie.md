@@ -114,6 +114,7 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: 🏌️perf(fill): Optimize pre state allocation](https://github.com/ethereum/execution-specs/pull/4115#pullrequestreview-6165297776) - 2026-12-03
 * [Review] [Review on: fix(test-benchmark): benchmark shifts with random values](https://github.com/ethereum/execution-specs/pull/4116#pullrequestreview-6164782676) - 2026-12-03
 * [Commit] [refactor(tests): derive amsterdam mainnet test gas limits, add EIP-7778 (#3884)](https://github.com/ethereum/execution-specs/commit/215d34e91a81476bed8d5762c586c7ab283e37e5) - 2026-12-03
+* [Review] [Review on: fix(test-benchmark): benchmark MCOPY with overlapping ranges](https://github.com/ethereum/execution-specs/pull/4122#pullrequestreview-6189208307) - 2026-12-04
 ## Q3 2026
 
 

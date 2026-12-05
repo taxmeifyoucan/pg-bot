@@ -74,6 +74,8 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: feat(spec, tests): implement EIP-8253](https://github.com/ethereum/execution-specs/pull/4087#pullrequestreview-6150958821) - 2026-12-02
 * [Pull Request] [feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames](https://github.com/ethereum/execution-specs/pull/4123) - 2026-12-03
 * [Review] [Review on: feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames](https://github.com/ethereum/execution-specs/pull/4123#pullrequestreview-6187578562) - 2026-12-04
+* [Pull Request] [feat(spec-specs,test-forks,test-types,tests): move the EIP-8141 PROOF frame mode to 3](https://github.com/ethereum/execution-specs/pull/4125) - 2026-12-04
+* [Commit] [feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames (#4123)](https://github.com/ethereum/execution-specs/commit/d62ed50ed6ecb6d26e1f918716ca57626b01f81c) - 2026-12-04
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: set code from the default code in SENDER mode](https://github.com/ethereum/EIPs/pull/12506#pullrequestreview-6020064054) - 2026-11-23
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6147892881) - 2026-12-02

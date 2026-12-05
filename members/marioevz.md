@@ -108,6 +108,12 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: feat(spec-specs,tests): implement EIP-8298 deferred SETCODEFROM and own-code checks (EIPs#12716)](https://github.com/ethereum/execution-specs/pull/4103#pullrequestreview-6142085885) - 2026-12-01
 * [Review] [Review on: 🏌️perf(fill): Optimize pre state allocation](https://github.com/ethereum/execution-specs/pull/4115#pullrequestreview-6160953322) - 2026-12-02
 * [Pull Request] [refactor(tests): stReturnDataTest family refactor](https://github.com/ethereum/execution-specs/pull/4117) - 2026-12-02
+* [Review] [Review on: feat(spec-specs,test-forks,test-types,tests): move the EIP-8141 PROOF frame mode to 3](https://github.com/ethereum/execution-specs/pull/4125#pullrequestreview-6195814879) - 2026-12-04
+* [Review] [Review on: feat(spec-specs,tests): implement EIP-8298 deferred SETCODEFROM and own-code checks (EIPs#12716)](https://github.com/ethereum/execution-specs/pull/4103#pullrequestreview-6190014907) - 2026-12-04
+* [Review] [Review on: feat(test-benchmark): add EIP-8141 frame transaction benchmarks](https://github.com/ethereum/execution-specs/pull/4056#pullrequestreview-6190109260) - 2026-12-04
+* [Review] [Review on: feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames](https://github.com/ethereum/execution-specs/pull/4123#pullrequestreview-6189963186) - 2026-12-04
+* [Issue] [EIP-8298: Match "System Operation" Definition from EIP Text](https://github.com/ethereum/execution-specs/issues/4127) - 2026-12-04
+* [Commit] [fix(tests): merge vm* dispatcher tests and drop the 0xCCCC dispatcher (#3998)](https://github.com/ethereum/execution-specs/commit/95094cfed21c2397c2da6b5f51f64cfaf19e7d37) - 2026-12-04
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building](https://github.com/ethereum/hive/pull/1610#pullrequestreview-5435808997) - 2026-10-06
 

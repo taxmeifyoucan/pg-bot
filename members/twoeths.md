@@ -196,6 +196,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(network): score gossip topics across scheduled fork boundaries](https://github.com/ChainSafe/lodestar/pull/10947#pullrequestreview-6185933220) - 2026-12-04
 * [Commit] [chore: avoid cloning cached state in computeUnrealizedCheckpoints (#10885)](https://github.com/ChainSafe/lodestar/commit/6f6f023ffdf6340153cd3f5e4440b9e60feadd6f) - 2026-12-04
 * [Commit] [perf: skip validator and balance preload on native checkpoint reload (#10972)](https://github.com/ChainSafe/lodestar/commit/8fca104f0d1f594f37dd286be522155f02a2e728) - 2026-12-04
+* [Pull Request] [feat: implement state regen in zig](https://github.com/ChainSafe/lodestar/pull/10990) - 2026-12-04
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

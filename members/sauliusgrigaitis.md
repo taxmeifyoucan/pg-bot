@@ -39,6 +39,7 @@ Team: Grandine
 * [Commit] [Use Ubuntu 26.04 docker images](https://github.com/grandinetech/grandine/commit/9f1fb7627c643231010c68166a908d4255818346) - 2026-11-18
 * [Pull Request] [Updated crates](https://github.com/grandinetech/grandine/pull/1104) - 2026-12-03
 * [Commit] [Updated crates](https://github.com/grandinetech/grandine/commit/92f7b818fee21e603c78d331c1f4f17afa8f3353) - 2026-12-03
+* [Issue] [Check compliance to the latest remote-signing-api spec](https://github.com/grandinetech/grandine/issues/1111) - 2026-12-04
 ## Q3 2026
 
 

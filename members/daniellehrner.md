@@ -333,6 +333,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Pull Request] [Keep newPayload BALs on disk during backward sync](https://github.com/besu-eth/besu/pull/12086) - 2026-12-04
 * [Commit] [[2/5] Optimistic processor handoff: run transactions again on the values the block changed (#12054)](https://github.com/besu-eth/besu/commit/41343a29f3611c262cd5bd2eb50b133eceaa05e6) - 2026-12-04
 * [Commit] [Keep newPayload BALs on disk during backward sync (#12086)](https://github.com/besu-eth/besu/commit/caa198b286c53eaf9c5a1673813dbfec2ba856ce) - 2026-12-04
+* [Review] [Review on: Use a blob fee market for fixedBaseFee from Cancun](https://github.com/besu-eth/besu/pull/12120#pullrequestreview-6189615445) - 2026-12-04
+* [Review] [Review on: Treat GetBlockHeaders and eth/70 GetReceipts scalars as unsigned](https://github.com/besu-eth/besu/pull/12125#pullrequestreview-6189347660) - 2026-12-04
+* [Review] [Review on: Make deep chain reorgs linear, bounded in memory and committed in chunks](https://github.com/besu-eth/besu/pull/11586#pullrequestreview-6190327793) - 2026-12-04
+* [Review] [Review on: Roll the head world state in batches and move deep fork choices in the background](https://github.com/besu-eth/besu/pull/11585#pullrequestreview-6190340502) - 2026-12-04
+* [Review] [Review on: SNAP2: keep the snap server from slowing block import](https://github.com/besu-eth/besu/pull/12085#pullrequestreview-6189386818) - 2026-12-04
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

@@ -901,6 +901,13 @@ Team: Erigon
 * [Commit] [db/integrity: shared Caplin segment checks for CaplinBlobSidecars (#27265)](https://github.com/erigontech/erigon/commit/911457baf136f2a99f4155c3bf108027da2a2fa2) - 2026-12-04
 * [Commit] [db/state: retire merged history inputs before the inverted index cleanup (#27260)](https://github.com/erigontech/erigon/commit/82bed5acb8e6ac7c2a014b7b9f4cc034537866f9) - 2026-12-04
 * [Commit] [cl/beacon/handler: build recent committees from the requested state (#27007)](https://github.com/erigontech/erigon/commit/530f91dcfd4e779f15efbc8b1bd282734822e273) - 2026-12-04
+* [Pull Request] [db/integrity: check body txns and senders in HeaderNoGaps](https://github.com/erigontech/erigon/pull/27331) - 2026-12-04
+* [Review] [Review on: db/migrations, node: convert domain values of an existing chaindata](https://github.com/erigontech/erigon/pull/27277#pullrequestreview-6185053018) - 2026-12-04
+* [Pull Request] [cl/phase1/network/gossip: copy late topics to the upcoming fork digest](https://github.com/erigontech/erigon/pull/27336) - 2026-12-04
+* [Review] [Review on: db/state, db/kv/prune: prune index keys tables with DeleteRange](https://github.com/erigontech/erigon/pull/27300#pullrequestreview-6185245178) - 2026-12-04
+* [Issue] [Caplin stalls at slot 0 in kurtosis gloas-three-cl-mixed after it rejects a peer block for a state root mismatch](https://github.com/erigontech/erigon/issues/27337) - 2026-12-04
+* [Commit] [db/integrity: check body txns and senders in HeaderNoGaps (#27331)](https://github.com/erigontech/erigon/commit/b08597a7f69a67295a01d684b20835e1e1da19dc) - 2026-12-05
+* [Commit] [db/snapshotsync/freezeblocks: fix the DumpTxs cursor-error path and the one-slot body (#27322)](https://github.com/erigontech/erigon/commit/99033603068413f6c2d3ea67fb60c8d50273bfe5) - 2026-12-05
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

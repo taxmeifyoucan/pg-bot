@@ -85,6 +85,10 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Commit] [ci: add release-please workflow (#334)](https://github.com/eth-act/zkevm-benchmark-workload/commit/fd2b73cf4955b8d838f8ee98149c1882dee6bdfd) - 2026-11-28
 * [Pull Request] [fix: update ere-guests to v0.20.3](https://github.com/eth-act/zkevm-benchmark-workload/pull/337) - 2026-11-30
 * [Commit] [fix: update ere-guests to v0.20.3 (#337)](https://github.com/eth-act/zkevm-benchmark-workload/commit/f0c9d1b680c6227a3aafcf0196572f8c6565936b) - 2026-11-30
+* [Pull Request] [chore: add a script to recompress published batch archives](https://github.com/eth-act/zkevm-benchmark-workload/pull/341) - 2026-12-04
+* [Pull Request] [fix: compress batch archives with a 128 MiB zstd window](https://github.com/eth-act/zkevm-benchmark-workload/pull/339) - 2026-12-04
+* [Commit] [chore: add a script to recompress published batch archives (#341)](https://github.com/eth-act/zkevm-benchmark-workload/commit/ef2a9f7467d8d2a5095481a251d9063f2a49dac2) - 2026-12-04
+* [Commit] [fix: compress batch archives with a 128 MiB zstd window (#339)](https://github.com/eth-act/zkevm-benchmark-workload/commit/bac2715c69b47f4c774ad022772e0eacb2a34798) - 2026-12-04
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573) - 2026-10-08
 

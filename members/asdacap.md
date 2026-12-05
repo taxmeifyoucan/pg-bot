@@ -152,6 +152,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [refactor(trie)!: extract pruning trie store and its tests to its own package (#16510)](https://github.com/NethermindEth/nethermind/commit/c89a3a7e2fd2b60fdcca006bb70208fc9b96f870) - 2026-12-03
 * [Review] [Review on: refactor(blockchain)!: remove total difficulty from block headers](https://github.com/NethermindEth/nethermind/pull/16576#pullrequestreview-6181083203) - 2026-12-04
 * [Commit] [feat(beaconchain): attest with the embedded validator client (#16304)](https://github.com/NethermindEth/nethermind/commit/e7d9618f579b897d9a5d0f3a416db7655d1a6949) - 2026-12-04
+* [Commit] [fix(blockchain): keep processed flag on ancestors whose total difficulty is repaired (#16647)](https://github.com/NethermindEth/nethermind/commit/b27d60a3070f535754111b340afe79b891261701) - 2026-12-04
 ## Q3 2026
 
 

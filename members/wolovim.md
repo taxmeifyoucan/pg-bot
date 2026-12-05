@@ -21,6 +21,8 @@ Github: [@wolovim](https://github.com/wolovim)
 * [Commit] [acdbot: dispatch asset updates to forkcast](https://github.com/ethereum/pm/commit/d54847bd06aca718287700f3646b0246bc19bd2a) - 2026-11-23
 * [Issue] [PQ-CL Breakout #5, November 27, 2026](https://github.com/ethereum/pm/issues/2319) - 2026-11-24
 * [Commit] [acdbot: alter pqcl cadence](https://github.com/ethereum/pm/commit/6018266ae6d8603e26a040fb06903efb7de3afcf) - 2026-11-27
+* [Issue] [PQ-EL Breakout #1, December 8, 2026](https://github.com/ethereum/pm/issues/2334) - 2026-12-04
+* [Commit] [acdbot: introduce pqel breakout](https://github.com/ethereum/pm/commit/7ae715e8897d8b824ba9d945de41c490b2335e51) - 2026-12-04
 ## Q3 2026
 
 

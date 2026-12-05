@@ -402,6 +402,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Check new files for legacy copyright headers](https://github.com/besu-eth/besu/pull/12144#pullrequestreview-6180777104) - 2026-12-03
 * [Review] [Review on: ci: remove the fast checks, every run of CI runs every suite](https://github.com/besu-eth/besu/pull/12157#pullrequestreview-6180635372) - 2026-12-03
 * [Commit] [Raise KZG background-load test timeout to cover CI load times (#12121)](https://github.com/besu-eth/besu/commit/b82979f818027a780a24383aecaa3f032246124f) - 2026-12-04
+* [Pull Request] [Remove the EVM code owner requirement from tracers off the hot path](https://github.com/besu-eth/besu/pull/12146) - 2026-12-04
+* [Commit] [Remove the EVM code owner requirement from tracers off the hot path (#12146)](https://github.com/besu-eth/besu/commit/affbd0b321929648195d3d7ced5bd414a4453ed2) - 2026-12-04
+* [Commit] [Run the BFT soak test on the repository's default branch (#12169)](https://github.com/besu-eth/besu/commit/d155ac63fff6caa6be25c1d090bba7c250c66c3a) - 2026-12-04
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

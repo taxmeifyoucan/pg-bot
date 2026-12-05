@@ -334,6 +334,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: add gossip data column sidecar test executor](https://github.com/Consensys-Incorporated/teku/pull/11824#pullrequestreview-6181776529) - 2026-12-04
 * [Pull Request] [Serve list config values and skip light client data under PQ](https://github.com/Consensys-Incorporated/teku/pull/11874) - 2026-12-04
 * [Review] [Review on: Load ERC-8519 PQ keystores from --validator-keys](https://github.com/Consensys-Incorporated/teku/pull/11873#pullrequestreview-6180570642) - 2026-12-03
+* [Pull Request] [Parse execution payload bids by consensus version](https://github.com/Consensys-Incorporated/teku/pull/11887) - 2026-12-04
+* [Pull Request] [Use PQ block and envelope schemas in block contents and envelope POST](https://github.com/Consensys-Incorporated/teku/pull/11886) - 2026-12-04
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 
