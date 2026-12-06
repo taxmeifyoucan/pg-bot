@@ -295,6 +295,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [refactor: remove the network.useWorker option (#10983)](https://github.com/ChainSafe/lodestar/commit/861fc0baea3948a9bf749da48971ac30fa003be9) - 2026-12-04
 * [Commit] [fix(network): query discovery for outstanding custody groups (#10957)](https://github.com/ChainSafe/lodestar/commit/6f143a5c786cbb684071a3edf7acb75650dbb471) - 2026-12-04
 * [Commit] [fix: retain peer scores through reconnection cooldown (#10959)](https://github.com/ChainSafe/lodestar/commit/5e72bf75c70cb6fef836c7b6f72e8b23ad87114e) - 2026-12-04
+* [Review] [Review on: chore: remove FOCIL EIP-7805 from heze](https://github.com/ChainSafe/lodestar/pull/10996#pullrequestreview-6206161829) - 2026-12-05
+* [Review] [Review on: ci: run project board on pull_request](https://github.com/ChainSafe/lodestar/pull/10998#pullrequestreview-6204537829) - 2026-12-05
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

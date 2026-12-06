@@ -272,6 +272,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc/jsonrpc, docs: report the failing trace_callMany item's index in error.data (#27228)](https://github.com/erigontech/erigon/commit/ca775d70572569a1dc8bac04aa3db33233ffcc1f) - 2026-12-05
 * [Commit] [execution/protocol/misc: keep base fee delta product at full precision (#27231)](https://github.com/erigontech/erigon/commit/ceabe55e8708a130eadbc22e5ecd0806c5bd36bc) - 2026-12-04
 * [Commit] [execution/tracing/tracers/js: check tracer properties in order and name the failing one (#27206)](https://github.com/erigontech/erigon/commit/9967b7f78ce41b81c8588e3489180cc5debf24cd) - 2026-12-04
+* [Pull Request] [rpc/jsonrpc: keep the blob sentinel errors in trace_call's invalid-params rejections](https://github.com/erigontech/erigon/pull/27314) - 2026-12-05
+* [Commit] [rpc/jsonrpc: keep the blob sentinel errors in trace_call's invalid-params rejections (#27314)](https://github.com/erigontech/erigon/commit/603a6b0a7a60a8c8aa63de99447bd31ebecf75c2) - 2026-12-05
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

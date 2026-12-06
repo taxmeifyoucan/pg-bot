@@ -1362,6 +1362,23 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [fix(txpool): size the sidecar rejection markers like the current block cache (#16639)](https://github.com/NethermindEth/nethermind/commit/5159ee751f67c8700f930bb6e1f83c8557fc3343) - 2026-12-04
 * [Commit] [perf(bal): encode an account that was only touched without sizing or sorting its lists (#16621)](https://github.com/NethermindEth/nethermind/commit/9565b95b3fa78a7a104c45cb3ef0b100766c8324) - 2026-12-04
 * [Commit] [perf(state): read back the last written storage slot without a hash lookup (#16640)](https://github.com/NethermindEth/nethermind/commit/790a9eec90fa00b311d28c8996875ec7b767f140) - 2026-12-04
+* [Pull Request] [perf(evm): skip the pre-execution commit for contract transactions](https://github.com/NethermindEth/nethermind/pull/16678) - 2026-12-05
+* [Review] [Review on: perf(zkevm): run ADD, SUB, MUL, DIV and SDIV of the ZisK guest on inline zkvmcalls and the division hint](https://github.com/NethermindEth/nethermind/pull/16619#pullrequestreview-6203064177) - 2026-12-05
+* [Pull Request] [perf(crypto): verify KZG point evaluation with fixed G2 points](https://github.com/NethermindEth/nethermind/pull/16670) - 2026-12-05
+* [Review] [Review on: perf(crypto): verify KZG point evaluation with fixed G2 points](https://github.com/NethermindEth/nethermind/pull/16670#pullrequestreview-6202900733) - 2026-12-05
+* [Review] [Review on: perf(snap): copy served access lists only up to the bytes left](https://github.com/NethermindEth/nethermind/pull/16660#pullrequestreview-6202852385) - 2026-12-05
+* [Pull Request] [perf(evm): add BLS12-381 G1 and G2 points in affine coordinates](https://github.com/NethermindEth/nethermind/pull/16669) - 2026-12-05
+* [Review] [Review on: perf(evm): add BLS12-381 G1 and G2 points in affine coordinates](https://github.com/NethermindEth/nethermind/pull/16669#pullrequestreview-6202905937) - 2026-12-05
+* [Pull Request] [perf(precompiles): invert BLS12-381 Z in variable time](https://github.com/NethermindEth/nethermind/pull/16668) - 2026-12-05
+* [Review] [Review on: perf(precompiles): invert BLS12-381 Z in variable time](https://github.com/NethermindEth/nethermind/pull/16668#pullrequestreview-6202905675) - 2026-12-05
+* [Pull Request] [perf(precompiles): hash SHA256 with blst](https://github.com/NethermindEth/nethermind/pull/16662) - 2026-12-05
+* [Review] [Review on: perf(precompiles): hash SHA256 with blst](https://github.com/NethermindEth/nethermind/pull/16662#pullrequestreview-6202910841) - 2026-12-05
+* [Pull Request] [perf(evm): run leaf child frames nested in the caller](https://github.com/NethermindEth/nethermind/pull/16672) - 2026-12-05
+* [Review] [Review on: perf(evm): run leaf child frames nested in the caller](https://github.com/NethermindEth/nethermind/pull/16672#pullrequestreview-6202920987) - 2026-12-05
+* [Review] [Review on: fix(sync): check a root leaf against the range in snap proofs of absence](https://github.com/NethermindEth/nethermind/pull/16659#pullrequestreview-6200938779) - 2026-12-05
+* [Pull Request] [perf(evm): build transaction rejection messages out of line](https://github.com/NethermindEth/nethermind/pull/16663) - 2026-12-05
+* [Review] [Review on: perf(evm): build transaction rejection messages out of line](https://github.com/NethermindEth/nethermind/pull/16663#pullrequestreview-6202881422) - 2026-12-05
+* [Pull Request] [perf(stateless): use the account code hash when witness generation reads code by address](https://github.com/NethermindEth/nethermind/pull/16671) - 2026-12-05
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

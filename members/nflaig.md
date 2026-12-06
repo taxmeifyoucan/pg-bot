@@ -661,6 +661,20 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [chore: bump ssz to 1.9.3 (#10975)](https://github.com/ChainSafe/lodestar/commit/9d8b35c28013bc5adf42a8f0c7bef0870a781ac9) - 2026-12-04
 * [Commit] [fix: handle discovered ENRs with an invalid public key (#10976)](https://github.com/ChainSafe/lodestar/commit/6847f0bdd59a201f10782adaca5b9e3335f6ffea) - 2026-12-04
 * [Commit] [fix: handle negative attestation and sync committee rewards (#10973)](https://github.com/ChainSafe/lodestar/commit/5aa241fdf6e7c27600ca96b90a62d23f22946346) - 2026-12-04
+* [Pull Request] [feat: implement EIP-8483 post-quantum registration in heze](https://github.com/ChainSafe/lodestar/pull/11005) - 2026-12-05
+* [Pull Request] [test(sim): abort tracker event streams before stopping nodes](https://github.com/ChainSafe/lodestar/pull/11004) - 2026-12-05
+* [Pull Request] [chore: remove FOCIL EIP-7805 from heze](https://github.com/ChainSafe/lodestar/pull/10996) - 2026-12-05
+* [Review] [Review on: chore: remove FOCIL EIP-7805 from heze](https://github.com/ChainSafe/lodestar/pull/10996#pullrequestreview-6203537653) - 2026-12-05
+* [Review] [Review on: refactor(builder): make the execution url a single value option](https://github.com/ChainSafe/lodestar/pull/11003#pullrequestreview-6206262551) - 2026-12-05
+* [Review] [Review on: fix(pq): match a builder exit by its leanXMSS key in bid gossip](https://github.com/ChainSafe/lodestar/pull/11001#pullrequestreview-6205404328) - 2026-12-05
+* [Review] [Review on: fix(builder): validate execution options before loading the keystore](https://github.com/ChainSafe/lodestar/pull/11000#pullrequestreview-6205731680) - 2026-12-05
+* [Pull Request] [refactor: simplify voluntary exit validation after EIP-8282](https://github.com/ChainSafe/lodestar/pull/10997) - 2026-12-05
+* [Review] [Review on: test: cover builder payment clearing on attester slashing](https://github.com/ChainSafe/lodestar/pull/10999#pullrequestreview-6205122754) - 2026-12-05
+* [Pull Request] [ci: run project board on pull_request](https://github.com/ChainSafe/lodestar/pull/10998) - 2026-12-05
+* [Issue] [FOCIL graveyard](https://github.com/ChainSafe/lodestar/issues/10995) - 2026-12-05
+* [Commit] [chore: remove FOCIL EIP-7805 from heze (#10996)](https://github.com/ChainSafe/lodestar/commit/4b0199a2ebe69e4d614a84dbefa4f656c4ccf145) - 2026-12-05
+* [Commit] [refactor: simplify voluntary exit validation after EIP-8282 (#10997)](https://github.com/ChainSafe/lodestar/commit/a2ac365b3ef238aba8fd46b01d391ee833c01f6d) - 2026-12-05
+* [Commit] [ci: run project board on pull_request (#10998)](https://github.com/ChainSafe/lodestar/commit/ad0f676f6f2ddda75f5418c855d8f1789b9c7cef) - 2026-12-05
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

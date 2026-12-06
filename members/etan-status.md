@@ -115,6 +115,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Update EIP-7495: Move to Last Call (#12777)](https://github.com/ethereum/EIPs/commit/5502c342ea7455afb38fcdd6a2980464c80ce07f) - 2026-11-30
 * [Commit] [Update EIP-7916: Move to Last Call (#12778)](https://github.com/ethereum/EIPs/commit/544d66abcd69af060e0c9fa1cfbb45cdbababeb6) - 2026-11-30
 * [Review] [Review on: Update EIP-7594: Fix typo](https://github.com/ethereum/EIPs/pull/10359#pullrequestreview-6169920902) - 2026-12-03
+* [Pull Request] [Update EIP-6493: Support Keccak-256 signing hashes](https://github.com/ethereum/EIPs/pull/12830) - 2026-12-06
+* [Pull Request] [Update EIP-6404: Move native SSZ transactions from EIP-6493](https://github.com/ethereum/EIPs/pull/12828) - 2026-12-05
+* [Pull Request] [Update EIP-8526: Match remerkleable notation and strict compatibility](https://github.com/ethereum/EIPs/pull/12813) - 2026-12-05
+* [Commit] [Update EIP-6493: Support Keccak-256 signing hashes](https://github.com/ethereum/EIPs/commit/2349232722d54d6f82db4ac339e05afa93b9aaff) - 2026-12-06
+* [Commit] [Update EIP-6404: Move native SSZ transactions from EIP-6493](https://github.com/ethereum/EIPs/commit/a3b04ff809594e7b451a3f1bad2e875f4431879c) - 2026-12-05
+* [Commit] [Update EIP-8526: Match remerkleable notation and strict compatibility](https://github.com/ethereum/EIPs/commit/4ed6403103781ff0876b220f7aad5fa3e659e32e) - 2026-12-05
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

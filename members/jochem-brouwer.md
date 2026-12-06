@@ -87,6 +87,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Add EIP: Finality participation cap](https://github.com/ethereum/EIPs/pull/12809#pullrequestreview-6193827002) - 2026-12-04
 * [Review] [Review on: Add EIP: EL-Triggered Validator Voluntary Exits](https://github.com/ethereum/EIPs/pull/12807#pullrequestreview-6190326070) - 2026-12-04
 * [Pull Request] [Config: add execution-apis as allowed URLs](https://github.com/ethereum/EIPs/pull/12808) - 2026-12-04
+* [Review] [Review on: Update EIP-8141: set a key for the default code](https://github.com/ethereum/EIPs/pull/12803#pullrequestreview-6205261628) - 2026-12-05
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

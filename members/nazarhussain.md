@@ -140,6 +140,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [feat: spec-driven fork choice store in zig (#10564)](https://github.com/ChainSafe/lodestar/commit/fc40f9ed838b6c4a5b01f56640aeb99559f41985) - 2026-12-03
 * [Review] [Review on: fix: recompute the native fork choice head on every slot tick](https://github.com/ChainSafe/lodestar/pull/10971#pullrequestreview-6189455334) - 2026-12-04
 * [Review] [Review on: fix: start a native fork choice Gloas genesis anchor as valid](https://github.com/ChainSafe/lodestar/pull/10966#pullrequestreview-6189433527) - 2026-12-04
+* [Review] [Review on: chore: remove FOCIL EIP-7805 from heze](https://github.com/ChainSafe/lodestar/pull/10996#pullrequestreview-6206228804) - 2026-12-05
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

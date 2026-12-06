@@ -48,6 +48,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [feat(otlp): ingest P2P stream and Req/Resp bandwidth](https://github.com/ethpandaops/xatu/pull/1055) - 2026-12-04
 * [Pull Request] [fix(proto): preserve generated ClickHouse query field numbers](https://github.com/ethpandaops/xatu/pull/1074) - 2026-12-04
 * [Pull Request] [feat(otlp): accept PQ measurement wire 0.6](https://github.com/ethpandaops/xatu/pull/1068) - 2026-12-04
+* [Pull Request] [feat(otlp): ingest protocol and per-object bandwidth accounting](https://github.com/ethpandaops/xatu/pull/1101) - 2026-12-06
 ## Q3 2026
 
 

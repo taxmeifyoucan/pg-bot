@@ -831,6 +831,8 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: perf(zkevm): run RIPEMD-160 calls in the caller](https://github.com/NethermindEth/nethermind/pull/16563#pullrequestreview-6173787794) - 2026-12-03
 * [Pull Request] [feat(evm): add nevm, the embeddable Nethermind EVM package](https://github.com/NethermindEth/nethermind/pull/16632) - 2026-12-03
 * [Pull Request] [feat(docgen): generate OpenRPC and supported networks, match docs to the wire](https://github.com/NethermindEth/nethermind/pull/16653) - 2026-12-04
+* [Pull Request] [test(blockchain): bound ChainHeadSpecProvider concurrency tests and detect torn pairs](https://github.com/NethermindEth/nethermind/pull/16683) - 2026-12-06
+* [Pull Request] [fix(blockchain): detect local data file changes by content, not write time](https://github.com/NethermindEth/nethermind/pull/16682) - 2026-12-06
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

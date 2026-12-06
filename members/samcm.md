@@ -259,6 +259,31 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Merge pull request #1078 from ethpandaops/perf/rust-on-master](https://github.com/ethpandaops/xatu/commit/f0130d8742ca99e9d9e81f7064278223fb6d498b) - 2026-12-05
 * [Commit] [Merge pull request #1077 from ethpandaops/fix/pg-env-kafka-queue](https://github.com/ethpandaops/xatu/commit/1a6e4b46b2d0902ce90e9167f1c7e749f42ef075) - 2026-12-04
 * [Commit] [Merge pull request #1029 from ethpandaops/feat/rust](https://github.com/ethpandaops/xatu/commit/3a9b01df2f2cd4ebf39581a997eaeef007eabd6f) - 2026-12-04
+* [Pull Request] [relay-monitor: publish each delivered payload once, retry the startup validator fetch](https://github.com/ethpandaops/xatu/pull/1102) - 2026-12-06
+* [Pull Request] [Kafka output: stop lingering partitions for flushFrequency; consumoor: batch period from previous flush](https://github.com/ethpandaops/xatu/pull/1103) - 2026-12-06
+* [Pull Request] [test(discovery): drive the late consensus crawl test deterministically](https://github.com/ethpandaops/xatu/pull/1100) - 2026-12-05
+* [Pull Request] [test: keep the last refused ports bound](https://github.com/ethpandaops/xatu/pull/1099) - 2026-12-05
+* [Pull Request] [test(server): pick listen ports outside the ephemeral range](https://github.com/ethpandaops/xatu/pull/1098) - 2026-12-05
+* [Pull Request] [fix(server): lease one execution record per node (v2.0.1 backport)](https://github.com/ethpandaops/xatu/pull/1097) - 2026-12-05
+* [Pull Request] [fix(server): lease one execution record per node](https://github.com/ethpandaops/xatu/pull/1095) - 2026-12-05
+* [Pull Request] [rpcbootstrap: serve a devnet's chain spec built from its genesis](https://github.com/ethpandaops/xatu/pull/1096) - 2026-12-05
+* [Pull Request] [fix: reject a zero slot duration instead of panicking; keep mimicry capability versions above 255](https://github.com/ethpandaops/xatu/pull/1094) - 2026-12-05
+* [Commit] [Merge pull request #1090 from ethpandaops/consolidate/run-runtime](https://github.com/ethpandaops/xatu/commit/54d880edb59b940a8e691c75edfe8d8bd4311d86) - 2026-12-05
+* [Commit] [Merge pull request #1092 from ethpandaops/consolidate/wallclock-seam](https://github.com/ethpandaops/xatu/commit/b2f638491210689e8e3cf005781afda7a4ad59ac) - 2026-12-05
+* [Commit] [Merge pull request #1100 from ethpandaops/fix/discovery-crawl-timeout-test](https://github.com/ethpandaops/xatu/commit/691cc1b0dd60a8369db79fd0bffea55e37010e98) - 2026-12-05
+* [Commit] [Merge pull request #1099 from ethpandaops/fix/refused-ports-followup](https://github.com/ethpandaops/xatu/commit/e949d0b1f15171076cc1ae9612e5edc2a49519c0) - 2026-12-05
+* [Commit] [Merge pull request #1089 from ethpandaops/consolidate/large-files](https://github.com/ethpandaops/xatu/commit/bddbe77752b3b8ba0d64404ce91f5336fd628b4b) - 2026-12-05
+* [Commit] [Merge pull request #1098 from ethpandaops/fix/server-drain-test](https://github.com/ethpandaops/xatu/commit/4788b3f75e9004ad1dc5fc5e4fed8bc36be8b26a) - 2026-12-05
+* [Commit] [Merge pull request #1088 from ethpandaops/consolidate/rpcbootstrap](https://github.com/ethpandaops/xatu/commit/6eb5b39dd7da3ba6af98c4549e5120aa18a8fd4d) - 2026-12-05
+* [Commit] [Merge pull request #1095 from ethpandaops/fix/coordinator-one-record-per-node](https://github.com/ethpandaops/xatu/commit/37cbc9ab90e3d2cc479519f80a4957a1f2e385ae) - 2026-12-05
+* [Commit] [Merge pull request #1096 from ethpandaops/fix/rpcbootstrap-devnet-chain](https://github.com/ethpandaops/xatu/commit/2737b1e81a4851682d9714c14ebea2615bacee2c) - 2026-12-05
+* [Commit] [Merge pull request #1085 from ethpandaops/fix/validator-status-spec](https://github.com/ethpandaops/xatu/commit/531e8aa0682a113c84bb79c6b2a90bf70265a983) - 2026-12-05
+* [Commit] [Merge pull request #1083 from ethpandaops/fix/devnet-el-fork-id](https://github.com/ethpandaops/xatu/commit/71c5b2b0c99d7307e24342f3e0c58354eccba536) - 2026-12-05
+* [Commit] [Merge pull request #1091 from ethpandaops/consolidate/macros](https://github.com/ethpandaops/xatu/commit/1d69873c0de2bbe817feeea1a2f4eeb90267cec9) - 2026-12-05
+* [Commit] [Merge pull request #1081 from ethpandaops/fix/gloas-orphaned-payload](https://github.com/ethpandaops/xatu/commit/dbc4148db1b53063e286a554ed78faebd71b5bcf) - 2026-12-05
+* [Commit] [Merge pull request #1082 from ethpandaops/fix/mempool-removal-restart-signal](https://github.com/ethpandaops/xatu/commit/614435c46e74dacb0864315b7a8eeda6c076cbb6) - 2026-12-05
+* [Commit] [Merge pull request #1094 from ethpandaops/fix/zero-slot-duration](https://github.com/ethpandaops/xatu/commit/abfe92e907f867dd1d16e3214439fdfb72aec644) - 2026-12-05
+* [Commit] [Merge pull request #1087 from ethpandaops/consolidate/ethereum](https://github.com/ethpandaops/xatu/commit/842e422b73148b2171c0fb32c6594f509238d800) - 2026-12-05
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -555,6 +580,10 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [fix(timings): an expanded version lists only the nodes that ran it](https://github.com/ethpandaops/lab/pull/576) - 2026-11-27
 * [Commit] [fix(timings): an expanded version lists only the nodes that ran it (#576)](https://github.com/ethpandaops/lab/commit/8e57f02c742b7c917de70a63c71477a1aef677ab) - 2026-11-27
 * [Commit] [fix(validators): show an empty state when a network has no validator data (#575)](https://github.com/ethpandaops/lab/commit/010253fadc6250cc4f78a3415d60ed531d36e0eb) - 2026-11-26
+* [Pull Request] [fix(validators): weekly charts end at the week in progress and name each week's days](https://github.com/ethpandaops/lab/pull/577) - 2026-12-06
+* [Pull Request] [feat(payloads): open newest first with a Newest/Slowest toggle; denser table](https://github.com/ethpandaops/lab/pull/578) - 2026-12-06
+* [Commit] [fix(validators): weekly charts end at the week in progress and name each week's days (#577)](https://github.com/ethpandaops/lab/commit/ca8846a1a404a946cd9878ce5cf5f95eb580384d) - 2026-12-06
+* [Commit] [feat(payloads): open newest first with a Newest/Slowest toggle; denser table (#578)](https://github.com/ethpandaops/lab/commit/1ede3c42e0b8ac79cc31c66ad0e42b90e8babd1c) - 2026-12-06
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

@@ -144,6 +144,12 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: test(ssz): share tree view clone and serialize tests](https://github.com/ChainSafe/lodestar/pull/10963#pullrequestreview-6181415316) - 2026-12-04
 * [Pull Request] [chore: cleanup agent-facing docs](https://github.com/ChainSafe/lodestar/pull/10974) - 2026-12-04
 * [Commit] [test(ssz): share tree view clone and serialize tests (#10963)](https://github.com/ChainSafe/lodestar/commit/b091dc24a31ab0b5b7b1e516e59a841cb03b96f0) - 2026-12-04
+* [Pull Request] [test: consolidate repetitive Zig unit tests across state_transition and core modules](https://github.com/ChainSafe/lodestar/pull/11013) - 2026-12-06
+* [Pull Request] [test(ssz): consolidate SSZ type tests into table-driven roundtrips](https://github.com/ChainSafe/lodestar/pull/11012) - 2026-12-06
+* [Pull Request] [test(ssz): share composite and progressive composite list tree view tests](https://github.com/ChainSafe/lodestar/pull/11011) - 2026-12-06
+* [Pull Request] [test(ssz): share BitList and BitVector tree view tests](https://github.com/ChainSafe/lodestar/pull/11009) - 2026-12-06
+* [Review] [Review on: test(sim): abort tracker event streams before stopping nodes](https://github.com/ChainSafe/lodestar/pull/11004#pullrequestreview-6207479340) - 2026-12-06
+* [Pull Request] [test(ssz): consolidate chunked_leaf list tests](https://github.com/ChainSafe/lodestar/pull/11010) - 2026-12-06
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

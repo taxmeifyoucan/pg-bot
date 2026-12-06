@@ -98,6 +98,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [feat: pq-devnet-2](https://github.com/ChainSafe/lodestar/pull/10985) - 2026-12-04
 * [Pull Request] [chore: merge pq-devnet-1 into pq-devnet-2](https://github.com/ChainSafe/lodestar/pull/10992) - 2026-12-05
 * [Pull Request] [feat: update pq telemetry to eth.telemetry/0.6](https://github.com/ChainSafe/lodestar/pull/10991) - 2026-12-05
+* [Pull Request] [fix: follow the WOOF dissemination rules for push, announce and request](https://github.com/ChainSafe/lodestar/pull/11002) - 2026-12-05
+* [Review] [Review on: refactor: simplify voluntary exit validation after EIP-8282](https://github.com/ChainSafe/lodestar/pull/10997#pullrequestreview-6205487895) - 2026-12-05
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

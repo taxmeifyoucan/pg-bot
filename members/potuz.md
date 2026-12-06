@@ -63,6 +63,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Update the Gloas fork upgrade to the latest spec](https://github.com/OffchainLabs/prysm/pull/18000#pullrequestreview-6195837560) - 2026-12-04
 * [Pull Request] [Bump consensus-specs version to `v1.7.0-beta.5`](https://github.com/OffchainLabs/prysm/pull/17999) - 2026-12-04
 * [Commit] [Update the Gloas fork upgrade to the latest spec (#18000)](https://github.com/OffchainLabs/prysm/commit/6272efe84ef5af291952f648574fc6efa2abe73c) - 2026-12-05
+* [Pull Request] [Add hidden --reject-attester-slashings flag](https://github.com/OffchainLabs/prysm/pull/18004) - 2026-12-05
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20

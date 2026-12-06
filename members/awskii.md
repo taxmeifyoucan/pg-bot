@@ -908,6 +908,13 @@ Team: Erigon
 * [Issue] [Caplin stalls at slot 0 in kurtosis gloas-three-cl-mixed after it rejects a peer block for a state root mismatch](https://github.com/erigontech/erigon/issues/27337) - 2026-12-04
 * [Commit] [db/integrity: check body txns and senders in HeaderNoGaps (#27331)](https://github.com/erigontech/erigon/commit/b08597a7f69a67295a01d684b20835e1e1da19dc) - 2026-12-05
 * [Commit] [db/snapshotsync/freezeblocks: fix the DumpTxs cursor-error path and the one-slot body (#27322)](https://github.com/erigontech/erigon/commit/99033603068413f6c2d3ea67fb60c8d50273bfe5) - 2026-12-05
+* [Pull Request] [ci: use beta.5 fork-upgrade Lighthouse and Prysm builds in gloas suites](https://github.com/erigontech/erigon/pull/27380) - 2026-12-05
+* [Pull Request] [cl/phase1/network: make the wrong-fork prefetch test deterministic](https://github.com/erigontech/erigon/pull/27376) - 2026-12-05
+* [Pull Request] [cl/persistence, cl/antiquary: reject short or partial history dumps and strict validator table loads](https://github.com/erigontech/erigon/pull/27375) - 2026-12-05
+* [Issue] [cl/beacon/handler: proposer duties answer 500 while a validator table gap waits for repair](https://github.com/erigontech/erigon/issues/27368) - 2026-12-05
+* [Issue] [cl: ComputeProposerIndex returns validator 0 for an empty active set](https://github.com/erigontech/erigon/issues/27367) - 2026-12-05
+* [Commit] [ci: use beta.5 fork-upgrade Lighthouse and Prysm builds in gloas suites (#27380)](https://github.com/erigontech/erigon/commit/36da3aefbe7bec6f0bd342a949bb1833b2dc044d) - 2026-12-06
+* [Commit] [execution/commitment/v3: hash a record's long leaves in one SumMany256 call (#27307)](https://github.com/erigontech/erigon/commit/5bab928c8a404317e18b71a1b282adc97a244803) - 2026-12-05
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

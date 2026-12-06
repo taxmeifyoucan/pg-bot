@@ -1573,6 +1573,29 @@ Team: Erigon
 * [Commit] [db/state: put step first in domain values keys, so prune is cheap (#27249)](https://github.com/erigontech/erigon/commit/ac19df210379f6c27d7a98857f346496d1c8e482) - 2026-12-05
 * [Commit] [db/kv, db/rawdb: stop assuming that domain values tables are DupSort (#27276)](https://github.com/erigontech/erigon/commit/09d6ede92f1d0c64c4fa0dbecfde1070c34aa827) - 2026-12-05
 * [Commit] [db/state, db/kv/prune: prune index keys tables with DeleteRange (#27300)](https://github.com/erigontech/erigon/commit/f233ad025ffe5499623d46e0a172fa12513a3846) - 2026-12-05
+* [Review] [Review on: ci: use beta.5 fork-upgrade Lighthouse and Prysm builds in gloas suites](https://github.com/erigontech/erigon/pull/27380#pullrequestreview-6208498737) - 2026-12-06
+* [Review] [Review on: cl/phase1/network: make the wrong-fork prefetch test deterministic](https://github.com/erigontech/erigon/pull/27376#pullrequestreview-6208500554) - 2026-12-06
+* [Pull Request] [execution/stagedsync: commit transactions on the worker that ran them](https://github.com/erigontech/erigon/pull/27390) - 2026-12-06
+* [Review] [Review on: test: respect context cancellation in durability check mock](https://github.com/erigontech/erigon/pull/27377#pullrequestreview-6203377045) - 2026-12-05
+* [Pull Request] [cl, p2p, rpc: compare uint64 indices and counts without narrowing to int](https://github.com/erigontech/erigon/pull/27389) - 2026-12-06
+* [Pull Request] [db/state: model test for reads after build, merge, prune and unwind](https://github.com/erigontech/erigon/pull/27366) - 2026-12-05
+* [Review] [Review on: db/state: model test for reads after build, merge, prune and unwind](https://github.com/erigontech/erigon/pull/27366#pullrequestreview-6203435708) - 2026-12-05
+* [Pull Request] [db/migrations, node: convert domain values of an existing chaindata](https://github.com/erigontech/erigon/pull/27277) - 2026-12-05
+* [Review] [Review on: common/crypto/blake2b: count fGeneric rounds with a uint64](https://github.com/erigontech/erigon/pull/27345#pullrequestreview-6203724761) - 2026-12-05
+* [Review] [Review on: execution/abi: validate the integer width in ReadInteger](https://github.com/erigontech/erigon/pull/27221#pullrequestreview-6203721688) - 2026-12-05
+* [Review] [Review on: rpc/jsonrpc: keep the blob sentinel errors in trace_call's invalid-params rejections](https://github.com/erigontech/erigon/pull/27314#pullrequestreview-6203669338) - 2026-12-05
+* [Review] [Review on: go.mod: require Go 1.27](https://github.com/erigontech/erigon/pull/27361#pullrequestreview-6203653844) - 2026-12-05
+* [Review] [Review on: execution/stagedsync, execution/execmodule: count unfolded writes in the batch-size cut](https://github.com/erigontech/erigon/pull/27315#pullrequestreview-6203771497) - 2026-12-05
+* [Review] [Review on: db/state: pair history-only merges with their inverted index](https://github.com/erigontech/erigon/pull/27306#pullrequestreview-6203756642) - 2026-12-05
+* [Review] [Review on: cl/p2p: keep gossip message IDs for two epochs](https://github.com/erigontech/erigon/pull/26675#pullrequestreview-6203742740) - 2026-12-05
+* [Review] [Review on: cl/persistence, cl/antiquary: reject short or partial history dumps and strict validator table loads](https://github.com/erigontech/erigon/pull/27375#pullrequestreview-6203741329) - 2026-12-05
+* [Commit] [db/migrations, node: convert domain values of an existing chaindata (#27277)](https://github.com/erigontech/erigon/commit/c7d1fabad2ac4fd549e58fd3713e6a8b8c5d69e7) - 2026-12-05
+* [Commit] [execution, rpc: address review points of the state-separation stack (#27365)](https://github.com/erigontech/erigon/commit/c8ddf29b6791d3c29739181ebb3cf6acf0bf4173) - 2026-12-05
+* [Commit] [db/state: faster file-build wait and chunk test check (#27363)](https://github.com/erigontech/erigon/commit/a113fa8c491149cb770fb9a2d2c68f19a97edef4) - 2026-12-05
+* [Commit] [rpc, execution/tracing: faster trace_* and prestateTracer (#27295)](https://github.com/erigontech/erigon/commit/ef80a1d0740ae1b12db68513f137869afdd3b9ae) - 2026-12-05
+* [Commit] [execution/stagedsync, db/rawdb: key TxLookup by block range, so prune is cheap (#27312)](https://github.com/erigontech/erigon/commit/ff3ae7f5f9026c0f330836129f73ce2158f4a789) - 2026-12-05
+* [Commit] [rpc/jsonrpc: don't fail pruned-history tests on slow machines (#27357)](https://github.com/erigontech/erigon/commit/fcd7d98c3bcfffd856b7c7ca0b8e6756b7a7daa4) - 2026-12-05
+* [Commit] [execution/vm, go.mod: use uint256.ExpMod for MODEXP with small exponents (#27360)](https://github.com/erigontech/erigon/commit/cfc315d7404ed83d2640ff09757b1fff2c30fc68) - 2026-12-05
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

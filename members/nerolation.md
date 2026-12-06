@@ -80,6 +80,7 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Pull Request] [Update EIP-7851: add a key hash to the ECDSA-disabled delegation](https://github.com/ethereum/EIPs/pull/12797) - 2026-12-03
 * [Pull Request] [Update EIP-8141: retire the ECDSA key from the default code](https://github.com/ethereum/EIPs/pull/12803) - 2026-12-03
 * [Pull Request] [Update EIP-8298: lock to a delegation indicator with a key hash](https://github.com/ethereum/EIPs/pull/12794) - 2026-12-03
+* [Review] [Review on: Update EIP-8141: price frame and signature entries at the floor](https://github.com/ethereum/EIPs/pull/12559#pullrequestreview-6200957971) - 2026-12-05
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

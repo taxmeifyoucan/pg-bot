@@ -185,6 +185,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [eth: add tx gossip metrics](https://github.com/status-im/nimbus-eth1/pull/5250) - 2026-12-03
 * [Review] [Review on: Return false for a block proof whose epoch or slot is out of range](https://github.com/status-im/nimbus-eth1/pull/5254#pullrequestreview-6185947279) - 2026-12-04
 * [Pull Request] [eth: skip pooled transactions before queuing a Transactions packet](https://github.com/status-im/nimbus-eth1/pull/5256) - 2026-12-04
+* [Review] [Review on: aristo: reject a proof with a missing node instead of reading absence](https://github.com/status-im/nimbus-eth1/pull/5262#pullrequestreview-6201863347) - 2026-12-05
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

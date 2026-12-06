@@ -93,6 +93,10 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/5227) - 2026-11-26
 * [Commit] [Bump nim-eth (#5227)](https://github.com/status-im/nimbus-eth1/commit/3470516047937f2edde15b0e2818ca28345b8d42) - 2026-11-27
 * [Commit] [bogota-devnet-1 (#5005)](https://github.com/status-im/nimbus-eth1/commit/e7c35434f852601a62d833bd94d62df068f4b14e) - 2026-12-04
+* [Pull Request] [bogota devnet 2](https://github.com/status-im/nimbus-eth1/pull/5265) - 2026-12-06
+* [Review] [Review on: Reject keyed frame transactions without the nonce manager code](https://github.com/status-im/nimbus-eth1/pull/5264#pullrequestreview-6207421565) - 2026-12-06
+* [Pull Request] [Remove txpool flags](https://github.com/status-im/nimbus-eth1/pull/5263) - 2026-12-05
+* [Commit] [Remove txpool flags (#5263)](https://github.com/status-im/nimbus-eth1/commit/e4fd164541ba625f28e7307b9fd00f6430cc7b93) - 2026-12-06
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

@@ -937,6 +937,11 @@ Team: Reth
 * [Review] [Review on: fix(net): penalize only the imported sidecar's sender](https://github.com/paradigmxyz/reth/pull/29001#pullrequestreview-6193569102) - 2026-12-04
 * [Review] [Review on: fix(engine): end ranges with a wrong start number](https://github.com/paradigmxyz/reth/pull/28951#pullrequestreview-6189298816) - 2026-12-04
 * [Review] [Review on: fix(rpc): seed block-level call log indices](https://github.com/paradigmxyz/reth/pull/28592#pullrequestreview-6189043701) - 2026-12-04
+* [Review] [Review on: fix(rpc): run eth_callBundle with the next block's rules](https://github.com/paradigmxyz/reth/pull/29010#pullrequestreview-6202127465) - 2026-12-05
+* [Review] [Review on: fix(net): cap cell lists in eth/72 Cells replies](https://github.com/paradigmxyz/reth/pull/29009#pullrequestreview-6202127329) - 2026-12-05
+* [Review] [Review on: fix(rpc): reuse trie updates in simulations](https://github.com/paradigmxyz/reth/pull/28987#pullrequestreview-6201685481) - 2026-12-05
+* [Review] [Review on: fix(cli): export the effective genesis config](https://github.com/paradigmxyz/reth/pull/28896#pullrequestreview-6201501619) - 2026-12-05
+* [Commit] [fix(stages): end the transaction range when no transactions remain (#29006)](https://github.com/paradigmxyz/reth/commit/c38dfadbe84c230374a56e92c34543cfd01c2caf) - 2026-12-05
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

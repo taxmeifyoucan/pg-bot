@@ -405,6 +405,16 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Pull Request] [Remove the EVM code owner requirement from tracers off the hot path](https://github.com/besu-eth/besu/pull/12146) - 2026-12-04
 * [Commit] [Remove the EVM code owner requirement from tracers off the hot path (#12146)](https://github.com/besu-eth/besu/commit/affbd0b321929648195d3d7ced5bd414a4453ed2) - 2026-12-04
 * [Commit] [Run the BFT soak test on the repository's default branch (#12169)](https://github.com/besu-eth/besu/commit/d155ac63fff6caa6be25c1d090bba7c250c66c3a) - 2026-12-04
+* [Review] [Review on: Return null from block getters for an unresolved safe or finalized tag](https://github.com/besu-eth/besu/pull/12138#pullrequestreview-6208399228) - 2026-12-06
+* [Review] [Review on: Reject negative numbers for getPayloadBodiesByRange start and count](https://github.com/besu-eth/besu/pull/12177#pullrequestreview-6207182536) - 2026-12-06
+* [Review] [Review on: Follow the e2store record header and skip unknown types in Era1Reader](https://github.com/besu-eth/besu/pull/12142#pullrequestreview-6208219806) - 2026-12-06
+* [Review] [Review on: Count an unnumbered eth_simulateV1 block once in the block limit](https://github.com/besu-eth/besu/pull/12135#pullrequestreview-6208210507) - 2026-12-06
+* [Review] [Review on: Keep NEIGHBORS packets within 1280 bytes](https://github.com/besu-eth/besu/pull/12147#pullrequestreview-6208019707) - 2026-12-06
+* [Review] [Review on: fix(rpc): include MCOPY memory updates in vmTrace](https://github.com/besu-eth/besu/pull/11286#pullrequestreview-6207934310) - 2026-12-06
+* [Review] [Review on: Require the proof of the start key in a range proof](https://github.com/besu-eth/besu/pull/12182#pullrequestreview-6207920605) - 2026-12-06
+* [Review] [Review on: Read the eth_simulateV1 difficulty override as a hex quantity](https://github.com/besu-eth/besu/pull/12178#pullrequestreview-6207243736) - 2026-12-06
+* [Review] [Review on: Reject a difficulty override after the merge in eth_simulateV1](https://github.com/besu-eth/besu/pull/12137#pullrequestreview-6207240763) - 2026-12-06
+* [Review] [Review on: fix(trace): finish open flat-trace contexts from tx result](https://github.com/besu-eth/besu/pull/12082#pullrequestreview-6207010844) - 2026-12-05
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

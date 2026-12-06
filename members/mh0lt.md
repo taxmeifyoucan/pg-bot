@@ -53,6 +53,7 @@ Team: Erigon
 * [Pull Request] [execution/exec: consolidate execTask/taskVersion into TxTask [consolidate TxTask]](https://github.com/erigontech/erigon/pull/27352) - 2026-12-04
 * [Pull Request] [execution/exec: extract BlockContext + stateless workers [make workers stateless]](https://github.com/erigontech/erigon/pull/27353) - 2026-12-04
 * [Pull Request] [execution: rename the TransactionState receiver ibs -> ts [retire IBS 4/4]](https://github.com/erigontech/erigon/pull/27354) - 2026-12-04
+* [Commit] [execution, rpc: construct per-tx state instead of a reused IBS [retire IBS 1/4] (#27349)](https://github.com/erigontech/erigon/commit/e57e96738ee713c92aba44eb83458300729c27e1) - 2026-12-05
 ## Q3 2026
 
 

@@ -30,6 +30,10 @@ Team: [ethereum/pm](https://github.com/ethereum/pm/pulls?q=is%3Apr+is%3Aclosed+p
 * [Review] [Review on: Update EIP-8288: declare dependencies in the signature list instead of a frame](https://github.com/ethereum/EIPs/pull/12710#pullrequestreview-6105392215) - 2026-11-29
 * [Review] [Review on: Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711#pullrequestreview-6105316366) - 2026-11-29
 * [Review] [Review on: Update EIP-8141: Treat exceptional halts like reverts in rollback wording](https://github.com/ethereum/EIPs/pull/12776#pullrequestreview-6143883617) - 2026-12-02
+* [Review] [Review on: Add EIP: Precompiles for SLH-DSA Verification](https://github.com/ethereum/EIPs/pull/12812#pullrequestreview-6207144367) - 2026-12-06
+* [Review] [Review on: Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/pull/12823#pullrequestreview-6207308762) - 2026-12-06
+* [Review] [Review on: Update EIP-8272: place the recent root verifier frame after the proof frames](https://github.com/ethereum/EIPs/pull/12822#pullrequestreview-6207282199) - 2026-12-06
+* [Review] [Review on: Update EIP-8250: reject keyed transactions without the nonce manager code](https://github.com/ethereum/EIPs/pull/12814#pullrequestreview-6207193186) - 2026-12-06
 ## Q3 2026
 
 

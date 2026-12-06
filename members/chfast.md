@@ -400,6 +400,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [crypto: Return the Miller loop lines as values (#1888)](https://github.com/ipsilon/evmone/commit/fc70b97f829b7a8d24217479dd3a848dc81496b4) - 2026-12-04
 * [Commit] [build: Disable the GCC IPA-CP cloning in pairing.cpp (#1887)](https://github.com/ipsilon/evmone/commit/454148b13f1d51fd6461950dfb7f940f7fb0c5e9) - 2026-12-04
 * [Commit] [crypto: Multiply Fq6 elements by gamma with one operator (#1886)](https://github.com/ipsilon/evmone/commit/34a362e56b90ba557888dfe6c0062571e93b6f6a) - 2026-12-04
+* [Pull Request] [evm: Inline the execution state lookup](https://github.com/ipsilon/evmone/pull/1893) - 2026-12-05
+* [Commit] [evm: Inline the execution state lookup (#1893)](https://github.com/ipsilon/evmone/commit/ea69f36751081f2d4de619c1a27aab89beeb8199) - 2026-12-05
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

@@ -58,6 +58,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Pull Request] [Fix test to catch an inactive builder](https://github.com/ethereum/consensus-specs/pull/5839) - 2026-11-18
 * [Review] [Review on: Commit to a payload root in the bid and drop the envelope signature](https://github.com/ethereum/consensus-specs/pull/5820#pullrequestreview-5960173958) - 2026-11-18
 * [Commit] [Fix test to catch an inactive builder (#5839)](https://github.com/ethereum/consensus-specs/commit/031a603a48e4efaf5e52bab38c473d8b7161f6ef) - 2026-11-20
+* [Pull Request] [✨ feat(tests,pq): Rotating committee tests](https://github.com/ethereum/consensus-specs/pull/5934) - 2026-12-05
 ## Q3 2026
 
 
