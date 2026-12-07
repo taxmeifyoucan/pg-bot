@@ -153,6 +153,8 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: refactor(blockchain)!: remove total difficulty from block headers](https://github.com/NethermindEth/nethermind/pull/16576#pullrequestreview-6181083203) - 2026-12-04
 * [Commit] [feat(beaconchain): attest with the embedded validator client (#16304)](https://github.com/NethermindEth/nethermind/commit/e7d9618f579b897d9a5d0f3a416db7655d1a6949) - 2026-12-04
 * [Commit] [fix(blockchain): keep processed flag on ancestors whose total difficulty is repaired (#16647)](https://github.com/NethermindEth/nethermind/commit/b27d60a3070f535754111b340afe79b891261701) - 2026-12-04
+* [Review] [Review on: ci(rpc): restore rpc-comparison nodes from a snapshot when one applies](https://github.com/NethermindEth/nethermind/pull/16650#pullrequestreview-6216021788) - 2026-12-07
+* [Review] [Review on: feat(beaconchain): aggregate with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16305#pullrequestreview-6213978707) - 2026-12-06
 ## Q3 2026
 
 

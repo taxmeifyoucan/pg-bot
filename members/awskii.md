@@ -915,6 +915,24 @@ Team: Erigon
 * [Issue] [cl: ComputeProposerIndex returns validator 0 for an empty active set](https://github.com/erigontech/erigon/issues/27367) - 2026-12-05
 * [Commit] [ci: use beta.5 fork-upgrade Lighthouse and Prysm builds in gloas suites (#27380)](https://github.com/erigontech/erigon/commit/36da3aefbe7bec6f0bd342a949bb1833b2dc044d) - 2026-12-06
 * [Commit] [execution/commitment/v3: hash a record's long leaves in one SumMany256 call (#27307)](https://github.com/erigontech/erigon/commit/5bab928c8a404317e18b71a1b282adc97a244803) - 2026-12-05
+* [Review] [Review on: db/state: an inverted index adds a key once per txNum](https://github.com/erigontech/erigon/pull/27399#pullrequestreview-6215195877) - 2026-12-07
+* [Review] [Review on: cl/beacon/handler: skip unknown validators in attestation rewards, limit validator-list request bodies](https://github.com/erigontech/erigon/pull/27416#pullrequestreview-6215331025) - 2026-12-07
+* [Review] [Review on: cl/beacon/synced_data: test head-state serialization through real publishes, cover an accessLock reader](https://github.com/erigontech/erigon/pull/27422#pullrequestreview-6215284125) - 2026-12-07
+* [Review] [Review on: execution/vm: record trace-index addresses in the EVM, not through a tracing hook](https://github.com/erigontech/erigon/pull/27429#pullrequestreview-6215341864) - 2026-12-07
+* [Review] [Review on: execution/vm, execution/state: reuse callee lookups on a repeated CALL](https://github.com/erigontech/erigon/pull/27405#pullrequestreview-6215266981) - 2026-12-07
+* [Review] [Review on: execution/stagedsync: commit transactions on the worker that ran them](https://github.com/erigontech/erigon/pull/27390#pullrequestreview-6209475379) - 2026-12-06
+* [Review] [Review on: execution/stagedsync: record state changes only while someone subscribes to them](https://github.com/erigontech/erigon/pull/27431#pullrequestreview-6215321787) - 2026-12-07
+* [Review] [Review on: execution/vm: MLOAD and MSTORE that grow memory stay on the fast path](https://github.com/erigontech/erigon/pull/27411#pullrequestreview-6215278952) - 2026-12-07
+* [Review] [Review on: execution/stagedsync: reuse a verdict when its read target committed](https://github.com/erigontech/erigon/pull/27400#pullrequestreview-6215218245) - 2026-12-07
+* [Review] [Review on: cl/persistence, cl/antiquary: reject short or partial history dumps and strict validator table loads](https://github.com/erigontech/erigon/pull/27375#pullrequestreview-6209318534) - 2026-12-06
+* [Pull Request] [[r3.9] go.mod: require Go 1.27](https://github.com/erigontech/erigon/pull/27447) - 2026-12-07
+* [Pull Request] [cl/beacon/handler: bound validator-list bodies and attached validators](https://github.com/erigontech/erigon/pull/27443) - 2026-12-07
+* [Review] [Review on: execution/vm: run SIGNEXTEND on the cold fast path](https://github.com/erigontech/erigon/pull/27409#pullrequestreview-6215252188) - 2026-12-07
+* [Review] [Review on: execution/state: follow-ups to #27394](https://github.com/erigontech/erigon/pull/27402#pullrequestreview-6215243976) - 2026-12-07
+* [Pull Request] [[r3.9] execution/vm: run SIGNEXTEND on the cold fast path](https://github.com/erigontech/erigon/pull/27437) - 2026-12-07
+* [Issue] [cl/phase1/network/gossip: a service registered after the first fork-check tick never joins the new fork digest](https://github.com/erigontech/erigon/issues/27401) - 2026-12-06
+* [Issue] [cl/persistence: a corrupt dump in a frozen state segment shadows the row a replay rebuilds](https://github.com/erigontech/erigon/issues/27396) - 2026-12-06
+* [Commit] [db/state: pair history-only merges with their inverted index (#27306)](https://github.com/erigontech/erigon/commit/954c557aa89cde9c2a644e7c6df95213f8b290ce) - 2026-12-06
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

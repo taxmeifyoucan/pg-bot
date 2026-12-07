@@ -170,6 +170,7 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Review] [Review on: execution/state: re-version an equal balance write with another status](https://github.com/erigontech/erigon/pull/26784#pullrequestreview-6168964095) - 2026-12-03
 * [Pull Request] [execution/state: publish no storage origin for a contract the tx created](https://github.com/erigontech/erigon/pull/26823) - 2026-12-03
 * [Commit] [execution/state: publish no storage origin for a contract the tx created (#26823)](https://github.com/erigontech/erigon/commit/0094f11822774b23ed51270021d486f30f291134) - 2026-12-03
+* [Commit] [execution/state: re-version an equal balance write with another status (#26784)](https://github.com/erigontech/erigon/commit/4c9a24eec7773c05d50bee306ed653eec1b64b24) - 2026-12-06
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8037: add Gary Rong as co-author](https://github.com/ethereum/EIPs/commit/5d012887e611d295d800a2031f6af9119f4f0737) - 2026-10-02
 * [Commit] [Update EIP-8037: add Spencer Taylor-Brown as co-author](https://github.com/ethereum/EIPs/commit/eb9f828d6d80800c9823b34d47b0c8e46e06c463) - 2026-10-02
@@ -402,6 +403,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [crypto: Multiply Fq6 elements by gamma with one operator (#1886)](https://github.com/ipsilon/evmone/commit/34a362e56b90ba557888dfe6c0062571e93b6f6a) - 2026-12-04
 * [Pull Request] [evm: Inline the execution state lookup](https://github.com/ipsilon/evmone/pull/1893) - 2026-12-05
 * [Commit] [evm: Inline the execution state lookup (#1893)](https://github.com/ipsilon/evmone/commit/ea69f36751081f2d4de619c1a27aab89beeb8199) - 2026-12-05
+* [Pull Request] [evm: Poison the segments for AddressSanitizer](https://github.com/ipsilon/evmone/pull/1895) - 2026-12-06
+* [Issue] [Try the optimizations from the pairing and elliptic curve papers](https://github.com/ipsilon/evmone/issues/1894) - 2026-12-06
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -437,6 +440,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [feat(test-benchmark): let attack_block be an iterable of blocks](https://github.com/ethereum/execution-specs/pull/4129) - 2026-12-04
 * [Pull Request] [fix(test-benchmark): benchmark memory access at stepping offsets](https://github.com/ethereum/execution-specs/pull/4126) - 2026-12-04
 * [Commit] [fix(test-benchmark): benchmark MCOPY with overlapping ranges (#4122)](https://github.com/ethereum/execution-specs/commit/34746b506b84d656a709c09cd7d23d0ef9e749f8) - 2026-12-04
+* [Commit] [fix(test-benchmark): benchmark EXP with chained dense exponents (#4119)](https://github.com/ethereum/execution-specs/commit/5f14b1fb9d0599c4064ea59d61e4144d7a20204a) - 2026-12-07
+* [Commit] [fix(test-benchmark): benchmark memory access at stepping offsets (#4126)](https://github.com/ethereum/execution-specs/commit/46d8e06bef9d41095009ee2eafddd0df7cd35a74) - 2026-12-07
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

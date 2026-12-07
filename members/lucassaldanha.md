@@ -158,6 +158,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Update third-party dependencies (#11823)](https://github.com/Consensys-Incorporated/teku/commit/e4d2b3b6b49b6cc8d211d2ce33f5d50c5e53336e) - 2026-12-02
 * [Review] [Review on: Advance the validator index cache by the scanned state, not the cache size](https://github.com/Consensys-Incorporated/teku/pull/11846#pullrequestreview-6167563342) - 2026-12-03
 * [Review] [Review on: Size the attester slashing seen set for the largest slashing](https://github.com/Consensys-Incorporated/teku/pull/11857#pullrequestreview-6182535309) - 2026-12-04
+* [Pull Request] [Combine five low-risk fixes from tcoratger](https://github.com/Consensys-Incorporated/teku/pull/11919) - 2026-12-07
+* [Review] [Review on: Combine five low-risk fixes from tcoratger](https://github.com/Consensys-Incorporated/teku/pull/11919#pullrequestreview-6215755297) - 2026-12-07
+* [Review] [Review on: Improve ForkChoiceUtil.getAncestors](https://github.com/Consensys-Incorporated/teku/pull/11918#pullrequestreview-6215726861) - 2026-12-07
+* [Review] [Review on: Drop REST headers set after an async response ended](https://github.com/Consensys-Incorporated/teku/pull/11805#pullrequestreview-6213415216) - 2026-12-06
+* [Review] [Review on: Check MAX_TRANSACTIONS_BYTES_PER_INCLUSION_LIST against the pinned spec](https://github.com/Consensys-Incorporated/teku/pull/11913#pullrequestreview-6213365465) - 2026-12-06
+* [Review] [Review on: Complete verified signature batches in one completion task](https://github.com/Consensys-Incorporated/teku/pull/11817#pullrequestreview-6213324460) - 2026-12-06
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01

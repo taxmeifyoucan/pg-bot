@@ -942,6 +942,10 @@ Team: Reth
 * [Review] [Review on: fix(rpc): reuse trie updates in simulations](https://github.com/paradigmxyz/reth/pull/28987#pullrequestreview-6201685481) - 2026-12-05
 * [Review] [Review on: fix(cli): export the effective genesis config](https://github.com/paradigmxyz/reth/pull/28896#pullrequestreview-6201501619) - 2026-12-05
 * [Commit] [fix(stages): end the transaction range when no transactions remain (#29006)](https://github.com/paradigmxyz/reth/commit/c38dfadbe84c230374a56e92c34543cfd01c2caf) - 2026-12-05
+* [Review] [Review on: fix(txpool): reinsert samples after a reorg](https://github.com/paradigmxyz/reth/pull/29005#pullrequestreview-6210450136) - 2026-12-06
+* [Review] [Review on: perf(rpc): bound fee history decoding](https://github.com/paradigmxyz/reth/pull/28989#pullrequestreview-6210301971) - 2026-12-06
+* [Review] [Review on: fix(rpc): bound log filter cardinality](https://github.com/paradigmxyz/reth/pull/28985#pullrequestreview-6210304978) - 2026-12-06
+* [Review] [Review on: fix(txpool): avoid rejected subscription leaks](https://github.com/paradigmxyz/reth/pull/28988#pullrequestreview-6210257103) - 2026-12-06
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

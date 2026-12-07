@@ -664,6 +664,24 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf(evm): reduce storage lookups for SLOAD and SSTORE (#16634)](https://github.com/NethermindEth/nethermind/commit/43d8341fc48d1119cf3affd4a3125e8156f1743b) - 2026-12-04
 * [Pull Request] [perf(evm): optimize interpreter dispatch tables, opcode codegen, warmup, and precode stub resolution](https://github.com/NethermindEth/nethermind/pull/16681) - 2026-12-06
 * [Review] [Review on: perf(evm): optimize interpreter dispatch tables, opcode codegen, warmup, and precode stub resolution](https://github.com/NethermindEth/nethermind/pull/16681#pullrequestreview-6207675898) - 2026-12-06
+* [Review] [Review on: perf(evm): optimize interpreter dispatch tables, opcode codegen, warmup, and precode stub resolution](https://github.com/NethermindEth/nethermind/pull/16681#pullrequestreview-6210576644) - 2026-12-06
+* [Pull Request] [perf(evm): use per-thread lazily committed stack slab for operand stacks](https://github.com/NethermindEth/nethermind/pull/16697) - 2026-12-06
+* [Review] [Review on: perf(evm): use per-thread lazily committed stack slab for operand stacks](https://github.com/NethermindEth/nethermind/pull/16697#pullrequestreview-6212087935) - 2026-12-06
+* [Review] [Review on: test(blockchain): bound ChainHeadSpecProvider concurrency tests and detect torn pairs](https://github.com/NethermindEth/nethermind/pull/16683#pullrequestreview-6213786804) - 2026-12-06
+* [Review] [Review on: perf(precompiles): invert BLS12-381 Z in variable time](https://github.com/NethermindEth/nethermind/pull/16668#pullrequestreview-6213786168) - 2026-12-06
+* [Review] [Review on: perf(precompiles): hash SHA256 with blst](https://github.com/NethermindEth/nethermind/pull/16662#pullrequestreview-6215224491) - 2026-12-07
+* [Review] [Review on: fix(blockchain): detect local data file changes by content, not write time](https://github.com/NethermindEth/nethermind/pull/16682#pullrequestreview-6213789971) - 2026-12-06
+* [Review] [Review on: test(network): give the two RLPx interop nodes distinct ports](https://github.com/NethermindEth/nethermind/pull/16687#pullrequestreview-6213790525) - 2026-12-06
+* [Review] [Review on: perf(evm): build transaction rejection messages out of line](https://github.com/NethermindEth/nethermind/pull/16663#pullrequestreview-6213788566) - 2026-12-06
+* [Review] [Review on: perf(crypto): verify KZG point evaluation with fixed G2 points](https://github.com/NethermindEth/nethermind/pull/16670#pullrequestreview-6213789151) - 2026-12-06
+* [Review] [Review on: perf(stateless): use the account code hash when witness generation reads code by address](https://github.com/NethermindEth/nethermind/pull/16671#pullrequestreview-6213789436) - 2026-12-06
+* [Review] [Review on: perf(evm): skip the pre-execution commit for contract transactions](https://github.com/NethermindEth/nethermind/pull/16678#pullrequestreview-6213789711) - 2026-12-06
+* [Review] [Review on: test(network): ignore one-off runtime allocations in the PeerPool no-allocation check](https://github.com/NethermindEth/nethermind/pull/16686#pullrequestreview-6213790255) - 2026-12-06
+* [Review] [Review on: perf(state): skip journal probes for slots a contract did not write](https://github.com/NethermindEth/nethermind/pull/16690#pullrequestreview-6213791020) - 2026-12-06
+* [Review] [Review on: perf(evm): add BLS12-381 G1 and G2 points in affine coordinates](https://github.com/NethermindEth/nethermind/pull/16669#pullrequestreview-6213788861) - 2026-12-06
+* [Review] [Review on: fix(rule-bot): request only the app permissions the installation grants](https://github.com/NethermindEth/nethermind/pull/16691#pullrequestreview-6213791271) - 2026-12-06
+* [Review] [Review on: fix(rpc): report eth_simulateV1 intrinsic gas errors with Geth's text](https://github.com/NethermindEth/nethermind/pull/16688#pullrequestreview-6213790764) - 2026-12-06
+* [Review] [Review on: fix(sync): rank trie-node peers and keep absence checks off writes](https://github.com/NethermindEth/nethermind/pull/16654#pullrequestreview-6213788300) - 2026-12-06
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

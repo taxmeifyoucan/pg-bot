@@ -115,6 +115,11 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: fix(test-benchmark): benchmark shifts with random values](https://github.com/ethereum/execution-specs/pull/4116#pullrequestreview-6164782676) - 2026-12-03
 * [Commit] [refactor(tests): derive amsterdam mainnet test gas limits, add EIP-7778 (#3884)](https://github.com/ethereum/execution-specs/commit/215d34e91a81476bed8d5762c586c7ab283e37e5) - 2026-12-03
 * [Review] [Review on: fix(test-benchmark): benchmark MCOPY with overlapping ranges](https://github.com/ethereum/execution-specs/pull/4122#pullrequestreview-6189208307) - 2026-12-04
+* [Review] [Review on: 🏌️perf(tools): Optimize system contract generator](https://github.com/ethereum/execution-specs/pull/4121#pullrequestreview-6215314361) - 2026-12-07
+* [Review] [Review on: fix(test-benchmark): benchmark EXP with chained dense exponents](https://github.com/ethereum/execution-specs/pull/4119#pullrequestreview-6215931400) - 2026-12-07
+* [Review] [Review on: fix(test-benchmark): benchmark memory access at stepping offsets](https://github.com/ethereum/execution-specs/pull/4126#pullrequestreview-6215722228) - 2026-12-07
+* [Review] [Review on: feat(test-benchmark): make the GT benchmark results unpredictable](https://github.com/ethereum/execution-specs/pull/4067#pullrequestreview-6215669251) - 2026-12-07
+* [Review] [Review on: fix(ci): rename evmone references to `main`](https://github.com/ethereum/execution-specs/pull/4131#pullrequestreview-6215274515) - 2026-12-07
 ## Q3 2026
 
 

@@ -94,6 +94,7 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Use malloc instead of allocating on the nim shared heap](https://github.com/status-im/nimbus-eth1/pull/5255) - 2026-12-04
 * [Commit] [Store contract code with its jumpdest bitmap (#5228)](https://github.com/status-im/nimbus-eth1/commit/b0561af62d85b03a4648a098e0ac0c0db8ec6d5e) - 2026-12-04
 * [Commit] [Use malloc instead of allocating on the nim shared heap (#5255)](https://github.com/status-im/nimbus-eth1/commit/78e335c5702875d27a428b47fe80dfac986e043b) - 2026-12-04
+* [Review] [Review on: MPT rlp encoding helper templates](https://github.com/status-im/nimbus-eth1/pull/4145#pullrequestreview-6210639751) - 2026-12-06
 ## Q3 2026
 
 

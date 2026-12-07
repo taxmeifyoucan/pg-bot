@@ -675,6 +675,13 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [chore: remove FOCIL EIP-7805 from heze (#10996)](https://github.com/ChainSafe/lodestar/commit/4b0199a2ebe69e4d614a84dbefa4f656c4ccf145) - 2026-12-05
 * [Commit] [refactor: simplify voluntary exit validation after EIP-8282 (#10997)](https://github.com/ChainSafe/lodestar/commit/a2ac365b3ef238aba8fd46b01d391ee833c01f6d) - 2026-12-05
 * [Commit] [ci: run project board on pull_request (#10998)](https://github.com/ChainSafe/lodestar/commit/ad0f676f6f2ddda75f5418c855d8f1789b9c7cef) - 2026-12-05
+* [Review] [Review on: fix: stop caching one-time methods in NativeBeaconStateView](https://github.com/ChainSafe/lodestar/pull/11016#pullrequestreview-6215990385) - 2026-12-07
+* [Review] [Review on: perf: remove heap allocation from bls signature aggregation binding](https://github.com/ChainSafe/lodestar/pull/11019#pullrequestreview-6215925580) - 2026-12-07
+* [Review] [Review on: perf: write zero-inactive balance increments directly into JS buffer](https://github.com/ChainSafe/lodestar/pull/11018#pullrequestreview-6215924570) - 2026-12-07
+* [Review] [Review on: perf(native): serialize state directly into JS buffer](https://github.com/ChainSafe/lodestar/pull/11017#pullrequestreview-6215923817) - 2026-12-07
+* [Pull Request] [docs: update security contact email to lodestar@chainsafe.io](https://github.com/ChainSafe/lodestar/pull/11014) - 2026-12-06
+* [Commit] [docs: update security contact email to lodestar@chainsafe.io (#11014)](https://github.com/ChainSafe/lodestar/commit/fedf68f4767c999ce60087026dc9f34b37755aa2) - 2026-12-07
+* [Commit] [test(sim): abort tracker event streams before stopping nodes (#11004)](https://github.com/ChainSafe/lodestar/commit/3bdcc8717a1bbe093ff1357d9ea41f887da074f2) - 2026-12-06
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

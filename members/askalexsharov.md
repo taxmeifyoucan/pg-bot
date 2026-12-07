@@ -1596,6 +1596,45 @@ Team: Erigon
 * [Commit] [execution/stagedsync, db/rawdb: key TxLookup by block range, so prune is cheap (#27312)](https://github.com/erigontech/erigon/commit/ff3ae7f5f9026c0f330836129f73ce2158f4a789) - 2026-12-05
 * [Commit] [rpc/jsonrpc: don't fail pruned-history tests on slow machines (#27357)](https://github.com/erigontech/erigon/commit/fcd7d98c3bcfffd856b7c7ca0b8e6756b7a7daa4) - 2026-12-05
 * [Commit] [execution/vm, go.mod: use uint256.ExpMod for MODEXP with small exponents (#27360)](https://github.com/erigontech/erigon/commit/cfc315d7404ed83d2640ff09757b1fff2c30fc68) - 2026-12-05
+* [Pull Request] [db/state: an inverted index adds a key once per txNum](https://github.com/erigontech/erigon/pull/27399) - 2026-12-06
+* [Review] [Review on: db/state: an inverted index adds a key once per txNum](https://github.com/erigontech/erigon/pull/27399#pullrequestreview-6210074388) - 2026-12-06
+* [Pull Request] [execution, txnprovider/txpool: announce changed accounts without code and storage](https://github.com/erigontech/erigon/pull/27438) - 2026-12-07
+* [Pull Request] [execution/vm: record trace-index addresses in the EVM, not through a tracing hook](https://github.com/erigontech/erigon/pull/27429) - 2026-12-07
+* [Review] [Review on: execution/vm: record trace-index addresses in the EVM, not through a tracing hook](https://github.com/erigontech/erigon/pull/27429#pullrequestreview-6215103370) - 2026-12-07
+* [Pull Request] [db/state: size the inverted index flush prefetch batch by its entries](https://github.com/erigontech/erigon/pull/27441) - 2026-12-07
+* [Pull Request] [execution/types, execution/stagedsync: hand a published tx's logs over instead of copying them again](https://github.com/erigontech/erigon/pull/27446) - 2026-12-07
+* [Pull Request] [execution/commitment/v3: reuse graph storage across folds](https://github.com/erigontech/erigon/pull/27449) - 2026-12-07
+* [Pull Request] [common, execution/commitment, execution/stagedsync: keep prefetched branch records in an arena](https://github.com/erigontech/erigon/pull/27439) - 2026-12-07
+* [Pull Request] [execution/vm, execution/state: reuse callee lookups on a repeated CALL](https://github.com/erigontech/erigon/pull/27405) - 2026-12-06
+* [Review] [Review on: execution/vm, execution/state: reuse callee lookups on a repeated CALL](https://github.com/erigontech/erigon/pull/27405#pullrequestreview-6210083601) - 2026-12-06
+* [Review] [Review on: execution/stagedsync: commit transactions on the worker that ran them](https://github.com/erigontech/erigon/pull/27390#pullrequestreview-6209099588) - 2026-12-06
+* [Pull Request] [execution/stagedsync: record state changes only while someone subscribes to them](https://github.com/erigontech/erigon/pull/27431) - 2026-12-07
+* [Review] [Review on: execution/stagedsync: record state changes only while someone subscribes to them](https://github.com/erigontech/erigon/pull/27431#pullrequestreview-6215084302) - 2026-12-07
+* [Pull Request] [execution/vm: MLOAD and MSTORE that grow memory stay on the fast path](https://github.com/erigontech/erigon/pull/27411) - 2026-12-06
+* [Review] [Review on: execution/vm: MLOAD and MSTORE that grow memory stay on the fast path](https://github.com/erigontech/erigon/pull/27411#pullrequestreview-6214718130) - 2026-12-07
+* [Pull Request] [execution/stagedsync: reuse a verdict when its read target committed](https://github.com/erigontech/erigon/pull/27400) - 2026-12-06
+* [Review] [Review on: execution/stagedsync: reuse a verdict when its read target committed](https://github.com/erigontech/erigon/pull/27400#pullrequestreview-6216011477) - 2026-12-07
+* [Pull Request] [db/state: make the inverted index flush prefetch cheap](https://github.com/erigontech/erigon/pull/27430) - 2026-12-07
+* [Review] [Review on: db/state: make the inverted index flush prefetch cheap](https://github.com/erigontech/erigon/pull/27430#pullrequestreview-6214962657) - 2026-12-07
+* [Pull Request] [execution/state: cut race-test RAM of the VersionMap complexity tests](https://github.com/erigontech/erigon/pull/27436) - 2026-12-07
+* [Review] [Review on: execution/state: cut race-test RAM of the VersionMap complexity tests](https://github.com/erigontech/erigon/pull/27436#pullrequestreview-6216009384) - 2026-12-07
+* [Pull Request] [db/kv: keep DomainDiff keys and previous values in an arena](https://github.com/erigontech/erigon/pull/27440) - 2026-12-07
+* [Review] [Review on: cl/persistence, cl/antiquary: reject short or partial history dumps and strict validator table loads](https://github.com/erigontech/erigon/pull/27375#pullrequestreview-6209394574) - 2026-12-06
+* [Pull Request] [execution/vm: run SIGNEXTEND on the cold fast path](https://github.com/erigontech/erigon/pull/27409) - 2026-12-06
+* [Pull Request] [execution/state: follow-ups to #27394](https://github.com/erigontech/erigon/pull/27402) - 2026-12-06
+* [Pull Request] [execution/stagedsync, execution/exec: one cancel registration per run, park the task pool with the workers](https://github.com/erigontech/erigon/pull/27433) - 2026-12-07
+* [Pull Request] [db/kv/rawdbv3: FindBlockNum allocated a seek key on every binary-search step](https://github.com/erigontech/erigon/pull/27434) - 2026-12-07
+* [Pull Request] [cl/phase1/forkchoice/fork_graph: cut race-test RAM of the concurrent replay test](https://github.com/erigontech/erigon/pull/27435) - 2026-12-07
+* [Pull Request] [db/kv/kvcache, cmd/rpcdaemon, cmd/txpool: remove the Coherent state cache](https://github.com/erigontech/erigon/pull/27432) - 2026-12-07
+* [Review] [Review on: qa: run the mainnet RPC integration tests on a disposable reference copy](https://github.com/erigontech/erigon/pull/27415#pullrequestreview-6214356777) - 2026-12-07
+* [Review] [Review on: cl: compare uint64 indices without narrowing to int, check the first VectorSSZ offset](https://github.com/erigontech/erigon/pull/27418#pullrequestreview-6214342702) - 2026-12-07
+* [Review] [Review on: cl/beacon/builder: read relay responses with a size limit](https://github.com/erigontech/erigon/pull/27424#pullrequestreview-6214341887) - 2026-12-07
+* [Review] [Review on: docs: align the debug_* page with the code](https://github.com/erigontech/erigon/pull/27426#pullrequestreview-6214339260) - 2026-12-07
+* [Commit] [execution/vm: run SIGNEXTEND on the cold fast path (#27409)](https://github.com/erigontech/erigon/commit/80846230b8b13faed107c13c636f0ef97643057d) - 2026-12-07
+* [Commit] [execution/state: follow-ups to #27394 (#27402)](https://github.com/erigontech/erigon/commit/e5dd005da286c57de809529f85f6c47e0fc01c65) - 2026-12-07
+* [Commit] [cl, p2p, rpc: compare uint64 indices and counts without narrowing to int (#27389)](https://github.com/erigontech/erigon/commit/20e4e19602fd2808cec896acc47896e561152e4a) - 2026-12-06
+* [Commit] [execution/vm, execution/state: repeated calls skip the JUMPDEST cache lookup and the full read path (#27395)](https://github.com/erigontech/erigon/commit/68ad6051206b7b05895859a038445a939c47d975) - 2026-12-06
+* [Commit] [execution/state: publish a tx's balance and nonce from its finalized write set (#27394)](https://github.com/erigontech/erigon/commit/efd111e960425522eacbabd6c5b73b4ef2105694) - 2026-12-06
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

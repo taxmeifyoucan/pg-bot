@@ -274,6 +274,12 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [execution/tracing/tracers/js: check tracer properties in order and name the failing one (#27206)](https://github.com/erigontech/erigon/commit/9967b7f78ce41b81c8588e3489180cc5debf24cd) - 2026-12-04
 * [Pull Request] [rpc/jsonrpc: keep the blob sentinel errors in trace_call's invalid-params rejections](https://github.com/erigontech/erigon/pull/27314) - 2026-12-05
 * [Commit] [rpc/jsonrpc: keep the blob sentinel errors in trace_call's invalid-params rejections (#27314)](https://github.com/erigontech/erigon/commit/603a6b0a7a60a8c8aa63de99447bd31ebecf75c2) - 2026-12-05
+* [Pull Request] [docs: align the eth_* and net_* pages with the code](https://github.com/erigontech/erigon/pull/27428) - 2026-12-06
+* [Pull Request] [qa: run the mainnet RPC integration tests on a disposable reference copy](https://github.com/erigontech/erigon/pull/27415) - 2026-12-06
+* [Pull Request] [docs: align the debug_* page with the code](https://github.com/erigontech/erigon/pull/27426) - 2026-12-06
+* [Commit] [qa: run the mainnet RPC integration tests on a disposable reference copy (#27415)](https://github.com/erigontech/erigon/commit/50a73b8c00f0884c493f2a3194151c1a517da56c) - 2026-12-07
+* [Commit] [docs: align the debug_* page with the code (#27426)](https://github.com/erigontech/erigon/commit/3cc0e16e56264eddef7100008a8594786366b354) - 2026-12-07
+* [Commit] [rpc/jsonrpc: reject unknown members in the trace_call override wrapper (#27205)](https://github.com/erigontech/erigon/commit/cea72bb08d2ddee38e56854f74e1a1dc8b8fc8bb) - 2026-12-06
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -382,6 +388,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [integration: debug_traceCall test_51 uses only block override keys that the spec defines (#672)](https://github.com/erigontech/rpc-tests/commit/59b8eb6864ffc871bb64fed52183e9f855163843) - 2026-12-01
 * [Pull Request] [integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data](https://github.com/erigontech/rpc-tests/pull/673) - 2026-12-04
 * [Commit] [integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data (#673)](https://github.com/erigontech/rpc-tests/commit/c38166d06eefebdf796b0feb93f334906cc101c1) - 2026-12-04
+* [Pull Request] [rpc_perf: keep the eth_subscribe measures when the node fails a check request](https://github.com/erigontech/rpc-tests/pull/674) - 2026-12-06
 ## Q3 2026
 
 

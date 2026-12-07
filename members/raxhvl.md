@@ -34,6 +34,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Commit] [🏌️perf(test-specs):  Speed up BAL invariant check  (#4114)](https://github.com/ethereum/execution-specs/commit/8fd0475c91acc1d2ccc5295a5167f6cbc7e9d7ca) - 2026-12-02
 * [Pull Request] [🏌️perf(tools): Optimize system contract generator](https://github.com/ethereum/execution-specs/pull/4121) - 2026-12-03
 * [Review] [Review on: 🏌️perf(tools): Optimize system contract generator](https://github.com/ethereum/execution-specs/pull/4121#pullrequestreview-6182830649) - 2026-12-04
+* [Commit] [🏌️perf(tools): Optimize system contract generator (#4121)](https://github.com/ethereum/execution-specs/commit/9d6fa0ce143728c18f6792ffd24b0ae324efb064) - 2026-12-07
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8141: Move mode section under Frame definition](https://github.com/ethereum/EIPs/commit/d02998e877c6589597f887df324d550a8e07389a) - 2026-10-22
 

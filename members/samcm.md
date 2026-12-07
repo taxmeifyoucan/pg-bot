@@ -284,6 +284,23 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Merge pull request #1082 from ethpandaops/fix/mempool-removal-restart-signal](https://github.com/ethpandaops/xatu/commit/614435c46e74dacb0864315b7a8eeda6c076cbb6) - 2026-12-05
 * [Commit] [Merge pull request #1094 from ethpandaops/fix/zero-slot-duration](https://github.com/ethpandaops/xatu/commit/abfe92e907f867dd1d16e3214439fdfb72aec644) - 2026-12-05
 * [Commit] [Merge pull request #1087 from ethpandaops/consolidate/ethereum](https://github.com/ethpandaops/xatu/commit/842e422b73148b2171c0fb32c6594f509238d800) - 2026-12-05
+* [Pull Request] [feat(mimicry): accept dialed sessions and advertise over discovery v4](https://github.com/ethpandaops/xatu/pull/1112) - 2026-12-07
+* [Pull Request] [sentry: cheaper OTLP events, with optional id omission](https://github.com/ethpandaops/xatu/pull/1111) - 2026-12-07
+* [Pull Request] [kafka output: produce events without an id with a null key](https://github.com/ethpandaops/xatu/pull/1110) - 2026-12-07
+* [Pull Request] [Trim the Go module to a client library and move it to /v2](https://github.com/ethpandaops/xatu/pull/1108) - 2026-12-07
+* [Pull Request] [Record gossip aggregate payload votes and message size provenance on master](https://github.com/ethpandaops/xatu/pull/1109) - 2026-12-07
+* [Pull Request] [refactor(ethereum, sentry): dispatch block forks with functions over Lighthouse refs](https://github.com/ethpandaops/xatu/pull/1104) - 2026-12-07
+* [Pull Request] [test: pin cl-mimicry's wallclock wrapping; event-driven wait in the server test](https://github.com/ethpandaops/xatu/pull/1106) - 2026-12-07
+* [Pull Request] [refactor(sentry, cannon): split the mempool watcher, beacon nodes and execution datasets by role](https://github.com/ethpandaops/xatu/pull/1105) - 2026-12-07
+* [Pull Request] [ci: keep branch images the Docker Hub mirror refuses on GHCR only](https://github.com/ethpandaops/xatu/pull/1107) - 2026-12-07
+* [Commit] [kafka output: produce events without an id with a null key (#1110)](https://github.com/ethpandaops/xatu/commit/64a07627a576f31459dd2adbec4bf83f250447ac) - 2026-12-07
+* [Commit] [Merge pull request #1108 from ethpandaops/go-v2-module](https://github.com/ethpandaops/xatu/commit/f82b5ccebd90b873d629c3334a13a49a88a0190c) - 2026-12-07
+* [Commit] [Merge pull request #1109 from ethpandaops/port-gossip-fields](https://github.com/ethpandaops/xatu/commit/3b630c8860083416145f2b4df24c23bd3a1dff9d) - 2026-12-07
+* [Commit] [Merge pull request #1104 from ethpandaops/refactor/beacon-block-functions](https://github.com/ethpandaops/xatu/commit/5a030cbf61747261a48beeafc1a9dfb86085c454) - 2026-12-07
+* [Commit] [Merge pull request #1106 from ethpandaops/test/clmimicry-wallclock-server-wait](https://github.com/ethpandaops/xatu/commit/a149f0c7eb196baa5a21e16db9c0c10b2cab5312) - 2026-12-07
+* [Commit] [Merge pull request #1107 from ethpandaops/ci/skip-mirror-for-master-names](https://github.com/ethpandaops/xatu/commit/47b8e7f3a9eac95d05ffa1f4cfe9027a292ccf75) - 2026-12-07
+* [Commit] [Merge pull request #1103 from ethpandaops/ingest/kafka-linger-consumoor-period](https://github.com/ethpandaops/xatu/commit/f524916a24ab30481fd9d42529664896f7d22982) - 2026-12-07
+* [Commit] [Merge pull request #1102 from ethpandaops/relay-monitor/payload-dedup-startup-retry](https://github.com/ethpandaops/xatu/commit/9dcfdd0f2a6952983a1e627d81fc4872a78b1bd4) - 2026-12-07
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -309,6 +326,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Remove comments that restate the workflow permissions (#263)](https://github.com/ethpandaops/contributoor/commit/c00971be14298e18064b8c3061aaeac0c2b86f95) - 2026-11-24
 * [Pull Request] [ci: stop dispatching contributoor-installer updates on release](https://github.com/ethpandaops/contributoor/pull/264) - 2026-11-26
 * [Commit] [Merge pull request #264 from ethpandaops/remove-installer-dispatch](https://github.com/ethpandaops/contributoor/commit/88e09efdafb136e02cec367225c21e6fdc5d8254) - 2026-11-26
+* [Pull Request] [Move to github.com/ethpandaops/xatu/v2](https://github.com/ethpandaops/contributoor/pull/265) - 2026-12-07
+* [Commit] [Merge pull request #265 from ethpandaops/xatu-v2-module](https://github.com/ethpandaops/contributoor/commit/c54b946388165231340dda994742a7fa972f3577) - 2026-12-07
 [ethpandaops/cartographoor](https://github.com/ethpandaops/cartographoor)
 * [Pull Request] [feat(hoodi): add tysm v1.1.3 to gloas min client versions](https://github.com/ethpandaops/cartographoor/pull/116) - 2026-10-19
 * [Pull Request] [feat(hoodi): schedule gloas at epoch 132352](https://github.com/ethpandaops/cartographoor/pull/115) - 2026-10-19
@@ -592,6 +611,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat: show when aggregates were seen on the slot timeline](https://github.com/ethpandaops/dora/pull/941) - 2026-11-24
 * [Pull Request] [pq: bring in master's GHCR + image-mirror CI](https://github.com/ethpandaops/dora/pull/942) - 2026-11-24
 * [Commit] [Merge pull request #940 from ethpandaops/image-mirror](https://github.com/ethpandaops/dora/commit/b26fef1a1701ef4ca01b8ebe44c7a1261b7b76cd) - 2026-11-24
+* [Pull Request] [Move to github.com/ethpandaops/xatu/v2](https://github.com/ethpandaops/dora/pull/958) - 2026-12-07
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/assertoor/pull/246#pullrequestreview-5596802760) - 2026-10-21
 

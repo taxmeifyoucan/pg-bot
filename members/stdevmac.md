@@ -833,6 +833,13 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Pull Request] [feat(docgen): generate OpenRPC and supported networks, match docs to the wire](https://github.com/NethermindEth/nethermind/pull/16653) - 2026-12-04
 * [Pull Request] [test(blockchain): bound ChainHeadSpecProvider concurrency tests and detect torn pairs](https://github.com/NethermindEth/nethermind/pull/16683) - 2026-12-06
 * [Pull Request] [fix(blockchain): detect local data file changes by content, not write time](https://github.com/NethermindEth/nethermind/pull/16682) - 2026-12-06
+* [Pull Request] [feat(evm): add an opt-in IL JIT frame runner](https://github.com/NethermindEth/nethermind/pull/16700) - 2026-12-07
+* [Review] [Review on: test(blockchain): bound ChainHeadSpecProvider concurrency tests and detect torn pairs](https://github.com/NethermindEth/nethermind/pull/16683#pullrequestreview-6214387359) - 2026-12-07
+* [Pull Request] [perf(evm): report fused fixed-gas halts from the handler exit](https://github.com/NethermindEth/nethermind/pull/16685) - 2026-12-06
+* [Review] [Review on: fix(blockchain): detect local data file changes by content, not write time](https://github.com/NethermindEth/nethermind/pull/16682#pullrequestreview-6214386961) - 2026-12-07
+* [Commit] [test(blockchain): bound ChainHeadSpecProvider concurrency tests and detect torn pairs (#16683)](https://github.com/NethermindEth/nethermind/commit/91e0166cec0cd808f3e0d3697bc4e2bb75bf9f3e) - 2026-12-07
+* [Commit] [perf(evm): report fused fixed-gas halts from the handler exit (#16685)](https://github.com/NethermindEth/nethermind/commit/f77d7e0776ee0f3152696b789094139b953f8e9d) - 2026-12-07
+* [Commit] [fix(blockchain): detect local data file changes by content, not write time (#16682)](https://github.com/NethermindEth/nethermind/commit/e8b16a6743e4d6c06bd05ccb0c6a88dd30b4f00e) - 2026-12-07
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

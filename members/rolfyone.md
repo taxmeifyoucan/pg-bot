@@ -344,6 +344,17 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Pull Request] [Move PQ and CL telemetry to eth.telemetry/0.6](https://github.com/Consensys-Incorporated/teku/pull/11888) - 2026-12-05
 * [Review] [Review on: Implement transactional state diff storage with batched key reads](https://github.com/Consensys-Incorporated/teku/pull/11883#pullrequestreview-6202226794) - 2026-12-05
 * [Review] [Review on: Return JSON errors instead of 500 on octet-stream-default endpoints](https://github.com/Consensys-Incorporated/teku/pull/11799#pullrequestreview-6201364765) - 2026-12-05
+* [Review] [Review on: Combine five low-risk fixes from tcoratger](https://github.com/Consensys-Incorporated/teku/pull/11919#pullrequestreview-6215826377) - 2026-12-07
+* [Review] [Review on: Improve ForkChoiceUtil.getAncestors](https://github.com/Consensys-Incorporated/teku/pull/11918#pullrequestreview-6215816700) - 2026-12-07
+* [Pull Request] [Skip proposer preferences for started or already published slots](https://github.com/Consensys-Incorporated/teku/pull/11916) - 2026-12-07
+* [Pull Request] [Look PQ validators up by XMSS key first in the validator client](https://github.com/Consensys-Incorporated/teku/pull/11915) - 2026-12-06
+* [Pull Request] [Request PQ blocks with their execution payload in the validator client](https://github.com/Consensys-Incorporated/teku/pull/11914) - 2026-12-06
+* [Pull Request] [Check MAX_TRANSACTIONS_BYTES_PER_INCLUSION_LIST against the pinned spec](https://github.com/Consensys-Incorporated/teku/pull/11913) - 2026-12-06
+* [Pull Request] [Keep leanVM's proving pages for 30 seconds](https://github.com/Consensys-Incorporated/teku/pull/11911) - 2026-12-06
+* [Issue] [`p2p` task queue overflows 1–3 s into a slot on 8-core hosts: gossip messages dropped before validation](https://github.com/Consensys-Incorporated/teku/issues/11912) - 2026-12-06
+* [Commit] [Drop REST headers set after an async response ended (#11805)](https://github.com/Consensys-Incorporated/teku/commit/a14720cbee53457e89ea0644acc8f6aaaddc2d5d) - 2026-12-06
+* [Commit] [Check MAX_TRANSACTIONS_BYTES_PER_INCLUSION_LIST against the pinned spec (#11913)](https://github.com/Consensys-Incorporated/teku/commit/c09ddbf6409df0c86ae72971bbe39c4e58904817) - 2026-12-06
+* [Commit] [Complete verified signature batches in one completion task (#11817)](https://github.com/Consensys-Incorporated/teku/commit/0d24a68a96528608eaa3abbfb1647c0361e6e5ee) - 2026-12-06
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

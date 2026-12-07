@@ -197,6 +197,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [chore: avoid cloning cached state in computeUnrealizedCheckpoints (#10885)](https://github.com/ChainSafe/lodestar/commit/6f6f023ffdf6340153cd3f5e4440b9e60feadd6f) - 2026-12-04
 * [Commit] [perf: skip validator and balance preload on native checkpoint reload (#10972)](https://github.com/ChainSafe/lodestar/commit/8fca104f0d1f594f37dd286be522155f02a2e728) - 2026-12-04
 * [Pull Request] [feat: implement state regen in zig](https://github.com/ChainSafe/lodestar/pull/10990) - 2026-12-04
+* [Pull Request] [fix: stop caching one-time methods in NativeBeaconStateView](https://github.com/ChainSafe/lodestar/pull/11016) - 2026-12-07
+* [Pull Request] [perf: remove heap allocation from bls signature aggregation binding](https://github.com/ChainSafe/lodestar/pull/11019) - 2026-12-07
+* [Pull Request] [perf: write zero-inactive balance increments directly into JS buffer](https://github.com/ChainSafe/lodestar/pull/11018) - 2026-12-07
+* [Pull Request] [perf(native): serialize state directly into JS buffer](https://github.com/ChainSafe/lodestar/pull/11017) - 2026-12-07
+* [Review] [Review on: fix: use checkpoint state balances when epoch boundary slot is skipped](https://github.com/ChainSafe/lodestar/pull/10937#pullrequestreview-6214968341) - 2026-12-07
+* [Review] [Review on: feat(network): opt libp2p into shared native gossip queues](https://github.com/ChainSafe/lodestar/pull/10683#pullrequestreview-6213796119) - 2026-12-06
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

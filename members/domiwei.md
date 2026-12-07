@@ -536,6 +536,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Pull Request] [cl/beacon/handler, cl/phase1/forkchoice: serve epoch-boundary duties from the precomputed next-epoch state](https://github.com/erigontech/erigon/pull/27386) - 2026-12-05
 * [Pull Request] [cl/beacon/handler: stream the validators response](https://github.com/erigontech/erigon/pull/27385) - 2026-12-05
 * [Commit] [cl/phase1/network/services: count a signer's pending envelopes from the queue (#27338)](https://github.com/erigontech/erigon/commit/7dde388f6b13f0870bee6f41c8cff8869770f47e) - 2026-12-05
+* [Commit] [cl/beacon/handler: stream the validators response (#27385)](https://github.com/erigontech/erigon/commit/d4afe4ef856e9911820220e8a32061cab1fdd49c) - 2026-12-06
 ## Q3 2026
 
 

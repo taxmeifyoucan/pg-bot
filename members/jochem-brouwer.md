@@ -88,6 +88,8 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Add EIP: EL-Triggered Validator Voluntary Exits](https://github.com/ethereum/EIPs/pull/12807#pullrequestreview-6190326070) - 2026-12-04
 * [Pull Request] [Config: add execution-apis as allowed URLs](https://github.com/ethereum/EIPs/pull/12808) - 2026-12-04
 * [Review] [Review on: Update EIP-8141: set a key for the default code](https://github.com/ethereum/EIPs/pull/12803#pullrequestreview-6205261628) - 2026-12-05
+* [Review] [Review on: Update EIP-8298: Allow SETCODEFROM to adopt empty code](https://github.com/ethereum/EIPs/pull/12831#pullrequestreview-6214253459) - 2026-12-07
+* [Review] [Review on: Update EIP-8141: add a set-code operation to the default code](https://github.com/ethereum/EIPs/pull/12838#pullrequestreview-6213626357) - 2026-12-06
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

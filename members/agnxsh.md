@@ -22,6 +22,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Pq devnet 2](https://github.com/status-im/nimbus-eth2/pull/9503) - 2026-12-02
 * [Pull Request] [Compute validator custody requirement from effective balances](https://github.com/status-im/nimbus-eth2/pull/9513) - 2026-12-03
 * [Review] [Review on: Compute validator custody requirement from effective balances](https://github.com/status-im/nimbus-eth2/pull/9513#pullrequestreview-6167923946) - 2026-12-03
+* [Pull Request] [Check aggregation_bits length on every VC strategy](https://github.com/status-im/nimbus-eth2/pull/9557) - 2026-12-06
+* [Review] [Review on: pq: do not register the light client Req/Resp protocol once PQ is scheduled](https://github.com/status-im/nimbus-eth2/pull/9558#pullrequestreview-6210976542) - 2026-12-06
 ## Q3 2026
 
 

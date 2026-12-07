@@ -39,6 +39,7 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Review] [Review on: fix(ci): pick the RV64 runtime of the OpenVM package in the zkVM A/B](https://github.com/NethermindEth/nethermind/pull/16462#pullrequestreview-6093165247) - 2026-11-27
 * [Pull Request] [build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.10 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649) - 2026-12-04
 * [Review] [Review on: build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.10 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649#pullrequestreview-6191230357) - 2026-12-04
+* [Pull Request] [perf(zkevm): carry the handler cache on ZisK, verify PUSH1 jumps once](https://github.com/NethermindEth/nethermind/pull/16699) - 2026-12-07
 [nethermindeth/dotnet-riscv](https://github.com/nethermindeth/dotnet-riscv)
 * [Pull Request] [Various patches](https://github.com/NethermindEth/dotnet-riscv/pull/15) - 2026-10-01
 

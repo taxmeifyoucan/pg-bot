@@ -415,6 +415,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Read the eth_simulateV1 difficulty override as a hex quantity](https://github.com/besu-eth/besu/pull/12178#pullrequestreview-6207243736) - 2026-12-06
 * [Review] [Review on: Reject a difficulty override after the merge in eth_simulateV1](https://github.com/besu-eth/besu/pull/12137#pullrequestreview-6207240763) - 2026-12-06
 * [Review] [Review on: fix(trace): finish open flat-trace contexts from tx result](https://github.com/besu-eth/besu/pull/12082#pullrequestreview-6207010844) - 2026-12-05
+* [Review] [Review on: Honour `txIndex` in `debug_accountRange`](https://github.com/besu-eth/besu/pull/12117#pullrequestreview-6213699315) - 2026-12-06
+* [Review] [Review on: Return the base block hash from every eth_simulateV1 block](https://github.com/besu-eth/besu/pull/12175#pullrequestreview-6213714477) - 2026-12-06
+* [Review] [Review on: Compare eth/69 block range numbers as unsigned](https://github.com/besu-eth/besu/pull/12171#pullrequestreview-6213925077) - 2026-12-06
+* [Review] [Review on: Keep --max-blobs-per-transaction out of block validation](https://github.com/besu-eth/besu/pull/12158#pullrequestreview-6213541640) - 2026-12-06
+* [Review] [Review on: Omit callTracer revertReason for undecodable root CREATE reverts](https://github.com/besu-eth/besu/pull/12172#pullrequestreview-6213303303) - 2026-12-06
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

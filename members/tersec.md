@@ -143,6 +143,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [rm inclusion list helpers](https://github.com/status-im/nimbus-eth2/pull/9535) - 2026-12-04
 * [Pull Request] [rm Heze gossip topic subscription](https://github.com/status-im/nimbus-eth2/pull/9549) - 2026-12-04
 * [Review] [Review on: Refuse the zero fee recipient in the keymanager API](https://github.com/status-im/nimbus-eth2/pull/9523#pullrequestreview-6203450503) - 2026-12-05
+* [Review] [Review on: Return 204 when deleting an unset fee recipient, gas limit or graffiti](https://github.com/status-im/nimbus-eth2/pull/9525#pullrequestreview-6215206880) - 2026-12-07
+* [Review] [Review on: Compute validator custody requirement from effective balances](https://github.com/status-im/nimbus-eth2/pull/9513#pullrequestreview-6211279851) - 2026-12-06
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

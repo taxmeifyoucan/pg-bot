@@ -150,6 +150,9 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Pull Request] [test(ssz): share BitList and BitVector tree view tests](https://github.com/ChainSafe/lodestar/pull/11009) - 2026-12-06
 * [Review] [Review on: test(sim): abort tracker event streams before stopping nodes](https://github.com/ChainSafe/lodestar/pull/11004#pullrequestreview-6207479340) - 2026-12-06
 * [Pull Request] [test(ssz): consolidate chunked_leaf list tests](https://github.com/ChainSafe/lodestar/pull/11010) - 2026-12-06
+* [Review] [Review on: fix: stop caching one-time methods in NativeBeaconStateView](https://github.com/ChainSafe/lodestar/pull/11016#pullrequestreview-6215923458) - 2026-12-07
+* [Review] [Review on: perf: write zero-inactive balance increments directly into JS buffer](https://github.com/ChainSafe/lodestar/pull/11018#pullrequestreview-6215914670) - 2026-12-07
+* [Review] [Review on: perf(native): serialize state directly into JS buffer](https://github.com/ChainSafe/lodestar/pull/11017#pullrequestreview-6215920166) - 2026-12-07
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

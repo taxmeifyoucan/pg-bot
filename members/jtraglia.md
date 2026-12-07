@@ -132,6 +132,8 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Remove EIP-7805 from Heze](https://github.com/ethereum/consensus-specs/pull/5927#pullrequestreview-6192893636) - 2026-12-04
 * [Review] [Review on: Remove the proof of possession TODO and legacy key filter from the PQ fork](https://github.com/ethereum/consensus-specs/pull/5940#pullrequestreview-6207482804) - 2026-12-06
 * [Commit] [Move EIP-8483 to Heze (#5933)](https://github.com/ethereum/consensus-specs/commit/02c6914d339734be9aacc6c1cb627970b27c4cd4) - 2026-12-05
+* [Review] [Review on: Test attester slashings at the largest target epochs](https://github.com/ethereum/consensus-specs/pull/5965#pullrequestreview-6212361630) - 2026-12-06
+* [Review] [Review on: Check PQ attester slashings cheapest first](https://github.com/ethereum/consensus-specs/pull/5966#pullrequestreview-6212397861) - 2026-12-06
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

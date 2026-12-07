@@ -1379,6 +1379,27 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Pull Request] [perf(evm): build transaction rejection messages out of line](https://github.com/NethermindEth/nethermind/pull/16663) - 2026-12-05
 * [Review] [Review on: perf(evm): build transaction rejection messages out of line](https://github.com/NethermindEth/nethermind/pull/16663#pullrequestreview-6202881422) - 2026-12-05
 * [Pull Request] [perf(stateless): use the account code hash when witness generation reads code by address](https://github.com/NethermindEth/nethermind/pull/16671) - 2026-12-05
+* [Review] [Review on: perf(evm): optimize interpreter dispatch tables, opcode codegen, warmup, and precode stub resolution](https://github.com/NethermindEth/nethermind/pull/16681#pullrequestreview-6209403525) - 2026-12-06
+* [Review] [Review on: perf(precompiles): invert BLS12-381 Z in variable time](https://github.com/NethermindEth/nethermind/pull/16668#pullrequestreview-6214440921) - 2026-12-07
+* [Review] [Review on: perf(precompiles): hash SHA256 with blst](https://github.com/NethermindEth/nethermind/pull/16662#pullrequestreview-6214440742) - 2026-12-07
+* [Pull Request] [perf(trie): hash small storage tries together in one keccak batch](https://github.com/NethermindEth/nethermind/pull/16689) - 2026-12-06
+* [Pull Request] [test(network): give the two RLPx interop nodes distinct ports](https://github.com/NethermindEth/nethermind/pull/16687) - 2026-12-06
+* [Review] [Review on: perf(crypto): verify KZG point evaluation with fixed G2 points](https://github.com/NethermindEth/nethermind/pull/16670#pullrequestreview-6211030906) - 2026-12-06
+* [Review] [Review on: perf(stateless): use the account code hash when witness generation reads code by address](https://github.com/NethermindEth/nethermind/pull/16671#pullrequestreview-6211038454) - 2026-12-06
+* [Pull Request] [test(network): ignore one-off runtime allocations in the PeerPool no-allocation check](https://github.com/NethermindEth/nethermind/pull/16686) - 2026-12-06
+* [Pull Request] [perf(state): skip journal probes for slots a contract did not write](https://github.com/NethermindEth/nethermind/pull/16690) - 2026-12-06
+* [Review] [Review on: perf(state): skip journal probes for slots a contract did not write](https://github.com/NethermindEth/nethermind/pull/16690#pullrequestreview-6210830704) - 2026-12-06
+* [Review] [Review on: build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.10 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649#pullrequestreview-6210511192) - 2026-12-06
+* [Commit] [test(network): give the two RLPx interop nodes distinct ports (#16687)](https://github.com/NethermindEth/nethermind/commit/73dd6446a947a078a5d5f5e98f84fe7304b866b6) - 2026-12-07
+* [Commit] [perf(evm): build transaction rejection messages out of line (#16663)](https://github.com/NethermindEth/nethermind/commit/5149a31e5b05a0fb2c94df08117a69aeb2447599) - 2026-12-07
+* [Commit] [perf(crypto): verify KZG point evaluation with fixed G2 points (#16670)](https://github.com/NethermindEth/nethermind/commit/64704f32099d1a368041b4619cfcd059dda32479) - 2026-12-07
+* [Commit] [perf(stateless): use the account code hash when witness generation reads code by address (#16671)](https://github.com/NethermindEth/nethermind/commit/1cddf83f7ddbeede621d63efb4fd76955fbb74ad) - 2026-12-07
+* [Commit] [perf(evm): skip the pre-execution commit for contract transactions (#16678)](https://github.com/NethermindEth/nethermind/commit/3d1f87d9e7afdacfcfc1f010dcdb65bb1822942d) - 2026-12-07
+* [Commit] [test(network): ignore one-off runtime allocations in the PeerPool no-allocation check (#16686)](https://github.com/NethermindEth/nethermind/commit/ab541e894446e8aa1f0d16203b3f4acb823cf094) - 2026-12-07
+* [Commit] [perf(state): skip journal probes for slots a contract did not write (#16690)](https://github.com/NethermindEth/nethermind/commit/48f5976618f868c7ed5bf070c1f543acca929760) - 2026-12-07
+* [Commit] [fix(sync): start a fresh snap sync over once when BAL healing fails (#16661)](https://github.com/NethermindEth/nethermind/commit/0b6c6f804ab5c8e507fff4b3fb5624b5150e6e46) - 2026-12-06
+* [Commit] [perf(snap): copy served access lists only up to the bytes left (#16660)](https://github.com/NethermindEth/nethermind/commit/d6fc5a2fe9d1d24cfdfa26881a323dfcdf158449) - 2026-12-06
+* [Commit] [fix(sync): check a root leaf against the range in snap proofs of absence (#16659)](https://github.com/NethermindEth/nethermind/commit/d46583cab01e26cf7fc38335ca5c79d2477f1e3d) - 2026-12-06
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02
