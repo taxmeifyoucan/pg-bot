@@ -57,6 +57,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Commit] [add gossip data column sidecar test executor (#11824)](https://github.com/Consensys-Incorporated/teku/commit/79b13f343cd1ede2ee011e0df04c4b58c02e59b0) - 2026-12-04
 * [Pull Request] [Drop unmatched envelopes by range](https://github.com/Consensys-Incorporated/teku/pull/11917) - 2026-12-07
 * [Review] [Review on: Fix getBlobs: return blobs in correct order, all the blobs for duplicate blobs w/o filter](https://github.com/Consensys-Incorporated/teku/pull/11717#pullrequestreview-6214367095) - 2026-12-07
+* [Review] [Review on: Apply released pending attestations to fork choice in batches](https://github.com/Consensys-Incorporated/teku/pull/11761#pullrequestreview-6231479069) - 2026-12-07
+* [Review] [Review on: Fix getBlobs: return blobs in correct order, all the blobs for duplicate blobs w/o filter](https://github.com/Consensys-Incorporated/teku/pull/11717#pullrequestreview-6232258892) - 2026-12-08
+* [Commit] [Drop unmatched envelopes by range (#11917)](https://github.com/Consensys-Incorporated/teku/commit/fb7bfe74ff2ff9578b25056dd250e4fe22a835f6) - 2026-12-08
 ## Q3 2026
 
 

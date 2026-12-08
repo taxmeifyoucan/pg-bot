@@ -682,6 +682,18 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(rule-bot): request only the app permissions the installation grants](https://github.com/NethermindEth/nethermind/pull/16691#pullrequestreview-6213791271) - 2026-12-06
 * [Review] [Review on: fix(rpc): report eth_simulateV1 intrinsic gas errors with Geth's text](https://github.com/NethermindEth/nethermind/pull/16688#pullrequestreview-6213790764) - 2026-12-06
 * [Review] [Review on: fix(sync): rank trie-node peers and keep absence checks off writes](https://github.com/NethermindEth/nethermind/pull/16654#pullrequestreview-6213788300) - 2026-12-06
+* [Review] [Review on: fix(xdc): compare subnet epoch-switch validators order-insensitively](https://github.com/NethermindEth/nethermind/pull/16733#pullrequestreview-6224762361) - 2026-12-07
+* [Review] [Review on: fix(ci): reject version bumps without a declared prefix](https://github.com/NethermindEth/nethermind/pull/16439#pullrequestreview-6224737530) - 2026-12-07
+* [Review] [Review on: ci(benchmarks): disable receipt transaction-hash backfill by default](https://github.com/NethermindEth/nethermind/pull/16734#pullrequestreview-6224763643) - 2026-12-07
+* [Review] [Review on: perf(zkevm): compress both SSZ Merkle blocks in one native call](https://github.com/NethermindEth/nethermind/pull/16725#pullrequestreview-6218873211) - 2026-12-07
+* [Review] [Review on: perf(trie): reduce indexed leaf and ZisK child hash work](https://github.com/NethermindEth/nethermind/pull/16709#pullrequestreview-6218851207) - 2026-12-07
+* [Review] [Review on: perf(state): precompute low storage slot keys in zkVM guests](https://github.com/NethermindEth/nethermind/pull/16717#pullrequestreview-6224756470) - 2026-12-07
+* [Review] [Review on: perf(trie): patch same-width branch children in place in the guest](https://github.com/NethermindEth/nethermind/pull/16740#pullrequestreview-6224767983) - 2026-12-07
+* [Review] [Review on: perf(zkevm): write the trie node hash straight into its Hash256](https://github.com/NethermindEth/nethermind/pull/16738#pullrequestreview-6224765155) - 2026-12-07
+* [Review] [Review on: refactor(network): merge protocol handler RegisterWith into Init](https://github.com/NethermindEth/nethermind/pull/16705#pullrequestreview-6218847847) - 2026-12-07
+* [Review] [Review on: perf(rlp): reuse scalar lengths when encoding accounts](https://github.com/NethermindEth/nethermind/pull/16723#pullrequestreview-6218867970) - 2026-12-07
+* [Review] [Review on: refactor(network): remove dead virtual members from protocol handlers](https://github.com/NethermindEth/nethermind/pull/16704#pullrequestreview-6224749713) - 2026-12-07
+* [Review] [Review on: perf(zkevm): collapse constant-cost additive gas loops](https://github.com/NethermindEth/nethermind/pull/16708#pullrequestreview-6224750862) - 2026-12-07
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 
@@ -690,6 +702,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 
 * [Review] [Review on: Update EIP-2780: Align titles and descriptions of Glamsterdam EIPs](https://github.com/ethereum/EIPs/pull/12561#pullrequestreview-5599610048) - 2026-10-21
 * [Pull Request] [Update EIP-8298: Allow SETCODEFROM to adopt empty code](https://github.com/ethereum/EIPs/pull/12831) - 2026-12-06
+* [Review] [Review on: Update EIP-8298: Allow SETCODEFROM to adopt empty code](https://github.com/ethereum/EIPs/pull/12831#pullrequestreview-6219740574) - 2026-12-07
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: pal: reclaim ZisK accelerator scratch memory, halt on Rust OOM](https://github.com/NethermindEth/bflat-riscv64/pull/52#pullrequestreview-5464545346) - 2026-10-09
 

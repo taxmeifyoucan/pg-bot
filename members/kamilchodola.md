@@ -124,6 +124,13 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [EVM: serve registered storage-read calls without a child frame (#16467)](https://github.com/NethermindEth/nethermind/commit/9998607dc910fc9bf0676eaa0ed8fcfc1981ecb4) - 2026-12-04
 * [Commit] [perf(consensus): index BAL slices on the workers that produced them (#16093)](https://github.com/NethermindEth/nethermind/commit/a8992cc8fd5e31a31a012f9a3b5abed520027e34) - 2026-12-04
 * [Commit] [feat(evm): name the external request a frame runs for (#15244)](https://github.com/NethermindEth/nethermind/commit/f22bd03ad1371d5203973a666c1b9f0f14d6fc68) - 2026-12-04
+* [Pull Request] [ci(benchmarks): disable receipt transaction-hash backfill by default](https://github.com/NethermindEth/nethermind/pull/16734) - 2026-12-07
+* [Pull Request] [perf(engine): send bounded streamed results in one piece with Content-Length](https://github.com/NethermindEth/nethermind/pull/16746) - 2026-12-07
+* [Review] [Review on: perf(engine): send bounded streamed results in one piece with Content-Length](https://github.com/NethermindEth/nethermind/pull/16746#pullrequestreview-6231555548) - 2026-12-07
+* [Commit] [fix(sync): start state sync within the StateNodes window (#16656)](https://github.com/NethermindEth/nethermind/commit/e7cf2c43db00582e674f862be7b6b235a2bab727) - 2026-12-07
+* [Commit] [fix(sync): rank trie-node peers and keep absence checks off writes (#16654)](https://github.com/NethermindEth/nethermind/commit/9ec1485bcb0e48127751eaf9cb25b5e04cbf6ec0) - 2026-12-07
+* [Commit] [feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients (#16629)](https://github.com/NethermindEth/nethermind/commit/6495f7f1411b18cd62930b51099fb02701f9d11f) - 2026-12-07
+* [Commit] [KeccakCache: size the host cache from NETHERMIND_KECCAK_CACHE_BITS (#16465)](https://github.com/NethermindEth/nethermind/commit/ce5fea18ad125a00336edc3210f2586ee0feeee4) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

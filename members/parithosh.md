@@ -30,6 +30,13 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [playbooks: add fast-forward-deep-reorg](https://github.com/ethpandaops/assertoor/pull/254) - 2026-12-02
 * [Commit] [Merge pull request #254 from ethpandaops/fast-forward-deep-reorg](https://github.com/ethpandaops/assertoor/commit/e85a78bac995ef25c510c3e8e01f0a938c9a7cfe) - 2026-12-04
+* [Pull Request] [Add support for the pq consensus fork](https://github.com/ethpandaops/assertoor/pull/261) - 2026-12-07
+* [Review] [Review on: Add support for the pq consensus fork](https://github.com/ethpandaops/assertoor/pull/261#pullrequestreview-6221688517) - 2026-12-07
+* [Pull Request] [Fix attestation stats head votes and lost epochs on pq](https://github.com/ethpandaops/assertoor/pull/262) - 2026-12-07
+* [Review] [Review on: Fix attestation stats head votes and lost epochs on pq](https://github.com/ethpandaops/assertoor/pull/262#pullrequestreview-6221689096) - 2026-12-07
+
+[ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
+* [Pull Request] [Fix finalized checkpoint slots per epoch and time, output server address, ParseAddress](https://github.com/ethpandaops/contributoor/pull/266) - 2026-12-07
 ## Q3 2026
 
 

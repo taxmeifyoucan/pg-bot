@@ -156,6 +156,9 @@ Github: [@matkt](https://github.com/matkt)
 * [Review] [Review on: [2/5] Optimistic processor handoff: run transactions again on the values the block changed](https://github.com/besu-eth/besu/pull/12054#pullrequestreview-6184225943) - 2026-12-04
 * [Review] [Review on: SNAP2: Write the back-filled blocks past the write-ahead log](https://github.com/besu-eth/besu/pull/12107#pullrequestreview-6184886333) - 2026-12-04
 * [Review] [Review on: SNAP2: keep the snap server from slowing block import](https://github.com/besu-eth/besu/pull/12085#pullrequestreview-6189013299) - 2026-12-04
+* [Pull Request] [EIP-8141: Remove PROOF_COMMIT_FLAG and reserve empty nonce_keys](https://github.com/besu-eth/besu/pull/12218) - 2026-12-08
+* [Review] [Review on: EIP-8141: Tell frame transactions apart by hash in equals and hashCode](https://github.com/besu-eth/besu/pull/12212#pullrequestreview-6235366505) - 2026-12-08
+* [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6234962656) - 2026-12-08
 ## Q3 2026
 
 

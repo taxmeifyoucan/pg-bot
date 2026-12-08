@@ -116,6 +116,7 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Review] [Review on: Skip FCU for heads the execution engine rejected](https://github.com/grandinetech/grandine/pull/1072#pullrequestreview-6087104959) - 2026-11-27
 * [Review] [Review on: Look up sync committee aggregates without inserting entries](https://github.com/grandinetech/grandine/pull/1083#pullrequestreview-6128960719) - 2026-12-01
 * [Issue] [Syncing archival node with era files](https://github.com/grandinetech/grandine/issues/1085) - 2026-12-01
+* [Pull Request] [Fix flaky eth2_libp2p test](https://github.com/grandinetech/grandine/pull/1120) - 2026-12-07
 ## Q3 2026
 
 

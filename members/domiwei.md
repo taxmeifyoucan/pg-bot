@@ -537,6 +537,17 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Pull Request] [cl/beacon/handler: stream the validators response](https://github.com/erigontech/erigon/pull/27385) - 2026-12-05
 * [Commit] [cl/phase1/network/services: count a signer's pending envelopes from the queue (#27338)](https://github.com/erigontech/erigon/commit/7dde388f6b13f0870bee6f41c8cff8869770f47e) - 2026-12-05
 * [Commit] [cl/beacon/handler: stream the validators response (#27385)](https://github.com/erigontech/erigon/commit/d4afe4ef856e9911820220e8a32061cab1fdd49c) - 2026-12-06
+* [Pull Request] [[r3.9] cl: fetch a missing parent envelope by root, stream the validators response](https://github.com/erigontech/erigon/pull/27544) - 2026-12-08
+* [Pull Request] [cl/phase1/core/state/raw, cl/transition: keep the target-attesting balances in the state](https://github.com/erigontech/erigon/pull/27543) - 2026-12-08
+* [Pull Request] [cl/antiquary, cl/persistence, db: archive the Heze PQ registration lists](https://github.com/erigontech/erigon/pull/27541) - 2026-12-08
+* [Pull Request] [cl/phase1/network/services, cmd/caplin: fetch a missing parent envelope by root when a child block needs it](https://github.com/erigontech/erigon/pull/27392) - 2026-12-08
+* [Review] [Review on: cl/phase1/network/services, cmd/caplin: fetch a missing parent envelope by root when a child block needs it](https://github.com/erigontech/erigon/pull/27392#pullrequestreview-6226178610) - 2026-12-07
+* [Review] [Review on: cl/phase1/network/gossip, cl/phase1/network/registry: subscribe each fork digest only to its fork's topics](https://github.com/erigontech/erigon/pull/27393#pullrequestreview-6226075013) - 2026-12-07
+* [Pull Request] [cl: add EIP-8483 post-quantum material registration to Heze](https://github.com/erigontech/erigon/pull/27538) - 2026-12-08
+* [Commit] [cl: add the Heze fork layout and upgrade (#26707)](https://github.com/erigontech/erigon/commit/f6af560a80aa5183eaff1930faed251495a0cccb) - 2026-12-08
+* [Commit] [cl/cltypes/solid: store uint64 state lists in copy-on-write chunks (#27479)](https://github.com/erigontech/erigon/commit/1984b51777ce3caac2c8a403113f3d1a310af0ec) - 2026-12-08
+* [Commit] [cl/beacon/handler, cl/phase1/forkchoice: serve epoch-boundary duties from the precomputed next-epoch state (#27386)](https://github.com/erigontech/erigon/commit/c9c7031e6f184081ce25b4b1cc7f8a520fcfd88e) - 2026-12-08
+* [Commit] [cl/phase1/network/services, cmd/caplin: fetch a missing parent envelope by root when a child block needs it (#27392)](https://github.com/erigontech/erigon/commit/6744359802b8abd6c2a1dbb9e2a2efabbdd440a3) - 2026-12-08
 ## Q3 2026
 
 

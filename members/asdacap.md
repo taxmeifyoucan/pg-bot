@@ -155,6 +155,16 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [fix(blockchain): keep processed flag on ancestors whose total difficulty is repaired (#16647)](https://github.com/NethermindEth/nethermind/commit/b27d60a3070f535754111b340afe79b891261701) - 2026-12-04
 * [Review] [Review on: ci(rpc): restore rpc-comparison nodes from a snapshot when one applies](https://github.com/NethermindEth/nethermind/pull/16650#pullrequestreview-6216021788) - 2026-12-07
 * [Review] [Review on: feat(beaconchain): aggregate with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16305#pullrequestreview-6213978707) - 2026-12-06
+* [Pull Request] [refactor(network): handle every protocol message as a ZeroPacket](https://github.com/NethermindEth/nethermind/pull/16752) - 2026-12-08
+* [Pull Request] [refactor(beaconchain): require the store's spec](https://github.com/NethermindEth/nethermind/pull/16751) - 2026-12-08
+* [Pull Request] [refactor(network): merge protocol handler RegisterWith into Init](https://github.com/NethermindEth/nethermind/pull/16705) - 2026-12-08
+* [Pull Request] [refactor(network): remove dead virtual members from protocol handlers](https://github.com/NethermindEth/nethermind/pull/16704) - 2026-12-07
+* [Review] [Review on: refactor(network): remove dead virtual members from protocol handlers](https://github.com/NethermindEth/nethermind/pull/16704#pullrequestreview-6220244631) - 2026-12-07
+* [Commit] [refactor(network): merge protocol handler RegisterWith into Init (#16705)](https://github.com/NethermindEth/nethermind/commit/4db8238c6d7c22d733d906e3f3e1e52d66870af5) - 2026-12-08
+* [Commit] [refactor(network): remove dead virtual members from protocol handlers (#16704)](https://github.com/NethermindEth/nethermind/commit/41c19e769418db6c6753c139ee56405c2fdd92eb) - 2026-12-07
+* [Commit] [docs(agents): clarify the surface-area rule and prefer non-null and no-op over optional (#16703)](https://github.com/NethermindEth/nethermind/commit/c43de9a66a26f4bca6c49e4134d279a882aa8f99) - 2026-12-07
+* [Commit] [refactor(network): remove unused HasAvailableCapability and HasAgreedCapability (#16716)](https://github.com/NethermindEth/nethermind/commit/b5071764abd66986fdd0681e5ba43933cbfc7406) - 2026-12-07
+* [Commit] [refactor(network): remove unused protocol handler events (#16711)](https://github.com/NethermindEth/nethermind/commit/e937b6ebb9146692e8f1073be0326e94d3f5bca6) - 2026-12-07
 ## Q3 2026
 
 

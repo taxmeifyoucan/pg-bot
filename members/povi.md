@@ -139,6 +139,9 @@ Team: Grandine
 * [Pull Request] [Skip waiting for late blocks for attest duty at first epoch slot](https://github.com/grandinetech/grandine/pull/1103) - 2026-12-03
 * [Commit] [Adapt plugin to Nethermind 2.3](https://github.com/grandinetech/grandine/commit/bfbabc40dcc3d419f22ebd1c4f08ac2e30a465a1) - 2026-12-03
 * [Commit] [Skip waiting for late blocks for attest duty at first epoch slot](https://github.com/grandinetech/grandine/commit/faf3f17a0da4addf3449e8d09786a55d83387f2a) - 2026-12-03
+* [Pull Request] [Feature/delay verified envelopes until data](https://github.com/grandinetech/grandine/pull/1121) - 2026-12-07
+* [Review] [Review on: Feature/empty slot states by root](https://github.com/grandinetech/grandine/pull/1062#pullrequestreview-6219195319) - 2026-12-07
+* [Issue] [Investigate payload building](https://github.com/grandinetech/grandine/issues/1125) - 2026-12-08
 ## Q3 2026
 
 

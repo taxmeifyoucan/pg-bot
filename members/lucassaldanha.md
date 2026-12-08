@@ -164,6 +164,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Drop REST headers set after an async response ended](https://github.com/Consensys-Incorporated/teku/pull/11805#pullrequestreview-6213415216) - 2026-12-06
 * [Review] [Review on: Check MAX_TRANSACTIONS_BYTES_PER_INCLUSION_LIST against the pinned spec](https://github.com/Consensys-Incorporated/teku/pull/11913#pullrequestreview-6213365465) - 2026-12-06
 * [Review] [Review on: Complete verified signature batches in one completion task](https://github.com/Consensys-Incorporated/teku/pull/11817#pullrequestreview-6213324460) - 2026-12-06
+* [Review] [Review on: Use the shared github-actions for Trivy image scans, the project version and the Java build actions](https://github.com/Consensys-Incorporated/teku/pull/11924#pullrequestreview-6233045469) - 2026-12-08
+* [Issue] [Pre-Gloas is_head_weak omits the equivocating-committee weight term](https://github.com/Consensys-Incorporated/teku/issues/11927) - 2026-12-08
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01

@@ -111,6 +111,11 @@ Github: [@satushh](https://github.com/satushh)
 * [Commit] [Put the surrounding attestation first in slasher surround slashings (#17950)](https://github.com/OffchainLabs/prysm/commit/16926306483911d1ea7fa7d9127217941a69dc8f) - 2026-12-03
 * [Commit] [Remove the deprecated /prysm/v1/beacon/blobs endpoint (#17948)](https://github.com/OffchainLabs/prysm/commit/efb55bbd67ef898ef4994007f7ab529912deb209) - 2026-12-03
 * [Review] [Review on: Revert "FOCIL: Add types and config (#17741)"](https://github.com/OffchainLabs/prysm/pull/17993#pullrequestreview-6189186973) - 2026-12-04
+* [Review] [Review on: clear cache from backfill for disconnected peers](https://github.com/OffchainLabs/prysm/pull/18001#pullrequestreview-6223790086) - 2026-12-07
+* [Pull Request] [Skip epoch-mismatched blob files during the cache warm-up](https://github.com/OffchainLabs/prysm/pull/18021) - 2026-12-07
+* [Pull Request] [Accept a weak subjectivity checkpoint whose epoch starts with an empty slot](https://github.com/OffchainLabs/prysm/pull/18020) - 2026-12-07
+* [Commit] [Cap the initial sync target at the current slot (#17925)](https://github.com/OffchainLabs/prysm/commit/6acb9fa55b1c3da946799a61455bb912756813da) - 2026-12-07
+* [Commit] [Ignore payload envelopes for an already imported payload (#17952)](https://github.com/OffchainLabs/prysm/commit/75cbe16c3f7b49a17152a2a51af00c5f1e263306) - 2026-12-07
 ## Q3 2026
 
 

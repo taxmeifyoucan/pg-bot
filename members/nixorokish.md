@@ -46,6 +46,11 @@ Github: [@nixorokish](https://github.com/nixorokish)
 * [Pull Request] [Update current facilitators in README](https://github.com/ethereum/pm/pull/2296) - 2026-11-06
 * [Commit] [Merge pull request #2296 from ethereum/nixorokish-patch-11](https://github.com/ethereum/pm/commit/923ff80fc7d94ec76bc16431f825f0bc85e1157a) - 2026-11-06
 * [Commit] [Update current facilitators in README](https://github.com/ethereum/pm/commit/eece2b629ca0a0a8981a70ea95eb75322bff09bc) - 2026-11-06
+* [Pull Request] [Clarify contributor invitation and repo management](https://github.com/ethereum/pm/pull/2338) - 2026-12-08
+* [Commit] [Merge pull request #2338 from ethereum/nixorokish-patch-12](https://github.com/ethereum/pm/commit/99e68123785c64399923ff6c9eaa1a0c1eaca7aa) - 2026-12-08
+* [Commit] [Clarify contributor invitation and repo management](https://github.com/ethereum/pm/commit/dc9367918fd49a0f89be4b29991941af9536ca65) - 2026-12-08
+* [Commit] [Merge pull request #2314 from poojaranjan/coord2](https://github.com/ethereum/pm/commit/e178d6a27c26338be13c9d14c24bdcee6df753bb) - 2026-12-08
+* [Commit] [Add Alex Stokes to past facilitators list](https://github.com/ethereum/pm/commit/616534b4dd52822450bc2f47bc178e7e5b75467d) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Add Butta (EthCoordinate)](https://github.com/protocolguild/documentation/pull/579) - 2026-10-14
 ## Q3 2026

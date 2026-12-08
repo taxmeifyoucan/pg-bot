@@ -127,6 +127,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Don't mark a block root as invalid when only its proposer signature fails](https://github.com/Consensys-Incorporated/teku/pull/11869#pullrequestreview-6192076649) - 2026-12-04
 * [Review] [Review on: Only trigger pre-import code for gossipped blocks](https://github.com/Consensys-Incorporated/teku/pull/11733#pullrequestreview-6192775352) - 2026-12-04
 * [Commit] [Check proposer signature before importing blocks that skipped gossip validation (#11882)](https://github.com/Consensys-Incorporated/teku/commit/d5754e6ce2354c9e6e446a7a10287b7c24122ebd) - 2026-12-04
+* [Review] [Review on: Clear cached effective balances when a validator is slashed](https://github.com/Consensys-Incorporated/teku/pull/11878#pullrequestreview-6226337939) - 2026-12-07
+* [Review] [Review on: Refresh the cached validator indices on every lookup](https://github.com/Consensys-Incorporated/teku/pull/11922#pullrequestreview-6226629975) - 2026-12-07
+* [Review] [Review on: Validate attestations against the attested chain's shuffling](https://github.com/Consensys-Incorporated/teku/pull/11856#pullrequestreview-6226046896) - 2026-12-07
+* [Issue] [`getBlobs` returns a shortened or empty list when blobs are missing, instead of an error](https://github.com/Consensys-Incorporated/teku/issues/11923) - 2026-12-07
+* [Commit] [Return JSON errors instead of 500 on octet-stream-default endpoints (#11799)](https://github.com/Consensys-Incorporated/teku/commit/dc00d2b2dff4b396927341af808c4bedf7061aa1) - 2026-12-07
 ## Q3 2026
 
 

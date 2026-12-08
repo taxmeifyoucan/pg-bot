@@ -298,6 +298,21 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: chore: remove FOCIL EIP-7805 from heze](https://github.com/ChainSafe/lodestar/pull/10996#pullrequestreview-6206161829) - 2026-12-05
 * [Review] [Review on: ci: run project board on pull_request](https://github.com/ChainSafe/lodestar/pull/10998#pullrequestreview-6204537829) - 2026-12-05
 * [Review] [Review on: docs: update security contact email to lodestar@chainsafe.io](https://github.com/ChainSafe/lodestar/pull/11014#pullrequestreview-6214621632) - 2026-12-07
+* [Review] [Review on: docs(fork-choice): trim native fork choice comments to AGENTS.md](https://github.com/ChainSafe/lodestar/pull/11043#pullrequestreview-6231186988) - 2026-12-07
+* [Review] [Review on: fix: preserve overlapping peer reconnection cooldowns](https://github.com/ChainSafe/lodestar/pull/11045#pullrequestreview-6231167262) - 2026-12-07
+* [Review] [Review on: docs(fork-choice): rewrite native fork choice comments for readability](https://github.com/ChainSafe/lodestar/pull/11037#pullrequestreview-6226134661) - 2026-12-07
+* [Pull Request] [refactor(ssz): group operations by representation](https://github.com/ChainSafe/lodestar/pull/10871) - 2026-12-08
+* [Review] [Review on: fix(fork-choice): correct checkpoint-sync initialization](https://github.com/ChainSafe/lodestar/pull/10159#pullrequestreview-6231631971) - 2026-12-07
+* [Review] [Review on: feat: use `engine_getBlobsV4` when the execution client supports it](https://github.com/ChainSafe/lodestar/pull/10700#pullrequestreview-6231218195) - 2026-12-07
+* [Pull Request] [chore: add oss-scanner build and guidance files](https://github.com/ChainSafe/lodestar/pull/11046) - 2026-12-07
+* [Review] [Review on: fix: track peer reconnection cooldown separately from score decay](https://github.com/ChainSafe/lodestar/pull/10978#pullrequestreview-6229027020) - 2026-12-07
+* [Review] [Review on: fix(sync): evict rejected signed inputs on range retries](https://github.com/ChainSafe/lodestar/pull/10958#pullrequestreview-6229173519) - 2026-12-07
+* [Review] [Review on: fix: dial outbound peers when below the outbound peers ratio](https://github.com/ChainSafe/lodestar/pull/10986#pullrequestreview-6229085035) - 2026-12-07
+* [Review] [Review on: fix: recompute the native fork choice head on every slot tick](https://github.com/ChainSafe/lodestar/pull/10971#pullrequestreview-6229070301) - 2026-12-07
+* [Review] [Review on: fix: reject invalid gas limit and builder boost factor values](https://github.com/ChainSafe/lodestar/pull/10979#pullrequestreview-6228538751) - 2026-12-07
+* [Review] [Review on: fix: decode unscheduled forks in fork schedule api response](https://github.com/ChainSafe/lodestar/pull/10980#pullrequestreview-6228498245) - 2026-12-07
+* [Review] [Review on: fix: keep dangling parent columns out of the range sync order check](https://github.com/ChainSafe/lodestar/pull/10981#pullrequestreview-6228449915) - 2026-12-07
+* [Commit] [refactor(ssz): group operations by representation (#10871)](https://github.com/ChainSafe/lodestar/commit/b2269c868edb791200cf9ce4c5988011a839c153) - 2026-12-08
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

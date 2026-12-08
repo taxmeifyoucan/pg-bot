@@ -338,6 +338,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Review] [Review on: Make deep chain reorgs linear, bounded in memory and committed in chunks](https://github.com/besu-eth/besu/pull/11586#pullrequestreview-6190327793) - 2026-12-04
 * [Review] [Review on: Roll the head world state in batches and move deep fork choices in the background](https://github.com/besu-eth/besu/pull/11585#pullrequestreview-6190340502) - 2026-12-04
 * [Review] [Review on: SNAP2: keep the snap server from slowing block import](https://github.com/besu-eth/besu/pull/12085#pullrequestreview-6189386818) - 2026-12-04
+* [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6229175930) - 2026-12-07
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

@@ -405,6 +405,14 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [evm: Inline the execution state lookup (#1893)](https://github.com/ipsilon/evmone/commit/ea69f36751081f2d4de619c1a27aab89beeb8199) - 2026-12-05
 * [Pull Request] [evm: Poison the segments for AddressSanitizer](https://github.com/ipsilon/evmone/pull/1895) - 2026-12-06
 * [Issue] [Try the optimizations from the pairing and elliptic curve papers](https://github.com/ipsilon/evmone/issues/1894) - 2026-12-06
+* [Pull Request] [crypto: Compute the BLS12-381 pairing check in one Miller loop](https://github.com/ipsilon/evmone/pull/1901) - 2026-12-07
+* [Pull Request] [crypto: Reduce BLS12-381 multiplication scalars modulo the group order](https://github.com/ipsilon/evmone/pull/1900) - 2026-12-07
+* [Pull Request] [evmc: Return the output as a view](https://github.com/ipsilon/evmone/pull/1899) - 2026-12-07
+* [Pull Request] [state: Keep the precompile output in the VM context](https://github.com/ipsilon/evmone/pull/1898) - 2026-12-07
+* [Pull Request] [bench: Execute the benchmarks with 500M gas](https://github.com/ipsilon/evmone/pull/1897) - 2026-12-07
+* [Commit] [evmc: Return the output as a view (#1899)](https://github.com/ipsilon/evmone/commit/a6894ecd891851a1d9f282f600507983b04ce57a) - 2026-12-07
+* [Commit] [state: Keep the precompile output in the VM context (#1898)](https://github.com/ipsilon/evmone/commit/02f6dfccb192e5e5369cc3fdef40fff0a44d1638) - 2026-12-07
+* [Commit] [bench: Execute the benchmarks with 500M gas (#1897)](https://github.com/ipsilon/evmone/commit/173941b3569b18c78825b33b7efe6a17fbab5491) - 2026-12-07
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -442,6 +450,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [fix(test-benchmark): benchmark MCOPY with overlapping ranges (#4122)](https://github.com/ethereum/execution-specs/commit/34746b506b84d656a709c09cd7d23d0ef9e749f8) - 2026-12-04
 * [Commit] [fix(test-benchmark): benchmark EXP with chained dense exponents (#4119)](https://github.com/ethereum/execution-specs/commit/5f14b1fb9d0599c4064ea59d61e4144d7a20204a) - 2026-12-07
 * [Commit] [fix(test-benchmark): benchmark memory access at stepping offsets (#4126)](https://github.com/ethereum/execution-specs/commit/46d8e06bef9d41095009ee2eafddd0df7cd35a74) - 2026-12-07
+* [Pull Request] [refactor(test-benchmark): build two more benchmark loops with JumpLoopGenerator](https://github.com/ethereum/execution-specs/pull/4136) - 2026-12-07
+* [Commit] [feat(test-benchmark): make the GT benchmark results unpredictable (#4067)](https://github.com/ethereum/execution-specs/commit/a2584a14c0dc05403d5a1837695cc14ecad9feb2) - 2026-12-07
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

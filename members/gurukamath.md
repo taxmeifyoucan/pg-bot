@@ -76,11 +76,17 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames](https://github.com/ethereum/execution-specs/pull/4123#pullrequestreview-6187578562) - 2026-12-04
 * [Pull Request] [feat(spec-specs,test-forks,test-types,tests): move the EIP-8141 PROOF frame mode to 3](https://github.com/ethereum/execution-specs/pull/4125) - 2026-12-04
 * [Commit] [feat(spec-specs,test-types,tests): replace the EIP-8141 signature list with proof frames (#4123)](https://github.com/ethereum/execution-specs/commit/d62ed50ed6ecb6d26e1f918716ca57626b01f81c) - 2026-12-04
+* [Review] [Review on: feat(specs,tests): EIP-8141 - Implement ethereum/EIPs#12848, ethereum/EIPs#12852](https://github.com/ethereum/execution-specs/pull/4141#pullrequestreview-6236988131) - 2026-12-08
+* [Pull Request] [feat(spec-specs,tests): halt a pure-context STATICCALL to ECRECOVER](https://github.com/ethereum/execution-specs/pull/4140) - 2026-12-07
+* [Pull Request] [fix(test-types,test-specs): expect the receipt of the sender's proof frame](https://github.com/ethereum/execution-specs/pull/4139) - 2026-12-07
+* [Review] [Review on: feat(spec-specs,test-forks,test-types,test-client-clis,tests): align EIP-7906/8250/8272 to EIPs#12714@75fa26cc](https://github.com/ethereum/execution-specs/pull/4128#pullrequestreview-6219828168) - 2026-12-07
+* [Review] [Review on: feat(tests): align EIP-8298 tests with the merged text of EIPs#12716](https://github.com/ethereum/execution-specs/pull/4133#pullrequestreview-6218944029) - 2026-12-07
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: set code from the default code in SENDER mode](https://github.com/ethereum/EIPs/pull/12506#pullrequestreview-6020064054) - 2026-11-23
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6147892881) - 2026-12-02
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6167021393) - 2026-12-03
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6175437299) - 2026-12-03
+* [Pull Request] [Update EIP-8141: adopt the EIP-8250 nonce envelope with keys disabled](https://github.com/ethereum/EIPs/pull/12846) - 2026-12-07
 ## Q3 2026
 
 

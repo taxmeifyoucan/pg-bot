@@ -682,6 +682,24 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [docs: update security contact email to lodestar@chainsafe.io](https://github.com/ChainSafe/lodestar/pull/11014) - 2026-12-06
 * [Commit] [docs: update security contact email to lodestar@chainsafe.io (#11014)](https://github.com/ChainSafe/lodestar/commit/fedf68f4767c999ce60087026dc9f34b37755aa2) - 2026-12-07
 * [Commit] [test(sim): abort tracker event streams before stopping nodes (#11004)](https://github.com/ChainSafe/lodestar/commit/3bdcc8717a1bbe093ff1357d9ea41f887da074f2) - 2026-12-06
+* [Pull Request] [fix: use unfiltered block lookup in fork choice onAttestation](https://github.com/ChainSafe/lodestar/pull/11038) - 2026-12-07
+* [Pull Request] [fix: preserve overlapping peer reconnection cooldowns](https://github.com/ChainSafe/lodestar/pull/11045) - 2026-12-07
+* [Review] [Review on: docs(fork-choice): rewrite native fork choice comments for readability](https://github.com/ChainSafe/lodestar/pull/11037#pullrequestreview-6222245642) - 2026-12-07
+* [Review] [Review on: fix(fork-choice): correct checkpoint-sync initialization](https://github.com/ChainSafe/lodestar/pull/10159#pullrequestreview-6231799874) - 2026-12-08
+* [Pull Request] [test: exclude engine capability probes from abort request counts](https://github.com/ChainSafe/lodestar/pull/11047) - 2026-12-07
+* [Review] [Review on: feat: use `engine_getBlobsV4` when the execution client supports it](https://github.com/ChainSafe/lodestar/pull/10700#pullrequestreview-6230298201) - 2026-12-07
+* [Review] [Review on: fix: track peer reconnection cooldown separately from score decay](https://github.com/ChainSafe/lodestar/pull/10978#pullrequestreview-6230647898) - 2026-12-07
+* [Commit] [fix: preserve overlapping peer reconnection cooldowns (#11045)](https://github.com/ChainSafe/lodestar/commit/0200054e6d61f639a22e2b24d9f17ec2794d7f21) - 2026-12-08
+* [Commit] [fix(fork-choice): correct checkpoint-sync initialization (#10159)](https://github.com/ChainSafe/lodestar/commit/4872dd3aa2f872da39c709b44fa0536bce6e7345) - 2026-12-07
+* [Commit] [feat: use `engine_getBlobsV4` when the execution client supports it (#10700)](https://github.com/ChainSafe/lodestar/commit/b60316f91738657409eda838f7ec9497618e43d8) - 2026-12-07
+* [Commit] [fix: advertise custody update slot as `earliest_available_slot` (#10916)](https://github.com/ChainSafe/lodestar/commit/6c84341e73b848da10055cc7a43b7470ebd09990) - 2026-12-07
+* [Commit] [fix: dial outbound peers when below the outbound peers ratio (#10986)](https://github.com/ChainSafe/lodestar/commit/a679d4765cb41c13b5a5a310999b4c4e28d747ad) - 2026-12-07
+* [Commit] [fix: track peer reconnection cooldown separately from score decay (#10978)](https://github.com/ChainSafe/lodestar/commit/bb2481a4ecbc018ab74b736e9c899d1c5fea59e8) - 2026-12-07
+* [Commit] [fix: reject invalid gas limit and builder boost factor values (#10979)](https://github.com/ChainSafe/lodestar/commit/859436e53b4b8dc4ccb3a3d2ca4f94bb61ec8c52) - 2026-12-07
+* [Commit] [fix: decode unscheduled forks in fork schedule api response (#10980)](https://github.com/ChainSafe/lodestar/commit/1a0ebff2e0b44a66e2231404799cb6290d914aae) - 2026-12-07
+* [Commit] [fix: keep dangling parent columns out of the range sync order check (#10981)](https://github.com/ChainSafe/lodestar/commit/4c95c139f14f8fd26467f170d38af3d7dcf6569d) - 2026-12-07
+* [Commit] [fix: use payload status for Gloas checkpoint envelopes and sidecars (#11040)](https://github.com/ChainSafe/lodestar/commit/230543275be22916656a53550757ff66edba3f1b) - 2026-12-07
+* [Commit] [feat: add `payload_status` to debug chain heads (#10501)](https://github.com/ChainSafe/lodestar/commit/5668102535059d7c037a72f79980565d724ef8bd) - 2026-12-07
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -724,6 +742,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Use `get_contribution_due_ms` for the sync contribution deadline](https://github.com/ethereum/consensus-specs/pull/5903#pullrequestreview-6121736612) - 2026-11-30
 * [Commit] [Apply block messages before queued children in comptests (#5873)](https://github.com/ethereum/consensus-specs/commit/9c20be38d8d884bcff8ac0390877cc860eff63fe) - 2026-11-30
 * [Review] [Review on: Skip unknown indices in get_validators_custody_requirement](https://github.com/ethereum/consensus-specs/pull/5918#pullrequestreview-6166361934) - 2026-12-03
+* [Review] [Review on: Build the first Gloas payload on the last Fulu payload](https://github.com/ethereum/consensus-specs/pull/5969#pullrequestreview-6225433333) - 2026-12-07
+* [Pull Request] [Use custody sampling size for custody_columns](https://github.com/ethereum/consensus-specs/pull/5971) - 2026-12-07
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
@@ -797,6 +817,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Pull Request] [clients/lodestar-bn, clients/lodestar-vc: drop flags removed in Lodestar 2.0](https://github.com/ethereum/hive/pull/1670) - 2026-11-22
 * [Review] [Review on: clients/lodestar-bn, clients/lodestar-vc: drop flags removed in Lodestar 2.0](https://github.com/ethereum/hive/pull/1670#pullrequestreview-6053820666) - 2026-11-25
+
+[ethereum/execution-apis](https://github.com/ethereum/execution-apis)
+* [Pull Request] [engine: clarify custodyColumns is the CL custody sampling set](https://github.com/ethereum/execution-apis/pull/1069) - 2026-12-07
+
+[ethpandaops/dora](https://github.com/ethpandaops/dora)
+* [Pull Request] [fix: index hegota-devnet-0 blocks and payloads](https://github.com/ethpandaops/dora/pull/962) - 2026-12-07
 ## Q3 2026
 
 

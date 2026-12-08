@@ -1400,6 +1400,26 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [fix(sync): start a fresh snap sync over once when BAL healing fails (#16661)](https://github.com/NethermindEth/nethermind/commit/0b6c6f804ab5c8e507fff4b3fb5624b5150e6e46) - 2026-12-06
 * [Commit] [perf(snap): copy served access lists only up to the bytes left (#16660)](https://github.com/NethermindEth/nethermind/commit/d6fc5a2fe9d1d24cfdfa26881a323dfcdf158449) - 2026-12-06
 * [Commit] [fix(sync): check a root leaf against the range in snap proofs of absence (#16659)](https://github.com/NethermindEth/nethermind/commit/d46583cab01e26cf7fc38335ca5c79d2477f1e3d) - 2026-12-06
+* [Pull Request] [perf(zkevm): compress both SSZ Merkle blocks in one native call](https://github.com/NethermindEth/nethermind/pull/16725) - 2026-12-07
+* [Pull Request] [perf(sp1): hash each SSZ Merkle pair in one native call](https://github.com/NethermindEth/nethermind/pull/16729) - 2026-12-07
+* [Pull Request] [perf(trie): patch same-width branch children in place in the guest](https://github.com/NethermindEth/nethermind/pull/16740) - 2026-12-07
+* [Pull Request] [perf(zkevm): write the trie node hash straight into its Hash256](https://github.com/NethermindEth/nethermind/pull/16738) - 2026-12-07
+* [Pull Request] [perf(rlp): reuse scalar lengths when encoding accounts](https://github.com/NethermindEth/nethermind/pull/16723) - 2026-12-07
+* [Pull Request] [perf(zkevm): collapse constant-cost additive gas loops](https://github.com/NethermindEth/nethermind/pull/16708) - 2026-12-07
+* [Review] [Review on: perf(zkevm): collapse constant-cost additive gas loops](https://github.com/NethermindEth/nethermind/pull/16708#pullrequestreview-6222620669) - 2026-12-07
+* [Commit] [perf(rlp): reuse scalar lengths when encoding accounts (#16723)](https://github.com/NethermindEth/nethermind/commit/d97ae37de28d9f24f74ac6e981703adc909d404a) - 2026-12-07
+* [Commit] [perf(zkevm): fuse DUPn ISZERO PUSH2 JUMPI into one guest step (#16739)](https://github.com/NethermindEth/nethermind/commit/cacef422913caf5b374d826452eb4c1d9578c8fc) - 2026-12-07
+* [Commit] [perf(zkevm): reuse MSTORE checks when growing memory (#16724)](https://github.com/NethermindEth/nethermind/commit/a3f143e8c07980d2cdfe7721fc45b6f7be4cc144) - 2026-12-07
+* [Commit] [perf(state): skip the guest account deletion pass when there are no deletes (#16722)](https://github.com/NethermindEth/nethermind/commit/c05e44fa827cf0987c4dd079840f8cd5bc0c8664) - 2026-12-07
+* [Commit] [perf(zkevm): preselect cached handlers from opcode pairs (#16719)](https://github.com/NethermindEth/nethermind/commit/bef8a9f9edd05479bee7da5b934a05701cef1b41) - 2026-12-07
+* [Commit] [perf(zkevm): store address and slot hash seeds inline (#16715)](https://github.com/NethermindEth/nethermind/commit/3fb1e38c3d15ea7913218b0eff3e16d10e27d27a) - 2026-12-07
+* [Commit] [perf(trie): compare full witness branch prefixes directly (#16714)](https://github.com/NethermindEth/nethermind/commit/94d92be2863042e7a4e2a8b9b9506a6b3de1d854) - 2026-12-07
+* [Commit] [perf(zkevm): run Airbender precompile calls in the caller (#16712)](https://github.com/NethermindEth/nethermind/commit/15d629d54403d646b361c3608f0b59f0ce6bf6cf) - 2026-12-07
+* [Commit] [perf(zkevm): collapse constant-cost additive gas loops (#16708)](https://github.com/NethermindEth/nethermind/commit/75fb9fd80694ad494162820ce17d3c5eeae19a52) - 2026-12-07
+* [Commit] [perf(trie): streamline dirty leaf encoding and old RLP return (#16721)](https://github.com/NethermindEth/nethermind/commit/70a65e495befa6be5a9cac1d6500f003835ac958) - 2026-12-07
+* [Commit] [perf(zkevm): fill the compact SP1 dispatch table in doubling copies (#16713)](https://github.com/NethermindEth/nethermind/commit/06af528bf458e4f5e25b7f6fce3dfaccb48c5631) - 2026-12-07
+* [Commit] [perf(zisk): run a third RyuJIT optimization pass (#16718)](https://github.com/NethermindEth/nethermind/commit/9479f5b25b8870434948682bc137cad174ce1591) - 2026-12-07
+* [Commit] [perf(ssz): use the in-place Merkle tree loop on OpenVM (#16710)](https://github.com/NethermindEth/nethermind/commit/a4b36ab437ea16f4cab68c2f8b7fa4c74ff6732f) - 2026-12-07
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02
@@ -1488,6 +1508,7 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Pull Request] [perf(jit): elide narrowing casts on RV64 shift counts](https://github.com/NethermindEth/dotnet-riscv/pull/48) - 2026-11-26
 * [Pull Request] [fixup/11/riscv32: ZisK inline calls, library-routine kill sets, immediate DMA copy lengths, no GS cookie](https://github.com/NethermindEth/dotnet-riscv/pull/49) - 2026-12-02
 * [Commit] [fixup/11/riscv32: operands of ZisK sequences, precompiles and DMA copies in any register; leaf methods with integer intrinsics](https://github.com/NethermindEth/dotnet-riscv/commit/57e1436b2f4399937963a0c84e7f336332a4b3e5) - 2026-12-03
+* [Pull Request] [fixup/11/riscv32: emit ZisK two-operand precompiles in place](https://github.com/NethermindEth/dotnet-riscv/pull/50) - 2026-12-07
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255) - 2026-10-05
 * [Commit] [Update Nethermind contributors with GitHub links](https://github.com/ethereum/pm/commit/722f11b2ec53da6bb53b83f0a39663f9ff581612) - 2026-10-05

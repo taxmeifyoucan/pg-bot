@@ -355,6 +355,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Commit] [Drop REST headers set after an async response ended (#11805)](https://github.com/Consensys-Incorporated/teku/commit/a14720cbee53457e89ea0644acc8f6aaaddc2d5d) - 2026-12-06
 * [Commit] [Check MAX_TRANSACTIONS_BYTES_PER_INCLUSION_LIST against the pinned spec (#11913)](https://github.com/Consensys-Incorporated/teku/commit/c09ddbf6409df0c86ae72971bbe39c4e58904817) - 2026-12-06
 * [Commit] [Complete verified signature batches in one completion task (#11817)](https://github.com/Consensys-Incorporated/teku/commit/0d24a68a96528608eaa3abbfb1647c0361e6e5ee) - 2026-12-06
+* [Pull Request] [Implement EIP-8015 in Heze for hegota-devnet-0](https://github.com/Consensys-Incorporated/teku/pull/11926) - 2026-12-08
+* [Review] [Review on: Apply released pending attestations to fork choice in batches](https://github.com/Consensys-Incorporated/teku/pull/11761#pullrequestreview-6233564297) - 2026-12-08
+* [Review] [Review on: Drop unmatched envelopes by range](https://github.com/Consensys-Incorporated/teku/pull/11917#pullrequestreview-6231323999) - 2026-12-07
+* [Review] [Review on: Improve peer scoring in multipeer sync](https://github.com/Consensys-Incorporated/teku/pull/11920#pullrequestreview-6231353067) - 2026-12-07
+* [Issue] [hegota-devnet-0 spec](https://github.com/Consensys-Incorporated/teku/issues/11925) - 2026-12-08
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

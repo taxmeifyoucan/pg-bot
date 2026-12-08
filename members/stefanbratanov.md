@@ -69,6 +69,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Review] [Review on: Hash rebuilt state diff supernodes in parallel before the root check](https://github.com/Consensys-Incorporated/teku/pull/11880#pullrequestreview-6192415901) - 2026-12-04
 * [Pull Request] [Refresh scoring for all gossip topics so it follows fork digest changes](https://github.com/Consensys-Incorporated/teku/pull/11881) - 2026-12-04
 * [Commit] [Score invalid messages on every gossip topic (#11835)](https://github.com/Consensys-Incorporated/teku/commit/6bdbe5ba7e9483cfc28e1fa39f57d83c57b6ba2f) - 2026-12-04
+* [Pull Request] [Refresh the cached validator indices on every lookup](https://github.com/Consensys-Incorporated/teku/pull/11922) - 2026-12-07
+* [Review] [Review on: Return JSON errors instead of 500 on octet-stream-default endpoints](https://github.com/Consensys-Incorporated/teku/pull/11799#pullrequestreview-6225983726) - 2026-12-07
+* [Pull Request] [Limit the size of builder API responses and time out Gloas builder bids](https://github.com/Consensys-Incorporated/teku/pull/11813) - 2026-12-07
+* [Review] [Review on: Limit the size of builder API responses and time out Gloas builder bids](https://github.com/Consensys-Incorporated/teku/pull/11813#pullrequestreview-6220322502) - 2026-12-07
+* [Commit] [Refresh scoring for all gossip topics so it follows fork digest changes (#11881)](https://github.com/Consensys-Incorporated/teku/commit/962510314bb7e70b1eea504357f2dd81dd45d812) - 2026-12-07
+* [Commit] [Limit the size of builder API responses and time out Gloas builder bids (#11813)](https://github.com/Consensys-Incorporated/teku/commit/cd26b4f778877bd2df795c62fa86a9cd7ec6c65f) - 2026-12-07
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

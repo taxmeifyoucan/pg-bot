@@ -49,6 +49,9 @@ Team: Geth
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6183760104) - 2026-12-04
 * [Review] [Review on: Add EIP: Precompiles for SLH-DSA Verification](https://github.com/ethereum/EIPs/pull/12812#pullrequestreview-6203691851) - 2026-12-05
 * [Commit] [Update EIP-7906: Add `PROOF` frame mode (#12714)](https://github.com/ethereum/EIPs/commit/7188434ff8a816c192663fb8b150ae344ad52fa3) - 2026-12-05
+* [Review] [Review on: Update EIP-8141, EIP-7851: add a set-delegate operation to the defaul…](https://github.com/ethereum/EIPs/pull/12853#pullrequestreview-6228156637) - 2026-12-07
+* [Review] [Review on: Update EIP-8141: reserve nonce_keys in the payload](https://github.com/ethereum/EIPs/pull/12852#pullrequestreview-6226677076) - 2026-12-07
+* [Review] [Review on: Update EIP-8141: Remove PROOF_COMMIT_FLAG](https://github.com/ethereum/EIPs/pull/12848#pullrequestreview-6226664974) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 

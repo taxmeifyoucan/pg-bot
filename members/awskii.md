@@ -933,6 +933,30 @@ Team: Erigon
 * [Issue] [cl/phase1/network/gossip: a service registered after the first fork-check tick never joins the new fork digest](https://github.com/erigontech/erigon/issues/27401) - 2026-12-06
 * [Issue] [cl/persistence: a corrupt dump in a frozen state segment shadows the row a replay rebuilds](https://github.com/erigontech/erigon/issues/27396) - 2026-12-06
 * [Commit] [db/state: pair history-only merges with their inverted index (#27306)](https://github.com/erigontech/erigon/commit/954c557aa89cde9c2a644e7c6df95213f8b290ce) - 2026-12-06
+* [Review] [Review on: cl/phase1/stages: keep going when the finalized-state save fails at startup](https://github.com/erigontech/erigon/pull/27412#pullrequestreview-6237435362) - 2026-12-08
+* [Review] [Review on: db/kv/rawdbv3: FindBlockNum allocates no seek key per search step](https://github.com/erigontech/erigon/pull/27434#pullrequestreview-6234667778) - 2026-12-08
+* [Pull Request] [execution/exec, execution/vm: warm pending txs with their own gas](https://github.com/erigontech/erigon/pull/27501) - 2026-12-07
+* [Review] [Review on: db/downloader: create metainfo in one place with 16 MiB pieces](https://github.com/erigontech/erigon/pull/27518#pullrequestreview-6236524476) - 2026-12-08
+* [Pull Request] [[r3.9] cl/phase1/network/services, cl/phase1/network/gossip: ban the sender when a replayed attestation is rejected](https://github.com/erigontech/erigon/pull/27493) - 2026-12-07
+* [Review] [Review on: [r3.9] cl/phase1/network/services, cl/phase1/network/gossip: ban the sender when a replayed attestation is rejected](https://github.com/erigontech/erigon/pull/27493#pullrequestreview-6236485529) - 2026-12-08
+* [Pull Request] [[r3.9] cl/phase1/network/services: count a signer's pending envelopes from the queue](https://github.com/erigontech/erigon/pull/27492) - 2026-12-07
+* [Pull Request] [[r3.9] cl/phase1/stages: keep going when the finalized-state save fails at startup](https://github.com/erigontech/erigon/pull/27494) - 2026-12-07
+* [Pull Request] [debug.Dockerfile, docs: name Go 1.27, as go.mod requires](https://github.com/erigontech/erigon/pull/27525) - 2026-12-08
+* [Review] [Review on: execution/vm: mark every CALL target, keep the memo's off flag inside](https://github.com/erigontech/erigon/pull/27520#pullrequestreview-6234731238) - 2026-12-08
+* [Pull Request] [ci: add consume-wirex to the daily hive run](https://github.com/erigontech/erigon/pull/26352) - 2026-12-08
+* [Pull Request] [txnprovider/txpool: refresh only queued senders admitted since the last block](https://github.com/erigontech/erigon/pull/27509) - 2026-12-07
+* [Issue] [cl/beacon/handler: historical validator routes answer 500 while the validator table replays](https://github.com/erigontech/erigon/issues/27491) - 2026-12-07
+* [Issue] [cl/antiquary: a retry after a failed first IncrementBeaconState loses the filled validator rows](https://github.com/erigontech/erigon/issues/27490) - 2026-12-07
+* [Commit] [cl/beacon/handler, cl/validator: target committee count for subnets (#27138)](https://github.com/erigontech/erigon/commit/acaac1571d5b3b1988f269b3b57357ad6b930f45) - 2026-12-08
+* [Commit] [cl/beacon/handler: serve attester duties through a chain stall (#27137)](https://github.com/erigontech/erigon/commit/f35284550da078a5e371abc602ddf5b849e2a6a2) - 2026-12-08
+* [Commit] [cl/beacon/handler: serve proposer duties through a chain stall (#27136)](https://github.com/erigontech/erigon/commit/9027156f897a02b005edfa4b1751640fcb5f58d6) - 2026-12-08
+* [Commit] [cl/phase1/network/services: accept attestations for stall epochs (#27135)](https://github.com/erigontech/erigon/commit/1591702afdc6b3ade34ea4e4aab04dbdf628b4d8) - 2026-12-08
+* [Commit] [ci: add consume-wirex to the daily hive run (#26352)](https://github.com/erigontech/erigon/commit/016048a07b3cbad3d17394693d3556ccd26074f9) - 2026-12-08
+* [Commit] [txnprovider/txpool: refresh only queued senders admitted since the last block (#27509)](https://github.com/erigontech/erigon/commit/7d141eaf0f1f24e8448acddd5ff6c8cb178a5412) - 2026-12-08
+* [Commit] [cl/phase1/stages: test that DownloadHistoricalBlocks saves the finalized state (#27511)](https://github.com/erigontech/erigon/commit/35f1225dd9894dc7e6d55939c9ee0b11884ff764) - 2026-12-08
+* [Commit] [cl/phase1: keep attestation gossip open during a chain stall (#27134)](https://github.com/erigontech/erigon/commit/08b298b5e0438d95bc44787fb2d20276d110063d) - 2026-12-08
+* [Commit] [cl/phase1/network/gossip: copy late topics to the upcoming fork digest (#27336)](https://github.com/erigontech/erigon/commit/9f57859ea529046fb0f8548ed374309af29b1d70) - 2026-12-08
+* [Commit] [rpc/ethapi, rpc/jsonrpc: reject a block override number above 64 bits in eth_callMany and debug_traceCallMany (#27498)](https://github.com/erigontech/erigon/commit/05fdcd607bc2266220e629f1b218666a3787b295) - 2026-12-07
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

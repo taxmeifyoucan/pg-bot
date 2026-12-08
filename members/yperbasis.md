@@ -555,6 +555,20 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [txpool: update EIP-8151 for Bogota devnet-3 (#27286)](https://github.com/erigontech/erigon/commit/46f7185138015f817ddc9f54a17a302bdaae27f8) - 2026-12-04
 * [Commit] [common/mmap, db: avoid flushing snapshot scratch files on Windows (#27341)](https://github.com/erigontech/erigon/commit/c39315fc179a1f5adb78e8573ee863891b2dbc4c) - 2026-12-05
 * [Commit] [execution: cover EIP-7906 keyed nonce traces for Bogota devnet-3 (#27324)](https://github.com/erigontech/erigon/commit/528ba780e574121d718ab789e3d2eadb6b7d8a6c) - 2026-12-05
+* [Pull Request] [execution, txpool: remove the EIP-8272 recent-root pool policy](https://github.com/erigontech/erigon/pull/27516) - 2026-12-07
+* [Review] [Review on: execution, txpool: remove the EIP-8272 recent-root pool policy](https://github.com/erigontech/erigon/pull/27516#pullrequestreview-6237584423) - 2026-12-08
+* [Review] [Review on: txpool: apply remote sender penalties in batch order](https://github.com/erigontech/erigon/pull/26891#pullrequestreview-6220593631) - 2026-12-07
+* [Pull Request] [execution/stagedsync: check BAL nonce changes before retrying a transaction](https://github.com/erigontech/erigon/pull/27515) - 2026-12-07
+* [Review] [Review on: execution/vm: defer SETCODEFROM code writes (EIP-8298)](https://github.com/erigontech/erigon/pull/27500#pullrequestreview-6236940529) - 2026-12-08
+* [Pull Request] [cl: check by-range slots and advance forward sync on accepted blocks](https://github.com/erigontech/erigon/pull/27510) - 2026-12-07
+* [Issue] [txpool: test that a head change discards an in-flight frame revalidation result](https://github.com/erigontech/erigon/issues/27540) - 2026-12-08
+* [Issue] [execution/protocol: test rejection of malformed expiry frames](https://github.com/erigontech/erigon/issues/27539) - 2026-12-08
+* [Issue] [trie: BuildTrieFromWitness loses the root of a fully blinded trie](https://github.com/erigontech/erigon/issues/27514) - 2026-12-07
+* [Issue] [integration: receipt reset can leave an empty snapshot when a build is in flight](https://github.com/erigontech/erigon/issues/27507) - 2026-12-07
+* [Issue] [engineapi: forkchoice retries can miss the confirmed ancestor of a rejected batch](https://github.com/erigontech/erigon/issues/27487) - 2026-12-07
+* [Commit] [trie, types: remove GenStructStep and specialize list hashing (#27495)](https://github.com/erigontech/erigon/commit/747bece2104997fccf393857af3d05341203027d) - 2026-12-08
+* [Commit] [db/state/changeset: update undo data for selected state domains (#27374)](https://github.com/erigontech/erigon/commit/2f4b45cea2684c0d3fb7b4469d07dd18e33b8d41) - 2026-12-07
+* [Commit] [txpool: retry deferred SetCode and blob inputs before applying sender penalties (#27079)](https://github.com/erigontech/erigon/commit/5c207e7656a23997b5799cc2c0d831c801f52435) - 2026-12-07
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

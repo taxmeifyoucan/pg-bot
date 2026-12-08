@@ -39,6 +39,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Ajimm
 * [Review] [Review on: Update ssz_types and use 0-limit list for Gloas deposits](https://github.com/sigp/lighthouse/pull/10637#pullrequestreview-6051284343) - 2026-11-25
 * [Review] [Review on: Fix flaky `test_tcp_blocks_by_range_over_limit`](https://github.com/sigp/lighthouse/pull/10650#pullrequestreview-6049495029) - 2026-11-25
 * [Pull Request] [Fix proposer preferences not reaching peers before the Gloas fork](https://github.com/sigp/lighthouse/pull/10769) - 2026-12-07
+* [Review] [Review on: Publish block columns only after the block passes gossip checks](https://github.com/sigp/lighthouse/pull/10735#pullrequestreview-6233792066) - 2026-12-08
+* [Pull Request] [Bump serde_json for cargo audit failure](https://github.com/sigp/lighthouse/pull/10773) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Remove Jimmy](https://github.com/protocolguild/documentation/pull/560) - 2026-10-06
 

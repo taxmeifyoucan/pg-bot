@@ -280,6 +280,13 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [qa: run the mainnet RPC integration tests on a disposable reference copy (#27415)](https://github.com/erigontech/erigon/commit/50a73b8c00f0884c493f2a3194151c1a517da56c) - 2026-12-07
 * [Commit] [docs: align the debug_* page with the code (#27426)](https://github.com/erigontech/erigon/commit/3cc0e16e56264eddef7100008a8594786366b354) - 2026-12-07
 * [Commit] [rpc/jsonrpc: reject unknown members in the trace_call override wrapper (#27205)](https://github.com/erigontech/erigon/commit/cea72bb08d2ddee38e56854f74e1a1dc8b8fc8bb) - 2026-12-06
+* [Review] [Review on: rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded](https://github.com/erigontech/erigon/pull/27379#pullrequestreview-6236140449) - 2026-12-08
+* [Pull Request] [rpc/jsonrpc: hash a block's txns in one batch for ots_getBlockTransactions](https://github.com/erigontech/erigon/pull/27533) - 2026-12-08
+* [Commit] [rpc/jsonrpc: run trace_block rewards in the overridden block context (#27232)](https://github.com/erigontech/erigon/commit/c2fd25451fcc992781e380316a9066a76c747d39) - 2026-12-08
+* [Commit] [qa: run the Gnosis RPC integration tests on a disposable reference copy (#27513)](https://github.com/erigontech/erigon/commit/0ce8fb2531528fb9db5c678ae06eb91bb62f928d) - 2026-12-08
+* [Commit] [docs: align the trace_* page with the code (#27425)](https://github.com/erigontech/erigon/commit/64d21e324847d66e804cbfcad0d07c057bfb14e3) - 2026-12-07
+* [Commit] [common/concurrent: skip a fresh value in CachedValue.Go (#27413)](https://github.com/erigontech/erigon/commit/040e4df6a3f03de344ba5d43d14b6cf8ff6764c0) - 2026-12-07
+* [Commit] [rpc/jsonrpc: reject unknown members in the tracerConfig of trace_* methods (#27427)](https://github.com/erigontech/erigon/commit/fc403b417c56cf633304858306ffb0e4f2d11376) - 2026-12-07
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -389,6 +396,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data](https://github.com/erigontech/rpc-tests/pull/673) - 2026-12-04
 * [Commit] [integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data (#673)](https://github.com/erigontech/rpc-tests/commit/c38166d06eefebdf796b0feb93f334906cc101c1) - 2026-12-04
 * [Pull Request] [rpc_perf: keep the eth_subscribe measures when the node fails a check request](https://github.com/erigontech/rpc-tests/pull/674) - 2026-12-06
+* [Commit] [rpc_perf: keep the eth_subscribe measures when the node fails a check request (#674)](https://github.com/erigontech/rpc-tests/commit/2b3f4c486af41a479f4bd1d4244ddb0b03c966a6) - 2026-12-08
 ## Q3 2026
 
 

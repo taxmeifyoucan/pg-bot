@@ -946,6 +946,11 @@ Team: Reth
 * [Review] [Review on: perf(rpc): bound fee history decoding](https://github.com/paradigmxyz/reth/pull/28989#pullrequestreview-6210301971) - 2026-12-06
 * [Review] [Review on: fix(rpc): bound log filter cardinality](https://github.com/paradigmxyz/reth/pull/28985#pullrequestreview-6210304978) - 2026-12-06
 * [Review] [Review on: fix(txpool): avoid rejected subscription leaks](https://github.com/paradigmxyz/reth/pull/28988#pullrequestreview-6210257103) - 2026-12-06
+* [Review] [Review on: fix(eth-wire): treat oversized eth frames as a breach](https://github.com/paradigmxyz/reth/pull/29068#pullrequestreview-6237540379) - 2026-12-08
+* [Review] [Review on: feat(concurrency): support async deterministic replay](https://github.com/paradigmxyz/reth/pull/28937#pullrequestreview-6222498550) - 2026-12-07
+* [Pull Request] [perf(storage): reuse overlay storage cursors](https://github.com/paradigmxyz/reth/pull/29033) - 2026-12-07
+* [Review] [Review on: fix(cli): wait for runtime shutdown in blocking commands](https://github.com/paradigmxyz/reth/pull/29012#pullrequestreview-6223770798) - 2026-12-07
+* [Review] [Review on: chore: bump version to 2.12.0](https://github.com/paradigmxyz/reth/pull/29045#pullrequestreview-6223243143) - 2026-12-07
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

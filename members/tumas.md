@@ -103,6 +103,8 @@ Team: Grandine
 * [Review] [Review on: Process large HTTP API bodies in `tokio::task::block_in_place`](https://github.com/grandinetech/grandine/pull/1088#pullrequestreview-6149766924) - 2026-12-02
 * [Review] [Review on: Skip waiting for late blocks for attest duty at first epoch slot](https://github.com/grandinetech/grandine/pull/1103#pullrequestreview-6168319515) - 2026-12-03
 * [Review] [Review on: Check the genesis block root during back-sync](https://github.com/grandinetech/grandine/pull/1102#pullrequestreview-6168592608) - 2026-12-03
+* [Review] [Review on: Fix flaky eth2_libp2p test](https://github.com/grandinetech/grandine/pull/1120#pullrequestreview-6224789883) - 2026-12-07
+* [Commit] [Find states in empty slots by state root](https://github.com/grandinetech/grandine/commit/41c3c6c912c7c3831a5562ffce67ac44e6e703f9) - 2026-12-07
 ## Q3 2026
 
 

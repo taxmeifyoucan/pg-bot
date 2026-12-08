@@ -100,6 +100,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [feat: update pq telemetry to eth.telemetry/0.6](https://github.com/ChainSafe/lodestar/pull/10991) - 2026-12-05
 * [Pull Request] [fix: follow the WOOF dissemination rules for push, announce and request](https://github.com/ChainSafe/lodestar/pull/11002) - 2026-12-05
 * [Review] [Review on: refactor: simplify voluntary exit validation after EIP-8282](https://github.com/ChainSafe/lodestar/pull/10997#pullrequestreview-6205487895) - 2026-12-05
+* [Review] [Review on: feat(pq): wire waggle/WOOF paths into PQ telemetry](https://github.com/ChainSafe/lodestar/pull/11048#pullrequestreview-6235962061) - 2026-12-08
+* [Review] [Review on: fix: preserve overlapping peer reconnection cooldowns](https://github.com/ChainSafe/lodestar/pull/11045#pullrequestreview-6234341841) - 2026-12-08
+* [Review] [Review on: fix: delay rate limited reqresp requests instead of banning the peer](https://github.com/ChainSafe/lodestar/pull/10967#pullrequestreview-6228644065) - 2026-12-07
+* [Review] [Review on: fix: persist metadata seq number across restarts](https://github.com/ChainSafe/lodestar/pull/10968#pullrequestreview-6229142921) - 2026-12-07
+* [Review] [Review on: feat: use `engine_getBlobsV4` when the execution client supports it](https://github.com/ChainSafe/lodestar/pull/10700#pullrequestreview-6229304685) - 2026-12-07
+* [Review] [Review on: fix: track peer reconnection cooldown separately from score decay](https://github.com/ChainSafe/lodestar/pull/10978#pullrequestreview-6229407858) - 2026-12-07
+* [Pull Request] [fix(pq): do not subscribe to all attestation subnets before a pq proposal](https://github.com/ChainSafe/lodestar/pull/11044) - 2026-12-07
+* [Review] [Review on: feat: implement EIP-8483 post-quantum registration in heze](https://github.com/ChainSafe/lodestar/pull/11005#pullrequestreview-6229200707) - 2026-12-07
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

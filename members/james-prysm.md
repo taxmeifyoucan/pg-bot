@@ -102,6 +102,11 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Pull Request] [fix queued PTC votes applied after their  slot](https://github.com/OffchainLabs/prysm/pull/18002) - 2026-12-04
 * [Pull Request] [clear cache from backfill for disconnected peers](https://github.com/OffchainLabs/prysm/pull/18001) - 2026-12-04
 * [Commit] [fixing constant for KZG cell proof SSZ list limit (#17986)](https://github.com/OffchainLabs/prysm/commit/de81c7c8a11145e20048f9c1ebb38e43c3a9bf6e) - 2026-12-04
+* [Pull Request] [add TODO for debug beacon api change](https://github.com/OffchainLabs/prysm/pull/18027) - 2026-12-07
+* [Pull Request] [only take the first vote for payload attestations from the validator](https://github.com/OffchainLabs/prysm/pull/18026) - 2026-12-07
+* [Review] [Review on: Update changelog for v7.4.0](https://github.com/OffchainLabs/prysm/pull/18025#pullrequestreview-6228478261) - 2026-12-07
+* [Pull Request] [make sure counts are distinct for data column fetching](https://github.com/OffchainLabs/prysm/pull/18022) - 2026-12-07
+* [Commit] [clear cache from backfill for disconnected peers (#18001)](https://github.com/OffchainLabs/prysm/commit/58d1dfa8e3b78a3ffe65b82600b4d9f26eed1ce0) - 2026-12-07
 ## Q3 2026
 
 

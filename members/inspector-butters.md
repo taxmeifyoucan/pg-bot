@@ -53,6 +53,7 @@ Github: [@inspector-butters](https://github.com/inspector-butters)
 * [Commit] [Metrics for archive node and backfill progress (#17891)](https://github.com/OffchainLabs/prysm/commit/ce8c95aabdd286ed53afc1c82375acacc23e7f95) - 2026-11-19
 * [Commit] [add stategen metrics (#17892)](https://github.com/OffchainLabs/prysm/commit/fdaa1790d9a0898a86bc320aaf07c0bb25d8970f) - 2026-11-19
 * [Commit] [Keep cached LC updates when migration to cold storage fails (#17883)](https://github.com/OffchainLabs/prysm/commit/739b94b5b489add674ff897153d3710f201b65dc) - 2026-12-03
+* [Review] [Review on: Update changelog for v7.4.0](https://github.com/OffchainLabs/prysm/pull/18025#pullrequestreview-6228343298) - 2026-12-07
 ## Q3 2026
 
 

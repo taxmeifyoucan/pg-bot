@@ -201,6 +201,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: hiveproxy: probe client readiness at shorter intervals](https://github.com/ethereum/hive/pull/1627#pullrequestreview-5620432960) - 2026-10-22
 * [Review] [Review on: clients/nimbus-el: map HIVE_SYNC_LOOP_INTERVAL_MS to the beacon sync loop interval](https://github.com/ethereum/hive/pull/1635#pullrequestreview-5612593887) - 2026-10-22
 * [Review] [Review on: cmd/hiveview, cmd/hq: add run end time to listing](https://github.com/ethereum/hive/pull/1634#pullrequestreview-5612307956) - 2026-10-22
+* [Pull Request] [clients/erigon: bump Go builder image to 1.26.8](https://github.com/ethereum/hive/pull/1645) - 2026-12-07
+* [Commit] [clients/erigon: bump Go builder image to 1.26.8 (#1645)](https://github.com/ethereum/hive/commit/fcf3484528038efe5013ac1affb9a44f12dd7265) - 2026-12-07
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [chore(hive): regenerate no_sim_build.diff for hive's simulator build configs](https://github.com/paradigmxyz/reth/pull/28020) - 2026-10-19
 * [Pull Request] [chore(hive): run the eels simulators from the published execution-specs images](https://github.com/paradigmxyz/reth/pull/28021) - 2026-10-19

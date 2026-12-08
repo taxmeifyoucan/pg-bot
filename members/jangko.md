@@ -99,6 +99,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Commit] [Remove txpool flags (#5263)](https://github.com/status-im/nimbus-eth1/commit/e4fd164541ba625f28e7307b9fd00f6430cc7b93) - 2026-12-06
 * [Pull Request] [Enable EEST post Bogota blob schedule tests](https://github.com/status-im/nimbus-eth1/pull/5266) - 2026-12-07
 * [Commit] [bogota devnet 2 (#5265)](https://github.com/status-im/nimbus-eth1/commit/e42269bfd1c6032233634a23b269af1412d91608) - 2026-12-06
+* [Commit] [Enable EEST post Bogota blob schedule tests (#5266)](https://github.com/status-im/nimbus-eth1/commit/b7e831dea01bd8776af5c851abacac8dbfaa814b) - 2026-12-07
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

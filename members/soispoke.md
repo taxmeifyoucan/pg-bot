@@ -33,6 +33,12 @@ Team: [ethresearch](https://ethresear.ch/u/soispoke/summary/)
 * [Commit] [Update EIP-8369: Use EIP-8141's fee check for Profile 2](https://github.com/ethereum/EIPs/commit/97dfa8bcae395f6c2344cb945a7ef73171980939) - 2026-11-28
 * [Commit] [Update EIP-8250: Use EIP-8141's fee fields in the payload example](https://github.com/ethereum/EIPs/commit/247fb3ff622b0f7b652bdfcb8d58d20170b51e89) - 2026-11-28
 * [Commit] [Update EIP-7805: Skip IL transactions that don't fit by size](https://github.com/ethereum/EIPs/commit/fa75b0dd6ddc156bc9dddccd1ff21d2cbb703fac) - 2026-12-02
+* [Pull Request] [Update EIP-8250: build on EIP-8141's nonce_keys field](https://github.com/ethereum/EIPs/pull/12855) - 2026-12-07
+* [Pull Request] [Update EIP-8141: Reject a msg that is zero mod the curve order](https://github.com/ethereum/EIPs/pull/12851) - 2026-12-07
+* [Pull Request] [Update EIP-8141: reserve nonce_keys in the payload](https://github.com/ethereum/EIPs/pull/12852) - 2026-12-07
+* [Pull Request] [Update EIP-8141: Remove PROOF_COMMIT_FLAG](https://github.com/ethereum/EIPs/pull/12848) - 2026-12-07
+* [Commit] [Update EIP-8141: reserve nonce_keys in the payload (#12852)](https://github.com/ethereum/EIPs/commit/d44d2fd4d748a6b5620529e377349d865e9fc7f0) - 2026-12-07
+* [Commit] [Update EIP-8141: Remove PROOF_COMMIT_FLAG (#12848)](https://github.com/ethereum/EIPs/commit/6eb8de50116f976c10c943acf149802e95592834) - 2026-12-07
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6090177944) - 2026-11-27
 

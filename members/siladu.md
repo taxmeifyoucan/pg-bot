@@ -28,6 +28,10 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Asi
 * [Review] [Review on: Add 26.11.1 changelog section for the Base64 intrinsic hotfix](https://github.com/besu-eth/besu/pull/11996#pullrequestreview-5948393192) - 2026-11-17
 * [Review] [Review on: Update Docker base images to resolve CVE-2026-114938](https://github.com/besu-eth/besu/pull/12022#pullrequestreview-6016243494) - 2026-11-23
 * [Review] [Review on: Add AGENTS.md and spec reference and evidence sections to the PR template](https://github.com/besu-eth/besu/pull/12140#pullrequestreview-6205860102) - 2026-12-05
+* [Review] [Review on: Add jmhJvmArgs property to pass extra JVM args to JMH forks](https://github.com/besu-eth/besu/pull/12217#pullrequestreview-6235617933) - 2026-12-08
+* [Pull Request] [EIP-8141: Tell frame transactions apart by hash in equals and hashCode](https://github.com/besu-eth/besu/pull/12212) - 2026-12-07
+* [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6229387504) - 2026-12-07
+* [Pull Request] [Keep QBFT and IBFT 2.0 proposals within the devp2p message size](https://github.com/besu-eth/besu/pull/12214) - 2026-12-08
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557) - 2026-10-04
 ## Q3 2026

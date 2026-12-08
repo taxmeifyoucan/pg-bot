@@ -112,6 +112,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: Run docker workflows on ubuntu-latest](https://github.com/besu-eth/besu/pull/12118#pullrequestreview-6175190238) - 2026-12-03
 * [Pull Request] [EIP-8298: Defer SETCODEFROM writes and adopt only from own code](https://github.com/besu-eth/besu/pull/12180) - 2026-12-04
 * [Issue] [EIP-8298: deferred SETCODEFROM and own-code check for bogota-devnet-3](https://github.com/besu-eth/besu/issues/12181) - 2026-12-04
+* [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6226725950) - 2026-12-07
+* [Pull Request] [EIP-8483: Collect PQ registration requests in Bogota](https://github.com/besu-eth/besu/pull/12211) - 2026-12-07
+* [Review] [Review on: Bogota devnet 3 proof frame](https://github.com/besu-eth/besu/pull/12109#pullrequestreview-6227724714) - 2026-12-07
+* [Pull Request] [EIP-8253: Remove the zero-nonce storage account bump for bogota-devnet-3](https://github.com/besu-eth/besu/pull/12205) - 2026-12-07
+* [Pull Request] [EIP-4758: Remove SENDALL from Bogota for bogota-devnet-3](https://github.com/besu-eth/besu/pull/12204) - 2026-12-07
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

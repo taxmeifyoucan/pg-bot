@@ -514,6 +514,21 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: ci(release): publish the light client image with each Nethermind release](https://github.com/NethermindEth/nethermind/pull/16644#pullrequestreview-6190296727) - 2026-12-04
 * [Review] [Review on: perf(bal): encode an account that was only touched without sizing or sorting its lists](https://github.com/NethermindEth/nethermind/pull/16621#pullrequestreview-6187344568) - 2026-12-04
 * [Commit] [fix(rpc): resolve an overridden precompile without recording an account access (#16637)](https://github.com/NethermindEth/nethermind/commit/cee21f525b448299745b70164614be443200c615) - 2026-12-04
+* [Review] [Review on: perf(network): reject p2p messages by id and size before decompressing](https://github.com/NethermindEth/nethermind/pull/16747#pullrequestreview-6237329494) - 2026-12-08
+* [Review] [Review on: Route the genesis bogotaTime label to the bogota-devnet fork](https://github.com/NethermindEth/nethermind/pull/16730#pullrequestreview-6224604210) - 2026-12-07
+* [Review] [Review on: fix(core): compute EIP-1559 fee delta without wrapping the product](https://github.com/NethermindEth/nethermind/pull/16693#pullrequestreview-6223521509) - 2026-12-07
+* [Review] [Review on: perf(zkevm): compress both SSZ Merkle blocks in one native call](https://github.com/NethermindEth/nethermind/pull/16725#pullrequestreview-6237106647) - 2026-12-08
+* [Review] [Review on: perf(sp1): hash each SSZ Merkle pair in one native call](https://github.com/NethermindEth/nethermind/pull/16729#pullrequestreview-6223311547) - 2026-12-07
+* [Review] [Review on: perf(trie): reduce indexed leaf and ZisK child hash work](https://github.com/NethermindEth/nethermind/pull/16709#pullrequestreview-6221060541) - 2026-12-07
+* [Review] [Review on: perf(state): precompute low storage slot keys in zkVM guests](https://github.com/NethermindEth/nethermind/pull/16717#pullrequestreview-6224525427) - 2026-12-07
+* [Review] [Review on: perf(trie): patch same-width branch children in place in the guest](https://github.com/NethermindEth/nethermind/pull/16740#pullrequestreview-6225348826) - 2026-12-07
+* [Review] [Review on: perf(zkevm): write the trie node hash straight into its Hash256](https://github.com/NethermindEth/nethermind/pull/16738#pullrequestreview-6226093919) - 2026-12-07
+* [Review] [Review on: fix(rpc): report eth_simulateV1 gasLimit above long max as -38026](https://github.com/NethermindEth/nethermind/pull/16694#pullrequestreview-6223301398) - 2026-12-07
+* [Review] [Review on: fix(rpc): reject eth_simulateV1 default time that overflows uint64](https://github.com/NethermindEth/nethermind/pull/16692#pullrequestreview-6224553895) - 2026-12-07
+* [Review] [Review on: fix(core): count the first skipped block correctly in ProgressLogger](https://github.com/NethermindEth/nethermind/pull/16696#pullrequestreview-6224569192) - 2026-12-07
+* [Review] [Review on: refactor(network): merge protocol handler RegisterWith into Init](https://github.com/NethermindEth/nethermind/pull/16705#pullrequestreview-6220090704) - 2026-12-07
+* [Review] [Review on: refactor(network): remove dead virtual members from protocol handlers](https://github.com/NethermindEth/nethermind/pull/16704#pullrequestreview-6218707256) - 2026-12-07
+* [Review] [Review on: perf(zkevm): collapse constant-cost additive gas loops](https://github.com/NethermindEth/nethermind/pull/16708#pullrequestreview-6221013224) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

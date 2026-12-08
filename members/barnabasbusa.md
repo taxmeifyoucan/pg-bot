@@ -100,6 +100,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: build(deps): bump the actions group across 1 directory with 7 updates](https://github.com/ethpandaops/dora/pull/943#pullrequestreview-6128255506) - 2026-12-01
 * [Commit] [feat: mark missed slots during upgradoor maintenance as expected downtime (#951)](https://github.com/ethpandaops/dora/commit/d096a3b30cbd1f841d20466014bd354f4185df3d) - 2026-12-01
 * [Commit] [feat: attestation arrivals per epoch and after the attestation deadline (#948)](https://github.com/ethpandaops/dora/commit/39bc49e337361d3a11b179d84b3bbce613bc18bd) - 2026-12-02
+* [Review] [Review on: chore(deps): bump go-eth2-client to master (pq fork types)](https://github.com/ethpandaops/dora/pull/956#pullrequestreview-6235380605) - 2026-12-08
+* [Commit] [feat: fall back to the beacon nodes' single attestation events behind a flag (#947)](https://github.com/ethpandaops/dora/commit/f881eb07f767c8e14a25704d7dbc75f2f2f02f04) - 2026-12-07
+* [Commit] [fix: count head votes against the block at the attestation slot (#953)](https://github.com/ethpandaops/dora/commit/b0622bd508e04aa0bef2a4218a24d337622a1d0c) - 2026-12-07
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392476841) - 2026-10-02
 

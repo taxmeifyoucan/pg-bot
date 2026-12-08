@@ -420,10 +420,23 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Compare eth/69 block range numbers as unsigned](https://github.com/besu-eth/besu/pull/12171#pullrequestreview-6213925077) - 2026-12-06
 * [Review] [Review on: Keep --max-blobs-per-transaction out of block validation](https://github.com/besu-eth/besu/pull/12158#pullrequestreview-6213541640) - 2026-12-06
 * [Review] [Review on: Omit callTracer revertReason for undecodable root CREATE reverts](https://github.com/besu-eth/besu/pull/12172#pullrequestreview-6213303303) - 2026-12-06
+* [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6230240245) - 2026-12-07
+* [Review] [Review on: Follow the e2store record header and skip unknown types in Era1Reader](https://github.com/besu-eth/besu/pull/12142#pullrequestreview-6231732175) - 2026-12-07
+* [Pull Request] [Publish the new chain head only once its block is stored](https://github.com/besu-eth/besu/pull/11896) - 2026-12-08
+* [Pull Request] [Publish a new chain head only after its block is committed](https://github.com/besu-eth/besu/pull/12215) - 2026-12-08
+* [Review] [Review on: Read the eth_simulateV1 difficulty override as a hex quantity](https://github.com/besu-eth/besu/pull/12178#pullrequestreview-6232040181) - 2026-12-08
+* [Review] [Review on: Omit callTracer revertReason for undecodable root CREATE reverts](https://github.com/besu-eth/besu/pull/12172#pullrequestreview-6231560555) - 2026-12-07
+* [Review] [Review on: Omit precompile halt bytes from trace output and revertReason](https://github.com/besu-eth/besu/pull/12048#pullrequestreview-6230731158) - 2026-12-07
+* [Review] [Review on: Always apply the promotion filter when promoting to the prioritized layer](https://github.com/besu-eth/besu/pull/12113#pullrequestreview-6230665675) - 2026-12-07
+* [Review] [Review on: Use the state override balance to cap gas in eth_estimateGas and eth_createAccessList](https://github.com/besu-eth/besu/pull/12168#pullrequestreview-6230476273) - 2026-12-07
+* [Review] [Review on: Remove WithdrawalParameter, use Withdrawal with BesuJsonModule](https://github.com/besu-eth/besu/pull/12203#pullrequestreview-6230209660) - 2026-12-07
+* [Review] [Review on: Upgrade graphql-java to 24.5](https://github.com/besu-eth/besu/pull/12197#pullrequestreview-6230069246) - 2026-12-07
+* [Commit] [Publish the new chain head only once its block is stored (#11896)](https://github.com/besu-eth/besu/commit/be02eb10ca96ed112af9bbe0d08c35df27b8a696) - 2026-12-08
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01
 
+* [Review] [Review on: ci: extend the expiry of the CI test signing key](https://github.com/Consensys-Incorporated/tuweni/pull/82#pullrequestreview-6232887648) - 2026-12-08
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Pull Request] [fix(ci): correct release-branch condition for gradle publish](https://github.com/besu-eth/besu-native/pull/323) - 2026-10-15
 

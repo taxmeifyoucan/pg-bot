@@ -35,6 +35,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AMa
 * [Review] [Review on: Remove dead clause from interchange version check](https://github.com/Consensys-Incorporated/teku/pull/11806#pullrequestreview-6163816910) - 2026-12-03
 * [Commit] [Verify block headers before EL sidecar recovery (#11733)](https://github.com/Consensys-Incorporated/teku/commit/2a50c34d84092dfb3a8b9d5227ba6a3f779b1c67) - 2026-12-04
 * [Pull Request] [Improve ForkChoiceUtil.getAncestors](https://github.com/Consensys-Incorporated/teku/pull/11918) - 2026-12-07
+* [Review] [Review on: Improve ForkChoiceUtil.getAncestors](https://github.com/Consensys-Incorporated/teku/pull/11918#pullrequestreview-6230836825) - 2026-12-07
 ## Q3 2026
 
 

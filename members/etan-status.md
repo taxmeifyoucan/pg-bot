@@ -121,6 +121,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Update EIP-6493: Support Keccak-256 signing hashes](https://github.com/ethereum/EIPs/commit/2349232722d54d6f82db4ac339e05afa93b9aaff) - 2026-12-06
 * [Commit] [Update EIP-6404: Move native SSZ transactions from EIP-6493](https://github.com/ethereum/EIPs/commit/a3b04ff809594e7b451a3f1bad2e875f4431879c) - 2026-12-05
 * [Commit] [Update EIP-8526: Match remerkleable notation and strict compatibility](https://github.com/ethereum/EIPs/commit/4ed6403103781ff0876b220f7aad5fa3e659e32e) - 2026-12-05
+* [Pull Request] [Update EIP-8141: Use SSZ with Keccak-256 tree hashes](https://github.com/ethereum/EIPs/pull/12845) - 2026-12-07
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

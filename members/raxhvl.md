@@ -35,6 +35,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Pull Request] [🏌️perf(tools): Optimize system contract generator](https://github.com/ethereum/execution-specs/pull/4121) - 2026-12-03
 * [Review] [Review on: 🏌️perf(tools): Optimize system contract generator](https://github.com/ethereum/execution-specs/pull/4121#pullrequestreview-6182830649) - 2026-12-04
 * [Commit] [🏌️perf(tools): Optimize system contract generator (#4121)](https://github.com/ethereum/execution-specs/commit/9d6fa0ce143728c18f6792ffd24b0ae324efb064) - 2026-12-07
+* [Pull Request] [🐞 fix(tests): EIP-7768 transaction admission check](https://github.com/ethereum/execution-specs/pull/4142) - 2026-12-08
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8141: Move mode section under Frame definition](https://github.com/ethereum/EIPs/commit/d02998e877c6589597f887df324d550a8e07389a) - 2026-10-22
 

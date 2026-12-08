@@ -134,6 +134,13 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Move EIP-8483 to Heze (#5933)](https://github.com/ethereum/consensus-specs/commit/02c6914d339734be9aacc6c1cb627970b27c4cd4) - 2026-12-05
 * [Review] [Review on: Test attester slashings at the largest target epochs](https://github.com/ethereum/consensus-specs/pull/5965#pullrequestreview-6212361630) - 2026-12-06
 * [Review] [Review on: Check PQ attester slashings cheapest first](https://github.com/ethereum/consensus-specs/pull/5966#pullrequestreview-6212397861) - 2026-12-06
+* [Review] [Review on: Require the empty proof in a block without attestations](https://github.com/ethereum/consensus-specs/pull/5957#pullrequestreview-6227971455) - 2026-12-07
+* [Review] [Review on: Let a validator update the second half of its PQ registration](https://github.com/ethereum/consensus-specs/pull/5956#pullrequestreview-6228358226) - 2026-12-07
+* [Review] [Review on: Bound the XMSS leaf counter by the key's leaves](https://github.com/ethereum/consensus-specs/pull/5951#pullrequestreview-6227570354) - 2026-12-07
+* [Review] [Review on: Check PQ attester slashings cheapest first](https://github.com/ethereum/consensus-specs/pull/5966#pullrequestreview-6226350855) - 2026-12-07
+* [Review] [Review on: Require PTC_SIZE_PQ to not exceed PTC_SIZE](https://github.com/ethereum/consensus-specs/pull/5963#pullrequestreview-6226620657) - 2026-12-07
+* [Review] [Review on: Update all dependencies](https://github.com/ethereum/consensus-specs/pull/5967#pullrequestreview-6226165928) - 2026-12-07
+* [Review] [Review on: Update leanXMSS to py-lean-pq 0.22.0](https://github.com/ethereum/consensus-specs/pull/5936#pullrequestreview-6221854256) - 2026-12-07
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -153,6 +160,8 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Add EIP: Post-Quantum Consensus Signatures](https://github.com/ethereum/EIPs/pull/12801) - 2026-12-03
 * [Commit] [Update EIP-8483: split constants by role and name validator constants](https://github.com/ethereum/EIPs/commit/edba685d7f9a99910c0b5bb5d8c99ffd58e9f56d) - 2026-12-03
 * [Commit] [Add EIP: Post-Quantum Consensus Signatures](https://github.com/ethereum/EIPs/commit/94433ac718cc93de3a0cc1ce674c019ccd4d1d5f) - 2026-12-03
+* [Review] [Review on: Update EIP-8483: require compounding credentials to register](https://github.com/ethereum/EIPs/pull/12849#pullrequestreview-6229963137) - 2026-12-07
+* [Review] [Review on: Update EIP-8483: align request types and names with consensus-specs](https://github.com/ethereum/EIPs/pull/12815#pullrequestreview-6229927069) - 2026-12-07
 ## Q3 2026
 
 

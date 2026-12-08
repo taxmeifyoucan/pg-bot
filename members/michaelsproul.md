@@ -117,12 +117,14 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Amich
 * [Review] [Review on: Select network preset at compile time](https://github.com/sigp/lighthouse/pull/10648#pullrequestreview-6053047119) - 2026-11-25
 * [Pull Request] [Fix poisoning attack on validator pubkey cache](https://github.com/sigp/lighthouse/pull/10569) - 2026-11-26
 * [Review] [Review on: Fix poisoning attack on validator pubkey cache](https://github.com/sigp/lighthouse/pull/10569#pullrequestreview-6066991709) - 2026-11-26
+* [Review] [Review on: Bump serde_json for cargo audit failure](https://github.com/sigp/lighthouse/pull/10773#pullrequestreview-6231814884) - 2026-12-08
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5423932168) - 2026-10-06
 
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Separate builder and validator deposits at the Gloas fork](https://github.com/ethereum/consensus-specs/pull/5736#pullrequestreview-5510417310) - 2026-10-13
 * [Review] [Review on: Add optimistic sync spec for Gloas](https://github.com/ethereum/consensus-specs/pull/5781#pullrequestreview-5869807638) - 2026-11-12
+* [Review] [Review on: Broadcast missed block and payload](https://github.com/ethereum/consensus-specs/pull/5819#pullrequestreview-6231659203) - 2026-12-07
 ## Q3 2026
 
 

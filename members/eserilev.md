@@ -81,6 +81,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Enable partial columns by default in `ChainConfig` and `NetworkConfig`](https://github.com/sigp/lighthouse/pull/10673#pullrequestreview-6185548956) - 2026-12-04
 * [Review] [Review on: Penalize sending invalid data column sidecar variants during backfill sync](https://github.com/sigp/lighthouse/pull/10696#pullrequestreview-6185408189) - 2026-12-04
 * [Pull Request] [Remove FOCIL](https://github.com/sigp/lighthouse/pull/10751) - 2026-12-04
+* [Pull Request] [Point vulnerability reports to the Ethereum Bug Bounty Program](https://github.com/sigp/lighthouse/pull/10776) - 2026-12-08
+* [Review] [Review on: Add metrics for late gossip payload attestations in fork choice](https://github.com/sigp/lighthouse/pull/10723#pullrequestreview-6236708711) - 2026-12-08
+* [Review] [Review on: Fix proposer preferences not reaching peers before the Gloas fork](https://github.com/sigp/lighthouse/pull/10769#pullrequestreview-6221538991) - 2026-12-07
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

@@ -23,6 +23,13 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 * [Pull Request] [fix(clickhouse): retry inserts that fail their quorum in place](https://github.com/ethpandaops/xatu/pull/983) - 2026-11-27
 * [Review] [Review on: fix(clickhouse): retry inserts that fail their quorum in place](https://github.com/ethpandaops/xatu/pull/983#pullrequestreview-6083648205) - 2026-11-27
+* [Pull Request] [cannon: link cryo as a library and collect the execution-layer data it was missing](https://github.com/ethpandaops/xatu/pull/1124) - 2026-12-07
+* [Pull Request] [cannon: collect receipts, withdrawals and the rest of a typed transaction](https://github.com/ethpandaops/xatu/pull/1121) - 2026-12-07
+* [Pull Request] [proto: generate with local plugins instead of buf.build remote ones](https://github.com/ethpandaops/xatu/pull/1123) - 2026-12-07
+* [Pull Request] [deps: take serde_json 1.0.157 for RUSTSEC-2026-0649](https://github.com/ethpandaops/xatu/pull/1122) - 2026-12-07
+* [Pull Request] [cannon: stop a backfill where the node runs out of history](https://github.com/ethpandaops/xatu/pull/1120) - 2026-12-07
+* [Pull Request] [cannon: tell a transaction with no fee cap from one that caps at zero](https://github.com/ethpandaops/xatu/pull/1119) - 2026-12-07
+* [Pull Request] [cannon: collect the rest of the execution block header](https://github.com/ethpandaops/xatu/pull/1118) - 2026-12-07
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08

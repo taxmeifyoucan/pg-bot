@@ -51,6 +51,7 @@ Team: Reth
 * [Review] [Review on: fix(trie): clean skipped recovery ranges](https://github.com/paradigmxyz/reth/pull/28046#pullrequestreview-6132211823) - 2026-12-01
 * [Pull Request] [fix(trie): collect root hidden descendants during recovery](https://github.com/paradigmxyz/reth/pull/28874) - 2026-11-30
 * [Review] [Review on: feat(trie): support extension-only reveals](https://github.com/paradigmxyz/reth/pull/28671#pullrequestreview-6189229283) - 2026-12-04
+* [Pull Request] [fix(concurrency): use selected sync primitives in workload crates](https://github.com/paradigmxyz/reth/pull/29052) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [docs: remove Alexey Shekhirin](https://github.com/protocolguild/documentation/pull/562) - 2026-10-06
 * [Review] [Review on: docs: remove Matthias Seitz](https://github.com/protocolguild/documentation/pull/561#pullrequestreview-5432547831) - 2026-10-06

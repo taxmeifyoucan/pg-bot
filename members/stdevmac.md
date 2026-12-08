@@ -840,6 +840,36 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [test(blockchain): bound ChainHeadSpecProvider concurrency tests and detect torn pairs (#16683)](https://github.com/NethermindEth/nethermind/commit/91e0166cec0cd808f3e0d3697bc4e2bb75bf9f3e) - 2026-12-07
 * [Commit] [perf(evm): report fused fixed-gas halts from the handler exit (#16685)](https://github.com/NethermindEth/nethermind/commit/f77d7e0776ee0f3152696b789094139b953f8e9d) - 2026-12-07
 * [Commit] [fix(blockchain): detect local data file changes by content, not write time (#16682)](https://github.com/NethermindEth/nethermind/commit/e8b16a6743e4d6c06bd05ccb0c6a88dd30b4f00e) - 2026-12-07
+* [Review] [Review on: fix(xdc): compare subnet epoch-switch validators order-insensitively](https://github.com/NethermindEth/nethermind/pull/16733#pullrequestreview-6222748665) - 2026-12-07
+* [Review] [Review on: fix(xdc): stop XDC transaction errors aliasing core error types](https://github.com/NethermindEth/nethermind/pull/16742#pullrequestreview-6225257625) - 2026-12-07
+* [Pull Request] [perf(network): reject p2p messages by id and size before decompressing](https://github.com/NethermindEth/nethermind/pull/16747) - 2026-12-07
+* [Review] [Review on: fix(rpc): apply the EIP-7825 gas cap in eth_simulateV1 with validation](https://github.com/NethermindEth/nethermind/pull/16701#pullrequestreview-6222038831) - 2026-12-07
+* [Review] [Review on: fix(eip8141): ignore delegations at protocol verifiers](https://github.com/NethermindEth/nethermind/pull/16720#pullrequestreview-6223631102) - 2026-12-07
+* [Review] [Review on: feat(docgen): generate OpenRPC and supported networks, match docs to the wire](https://github.com/NethermindEth/nethermind/pull/16653#pullrequestreview-6221921333) - 2026-12-07
+* [Review] [Review on: feat(tracing): report EIP-8037 state gas fields in callTracer and struct logs](https://github.com/NethermindEth/nethermind/pull/16743#pullrequestreview-6225351321) - 2026-12-07
+* [Review] [Review on: Route the genesis bogotaTime label to the bogota-devnet fork](https://github.com/NethermindEth/nethermind/pull/16730#pullrequestreview-6221957171) - 2026-12-07
+* [Review] [Review on: Renumber TXPARAM state gas left to 0x0B and the EIP-8250 fields to 0x0C-0x0F](https://github.com/NethermindEth/nethermind/pull/16732#pullrequestreview-6222046076) - 2026-12-07
+* [Review] [Review on: fix(ci): reject version bumps without a declared prefix](https://github.com/NethermindEth/nethermind/pull/16439#pullrequestreview-6227246057) - 2026-12-07
+* [Review] [Review on: ci(benchmarks): disable receipt transaction-hash backfill by default](https://github.com/NethermindEth/nethermind/pull/16734#pullrequestreview-6222739268) - 2026-12-07
+* [Review] [Review on: fix(core): compute EIP-1559 fee delta without wrapping the product](https://github.com/NethermindEth/nethermind/pull/16693#pullrequestreview-6222081645) - 2026-12-07
+* [Review] [Review on: fix(trie,snap): slice pooled compact-path buffers and bound malformed GetTrieNodes paths](https://github.com/NethermindEth/nethermind/pull/16664#pullrequestreview-6222326427) - 2026-12-07
+* [Review] [Review on: Use mode 3 for EIP-8141 PROOF frames and 4 for ASSERT](https://github.com/NethermindEth/nethermind/pull/16677#pullrequestreview-6222189581) - 2026-12-07
+* [Review] [Review on: perf(zkevm): compress both SSZ Merkle blocks in one native call](https://github.com/NethermindEth/nethermind/pull/16725#pullrequestreview-6221055563) - 2026-12-07
+* [Review] [Review on: perf(sp1): hash each SSZ Merkle pair in one native call](https://github.com/NethermindEth/nethermind/pull/16729#pullrequestreview-6222891126) - 2026-12-07
+* [Review] [Review on: perf(trie): reduce indexed leaf and ZisK child hash work](https://github.com/NethermindEth/nethermind/pull/16709#pullrequestreview-6221079165) - 2026-12-07
+* [Review] [Review on: perf(state): precompute low storage slot keys in zkVM guests](https://github.com/NethermindEth/nethermind/pull/16717#pullrequestreview-6221149908) - 2026-12-07
+* [Review] [Review on: perf(trie): patch same-width branch children in place in the guest](https://github.com/NethermindEth/nethermind/pull/16740#pullrequestreview-6223949385) - 2026-12-07
+* [Review] [Review on: perf(zkevm): write the trie node hash straight into its Hash256](https://github.com/NethermindEth/nethermind/pull/16738#pullrequestreview-6223109827) - 2026-12-07
+* [Review] [Review on: fix(rpc): report eth_simulateV1 gasLimit above long max as -38026](https://github.com/NethermindEth/nethermind/pull/16694#pullrequestreview-6222037095) - 2026-12-07
+* [Review] [Review on: fix(rpc): reject eth_simulateV1 default time that overflows uint64](https://github.com/NethermindEth/nethermind/pull/16692#pullrequestreview-6222142965) - 2026-12-07
+* [Review] [Review on: fix(network): keep SimulateSendLatencyMs from reordering sends](https://github.com/NethermindEth/nethermind/pull/16745#pullrequestreview-6230389253) - 2026-12-07
+* [Review] [Review on: perf(engine): send bounded streamed results in one piece with Content-Length](https://github.com/NethermindEth/nethermind/pull/16746#pullrequestreview-6230416626) - 2026-12-07
+* [Review] [Review on: feat: add EIP-8483 post-quantum registration requests](https://github.com/NethermindEth/nethermind/pull/16667#pullrequestreview-6223549947) - 2026-12-07
+* [Review] [Review on: perf(rlp): reuse scalar lengths when encoding accounts](https://github.com/NethermindEth/nethermind/pull/16723#pullrequestreview-6220950377) - 2026-12-07
+* [Review] [Review on: refactor(network): remove dead virtual members from protocol handlers](https://github.com/NethermindEth/nethermind/pull/16704#pullrequestreview-6221165035) - 2026-12-07
+* [Review] [Review on: perf(zkevm): collapse constant-cost additive gas loops](https://github.com/NethermindEth/nethermind/pull/16708#pullrequestreview-6222878109) - 2026-12-07
+* [Review] [Review on: fix(xdc): bound vote gap number before loading its snapshot](https://github.com/NethermindEth/nethermind/pull/16646#pullrequestreview-6221261437) - 2026-12-07
+* [Commit] [fix(tracestore): remove traces outside a lowered BlocksToKeep window (#16446)](https://github.com/NethermindEth/nethermind/commit/1c6225ddf606122a61b63575cd37fb0929af5b3f) - 2026-12-08
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

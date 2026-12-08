@@ -28,6 +28,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Review] [Review on: Add a JMH benchmark for RocksDB gets of present and absent keys](https://github.com/besu-eth/besu/pull/11988#pullrequestreview-5987158019) - 2026-11-20
 * [Review] [Review on: Run forkchoiceUpdated on the current head without waiting for newPayload](https://github.com/besu-eth/besu/pull/11954#pullrequestreview-6032172588) - 2026-11-24
 * [Review] [Review on: Raise KZG background-load test timeout to cover CI load times](https://github.com/besu-eth/besu/pull/12121#pullrequestreview-6182708856) - 2026-12-04
+* [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6226239342) - 2026-12-07
+* [Issue] [Block building can be blocked by slow transactions](https://github.com/besu-eth/besu/issues/12209) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558#pullrequestreview-5432630857) - 2026-10-06
 

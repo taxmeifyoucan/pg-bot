@@ -68,6 +68,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Review] [Review on: 11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868#pullrequestreview-6177426250) - 2026-12-03
 * [Review] [Review on: Implement transactional state diff storage with batched key reads](https://github.com/Consensys-Incorporated/teku/pull/11883#pullrequestreview-6195032305) - 2026-12-04
 * [Pull Request] [add fork aware attester slashing event decoding](https://github.com/Consensys-Incorporated/teku/pull/11885) - 2026-12-04
+* [Pull Request] [Bound PeerDAS sampler block retention](https://github.com/Consensys-Incorporated/teku/pull/11928) - 2026-12-08
+* [Review] [Review on: Refresh the cached validator indices on every lookup](https://github.com/Consensys-Incorporated/teku/pull/11922#pullrequestreview-6226570560) - 2026-12-07
+* [Review] [Review on: Limit the size of builder API responses and time out Gloas builder bids](https://github.com/Consensys-Incorporated/teku/pull/11813#pullrequestreview-6220697305) - 2026-12-07
 ## Q3 2026
 
 
