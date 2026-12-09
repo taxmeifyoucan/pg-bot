@@ -36,6 +36,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AMa
 * [Commit] [Verify block headers before EL sidecar recovery (#11733)](https://github.com/Consensys-Incorporated/teku/commit/2a50c34d84092dfb3a8b9d5227ba6a3f779b1c67) - 2026-12-04
 * [Pull Request] [Improve ForkChoiceUtil.getAncestors](https://github.com/Consensys-Incorporated/teku/pull/11918) - 2026-12-07
 * [Review] [Review on: Improve ForkChoiceUtil.getAncestors](https://github.com/Consensys-Incorporated/teku/pull/11918#pullrequestreview-6230836825) - 2026-12-07
+* [Commit] [Improve ForkChoiceUtil.getAncestors (#11918)](https://github.com/Consensys-Incorporated/teku/commit/64e58a5c63640a649f46c9b8b0f1914caecf7a5b) - 2026-12-08
 ## Q3 2026
 
 

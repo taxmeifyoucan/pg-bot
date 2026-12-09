@@ -694,6 +694,28 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: perf(rlp): reuse scalar lengths when encoding accounts](https://github.com/NethermindEth/nethermind/pull/16723#pullrequestreview-6218867970) - 2026-12-07
 * [Review] [Review on: refactor(network): remove dead virtual members from protocol handlers](https://github.com/NethermindEth/nethermind/pull/16704#pullrequestreview-6224749713) - 2026-12-07
 * [Review] [Review on: perf(zkevm): collapse constant-cost additive gas loops](https://github.com/NethermindEth/nethermind/pull/16708#pullrequestreview-6224750862) - 2026-12-07
+* [Review] [Review on: fix(sync): reject committed blocks with invalid wide legacy signatures](https://github.com/NethermindEth/nethermind/pull/16781#pullrequestreview-6252411249) - 2026-12-09
+* [Review] [Review on: fix(merge): apply the block body withdrawals limit to Engine API payloads](https://github.com/NethermindEth/nethermind/pull/16775#pullrequestreview-6252411332) - 2026-12-09
+* [Review] [Review on: perf(evm): remove the EXP power-of-two path and count exponent bytes from the limbs](https://github.com/NethermindEth/nethermind/pull/16766#pullrequestreview-6248070307) - 2026-12-08
+* [Pull Request] [perf(evm): carry the stack head in a register through host dispatch](https://github.com/NethermindEth/nethermind/pull/16786) - 2026-12-09
+* [Review] [Review on: fix(receipts): use an ordered iterator to detect legacy keys](https://github.com/NethermindEth/nethermind/pull/16789#pullrequestreview-6255553156) - 2026-12-09
+* [Review] [Review on: perf(rpc): serve the engine URLs from a server of their own](https://github.com/NethermindEth/nethermind/pull/16769#pullrequestreview-6247482113) - 2026-12-08
+* [Review] [Review on: fix(rpc): reject a priority fee above the fee cap in eth_simulateV1 as geth does](https://github.com/NethermindEth/nethermind/pull/16787#pullrequestreview-6255550810) - 2026-12-09
+* [Review] [Review on: feat(rpc): let the call processor decorator opt into each call-family method](https://github.com/NethermindEth/nethermind/pull/16788#pullrequestreview-6255550154) - 2026-12-09
+* [Review] [Review on: feat(rpc): add a hook for millisecond block timestamps](https://github.com/NethermindEth/nethermind/pull/16749#pullrequestreview-6240250363) - 2026-12-08
+* [Review] [Review on: chore(deps): update NuGet packages](https://github.com/NethermindEth/nethermind/pull/16780#pullrequestreview-6252411245) - 2026-12-09
+* [Review] [Review on: fix(state): clear stored slots when an account is removed and recreated in the same block](https://github.com/NethermindEth/nethermind/pull/16777#pullrequestreview-6252411239) - 2026-12-09
+* [Review] [Review on: fix(merge): reject slotNumber in engine_newPayloadV2](https://github.com/NethermindEth/nethermind/pull/16776#pullrequestreview-6252411294) - 2026-12-09
+* [Review] [Review on: fix(core): compute the EIP-1559 base fee change without wrapping at large base fees](https://github.com/NethermindEth/nethermind/pull/16774#pullrequestreview-6252411280) - 2026-12-09
+* [Review] [Review on: ci(gcp-runner): create runners in the core VPC network](https://github.com/NethermindEth/nethermind/pull/16767#pullrequestreview-6248070313) - 2026-12-08
+* [Review] [Review on: perf(txpool): warm the best blob transactions after each head](https://github.com/NethermindEth/nethermind/pull/16770#pullrequestreview-6247482125) - 2026-12-08
+* [Review] [Review on: ci(sync): lower Lodestar's peer target in sync master validation](https://github.com/NethermindEth/nethermind/pull/16764#pullrequestreview-6248070352) - 2026-12-08
+* [Pull Request] [perf(evm): carry the running frame's memory in DispatchState](https://github.com/NethermindEth/nethermind/pull/16765) - 2026-12-08
+* [Review] [Review on: fix(snap): keep the repeat-offender guard when several peers fail in turn](https://github.com/NethermindEth/nethermind/pull/16761#pullrequestreview-6248070624) - 2026-12-08
+* [Review] [Review on: fix(discovery): keep live routing entries when a refresh ping is lost or not sent](https://github.com/NethermindEth/nethermind/pull/16762#pullrequestreview-6248070390) - 2026-12-08
+* [Review] [Review on: perf(txpool): re-request transactions a pooled response left out at once](https://github.com/NethermindEth/nethermind/pull/16771#pullrequestreview-6247482158) - 2026-12-08
+* [Commit] [perf(evm): carry the running frame's memory in DispatchState (#16765)](https://github.com/NethermindEth/nethermind/commit/c685d5825b1870f871c2fc1ab38fcbba9d33ea72) - 2026-12-08
+* [Commit] [perf(evm): use per-thread lazily committed stack slab for operand stacks (#16697)](https://github.com/NethermindEth/nethermind/commit/a9adb38e6f4076d3c9d1b5d2bdc1748a884cb678) - 2026-12-08
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 
@@ -703,6 +725,10 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: Update EIP-2780: Align titles and descriptions of Glamsterdam EIPs](https://github.com/ethereum/EIPs/pull/12561#pullrequestreview-5599610048) - 2026-10-21
 * [Pull Request] [Update EIP-8298: Allow SETCODEFROM to adopt empty code](https://github.com/ethereum/EIPs/pull/12831) - 2026-12-06
 * [Review] [Review on: Update EIP-8298: Allow SETCODEFROM to adopt empty code](https://github.com/ethereum/EIPs/pull/12831#pullrequestreview-6219740574) - 2026-12-07
+* [Pull Request] [Update EIP-8141: Use ALLOWSETCODE to identify mutable code](https://github.com/ethereum/EIPs/pull/12865) - 2026-12-08
+* [Review] [Review on: Update EIP-8141: Use ALLOWSETCODE to identify mutable code](https://github.com/ethereum/EIPs/pull/12865#pullrequestreview-6241268287) - 2026-12-08
+* [Pull Request] [Update EIP-8298: Disallow SETCODEFROM in DELEGATECALL and CALLCODE frames](https://github.com/ethereum/EIPs/pull/12843) - 2026-12-08
+* [Commit] [Update EIP-8298: Disallow SETCODEFROM in DELEGATECALL and CALLCODE frames](https://github.com/ethereum/EIPs/commit/43032fdb1a08b3b2dadafeb96402a3ff0b879d39) - 2026-12-08
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: pal: reclaim ZisK accelerator scratch memory, halt on Rust OOM](https://github.com/NethermindEth/bflat-riscv64/pull/52#pullrequestreview-5464545346) - 2026-10-09
 

@@ -141,6 +141,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [fix(doc): show plain, wrapped names on test function social cards (#4076)](https://github.com/ethereum/execution-specs/commit/942a60b33decc69facafeac2bf9ab65a5070858a) - 2026-11-27
 * [Commit] [feat(test-fixtures): say why a reorg fixture block is invalid (#4074)](https://github.com/ethereum/execution-specs/commit/71878e18c6af57ef88af304c652b8f7625ca1d61) - 2026-11-27
 * [Review] [Review on: perf(test-fill, ci): speed up the end of release fills](https://github.com/ethereum/execution-specs/pull/3808#pullrequestreview-6147201140) - 2026-12-02
+* [Pull Request] [feat(spec-specs,tests): let an account vouch for signatures in EIP-8151 ecrecover](https://github.com/ethereum/execution-specs/pull/4152) - 2026-12-09
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/pull/12466) - 2026-10-09
 * [Commit] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/commit/fedcaf7ffbbcaa3e98326d3f9a3b2264e39e85f3) - 2026-10-09

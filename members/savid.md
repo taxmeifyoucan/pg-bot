@@ -30,6 +30,21 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [cannon: stop a backfill where the node runs out of history](https://github.com/ethpandaops/xatu/pull/1120) - 2026-12-07
 * [Pull Request] [cannon: tell a transaction with no fee cap from one that caps at zero](https://github.com/ethpandaops/xatu/pull/1119) - 2026-12-07
 * [Pull Request] [cannon: collect the rest of the execution block header](https://github.com/ethpandaops/xatu/pull/1118) - 2026-12-07
+* [Review] [Review on: cannon: link cryo as a library and collect the execution-layer data it was missing](https://github.com/ethpandaops/xatu/pull/1124#pullrequestreview-6240910410) - 2026-12-08
+* [Pull Request] [ci: write Rust caches only on master so PRs stop evicting them](https://github.com/ethpandaops/xatu/pull/1140) - 2026-12-09
+* [Pull Request] [fix(ethereum): count the time to the next epoch from now](https://github.com/ethpandaops/xatu/pull/1141) - 2026-12-09
+* [Commit] [Merge pull request #1124 from ethpandaops/cannon-gas-dimensions](https://github.com/ethpandaops/xatu/commit/fcd5032bbf632705382ecfedd9a721a585553fa2) - 2026-12-09
+* [Commit] [Merge master into cannon-gas-dimensions](https://github.com/ethpandaops/xatu/commit/abd261ca3ee53c1d0053881de89bbf612d56d520) - 2026-12-09
+* [Commit] [Merge pull request #1141 from ethpandaops/fix/wallclock-next-epoch](https://github.com/ethpandaops/xatu/commit/bc2679a2f56bc27452b68e568117600fdd945a0a) - 2026-12-09
+* [Commit] [fix(ethereum): count the time to the next epoch from now](https://github.com/ethpandaops/xatu/commit/d5b78a3729c179d27f58ec60fd5d499d66146f30) - 2026-12-09
+* [Commit] [Merge master into cannon-gas-dimensions](https://github.com/ethpandaops/xatu/commit/47387f7747c1b896ab3e9e1038c4c841d3c070de) - 2026-12-09
+* [Commit] [Move off the yanked serde 1.0.229](https://github.com/ethpandaops/xatu/commit/5a2d7c047034cb0bd9113f67074dde82f19b1b2e) - 2026-12-09
+* [Commit] [cannon: pin cryo at the merge of its review fixes](https://github.com/ethpandaops/xatu/commit/28be94325476d235723125d4def55784d9298865) - 2026-12-09
+* [Commit] [cannon: start every trace-read dataset's backfill at block 1](https://github.com/ethpandaops/xatu/commit/831117051593fe603f1c48ac8236ccd42efea835) - 2026-12-09
+* [Commit] [cannon: remove the last claims that a receipt charges both gas dimensions](https://github.com/ethpandaops/xatu/commit/6e442b4d37d6c7a8adeeeda9de65a75ac8281bd9) - 2026-12-08
+* [Commit] [cannon: keep the lockfile's windows-sys edges where master has them](https://github.com/ethpandaops/xatu/commit/6ddc9e4b84e3d6473586661711e31c3abd37f61d) - 2026-12-08
+* [Commit] [cannon: stop calling the receipt the sum of the gas dimensions](https://github.com/ethpandaops/xatu/commit/b40b6c7748a506a57353b0a0a1e49c12cb205c04) - 2026-12-08
+* [Commit] [cannon: collect a range the node serves after reporting it unavailable](https://github.com/ethpandaops/xatu/commit/2724d4c4933de73f8f7feda23246c475a08d414a) - 2026-12-08
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08

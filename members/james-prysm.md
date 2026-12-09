@@ -107,6 +107,13 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Review] [Review on: Update changelog for v7.4.0](https://github.com/OffchainLabs/prysm/pull/18025#pullrequestreview-6228478261) - 2026-12-07
 * [Pull Request] [make sure counts are distinct for data column fetching](https://github.com/OffchainLabs/prysm/pull/18022) - 2026-12-07
 * [Commit] [clear cache from backfill for disconnected peers (#18001)](https://github.com/OffchainLabs/prysm/commit/58d1dfa8e3b78a3ffe65b82600b4d9f26eed1ce0) - 2026-12-07
+* [Review] [Review on: Bump consensus-specs version to `v1.7.0-beta.5`](https://github.com/OffchainLabs/prysm/pull/17999#pullrequestreview-6249456646) - 2026-12-08
+* [Review] [Review on: Reject legacy blob sidecar requests from Gloas onward](https://github.com/OffchainLabs/prysm/pull/18029#pullrequestreview-6243453337) - 2026-12-08
+* [Review] [Review on: Implement EIP-8015 (Heze)](https://github.com/OffchainLabs/prysm/pull/17779#pullrequestreview-6243471590) - 2026-12-08
+* [Review] [Review on: add TODO for debug beacon api change](https://github.com/OffchainLabs/prysm/pull/18027#pullrequestreview-6244254997) - 2026-12-08
+* [Issue] [Return payload_status for each fork-choice leaf in debug beacon heads](https://github.com/OffchainLabs/prysm/issues/18033) - 2026-12-08
+* [Commit] [only take the first vote for payload attestations from the validator (#18026)](https://github.com/OffchainLabs/prysm/commit/f09baefc2737a94569c581b67ca361901fb820dd) - 2026-12-08
+* [Commit] [add TODO for debug beacon api change (#18027)](https://github.com/OffchainLabs/prysm/commit/1a782f4f1236f20f16a529381f9c3cef5c1a70b5) - 2026-12-08
 ## Q3 2026
 
 

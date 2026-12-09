@@ -548,6 +548,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/cltypes/solid: store uint64 state lists in copy-on-write chunks (#27479)](https://github.com/erigontech/erigon/commit/1984b51777ce3caac2c8a403113f3d1a310af0ec) - 2026-12-08
 * [Commit] [cl/beacon/handler, cl/phase1/forkchoice: serve epoch-boundary duties from the precomputed next-epoch state (#27386)](https://github.com/erigontech/erigon/commit/c9c7031e6f184081ce25b4b1cc7f8a520fcfd88e) - 2026-12-08
 * [Commit] [cl/phase1/network/services, cmd/caplin: fetch a missing parent envelope by root when a child block needs it (#27392)](https://github.com/erigontech/erigon/commit/6744359802b8abd6c2a1dbb9e2a2efabbdd440a3) - 2026-12-08
+* [Review] [Review on: cl: reject out-of-range replies and advance forward sync only on accepted blocks](https://github.com/erigontech/erigon/pull/27510#pullrequestreview-6250615318) - 2026-12-08
 ## Q3 2026
 
 

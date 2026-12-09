@@ -313,6 +313,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: decode unscheduled forks in fork schedule api response](https://github.com/ChainSafe/lodestar/pull/10980#pullrequestreview-6228498245) - 2026-12-07
 * [Review] [Review on: fix: keep dangling parent columns out of the range sync order check](https://github.com/ChainSafe/lodestar/pull/10981#pullrequestreview-6228449915) - 2026-12-07
 * [Commit] [refactor(ssz): group operations by representation (#10871)](https://github.com/ChainSafe/lodestar/commit/b2269c868edb791200cf9ce4c5988011a839c153) - 2026-12-08
+* [Review] [Review on: fix: stop getBlobsV2 buffer-backed proofs](https://github.com/ChainSafe/lodestar/pull/11026#pullrequestreview-6244814949) - 2026-12-08
+* [Review] [Review on: fix: persist metadata seq number across restarts](https://github.com/ChainSafe/lodestar/pull/10968#pullrequestreview-6248112443) - 2026-12-08
+* [Review] [Review on: build: allow standalone builds of native fuzz test libraries](https://github.com/ChainSafe/lodestar/pull/11075#pullrequestreview-6247499621) - 2026-12-08
+* [Review] [Review on: chore(deps): bump @chainsafe/libp2p-quic to 2.1.7](https://github.com/ChainSafe/lodestar/pull/11074#pullrequestreview-6247134009) - 2026-12-08
+* [Review] [Review on: test: exclude engine capability probes from abort request counts](https://github.com/ChainSafe/lodestar/pull/11047#pullrequestreview-6247145608) - 2026-12-08
+* [Review] [Review on: refactor: allocate epoch shuffling committees in one go](https://github.com/ChainSafe/lodestar/pull/11049#pullrequestreview-6243172293) - 2026-12-08
+* [Review] [Review on: refactor(discv5): remove validateResponse from Engine.sendResponse](https://github.com/ChainSafe/lodestar/pull/11064#pullrequestreview-6243174301) - 2026-12-08
+* [Pull Request] [feat: reserve node pool address space and commit slots on demand](https://github.com/ChainSafe/lodestar/pull/11063) - 2026-12-08
+* [Review] [Review on: refactor(discv5): remove Engine forwards to the routing table](https://github.com/ChainSafe/lodestar/pull/11060#pullrequestreview-6242410236) - 2026-12-08
+* [Pull Request] [perf: store pending deposits and builders as struct container nodes](https://github.com/ChainSafe/lodestar/pull/11062) - 2026-12-08
+* [Review] [Review on: refactor(discv5): return routing entries by pointer from the table iterator](https://github.com/ChainSafe/lodestar/pull/11059#pullrequestreview-6242395560) - 2026-12-08
+* [Commit] [chore: add oss-scanner build and guidance files (#11046)](https://github.com/ChainSafe/lodestar/commit/862b99d4d61815fe6892fa5d0268519aff8c409d) - 2026-12-08
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

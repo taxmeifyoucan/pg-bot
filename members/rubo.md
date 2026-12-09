@@ -186,6 +186,10 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: refactor(network)!: remove DotNetty](https://github.com/NethermindEth/nethermind/pull/16614#pullrequestreview-6193219058) - 2026-12-04
 * [Commit] [chore(deps): update RocksDB to v11.14.0 (#16657)](https://github.com/NethermindEth/nethermind/commit/ff61c0d67314193fb431fef2ad17dcfab70e9e46) - 2026-12-04
 * [Commit] [ci(zkevm): run only the Sepolia batches of the pinned tests-zkevm release (#16626)](https://github.com/NethermindEth/nethermind/commit/3471ba422c6721e4c87a0c76eb2aa7c4066b231a) - 2026-12-04
+* [Pull Request] [chore(deps): update NuGet packages](https://github.com/NethermindEth/nethermind/pull/16780) - 2026-12-08
+* [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/16785#pullrequestreview-6251878288) - 2026-12-09
+* [Pull Request] [chore(deps): update Snappier to 1.3.3](https://github.com/NethermindEth/nethermind/pull/16782) - 2026-12-08
+* [Commit] [ci(zkevm): run the guests on the tests-zkevm fixtures nightly and before releases (#16109)](https://github.com/NethermindEth/nethermind/commit/9269f3440608817d4eeabef3cc7a253f0fbd9b5c) - 2026-12-08
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

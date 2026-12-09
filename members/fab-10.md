@@ -166,6 +166,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Pull Request] [Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202) - 2026-12-07
 * [Review] [Review on: Always apply the promotion filter when promoting to the prioritized layer](https://github.com/besu-eth/besu/pull/12113#pullrequestreview-6219332517) - 2026-12-07
 * [Pull Request] [Remove WithdrawalParameter, use Withdrawal with BesuJsonModule](https://github.com/besu-eth/besu/pull/12203) - 2026-12-07
+* [Commit] [Remove WithdrawalParameter, use Withdrawal with BesuJsonModule (#12203)](https://github.com/besu-eth/besu/commit/30a516cf1810c65cd42a85e580132aa3fa24a742) - 2026-12-08
+* [Commit] [Always apply the promotion filter when promoting to the prioritized layer (#12113)](https://github.com/besu-eth/besu/commit/f9649906a1fd60631a275969440ecef6cf77d289) - 2026-12-08
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

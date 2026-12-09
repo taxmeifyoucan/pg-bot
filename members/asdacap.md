@@ -165,6 +165,12 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [docs(agents): clarify the surface-area rule and prefer non-null and no-op over optional (#16703)](https://github.com/NethermindEth/nethermind/commit/c43de9a66a26f4bca6c49e4134d279a882aa8f99) - 2026-12-07
 * [Commit] [refactor(network): remove unused HasAvailableCapability and HasAgreedCapability (#16716)](https://github.com/NethermindEth/nethermind/commit/b5071764abd66986fdd0681e5ba43933cbfc7406) - 2026-12-07
 * [Commit] [refactor(network): remove unused protocol handler events (#16711)](https://github.com/NethermindEth/nethermind/commit/e937b6ebb9146692e8f1073be0326e94d3f5bca6) - 2026-12-07
+* [Commit] [fix(beaconchain): pass the spec to BeaconChainStore in BeaconDiscoveryTests (#16760)](https://github.com/NethermindEth/nethermind/commit/16d995dac214944324a893b79fdad2ff08011eea) - 2026-12-08
+* [Commit] [refactor(beaconchain): require BeaconChainStore's spec and move IsGloasSlot onto BeaconChainSpec (#16751)](https://github.com/NethermindEth/nethermind/commit/725484bce17c8ac8d076ec701d6a8cb7bb643d54) - 2026-12-08
+* [Commit] [refactor(rpc): enable nullable on AdminRpcModule and require its dependencies (#16753)](https://github.com/NethermindEth/nethermind/commit/d88c083c7205e44bc7b38828ec41b4e1ab2f76b7) - 2026-12-08
+* [Commit] [test(sync): fix flaky Requests_keep_flowing_while_a_node_write_is_in_progress (#16755)](https://github.com/NethermindEth/nethermind/commit/8d6f5fe2db3f243dd450fc801c7f958dea485d3f) - 2026-12-08
+* [Commit] [refactor(rpc): enable nullable in Evm, Net, Parity and Clique RPC modules (#16754)](https://github.com/NethermindEth/nethermind/commit/e9f75175c9e625bc0fc92e0c7c12b3ef1a052eb7) - 2026-12-08
+* [Commit] [feat(beaconchain): subscribe to long-lived attestation subnets (#16702)](https://github.com/NethermindEth/nethermind/commit/819a3e69ffea304faf5ae4692e7a22ff77326f8e) - 2026-12-08
 ## Q3 2026
 
 

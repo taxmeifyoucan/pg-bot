@@ -569,6 +569,10 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [trie, types: remove GenStructStep and specialize list hashing (#27495)](https://github.com/erigontech/erigon/commit/747bece2104997fccf393857af3d05341203027d) - 2026-12-08
 * [Commit] [db/state/changeset: update undo data for selected state domains (#27374)](https://github.com/erigontech/erigon/commit/2f4b45cea2684c0d3fb7b4469d07dd18e33b8d41) - 2026-12-07
 * [Commit] [txpool: retry deferred SetCode and blob inputs before applying sender penalties (#27079)](https://github.com/erigontech/erigon/commit/5c207e7656a23997b5799cc2c0d831c801f52435) - 2026-12-07
+* [Review] [Review on: execution/stagedsync: check BAL nonce changes before retrying a transaction](https://github.com/erigontech/erigon/pull/27515#pullrequestreview-6240106346) - 2026-12-08
+* [Issue] [execution/state: respect account deletion when checking a retained nonce](https://github.com/erigontech/erigon/issues/27549) - 2026-12-08
+* [Commit] [execution: remove EIP-4758 for Hegota devnet-0 (#27547)](https://github.com/erigontech/erigon/commit/624a21d1fbcf07a0f4e2fd399a71666489c2f4ff) - 2026-12-09
+* [Commit] [engineapi, execmodule, cl: set latestValidHash from confirmed ancestors on rejection (#27347)](https://github.com/erigontech/erigon/commit/799f2609367b56dc7fc55e1455f34f6a05697abf) - 2026-12-08
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 
@@ -608,6 +612,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Pull Request] [fix(test-client-clis): map Erigon total frame fee errors](https://github.com/ethereum/execution-specs/pull/4007) - 2026-11-15
 * [Commit] [fix(test-client-clis): map Erigon EIP-8141 frame transaction rejections](https://github.com/ethereum/execution-specs/commit/9dec2ca752176ba5ce961ed44e7005e24d37cecb) - 2026-11-24
 * [Issue] [Clarify EIP-8298 source eligibility across system calls at the same BAL index](https://github.com/ethereum/execution-specs/issues/4110) - 2026-12-01
+* [Commit] [fix(test-client-clis): map Erigon total frame fee errors (#4007)](https://github.com/ethereum/execution-specs/commit/98748fd20a43b43ac24ef425f8943f5c30f4c2ae) - 2026-12-08
 ## Q3 2026
 
 

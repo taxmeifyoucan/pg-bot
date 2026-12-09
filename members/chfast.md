@@ -413,6 +413,14 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [evmc: Return the output as a view (#1899)](https://github.com/ipsilon/evmone/commit/a6894ecd891851a1d9f282f600507983b04ce57a) - 2026-12-07
 * [Commit] [state: Keep the precompile output in the VM context (#1898)](https://github.com/ipsilon/evmone/commit/02f6dfccb192e5e5369cc3fdef40fff0a44d1638) - 2026-12-07
 * [Commit] [bench: Execute the benchmarks with 500M gas (#1897)](https://github.com/ipsilon/evmone/commit/173941b3569b18c78825b33b7efe6a17fbab5491) - 2026-12-07
+* [Pull Request] [state: Add the Revision type to the public API](https://github.com/ipsilon/evmone/pull/1902) - 2026-12-08
+* [Pull Request] [state: Use the Revision type in test/state](https://github.com/ipsilon/evmone/pull/1904) - 2026-12-08
+* [Pull Request] [build: Select the blst ADX code at run time](https://github.com/ipsilon/evmone/pull/1906) - 2026-12-09
+* [Pull Request] [precompiles: Fix the modexp modulus offset for long inputs](https://github.com/ipsilon/evmone/pull/1905) - 2026-12-09
+* [Pull Request] [crypto: Decode the BN254 precompile inputs in the library](https://github.com/ipsilon/evmone/pull/1903) - 2026-12-08
+* [Commit] [crypto: Decode the BN254 precompile inputs in the library (#1903)](https://github.com/ipsilon/evmone/commit/f1c279a70b88fecb53a6858e8f58e475fbde295a) - 2026-12-08
+* [Commit] [crypto: Compute the BLS12-381 pairing check in one Miller loop (#1901)](https://github.com/ipsilon/evmone/commit/d684433572611c435de5c71df359b5855298487e) - 2026-12-08
+* [Commit] [crypto: Reduce BLS12-381 multiplication scalars modulo the group order (#1900)](https://github.com/ipsilon/evmone/commit/67a815bb8cde5f93755cb0e8adea3a51d2d248ff) - 2026-12-08
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -452,6 +460,11 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [fix(test-benchmark): benchmark memory access at stepping offsets (#4126)](https://github.com/ethereum/execution-specs/commit/46d8e06bef9d41095009ee2eafddd0df7cd35a74) - 2026-12-07
 * [Pull Request] [refactor(test-benchmark): build two more benchmark loops with JumpLoopGenerator](https://github.com/ethereum/execution-specs/pull/4136) - 2026-12-07
 * [Commit] [feat(test-benchmark): make the GT benchmark results unpredictable (#4067)](https://github.com/ethereum/execution-specs/commit/a2584a14c0dc05403d5a1837695cc14ecad9feb2) - 2026-12-07
+* [Pull Request] [fix(test-benchmark): use constant offsets in copy benchmarks](https://github.com/ethereum/execution-specs/pull/4153) - 2026-12-09
+* [Pull Request] [feat(tests): add BLS12_PAIRING cases with 18 pairs not at infinity](https://github.com/ethereum/execution-specs/pull/4143) - 2026-12-08
+* [Pull Request] [fix(test-benchmark): benchmark LOG with logs that reach the receipts](https://github.com/ethereum/execution-specs/pull/4150) - 2026-12-08
+* [Commit] [fix(test-benchmark): benchmark LOG with logs that reach the receipts (#4150)](https://github.com/ethereum/execution-specs/commit/5e9eadf171b401b0d82b0010ef0369fb9d30ec5f) - 2026-12-09
+* [Commit] [refactor(test-benchmark): build two more benchmark loops with JumpLoopGenerator (#4136)](https://github.com/ethereum/execution-specs/commit/cb01385c0df6d46915f5facea1e6d52e4c4f5a1c) - 2026-12-08
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

@@ -93,6 +93,10 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Update EIP-8141, EIP-7851: add a set-delegate operation to the defaul…](https://github.com/ethereum/EIPs/pull/12853#pullrequestreview-6227141086) - 2026-12-07
 * [Pull Request] [Update EIP-7851: ban DELEGATECALL/CALLCODE to SETSELFDELEGATE](https://github.com/ethereum/EIPs/pull/12858) - 2026-12-07
 * [Pull Request] [Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/pull/12854) - 2026-12-07
+* [Review] [Review on: Update EIP-7851: make SETSELFDELEGATE end the call frame](https://github.com/ethereum/EIPs/pull/12873#pullrequestreview-6255584746) - 2026-12-09
+* [Review] [Review on: Add EIP: EL-Triggered Validator Voluntary Exits](https://github.com/ethereum/EIPs/pull/12807#pullrequestreview-6253795139) - 2026-12-09
+* [Review] [Review on: Update EIP-7851: assign opcode 0xA7 to SETSELFDELEGATE](https://github.com/ethereum/EIPs/pull/12871#pullrequestreview-6248131923) - 2026-12-08
+* [Commit] [Config: add execution-apis as allowed URLs](https://github.com/ethereum/EIPs/commit/cfa9f96ab268700f12a6ebf29006b27205072bf7) - 2026-12-08
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

@@ -44,6 +44,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Api
 * [Review] [Review on: Reconcile CHANGELOG after 26.11.2 release](https://github.com/besu-eth/besu/pull/12039#pullrequestreview-6050119217) - 2026-11-25
 * [Commit] [Cap inbound RLPx connections that have not completed the handshake (s283)](https://github.com/besu-eth/besu/commit/a08e5ecc3ea11997afd0129ed7adb5e09e43fbc7) - 2026-11-24
 * [Commit] [Validate block access list hashes before decoding](https://github.com/besu-eth/besu/commit/7096bffddf986467cd46e26107c885421318be81) - 2026-11-24
+* [Review] [Review on: Read unquoted TOML values for Optional<T> options](https://github.com/besu-eth/besu/pull/12221#pullrequestreview-6252775109) - 2026-12-09
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: Recover secp256k1 public keys for recovery ids 2 and 3](https://github.com/besu-eth/besu-native/pull/327#pullrequestreview-5883892054) - 2026-11-12
 ## Q3 2026

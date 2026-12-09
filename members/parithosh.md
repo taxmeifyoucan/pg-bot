@@ -37,6 +37,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Pull Request] [Fix finalized checkpoint slots per epoch and time, output server address, ParseAddress](https://github.com/ethpandaops/contributoor/pull/266) - 2026-12-07
+* [Pull Request] [Fix beacon restart, health, subnet and shutdown bugs from scanner review](https://github.com/ethpandaops/contributoor/pull/267) - 2026-12-08
 ## Q3 2026
 
 

@@ -84,6 +84,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Pull Request] [Point vulnerability reports to the Ethereum Bug Bounty Program](https://github.com/sigp/lighthouse/pull/10776) - 2026-12-08
 * [Review] [Review on: Add metrics for late gossip payload attestations in fork choice](https://github.com/sigp/lighthouse/pull/10723#pullrequestreview-6236708711) - 2026-12-08
 * [Review] [Review on: Fix proposer preferences not reaching peers before the Gloas fork](https://github.com/sigp/lighthouse/pull/10769#pullrequestreview-6221538991) - 2026-12-07
+* [Review] [Review on: Add `payload_status` to debug chain heads](https://github.com/sigp/lighthouse/pull/10777#pullrequestreview-6241033052) - 2026-12-08
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

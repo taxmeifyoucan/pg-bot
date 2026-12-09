@@ -1420,6 +1420,14 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(zkevm): fill the compact SP1 dispatch table in doubling copies (#16713)](https://github.com/NethermindEth/nethermind/commit/06af528bf458e4f5e25b7f6fce3dfaccb48c5631) - 2026-12-07
 * [Commit] [perf(zisk): run a third RyuJIT optimization pass (#16718)](https://github.com/NethermindEth/nethermind/commit/9479f5b25b8870434948682bc137cad174ce1591) - 2026-12-07
 * [Commit] [perf(ssz): use the in-place Merkle tree loop on OpenVM (#16710)](https://github.com/NethermindEth/nethermind/commit/a4b36ab437ea16f4cab68c2f8b7fa4c74ff6732f) - 2026-12-07
+* [Pull Request] [fix(snap): keep the repeat-offender guard when several peers fail in turn](https://github.com/NethermindEth/nethermind/pull/16761) - 2026-12-08
+* [Pull Request] [fix(discovery): keep live routing entries when a refresh ping is lost or not sent](https://github.com/NethermindEth/nethermind/pull/16762) - 2026-12-08
+* [Commit] [perf(trie): patch same-width branch children in place in the guest (#16740)](https://github.com/NethermindEth/nethermind/commit/4dd5e858de626cf3522b214c538165cb0ded8ce6) - 2026-12-08
+* [Commit] [perf(zkevm): write the trie node hash straight into its Hash256 (#16738)](https://github.com/NethermindEth/nethermind/commit/493b5c5c28757a388e2ed890c94b9b3851d7a26f) - 2026-12-08
+* [Commit] [perf(sp1): hash each SSZ Merkle pair in one native call (#16729)](https://github.com/NethermindEth/nethermind/commit/9cb40a137cf2ee13849fbb0b17e62d0d6b2a1fed) - 2026-12-08
+* [Commit] [perf(zkevm): compress both SSZ Merkle blocks in one native call (#16725)](https://github.com/NethermindEth/nethermind/commit/4fa72e730136ea60ac36b8de42cf74add154c849) - 2026-12-08
+* [Commit] [perf(state): precompute low storage slot keys in zkVM guests (#16717)](https://github.com/NethermindEth/nethermind/commit/164cfca05e9dd2ace6f24c1c146217fd7d44452b) - 2026-12-08
+* [Commit] [perf(trie): reduce indexed leaf and ZisK child hash work (#16709)](https://github.com/NethermindEth/nethermind/commit/42d6f5e0819fc65e3de7ae2d9d5fb7f9a9cf3f99) - 2026-12-08
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

@@ -101,6 +101,10 @@ Team: [STEEL](https://github.com/ethereum/execution-spec-tests)
 * [Commit] [feat(tests): 8141 approval edge cases (#3801)](https://github.com/ethereum/execution-specs/commit/6bbb4458a5a6e4f91de4555657b969798ec7d44b) - 2026-11-24
 * [Commit] [docs(spec-specs): keep the forks/bogota fork docstring](https://github.com/ethereum/execution-specs/commit/871f3075becdc8af74e4d81c5d84ef9212d49cd2) - 2026-11-24
 * [Review] [Review on: feat(tests): cover invalid fee caps, block numbers and BAL edge cases](https://github.com/ethereum/execution-specs/pull/3875#pullrequestreview-6180132283) - 2026-12-03
+* [Pull Request] [feat(spec-specs,test-types,tests): EIP-8141 - SSZ frame transactions](https://github.com/ethereum/execution-specs/pull/4145) - 2026-12-08
+* [Review] [Review on: feat(spec-specs,test-types,tests): EIP-8141 - SSZ frame transactions](https://github.com/ethereum/execution-specs/pull/4145#pullrequestreview-6249555585) - 2026-12-08
+* [Review] [Review on: feat(test-forks,test-fill,tests): Add a `delegation_designations` fork method and parametrizer](https://github.com/ethereum/execution-specs/pull/4146#pullrequestreview-6249997700) - 2026-12-08
+* [Issue] [feat(test-fill): check the t8n's transactions root and tx hashes against the framework's](https://github.com/ethereum/execution-specs/issues/4147) - 2026-12-08
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [Fix system calls in block access lists and contract creation (#11397)](https://github.com/besu-eth/besu/commit/a95be45c9f872f72901a05b50dfeee330c6ffc7a) - 2026-10-02
 

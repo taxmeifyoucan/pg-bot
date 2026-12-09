@@ -103,6 +103,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: chore(deps): bump go-eth2-client to master (pq fork types)](https://github.com/ethpandaops/dora/pull/956#pullrequestreview-6235380605) - 2026-12-08
 * [Commit] [feat: fall back to the beacon nodes' single attestation events behind a flag (#947)](https://github.com/ethpandaops/dora/commit/f881eb07f767c8e14a25704d7dbc75f2f2f02f04) - 2026-12-07
 * [Commit] [fix: count head votes against the block at the attestation slot (#953)](https://github.com/ethpandaops/dora/commit/b0622bd508e04aa0bef2a4218a24d337622a1d0c) - 2026-12-07
+* [Pull Request] [fix: tell covered aggregators from missed ones in the epoch view](https://github.com/ethpandaops/dora/pull/965) - 2026-12-08
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392476841) - 2026-10-02
 
@@ -259,6 +260,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(docker): bump Rust images to 1.100 (#28741)](https://github.com/paradigmxyz/reth/commit/7816b576f8544021408bcba400c1978cdf745ae0) - 2026-11-25
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Pull Request] [feat: load leanXMSS tree caches from --xmss-cache-url](https://github.com/OffchainLabs/prysm/pull/17916) - 2026-11-23
+* [Issue] [PQ: beacon node holds the leanVM prover's peak memory and gets OOM-killed on pq-devnet-2](https://github.com/OffchainLabs/prysm/issues/18034) - 2026-12-08
 ## Q3 2026
 
 

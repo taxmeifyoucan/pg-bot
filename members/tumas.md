@@ -105,6 +105,8 @@ Team: Grandine
 * [Review] [Review on: Check the genesis block root during back-sync](https://github.com/grandinetech/grandine/pull/1102#pullrequestreview-6168592608) - 2026-12-03
 * [Review] [Review on: Fix flaky eth2_libp2p test](https://github.com/grandinetech/grandine/pull/1120#pullrequestreview-6224789883) - 2026-12-07
 * [Commit] [Find states in empty slots by state root](https://github.com/grandinetech/grandine/commit/41c3c6c912c7c3831a5562ffce67ac44e6e703f9) - 2026-12-07
+* [Pull Request] [Run full gossip validation on envelopes published through the HTTP API](https://github.com/grandinetech/grandine/pull/1129) - 2026-12-08
+* [Review] [Review on: Update serde_json for security advisories](https://github.com/grandinetech/grandine/pull/1127#pullrequestreview-6242526686) - 2026-12-08
 ## Q3 2026
 
 

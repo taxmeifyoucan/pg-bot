@@ -32,6 +32,12 @@ Team: [NethermindEth contributions](https://github.com/cbermudez97?org=Nethermin
 * [Commit] [ci(sync): give each Hoodi PR gate entry its own runner lifecycle (#16424)](https://github.com/NethermindEth/nethermind/commit/bf2b1da751bfded2b0f714b2d34002dadba03b0f) - 2026-11-30
 * [Pull Request] [ci(rpc): restore rpc-comparison nodes from a snapshot when one applies](https://github.com/NethermindEth/nethermind/pull/16650) - 2026-12-04
 * [Review] [Review on: ci(rpc): restore rpc-comparison nodes from a snapshot when one applies](https://github.com/NethermindEth/nethermind/pull/16650#pullrequestreview-6228238313) - 2026-12-07
+* [Pull Request] [ci(gcp-runner): create runners in the core VPC network](https://github.com/NethermindEth/nethermind/pull/16767) - 2026-12-08
+* [Review] [Review on: ci(gcp-runner): create runners in the core VPC network](https://github.com/NethermindEth/nethermind/pull/16767#pullrequestreview-6246418753) - 2026-12-08
+* [Pull Request] [ci(sync): lower Lodestar's peer target in sync master validation](https://github.com/NethermindEth/nethermind/pull/16764) - 2026-12-08
+* [Review] [Review on: ci(sync): lower Lodestar's peer target in sync master validation](https://github.com/NethermindEth/nethermind/pull/16764#pullrequestreview-6245024902) - 2026-12-08
+* [Commit] [ci(sync): lower Lodestar's peer target in sync master validation (#16764)](https://github.com/NethermindEth/nethermind/commit/001f1558464c7f13b5d97ab650a22a8bfd6c9dab) - 2026-12-08
+* [Commit] [ci(rpc): restore rpc-comparison nodes from a snapshot when one applies (#16650)](https://github.com/NethermindEth/nethermind/commit/3f59e0c12f0cab46f8102f70dfb6812a942ae050) - 2026-12-08
 ## Q3 2026
 
 

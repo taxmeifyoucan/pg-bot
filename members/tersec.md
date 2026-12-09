@@ -147,6 +147,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Compute validator custody requirement from effective balances](https://github.com/status-im/nimbus-eth2/pull/9513#pullrequestreview-6211279851) - 2026-12-06
 * [Pull Request] [rm FOCIL](https://github.com/status-im/nimbus-eth2/pull/9573) - 2026-12-08
 * [Review] [Review on: Return no slashing protection data for keys that failed to be deleted](https://github.com/status-im/nimbus-eth2/pull/9522#pullrequestreview-6222359797) - 2026-12-07
+* [Pull Request] [cache locally signed builder registrations in VC](https://github.com/status-im/nimbus-eth2/pull/9585) - 2026-12-09
+* [Pull Request] [add EIP-8483 types and functions](https://github.com/status-im/nimbus-eth2/pull/9583) - 2026-12-08
+* [Pull Request] [explicitly namespace FooExecutionPayloadEnvelope -> gloas.FooExecutionPayloadEnvelope](https://github.com/status-im/nimbus-eth2/pull/9578) - 2026-12-08
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

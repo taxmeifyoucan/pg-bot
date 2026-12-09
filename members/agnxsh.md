@@ -26,6 +26,11 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: pq: do not register the light client Req/Resp protocol once PQ is scheduled](https://github.com/status-im/nimbus-eth2/pull/9558#pullrequestreview-6210976542) - 2026-12-06
 * [Pull Request] [Pq devnet 2 wap](https://github.com/status-im/nimbus-eth2/pull/9570) - 2026-12-07
 * [Pull Request] [[Pq devnet 2 waggle] pq: disseminate aggregates over Waggle (WOOF, EIP-8529)](https://github.com/status-im/nimbus-eth2/pull/9568) - 2026-12-07
+* [Pull Request] [sync: skip redundant inclusion proof checks for sibling column sidecars](https://github.com/status-im/nimbus-eth2/pull/9580) - 2026-12-08
+* [Pull Request] [sync: apply verify_data_column_sidecar to Fulu column responses](https://github.com/status-im/nimbus-eth2/pull/9579) - 2026-12-08
+* [Pull Request] [Revert VC: validate attestation data epochs from the beacon node](https://github.com/status-im/nimbus-eth2/pull/9577) - 2026-12-08
+* [Pull Request] [Bound nbc_disconnects_count reason label cardinality](https://github.com/status-im/nimbus-eth2/pull/9576) - 2026-12-08
+* [Pull Request] [VC: validate attestation data epochs from the beacon node](https://github.com/status-im/nimbus-eth2/pull/9575) - 2026-12-08
 ## Q3 2026
 
 

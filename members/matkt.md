@@ -159,6 +159,9 @@ Github: [@matkt](https://github.com/matkt)
 * [Pull Request] [EIP-8141: Remove PROOF_COMMIT_FLAG and reserve empty nonce_keys](https://github.com/besu-eth/besu/pull/12218) - 2026-12-08
 * [Review] [Review on: EIP-8141: Tell frame transactions apart by hash in equals and hashCode](https://github.com/besu-eth/besu/pull/12212#pullrequestreview-6235366505) - 2026-12-08
 * [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6234962656) - 2026-12-08
+* [Pull Request] [Raise the max reorg depth to the EIP-8252 window of 262,144 blocks](https://github.com/besu-eth/besu/pull/12196) - 2026-12-09
+* [Pull Request] [Do not read the sender account on a zero-value message call](https://github.com/besu-eth/besu/pull/12238) - 2026-12-09
+* [Commit] [Raise the max reorg depth to the EIP-8252 window of 262,144 blocks (#12196)](https://github.com/besu-eth/besu/commit/2736a827ba2d62ec503d31234e7f3c4b67df2ecb) - 2026-12-09
 ## Q3 2026
 
 

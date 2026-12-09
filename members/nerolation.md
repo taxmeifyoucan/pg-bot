@@ -85,6 +85,8 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Pull Request] [Update EIP-8151: let a rejected account vouch for single signatures](https://github.com/ethereum/EIPs/pull/12862) - 2026-12-08
 * [Pull Request] [Update EIP-8141, EIP-7851: add a set-delegate operation to the defaul…](https://github.com/ethereum/EIPs/pull/12853) - 2026-12-07
 * [Review] [Review on: Update EIP-8141, EIP-7851: add a set-delegate operation to the defaul…](https://github.com/ethereum/EIPs/pull/12853#pullrequestreview-6228027168) - 2026-12-07
+* [Review] [Review on: Update EIP-7851: make SETSELFDELEGATE end the call frame](https://github.com/ethereum/EIPs/pull/12873#pullrequestreview-6257090229) - 2026-12-09
+* [Commit] [Update EIP-8151: let a rejected account vouch for single signatures](https://github.com/ethereum/EIPs/commit/78597b809ff30dec636687e60885710b3d227972) - 2026-12-09
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

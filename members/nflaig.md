@@ -700,6 +700,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: keep dangling parent columns out of the range sync order check (#10981)](https://github.com/ChainSafe/lodestar/commit/4c95c139f14f8fd26467f170d38af3d7dcf6569d) - 2026-12-07
 * [Commit] [fix: use payload status for Gloas checkpoint envelopes and sidecars (#11040)](https://github.com/ChainSafe/lodestar/commit/230543275be22916656a53550757ff66edba3f1b) - 2026-12-07
 * [Commit] [feat: add `payload_status` to debug chain heads (#10501)](https://github.com/ChainSafe/lodestar/commit/5668102535059d7c037a72f79980565d724ef8bd) - 2026-12-07
+* [Pull Request] [feat: add 512-index limit per attestation in attester slashings](https://github.com/ChainSafe/lodestar/pull/11076) - 2026-12-08
+* [Review] [Review on: feat: add 512-index limit per attestation in attester slashings](https://github.com/ChainSafe/lodestar/pull/11076#pullrequestreview-6250021318) - 2026-12-08
+* [Review] [Review on: fix: persist metadata seq number across restarts](https://github.com/ChainSafe/lodestar/pull/10968#pullrequestreview-6238649398) - 2026-12-08
+* [Pull Request] [build: allow standalone builds of native fuzz test libraries](https://github.com/ChainSafe/lodestar/pull/11075) - 2026-12-08
+* [Review] [Review on: chore: add oss-scanner build and guidance files](https://github.com/ChainSafe/lodestar/pull/11046#pullrequestreview-6239672538) - 2026-12-08
+* [Review] [Review on: chore(deps): bump @chainsafe/libp2p-quic to 2.1.7](https://github.com/ChainSafe/lodestar/pull/11074#pullrequestreview-6246964111) - 2026-12-08
+* [Review] [Review on: docs: correct fork choice attester slashing signature check comments](https://github.com/ChainSafe/lodestar/pull/11061#pullrequestreview-6242391751) - 2026-12-08
+* [Review] [Review on: fix: verify the randao reveal of a produced block](https://github.com/ChainSafe/lodestar/pull/11073#pullrequestreview-6246473399) - 2026-12-08
+* [Review] [Review on: fix: apply the first queued attestation vote per validator in fork choice](https://github.com/ChainSafe/lodestar/pull/11067#pullrequestreview-6244711077) - 2026-12-08
+* [Commit] [build: allow standalone builds of native fuzz test libraries (#11075)](https://github.com/ChainSafe/lodestar/commit/cf2d41da60f64776a5c39ee9f1fb668b754cb945) - 2026-12-08
+* [Commit] [test: exclude engine capability probes from abort request counts (#11047)](https://github.com/ChainSafe/lodestar/commit/601aee2f095cd5fb7c474d88f7404306f6ebb936) - 2026-12-08
+* [Commit] [fix: use unfiltered block lookup in fork choice onAttestation (#11038)](https://github.com/ChainSafe/lodestar/commit/0b19c60cdce9d4cef9c6bf3aebb7b08c458f4737) - 2026-12-08
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -744,6 +756,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Skip unknown indices in get_validators_custody_requirement](https://github.com/ethereum/consensus-specs/pull/5918#pullrequestreview-6166361934) - 2026-12-03
 * [Review] [Review on: Build the first Gloas payload on the last Fulu payload](https://github.com/ethereum/consensus-specs/pull/5969#pullrequestreview-6225433333) - 2026-12-07
 * [Pull Request] [Use custody sampling size for custody_columns](https://github.com/ethereum/consensus-specs/pull/5971) - 2026-12-07
+* [Review] [Review on: Set fork epochs in custom-state fast confirmation tests](https://github.com/ethereum/consensus-specs/pull/5972#pullrequestreview-6245338331) - 2026-12-08
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

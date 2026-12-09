@@ -166,6 +166,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Complete verified signature batches in one completion task](https://github.com/Consensys-Incorporated/teku/pull/11817#pullrequestreview-6213324460) - 2026-12-06
 * [Review] [Review on: Use the shared github-actions for Trivy image scans, the project version and the Java build actions](https://github.com/Consensys-Incorporated/teku/pull/11924#pullrequestreview-6233045469) - 2026-12-08
 * [Issue] [Pre-Gloas is_head_weak omits the equivocating-committee weight term](https://github.com/Consensys-Incorporated/teku/issues/11927) - 2026-12-08
+* [Review] [Review on: Heze PQ registration processing](https://github.com/Consensys-Incorporated/teku/pull/11936#pullrequestreview-6251969805) - 2026-12-09
+* [Review] [Review on: deprecate cloudsmith](https://github.com/Consensys-Incorporated/teku/pull/11787#pullrequestreview-6251652017) - 2026-12-08
+* [Review] [Review on: Improve ForkChoiceUtil.getAncestors](https://github.com/Consensys-Incorporated/teku/pull/11918#pullrequestreview-6249929135) - 2026-12-08
+* [Pull Request] [Reject slashing protection imports from another network](https://github.com/Consensys-Incorporated/teku/pull/11930) - 2026-12-08
+* [Issue] [Payload-attestation gossip validated against the attested block state instead of the head state](https://github.com/Consensys-Incorporated/teku/issues/11941) - 2026-12-09
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -198,12 +203,22 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Ignore PRUNE for topics we have not joined and bound the backoff map (#553)](https://github.com/libp2p/jvm-libp2p/commit/729cd2abe0ea54e304b0d6f85af7e632433a9985) - 2026-12-01
 * [Pull Request] [Ignore stream callbacks for a peer that was already dropped](https://github.com/libp2p/jvm-libp2p/pull/559) - 2026-12-04
 * [Review] [Review on: Ignore stream callbacks for a peer that was already dropped](https://github.com/libp2p/jvm-libp2p/pull/559#pullrequestreview-6199709124) - 2026-12-05
+* [Pull Request] [Stop the protocol message adapter from releasing buffers it no longer owns](https://github.com/libp2p/jvm-libp2p/pull/565) - 2026-12-09
+* [Pull Request] [Add Waggle transport (libp2p/specs#732 draft)](https://github.com/libp2p/jvm-libp2p/pull/562) - 2026-12-08
+* [Pull Request] [Reopen the gossip stream only after the router drops the peer](https://github.com/libp2p/jvm-libp2p/pull/563) - 2026-12-09
+* [Pull Request] [Bump Netty to 4.2.21 so QUIC stream opens recover after running out of credit](https://github.com/libp2p/jvm-libp2p/pull/564) - 2026-12-09
+* [Commit] [Stop the protocol message adapter from releasing buffers it no longer owns (#565)](https://github.com/libp2p/jvm-libp2p/commit/76ea31de11423926b6fe038db9799d6a838b5c34) - 2026-12-09
+* [Commit] [Bump Netty to 4.2.21 so QUIC stream opens recover after running out of credit (#564)](https://github.com/libp2p/jvm-libp2p/commit/0ddd525ccf6257e1ddca6ec09de80c152997fada) - 2026-12-09
+* [Commit] [Ignore stream callbacks for a peer that was already dropped (#559)](https://github.com/libp2p/jvm-libp2p/commit/e531d3df00e535deb339e9f09960b70a2b68a785) - 2026-12-08
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Upgrade snappy-java to 1.1.10.12](https://github.com/besu-eth/besu/pull/12083) - 2026-11-29
 * [Commit] [Upgrade snappy-java to 1.1.10.12 (#12083)](https://github.com/besu-eth/besu/commit/5d9da9402a94dcfbd74723ff58c9b375181229fb) - 2026-11-30
+
+[Consensys/discovery](https://github.com/Consensys/discovery)
+* [Review] [Review on: docker: run the geth interop image as non-root](https://github.com/Consensys-Incorporated/discovery/pull/252#pullrequestreview-6249980393) - 2026-12-08
 ## Q3 2026
 
 

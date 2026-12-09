@@ -76,6 +76,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Review] [Review on: Verify execution block hashes of gossiped payloads locally](https://github.com/OffchainLabs/prysm/pull/17786#pullrequestreview-6118294809) - 2026-11-30
 * [Commit] [Schedule the Gloas fork on Hoodi (#17939)](https://github.com/OffchainLabs/prysm/commit/8164016d10fbf0525a999bbcae0050a16215cb11) - 2026-12-01
 * [Pull Request] [Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028) - 2026-12-08
+* [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6251931631) - 2026-12-09
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 

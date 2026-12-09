@@ -108,6 +108,11 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: track peer reconnection cooldown separately from score decay](https://github.com/ChainSafe/lodestar/pull/10978#pullrequestreview-6229407858) - 2026-12-07
 * [Pull Request] [fix(pq): do not subscribe to all attestation subnets before a pq proposal](https://github.com/ChainSafe/lodestar/pull/11044) - 2026-12-07
 * [Review] [Review on: feat: implement EIP-8483 post-quantum registration in heze](https://github.com/ChainSafe/lodestar/pull/11005#pullrequestreview-6229200707) - 2026-12-07
+* [Pull Request] [fix(pq): rank committees under the merge budget by the flags they set](https://github.com/ChainSafe/lodestar/pull/11086) - 2026-12-09
+* [Pull Request] [feat(pq): report proof_verify_ns in pq.aggregate_processed](https://github.com/ChainSafe/lodestar/pull/11085) - 2026-12-09
+* [Review] [Review on: fix(pq): do not subscribe to all attestation subnets before a pq proposal](https://github.com/ChainSafe/lodestar/pull/11044#pullrequestreview-6255235605) - 2026-12-09
+* [Review] [Review on: fix: persist metadata seq number across restarts](https://github.com/ChainSafe/lodestar/pull/10968#pullrequestreview-6247924826) - 2026-12-08
+* [Commit] [fix: persist metadata seq number across restarts (#10968)](https://github.com/ChainSafe/lodestar/commit/570157d30f4ec4e02a36bf2c8607c934fd8a3074) - 2026-12-08
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

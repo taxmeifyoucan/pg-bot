@@ -41,6 +41,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Ajimm
 * [Pull Request] [Fix proposer preferences not reaching peers before the Gloas fork](https://github.com/sigp/lighthouse/pull/10769) - 2026-12-07
 * [Review] [Review on: Publish block columns only after the block passes gossip checks](https://github.com/sigp/lighthouse/pull/10735#pullrequestreview-6233792066) - 2026-12-08
 * [Pull Request] [Bump serde_json for cargo audit failure](https://github.com/sigp/lighthouse/pull/10773) - 2026-12-07
+* [Review] [Review on: Remove FOCIL](https://github.com/sigp/lighthouse/pull/10751#pullrequestreview-6251384086) - 2026-12-08
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Remove Jimmy](https://github.com/protocolguild/documentation/pull/560) - 2026-10-06
 

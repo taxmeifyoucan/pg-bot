@@ -52,6 +52,9 @@ Team: Geth
 * [Review] [Review on: Update EIP-8141, EIP-7851: add a set-delegate operation to the defaul…](https://github.com/ethereum/EIPs/pull/12853#pullrequestreview-6228156637) - 2026-12-07
 * [Review] [Review on: Update EIP-8141: reserve nonce_keys in the payload](https://github.com/ethereum/EIPs/pull/12852#pullrequestreview-6226677076) - 2026-12-07
 * [Review] [Review on: Update EIP-8141: Remove PROOF_COMMIT_FLAG](https://github.com/ethereum/EIPs/pull/12848#pullrequestreview-6226664974) - 2026-12-07
+* [Pull Request] [Update EIP-7851: make SETSELFDELEGATE end the call frame](https://github.com/ethereum/EIPs/pull/12873) - 2026-12-09
+* [Review] [Review on: Update EIP-8141: specify leanSPHINCS by its leanVM crate](https://github.com/ethereum/EIPs/pull/12826#pullrequestreview-6253524963) - 2026-12-09
+* [Review] [Review on: Update EIP-8141: Use SSZ with tree hashes](https://github.com/ethereum/EIPs/pull/12845#pullrequestreview-6253427645) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 

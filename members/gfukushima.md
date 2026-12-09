@@ -60,6 +60,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Review] [Review on: Apply released pending attestations to fork choice in batches](https://github.com/Consensys-Incorporated/teku/pull/11761#pullrequestreview-6231479069) - 2026-12-07
 * [Review] [Review on: Fix getBlobs: return blobs in correct order, all the blobs for duplicate blobs w/o filter](https://github.com/Consensys-Incorporated/teku/pull/11717#pullrequestreview-6232258892) - 2026-12-08
 * [Commit] [Drop unmatched envelopes by range (#11917)](https://github.com/Consensys-Incorporated/teku/commit/fb7bfe74ff2ff9578b25056dd250e4fe22a835f6) - 2026-12-08
+* [Pull Request] [Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939) - 2026-12-09
+* [Review] [Review on: Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939#pullrequestreview-6254479083) - 2026-12-09
 ## Q3 2026
 
 

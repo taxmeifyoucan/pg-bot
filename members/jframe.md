@@ -56,6 +56,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: Sync with SNAP when SNAP2 starts before Amsterdam](https://github.com/besu-eth/besu/pull/11983#pullrequestreview-6033419574) - 2026-11-24
 * [Pull Request] [Add IBFT2 to QBFT migration acceptance test](https://github.com/besu-eth/besu/pull/12216) - 2026-12-08
 * [Review] [Review on: Publish the new chain head only once its block is stored](https://github.com/besu-eth/besu/pull/11896#pullrequestreview-6233937681) - 2026-12-08
+* [Review] [Review on: chore: update zkevm reference tests to tests-zkevm@v21.0.7](https://github.com/besu-eth/besu/pull/12226#pullrequestreview-6251361880) - 2026-12-08
+* [Commit] [Add IBFT2 to QBFT migration acceptance test (#12216)](https://github.com/besu-eth/besu/commit/4e3a2c331bdab6b1dac10cbe1ce8bb09a3457f38) - 2026-12-09
 ## Q3 2026
 
 

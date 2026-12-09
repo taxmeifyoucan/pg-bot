@@ -30,6 +30,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Review] [Review on: Raise KZG background-load test timeout to cover CI load times](https://github.com/besu-eth/besu/pull/12121#pullrequestreview-6182708856) - 2026-12-04
 * [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6226239342) - 2026-12-07
 * [Issue] [Block building can be blocked by slow transactions](https://github.com/besu-eth/besu/issues/12209) - 2026-12-07
+* [Review] [Review on: fix(evmtool): correct CPU frequency reporting in benchmark output](https://github.com/besu-eth/besu/pull/12184#pullrequestreview-6252317871) - 2026-12-09
+* [Pull Request] [fix: Return partial block proposal before finalization timeout deadline](https://github.com/besu-eth/besu/pull/12222) - 2026-12-08
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558#pullrequestreview-5432630857) - 2026-10-06
 

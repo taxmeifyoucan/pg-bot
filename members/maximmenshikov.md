@@ -40,6 +40,8 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Pull Request] [build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.10 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649) - 2026-12-04
 * [Review] [Review on: build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.10 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649#pullrequestreview-6191230357) - 2026-12-04
 * [Pull Request] [perf(zkevm): carry the handler cache on ZisK, verify PUSH1 jumps once](https://github.com/NethermindEth/nethermind/pull/16699) - 2026-12-07
+* [Pull Request] [perf(zkevm): native state and storage tries and cheaper dispatch on ZisK](https://github.com/NethermindEth/nethermind/pull/16772) - 2026-12-08
+* [Review] [Review on: perf(zkevm): native state and storage tries and cheaper dispatch on ZisK](https://github.com/NethermindEth/nethermind/pull/16772#pullrequestreview-6247415384) - 2026-12-08
 [nethermindeth/dotnet-riscv](https://github.com/nethermindeth/dotnet-riscv)
 * [Pull Request] [Various patches](https://github.com/NethermindEth/dotnet-riscv/pull/15) - 2026-10-01
 

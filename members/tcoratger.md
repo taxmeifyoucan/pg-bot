@@ -426,6 +426,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Update EIP-8037: Attribute the code-deposit hash cost to this EIP](https://github.com/ethereum/EIPs/pull/12844) - 2026-12-07
 * [Commit] [Update EIP-8483: require compounding credentials to register](https://github.com/ethereum/EIPs/commit/430e1563bfa9825a9b0d724d15a557196815e255) - 2026-12-07
 * [Commit] [Update EIP-8483: align request types and names with consensus-specs](https://github.com/ethereum/EIPs/commit/097e4a9c8648aab13c15b417dbddb2c68a1155f7) - 2026-12-07
+* [Commit] [Update EIP-8141: specify leanSPHINCS by its leanVM crate](https://github.com/ethereum/EIPs/commit/1f9cc15999082b64570502da504f914532d673de) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5461324537) - 2026-10-08
 
@@ -620,6 +621,11 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [execution/protocol: require the nonce manager code for keyed frame transactions](https://github.com/erigontech/erigon/pull/27384) - 2026-12-05
 * [Pull Request] [execution/vm: defer SETCODEFROM code writes (EIP-8298)](https://github.com/erigontech/erigon/pull/27500) - 2026-12-07
 * [Review] [Review on: execution/vm: defer SETCODEFROM code writes (EIP-8298)](https://github.com/erigontech/erigon/pull/27500#pullrequestreview-6224879449) - 2026-12-07
+* [Pull Request] [cl/p2p: keep gossip message IDs for two epochs](https://github.com/erigontech/erigon/pull/26675) - 2026-12-09
+* [Commit] [cl/p2p: keep gossip message IDs for two epochs (#26675)](https://github.com/erigontech/erigon/commit/e9eb3a23bbb6918da642299442eee5de261bc140) - 2026-12-09
+* [Commit] [rpc/jsonrpc: accept short storage keys in eth_getStorageValues (#27297)](https://github.com/erigontech/erigon/commit/d9f6fc304b43a11eb3cf461b7432d1c1ca6bb42d) - 2026-12-09
+* [Commit] [execution/protocol: charge no blob fee for a zero blob fee cap with NoBaseFee (#27340)](https://github.com/erigontech/erigon/commit/cec3cf6a85b4bbf2ae2ecb45577d9d8ee9acf901) - 2026-12-08
+* [Commit] [rpc/gasprice: take eth_feeHistory reward percentiles of the receipt gas (#27339)](https://github.com/erigontech/erigon/commit/4ef493731e5fb2006bc5367abfed5e5e53aba44b) - 2026-12-08
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
@@ -866,6 +872,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: Consider a light client update only when its signature slot is in its attested period](https://github.com/sigp/lighthouse/pull/10730#pullrequestreview-6232335379) - 2026-12-08
 * [Pull Request] [Emit head events when fork choice switches to an imported block](https://github.com/sigp/lighthouse/pull/10772) - 2026-12-07
 * [Pull Request] [Emit light client finality and optimistic update events](https://github.com/sigp/lighthouse/pull/10771) - 2026-12-07
+* [Review] [Review on: Count each slashed validator once in block rewards](https://github.com/sigp/lighthouse/pull/10731#pullrequestreview-6256033224) - 2026-12-09
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [Pre-Electra weak subjectivity period: the max with the top-up epochs can exceed the attack time](https://github.com/OffchainLabs/prysm/issues/17935) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/OffchainLabs/prysm/issues/17934) - 2026-11-25
@@ -934,6 +941,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Reject data column requests for a column index out of range (#17959)](https://github.com/OffchainLabs/prysm/commit/219e6d2e55f707f547866f7bd3f5b7d28e51ffd7) - 2026-12-07
 * [Commit] [Reject committee requests beyond the next epoch of the state (#17997)](https://github.com/OffchainLabs/prysm/commit/e8a4d5eb829526b5c6be6e79f0a7a74c1839b62b) - 2026-12-07
 * [Commit] [Apply the slot filter of GetBlockHeaders together with parent_root (#17989)](https://github.com/OffchainLabs/prysm/commit/cf8697c2969356c142125e34526881e52f7ff2c4) - 2026-12-07
+* [Pull Request] [Compute block rewards on the parent's post-state](https://github.com/OffchainLabs/prysm/pull/17967) - 2026-12-09
+* [Review] [Review on: Reject nonzero attestation data index before the block lookup](https://github.com/OffchainLabs/prysm/pull/17974#pullrequestreview-6242659580) - 2026-12-08
+* [Commit] [Compute block rewards on the parent's post-state (#17967)](https://github.com/OffchainLabs/prysm/commit/500a96304fb65f5e6e9be32502d50d35311cc6bd) - 2026-12-08
+* [Commit] [Update keystorev4 so keystore passwords keep combining marks (#17969)](https://github.com/OffchainLabs/prysm/commit/867bef4dd1acac35ee6ca8b8add66af4ee4b58e4) - 2026-12-08
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
@@ -971,6 +982,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: Run system calls with the beneficiary and blob gas price of their block](https://github.com/besu-eth/besu/pull/12078#pullrequestreview-6235013351) - 2026-12-08
 * [Commit] [Read the eth_simulateV1 difficulty override as a hex quantity (#12178)](https://github.com/besu-eth/besu/commit/d5a3c9b2feaabd47eb17d3a7326d76123135339a) - 2026-12-08
 * [Commit] [Omit callTracer revertReason for undecodable root CREATE reverts (#12172)](https://github.com/besu-eth/besu/commit/51191543fa510f023a56422bcfc5b7dbc2165a25) - 2026-12-07
+* [Pull Request] [Compute the genesis blob base fee in eth_feeHistory from its excess blob gas](https://github.com/besu-eth/besu/pull/12133) - 2026-12-09
+* [Commit] [Compute the genesis blob base fee in eth_feeHistory from its excess blob gas (#12133)](https://github.com/besu-eth/besu/commit/ab9dcde0bcc0fcbc5fe9063b68e1abe350ae04b3) - 2026-12-09
+* [Commit] [Price the blob gas of later eth_simulateV1 blocks from their excess (#12136)](https://github.com/besu-eth/besu/commit/a1e4beb0d661eb19907400793fce527cdc6c3949) - 2026-12-09
+* [Commit] [Reject negative JSON numbers in UnsignedLongParameter (#12177)](https://github.com/besu-eth/besu/commit/9fd1008a00e400feeabf3bf2ee786f5969eca32d) - 2026-12-08
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
 * [Commit] [fix(engine): require targetGasLimit in fcU V4 attributes (#28839)](https://github.com/paradigmxyz/reth/commit/c962e252e1ed9cc5c5dd1ffaba75e480e9a96b89) - 2026-11-29
@@ -995,6 +1010,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Authorization recovery bounds (util)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4467) - 2026-12-04
 * [Pull Request] [statemanager: check EIP-1186 proofs against the state and storage roots](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4470) - 2026-12-04
 * [Pull Request] [mpt: compare the leaf key in a zero element range proof](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4469) - 2026-12-04
+* [Commit] [mpt: compare the leaf key in a zero element range proof (#4469)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/061bf0ef40738432a4c0d46d19323a779e1c5b26) - 2026-12-08
+* [Commit] [statemanager: check EIP-1186 proofs against the state and storage roots (#4470)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/fad3ffc700687bd774b67ec1a9c11986e397a1b5) - 2026-12-08
+* [Commit] [tx: reject a five-item blob network wrapper with a version other than 1 (#4468)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/2a37ea7138deaa30bbc3ff6529a522cb0c337c52) - 2026-12-08
 [ethereum/portal-network-specs](https://github.com/ethereum/portal-network-specs)
 * [Pull Request] [Add the Gloas proof of HistoricalSummariesWithProof](https://github.com/ethereum/portal-network-specs/pull/420) - 2026-12-03
 

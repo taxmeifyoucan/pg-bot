@@ -1660,6 +1660,22 @@ Team: Erigon
 * [Commit] [rpc: eth_getCode and eth_call write the result straight to the stream (#27472)](https://github.com/erigontech/erigon/commit/9724814db7f075670e91a87bdb4660b4d44fed38) - 2026-12-08
 * [Commit] [execution/state: cut race-test RAM of the VersionMap complexity tests (#27436)](https://github.com/erigontech/erigon/commit/7d54b5b44ae6f9e927300603d2a5e51b0ec35d43) - 2026-12-07
 * [Commit] [execution/stagedsync: worker yields its P after it publishes a result (#27475)](https://github.com/erigontech/erigon/commit/7102c1296296951987b7dc675a39ed5b935943db) - 2026-12-07
+* [Review] [Review on: rpc: bound the memory of trace_* and ots_traceTransaction](https://github.com/erigontech/erigon/pull/27557#pullrequestreview-6256921950) - 2026-12-09
+* [Review] [Review on: p2p: keep the connection the lower node ID dialled](https://github.com/erigontech/erigon/pull/27330#pullrequestreview-6256810067) - 2026-12-09
+* [Review] [Review on: rpc: stop the EVM at the debug trace timeout](https://github.com/erigontech/erigon/pull/27622#pullrequestreview-6256336111) - 2026-12-09
+* [Pull Request] [commitment/v3: start storage tasks largest first](https://github.com/erigontech/erigon/pull/27624) - 2026-12-09
+* [Review] [Review on: execution/tracing: struct logger refund before the step and opcode names by fork](https://github.com/erigontech/erigon/pull/27534#pullrequestreview-6256533707) - 2026-12-09
+* [Pull Request] [db/kv/membatchwithdb: return memStore entries from cursors without a copy](https://github.com/erigontech/erigon/pull/27623) - 2026-12-09
+* [Review] [Review on: .github/workflows: show the client versions in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/27625#pullrequestreview-6255318491) - 2026-12-09
+* [Pull Request] [execution/state: ignore a nonce written before a deletion in netAbsentDestruct](https://github.com/erigontech/erigon/pull/27620) - 2026-12-09
+* [Review] [Review on: execution/state: ignore a nonce written before a deletion in netAbsentDestruct](https://github.com/erigontech/erigon/pull/27620#pullrequestreview-6254764460) - 2026-12-09
+* [Review] [Review on: node/logging: honor explicit verbosity flags in Cobra commands](https://github.com/erigontech/erigon/pull/27609#pullrequestreview-6252986532) - 2026-12-09
+* [Review] [Review on: cl/p2p: keep gossip message IDs for two epochs](https://github.com/erigontech/erigon/pull/26675#pullrequestreview-6252749660) - 2026-12-09
+* [Commit] [execution/state: ignore a nonce written before a deletion in netAbsentDestruct (#27620)](https://github.com/erigontech/erigon/commit/e00755dd3594195b1be9001838a5d09f56522f0f) - 2026-12-09
+* [Commit] [execution/vm: EVM records trace-index addresses without a hook (#27429)](https://github.com/erigontech/erigon/commit/a5b919a1a54ecfe1fa1e5ee0be90751e0ab33100) - 2026-12-09
+* [Commit] [common/crypto/kzg, execution/commitment/v2/branchcache: two test follow-ups (#27529)](https://github.com/erigontech/erigon/commit/73d793c26c4b3fd3cb67deadb472e83b8736286d) - 2026-12-09
+* [Commit] [execution/stagedsync: make the pool re-run metrics test force a re-run (#27527)](https://github.com/erigontech/erigon/commit/23591185361bd672051831c73e1c971a510d302f) - 2026-12-08
+* [Commit] [execution/chain/spec: build the chain genesis on first use, not at init (#27530)](https://github.com/erigontech/erigon/commit/816c2a8b265ce924254a659dc93fae0cd9d91fae) - 2026-12-08
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

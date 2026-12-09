@@ -37,6 +37,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/pulls?q=a
 * [Commit] [persist aristo frames into KVT (#5104)](https://github.com/status-im/nimbus-eth1/commit/1c7dad7d787669be31afd093bfbb073bb162f422) - 2026-11-05
 * [Pull Request] [minor improvements](https://github.com/status-im/nimbus-eth1/pull/5223) - 2026-11-25
 * [Commit] [minor improvements (#5223)](https://github.com/status-im/nimbus-eth1/commit/77e888667747f69b0fe3b82a3f4576c21f1ce167) - 2026-11-25
+* [Pull Request] [nim leanSPHINCS](https://github.com/status-im/nimbus-eth1/pull/5272) - 2026-12-08
 ## Q3 2026
 
 

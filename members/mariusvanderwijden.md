@@ -73,6 +73,7 @@ Team: Geth
 * [Review] [Review on: core/vm: scale precompile cache entry overhead with word size](https://github.com/ethereum/go-ethereum/pull/36323#pullrequestreview-6222599790) - 2026-12-07
 * [Review] [Review on: internal/ethapi: apply the EIP-7825 gas cap in eth_simulateV1 with validation](https://github.com/ethereum/go-ethereum/pull/36337#pullrequestreview-6222093807) - 2026-12-07
 * [Review] [Review on: add ux improvement changes](https://github.com/ethereum/go-ethereum/pull/34885#pullrequestreview-6218758777) - 2026-12-07
+* [Review] [Review on: core/vm: scale precompile cache entry overhead with word size](https://github.com/ethereum/go-ethereum/pull/36323#pullrequestreview-6257078678) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5376973346) - 2026-10-01
 ## Q3 2026

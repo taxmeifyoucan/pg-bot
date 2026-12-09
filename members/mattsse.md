@@ -951,6 +951,16 @@ Team: Reth
 * [Pull Request] [perf(storage): reuse overlay storage cursors](https://github.com/paradigmxyz/reth/pull/29033) - 2026-12-07
 * [Review] [Review on: fix(cli): wait for runtime shutdown in blocking commands](https://github.com/paradigmxyz/reth/pull/29012#pullrequestreview-6223770798) - 2026-12-07
 * [Review] [Review on: chore: bump version to 2.12.0](https://github.com/paradigmxyz/reth/pull/29045#pullrequestreview-6223243143) - 2026-12-07
+* [Pull Request] [ci: build only unit-test targets](https://github.com/paradigmxyz/reth/pull/29098) - 2026-12-08
+* [Pull Request] [fix(net): cache txs that fail recovery as bad](https://github.com/paradigmxyz/reth/pull/29083) - 2026-12-08
+* [Review] [Review on: feat(net): add --eth.v72 to advertise eth/72](https://github.com/paradigmxyz/reth/pull/29089#pullrequestreview-6256426101) - 2026-12-09
+* [Pull Request] [ci: rebalance the reth crate check](https://github.com/paradigmxyz/reth/pull/29099) - 2026-12-08
+* [Pull Request] [ci: skip book builds on PR close](https://github.com/paradigmxyz/reth/pull/29100) - 2026-12-08
+* [Pull Request] [ci: skip LLVM setup for feature propagation](https://github.com/paradigmxyz/reth/pull/29101) - 2026-12-08
+* [Review] [Review on: fix(net): serve propagated cells from the pool](https://github.com/paradigmxyz/reth/pull/29074#pullrequestreview-6243791428) - 2026-12-08
+* [Pull Request] [fix(net): drop messages with unrecoverable txs](https://github.com/paradigmxyz/reth/pull/29085) - 2026-12-08
+* [Commit] [ci: rebalance the reth crate check (#29099)](https://github.com/paradigmxyz/reth/commit/c47bd1920c0cbfd45b1b7769b7ca0c071ac58bf7) - 2026-12-09
+* [Commit] [ci: skip book builds on PR close (#29100)](https://github.com/paradigmxyz/reth/commit/1e43cede234666a8c17b31bd0b5a5f286a4f9cbb) - 2026-12-09
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

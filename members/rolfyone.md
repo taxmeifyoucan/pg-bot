@@ -360,6 +360,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Drop unmatched envelopes by range](https://github.com/Consensys-Incorporated/teku/pull/11917#pullrequestreview-6231323999) - 2026-12-07
 * [Review] [Review on: Improve peer scoring in multipeer sync](https://github.com/Consensys-Incorporated/teku/pull/11920#pullrequestreview-6231353067) - 2026-12-07
 * [Issue] [hegota-devnet-0 spec](https://github.com/Consensys-Incorporated/teku/issues/11925) - 2026-12-08
+* [Pull Request] [Skip stale VC duties released after their slot](https://github.com/Consensys-Incorporated/teku/pull/11940) - 2026-12-09
+* [Pull Request] [Persist fork choice votes](https://github.com/Consensys-Incorporated/teku/pull/11938) - 2026-12-08
+* [Pull Request] [Start new XMSS leaf records after anything an earlier record could have signed](https://github.com/Consensys-Incorporated/teku/pull/11937) - 2026-12-08
+* [Review] [Review on: Start new XMSS leaf records after anything an earlier record could have signed](https://github.com/Consensys-Incorporated/teku/pull/11937#pullrequestreview-6249882251) - 2026-12-08
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

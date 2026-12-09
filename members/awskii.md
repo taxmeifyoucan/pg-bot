@@ -957,6 +957,66 @@ Team: Erigon
 * [Commit] [cl/phase1: keep attestation gossip open during a chain stall (#27134)](https://github.com/erigontech/erigon/commit/08b298b5e0438d95bc44787fb2d20276d110063d) - 2026-12-08
 * [Commit] [cl/phase1/network/gossip: copy late topics to the upcoming fork digest (#27336)](https://github.com/erigontech/erigon/commit/9f57859ea529046fb0f8548ed374309af29b1d70) - 2026-12-08
 * [Commit] [rpc/ethapi, rpc/jsonrpc: reject a block override number above 64 bits in eth_callMany and debug_traceCallMany (#27498)](https://github.com/erigontech/erigon/commit/05fdcd607bc2266220e629f1b218666a3787b295) - 2026-12-07
+* [Review] [Review on: db/downloader: verify fail-fast through torrent VerifyDataContext](https://github.com/erigontech/erigon/pull/27627#pullrequestreview-6256912674) - 2026-12-09
+* [Pull Request] [ci: push a nightly erigon docker image of main at 22:00 UTC](https://github.com/erigontech/erigon/pull/27626) - 2026-12-09
+* [Review] [Review on: ci: push a nightly erigon docker image of main at 22:00 UTC](https://github.com/erigontech/erigon/pull/27626#pullrequestreview-6256116791) - 2026-12-09
+* [Review] [Review on: db/kv/membatchwithdb: return memStore entries from cursors without a copy](https://github.com/erigontech/erigon/pull/27623#pullrequestreview-6255570638) - 2026-12-09
+* [Pull Request] [cl/phase1/forkchoice: reuse the cached shuffle for checkpoint states](https://github.com/erigontech/erigon/pull/27559) - 2026-12-08
+* [Review] [Review on: .github/workflows: show the client versions in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/27625#pullrequestreview-6255577374) - 2026-12-09
+* [Pull Request] [db/snapshotsync/freezeblocks, execution/types: build BodyRlp from stored txn bytes](https://github.com/erigontech/erigon/pull/27550) - 2026-12-08
+* [Pull Request] [txnprovider/txpool: take mined txn senders from the pool](https://github.com/erigontech/erigon/pull/27560) - 2026-12-08
+* [Pull Request] [rpc/jsonrpc: reuse the decoded txn hash in erigon_getLatestLogs](https://github.com/erigontech/erigon/pull/27551) - 2026-12-08
+* [Pull Request] [cl/phase1/network/services: skip the unchanged finalized-slot write](https://github.com/erigontech/erigon/pull/27595) - 2026-12-08
+* [Pull Request] [txnprovider/txpool: skip heap fixes for unmoved txns in gas-limit walk](https://github.com/erigontech/erigon/pull/27593) - 2026-12-08
+* [Pull Request] [cl/phase1/forkchoice: collect blob hashes without decoding every txn](https://github.com/erigontech/erigon/pull/27592) - 2026-12-08
+* [Review] [Review on: rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded](https://github.com/erigontech/erigon/pull/27379#pullrequestreview-6254220865) - 2026-12-09
+* [Review] [Review on: execution/state: ignore a nonce written before a deletion in netAbsentDestruct](https://github.com/erigontech/erigon/pull/27620#pullrequestreview-6254312656) - 2026-12-09
+* [Review] [Review on: execution/stagedsync: check BAL nonce changes before retrying a transaction](https://github.com/erigontech/erigon/pull/27515#pullrequestreview-6254294062) - 2026-12-09
+* [Review] [Review on: cl: reject out-of-range replies and advance forward sync only on accepted blocks](https://github.com/erigontech/erigon/pull/27510#pullrequestreview-6254156422) - 2026-12-09
+* [Review] [Review on: execution, txpool: remove the EIP-8272 recent-root pool policy](https://github.com/erigontech/erigon/pull/27516#pullrequestreview-6254148668) - 2026-12-09
+* [Review] [Review on: txpool: apply remote sender penalties in input order](https://github.com/erigontech/erigon/pull/26891#pullrequestreview-6254132532) - 2026-12-09
+* [Issue] [Caplin PQ J1.2: Caplin: soak on pq-devnet-2 as an observer](https://github.com/erigontech/erigon/issues/27607) - 2026-12-08
+* [Issue] [Caplin PQ J1.1: cl: remove the PQ startup gate and add a replay test](https://github.com/erigontech/erigon/issues/27606) - 2026-12-08
+* [Issue] [Caplin PQ I2.3: cl/phase1/network: bounded PQ verification concurrency](https://github.com/erigontech/erigon/issues/27605) - 2026-12-08
+* [Issue] [Caplin PQ I2.2: cl/phase1/network: PQ gossip validation and size bounds](https://github.com/erigontech/erigon/issues/27604) - 2026-12-08
+* [Issue] [Caplin PQ I2.1: cl/phase1/network: PQ topics and 16 attestation subnets](https://github.com/erigontech/erigon/issues/27603) - 2026-12-08
+* [Issue] [Caplin PQ I1.2: cl: PQ block and envelope persistence](https://github.com/erigontech/erigon/issues/27602) - 2026-12-08
+* [Issue] [Caplin PQ I1.1: cl: range sync for PQ blocks](https://github.com/erigontech/erigon/issues/27601) - 2026-12-08
+* [Issue] [Caplin PQ H1.2: cl/phase1/forkchoice: PQ payload attestations and aggregation deadlines](https://github.com/erigontech/erigon/issues/27600) - 2026-12-08
+* [Issue] [Caplin PQ H1.1: cl/phase1/forkchoice: PQ on_block and on_attestation](https://github.com/erigontech/erigon/issues/27599) - 2026-12-08
+* [Issue] [Caplin PQ G1.3: cl/transition: STARK attestation proofs](https://github.com/erigontech/erigon/issues/27598) - 2026-12-08
+* [Issue] [Caplin PQ G1.2: cl/transition: VRF RANDAO](https://github.com/erigontech/erigon/issues/27597) - 2026-12-08
+* [Issue] [Caplin PQ G1.1: cl/transition: PQ block signature and slashing checks with XMSS leaf rules](https://github.com/erigontech/erigon/issues/27596) - 2026-12-08
+* [Issue] [Caplin PQ F3.2: cl/beacon: Beacon API blocks, attestations and pools for PQ](https://github.com/erigontech/erigon/issues/27594) - 2026-12-08
+* [Issue] [Caplin PQ F3.1: cl/beacon: Beacon API state and validator data for PQ](https://github.com/erigontech/erigon/issues/27591) - 2026-12-08
+* [Issue] [Caplin PQ F2.2: cl/transition: PQ execution payload, bid and parent payload](https://github.com/erigontech/erigon/issues/27590) - 2026-12-08
+* [Issue] [Caplin PQ F2.1: cl/transition: PQ execution-layer request processing](https://github.com/erigontech/erigon/issues/27589) - 2026-12-08
+* [Issue] [Caplin PQ F1.3: cl/transition: PQ epoch processing](https://github.com/erigontech/erigon/issues/27588) - 2026-12-08
+* [Issue] [Caplin PQ F1.2: cl: PQ aggregation committees and the aggregation committee window](https://github.com/erigontech/erigon/issues/27587) - 2026-12-08
+* [Issue] [Caplin PQ F1.1: cl: PQ committees and X_COMMITTEE_COUNTS rotation](https://github.com/erigontech/erigon/issues/27586) - 2026-12-08
+* [Issue] [Caplin PQ E1.3: cl: PQ genesis decoding, state persistence and restart](https://github.com/erigontech/erigon/issues/27585) - 2026-12-08
+* [Issue] [Caplin PQ E1.2: cl: upgrade from EIP8483 to PQ](https://github.com/erigontech/erigon/issues/27584) - 2026-12-08
+* [Issue] [Caplin PQ E1.1: cl: PQ BeaconState layout](https://github.com/erigontech/erigon/issues/27583) - 2026-12-08
+* [Issue] [Caplin PQ D2.2: cl/cltypes: PQ gossip containers](https://github.com/erigontech/erigon/issues/27582) - 2026-12-08
+* [Issue] [Caplin PQ D2.1: cl/cltypes: PQ block and operation containers](https://github.com/erigontech/erigon/issues/27581) - 2026-12-08
+* [Issue] [Caplin PQ D1.3: cl: upgrade from Gloas to EIP8483](https://github.com/erigontech/erigon/issues/27580) - 2026-12-08
+* [Issue] [Caplin PQ D1.2: cl/transition: EIP8483 request processing and mutators](https://github.com/erigontech/erigon/issues/27579) - 2026-12-08
+* [Issue] [Caplin PQ D1.1: cl: EIP8483 BeaconState layout](https://github.com/erigontech/erigon/issues/27578) - 2026-12-08
+* [Issue] [Caplin PQ C2.2: cl/cltypes: PQ preregistration and execution request types](https://github.com/erigontech/erigon/issues/27577) - 2026-12-08
+* [Issue] [Caplin PQ C2.1: cl/cltypes: PQ crypto value types and aggregation committee types](https://github.com/erigontech/erigon/issues/27576) - 2026-12-08
+* [Issue] [Caplin PQ C1.2: cl/cltypes: EIP-8483 execution requests and request limits](https://github.com/erigontech/erigon/issues/27575) - 2026-12-08
+* [Issue] [Caplin PQ C1.1: cl/cltypes: EIP-8483 registration types](https://github.com/erigontech/erigon/issues/27574) - 2026-12-08
+* [Issue] [Caplin PQ B2: cl: bind PQ to no sync committee and no light client](https://github.com/erigontech/erigon/issues/27573) - 2026-12-08
+* [Issue] [Caplin PQ B1.2: Caplin: review the consensus-specs delta from v1.7.0-beta.5 to the PQ pin](https://github.com/erigontech/erigon/issues/27572) - 2026-12-08
+* [Issue] [Caplin PQ B1.1: cl/spectest: pinned PQ reference tests and the pq fork in the runner](https://github.com/erigontech/erigon/issues/27571) - 2026-12-08
+* [Issue] [Caplin PQ A4.3: cl: sync-committee and light-client capability seam, pools, API, duties](https://github.com/erigontech/erigon/issues/27570) - 2026-12-08
+* [Issue] [Caplin PQ A4.2: cl: sync-committee and light-client capability seam, networking](https://github.com/erigontech/erigon/issues/27569) - 2026-12-08
+* [Issue] [Caplin PQ A4.1: cl: sync-committee and light-client capability seam, state transition](https://github.com/erigontech/erigon/issues/27568) - 2026-12-08
+* [Commit] [cl/beacon/handler: bound validator-list bodies and attached validators (#27443)](https://github.com/erigontech/erigon/commit/09df58c013ead10e2deb3ff13df292de2caa12de) - 2026-12-09
+* [Commit] [cl/phase1/forkchoice: drop the copied RANDAO vector from checkpoint states (#27496)](https://github.com/erigontech/erigon/commit/6193b549b71deadf5178fb8b0507854fc42e9747) - 2026-12-09
+* [Commit] [cl/persistence, cl/antiquary, cmd/caplin/caplin1: reject short or partial history dumps and strict validator table loads (#27375)](https://github.com/erigontech/erigon/commit/7d8f9097d576e879ba7707e35f4619f0f6ceed44) - 2026-12-09
+* [Commit] [tools/qa-rpc-reference: stage the aura consensus DB with the reference copy (#27545)](https://github.com/erigontech/erigon/commit/8d2241f6479cc6a1889aa5c123786ebf5a3b74be) - 2026-12-08
+* [Commit] [execution/exec, execution/vm: warm pending txs with their own gas (#27501)](https://github.com/erigontech/erigon/commit/8f6cfbd8a973194ce9651abb8790317ac0ee79ee) - 2026-12-08
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

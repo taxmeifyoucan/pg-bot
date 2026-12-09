@@ -50,6 +50,9 @@ Github: [@chong-he](https://github.com/chong-he)
 * [Review] [Review on: Empty the light client update finality branch when the finalized block is missing](https://github.com/sigp/lighthouse/pull/10682#pullrequestreview-6123452821) - 2026-12-01
 * [Pull Request] [Update pin-project-lite in Cargo.lock](https://github.com/sigp/lighthouse/pull/10732) - 2026-12-04
 * [Review] [Review on: Add metrics for late gossip payload attestations in fork choice](https://github.com/sigp/lighthouse/pull/10723#pullrequestreview-6233307199) - 2026-12-08
+* [Review] [Review on: Count each slashed validator once in block rewards](https://github.com/sigp/lighthouse/pull/10731#pullrequestreview-6255364651) - 2026-12-09
+* [Review] [Review on: Keep the error status of the per-key setting calls](https://github.com/sigp/lighthouse/pull/10741#pullrequestreview-6255988550) - 2026-12-09
+* [Review] [Review on: Only export slashing protection for deleted or inactive keys](https://github.com/sigp/lighthouse/pull/10739#pullrequestreview-6253970670) - 2026-12-09
 ## Q3 2026
 
 

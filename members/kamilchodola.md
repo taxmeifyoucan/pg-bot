@@ -131,6 +131,13 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [fix(sync): rank trie-node peers and keep absence checks off writes (#16654)](https://github.com/NethermindEth/nethermind/commit/9ec1485bcb0e48127751eaf9cb25b5e04cbf6ec0) - 2026-12-07
 * [Commit] [feat(rpc): opt-in compressed HTTP request bodies and response compression for trusted clients (#16629)](https://github.com/NethermindEth/nethermind/commit/6495f7f1411b18cd62930b51099fb02701f9d11f) - 2026-12-07
 * [Commit] [KeccakCache: size the host cache from NETHERMIND_KECCAK_CACHE_BITS (#16465)](https://github.com/NethermindEth/nethermind/commit/ce5fea18ad125a00336edc3210f2586ee0feeee4) - 2026-12-07
+* [Pull Request] [perf(rpc): serve the engine URLs from a server of their own](https://github.com/NethermindEth/nethermind/pull/16769) - 2026-12-08
+* [Review] [Review on: perf(rpc): serve the engine URLs from a server of their own](https://github.com/NethermindEth/nethermind/pull/16769#pullrequestreview-6247588038) - 2026-12-08
+* [Pull Request] [perf(txpool): warm the best blob transactions after each head](https://github.com/NethermindEth/nethermind/pull/16770) - 2026-12-08
+* [Review] [Review on: perf(txpool): warm the best blob transactions after each head](https://github.com/NethermindEth/nethermind/pull/16770#pullrequestreview-6246913684) - 2026-12-08
+* [Pull Request] [perf(txpool): re-request transactions a pooled response left out at once](https://github.com/NethermindEth/nethermind/pull/16771) - 2026-12-08
+* [Review] [Review on: perf(txpool): re-request transactions a pooled response left out at once](https://github.com/NethermindEth/nethermind/pull/16771#pullrequestreview-6247125554) - 2026-12-08
+* [Commit] [perf(engine): send bounded streamed results in one piece with Content-Length (#16746)](https://github.com/NethermindEth/nethermind/commit/6b0b2d3337d3f2d716ba31ad9da0dfa8d16bfcc7) - 2026-12-08
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

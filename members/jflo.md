@@ -117,6 +117,20 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: Bogota devnet 3 proof frame](https://github.com/besu-eth/besu/pull/12109#pullrequestreview-6227724714) - 2026-12-07
 * [Pull Request] [EIP-8253: Remove the zero-nonce storage account bump for bogota-devnet-3](https://github.com/besu-eth/besu/pull/12205) - 2026-12-07
 * [Pull Request] [EIP-4758: Remove SENDALL from Bogota for bogota-devnet-3](https://github.com/besu-eth/besu/pull/12204) - 2026-12-07
+* [Pull Request] [[inert; adds lean-pq] Proof frames, protocol verifiers and HASCLAIM (EIP-8141)](https://github.com/besu-eth/besu/pull/12230) - 2026-12-09
+* [Pull Request] [[behaviour change: Bogota and future EIPs execute frame transactions] Frame transaction processing and Bogota activation (EIP-8141)](https://github.com/besu-eth/besu/pull/12234) - 2026-12-09
+* [Pull Request] [[behaviour change: type 0x06 decodes; Bogota imports and builds blocks with frame transactions] Decode frame transactions and build blocks with them (EIP-8141)](https://github.com/besu-eth/besu/pull/12235) - 2026-12-09
+* [Pull Request] [[behaviour change: byte 0x06 maps to FRAME] Frame transaction model, gas schedule and encoder (EIP-8141)](https://github.com/besu-eth/besu/pull/12231) - 2026-12-09
+* [Pull Request] [[neutral] Frame transaction validity rules (EIP-8141)](https://github.com/besu-eth/besu/pull/12233) - 2026-12-09
+* [Pull Request] [[behaviour change: the pool admits frame transactions] Frame transactions in the transaction pool (EIP-8141)](https://github.com/besu-eth/besu/pull/12236) - 2026-12-09
+* [Pull Request] [[neutral] Frame transaction codec, receipts and JSON-RPC rendering (EIP-8141)](https://github.com/besu-eth/besu/pull/12232) - 2026-12-09
+* [Pull Request] [[inert] FRAMEDATALOAD, FRAMEDATACOPY and FRAMEPARAM (EIP-8141)](https://github.com/besu-eth/besu/pull/12228) - 2026-12-09
+* [Pull Request] [[inert] APPROVE and TXPARAM (EIP-8141)](https://github.com/besu-eth/besu/pull/12229) - 2026-12-09
+* [Pull Request] [[neutral] EVM frame transaction context (EIP-8141)](https://github.com/besu-eth/besu/pull/12227) - 2026-12-09
+* [Pull Request] [EIP-8151: Add account-code restricted ecrecover to Bogota](https://github.com/besu-eth/besu/pull/12223) - 2026-12-08
+* [Pull Request] [EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220) - 2026-12-08
+* [Pull Request] [Test that Bogota rejects the JOURNALED world updater mode](https://github.com/besu-eth/besu/pull/12225) - 2026-12-08
+* [Pull Request] [Reject legacy chain ids over 64 bits as an invalid signature](https://github.com/besu-eth/besu/pull/12224) - 2026-12-08
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

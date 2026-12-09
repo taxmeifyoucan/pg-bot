@@ -870,6 +870,29 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: perf(zkevm): collapse constant-cost additive gas loops](https://github.com/NethermindEth/nethermind/pull/16708#pullrequestreview-6222878109) - 2026-12-07
 * [Review] [Review on: fix(xdc): bound vote gap number before loading its snapshot](https://github.com/NethermindEth/nethermind/pull/16646#pullrequestreview-6221261437) - 2026-12-07
 * [Commit] [fix(tracestore): remove traces outside a lowered BlocksToKeep window (#16446)](https://github.com/NethermindEth/nethermind/commit/1c6225ddf606122a61b63575cd37fb0929af5b3f) - 2026-12-08
+* [Pull Request] [fix(sync): reject committed blocks with invalid wide legacy signatures](https://github.com/NethermindEth/nethermind/pull/16781) - 2026-12-08
+* [Review] [Review on: fix(sync): reject committed blocks with invalid wide legacy signatures](https://github.com/NethermindEth/nethermind/pull/16781#pullrequestreview-6253527856) - 2026-12-09
+* [Review] [Review on: EIP-8141: verify leanSPHINCS with nethermind-pq's managed verifier](https://github.com/NethermindEth/nethermind/pull/16778#pullrequestreview-6253144596) - 2026-12-09
+* [Review] [Review on: fix(merge): apply the block body withdrawals limit to Engine API payloads](https://github.com/NethermindEth/nethermind/pull/16775#pullrequestreview-6254205625) - 2026-12-09
+* [Review] [Review on: perf(evm): remove the EXP power-of-two path and count exponent bytes from the limbs](https://github.com/NethermindEth/nethermind/pull/16766#pullrequestreview-6251281629) - 2026-12-08
+* [Pull Request] [fix(receipts): use an ordered iterator to detect legacy keys](https://github.com/NethermindEth/nethermind/pull/16789) - 2026-12-09
+* [Review] [Review on: fix(rpc): reject a priority fee above the fee cap in eth_simulateV1 as geth does](https://github.com/NethermindEth/nethermind/pull/16787#pullrequestreview-6254206222) - 2026-12-09
+* [Review] [Review on: feat(rpc): let the call processor decorator opt into each call-family method](https://github.com/NethermindEth/nethermind/pull/16788#pullrequestreview-6254206697) - 2026-12-09
+* [Review] [Review on: feat(rpc): add a hook for millisecond block timestamps](https://github.com/NethermindEth/nethermind/pull/16749#pullrequestreview-6244678735) - 2026-12-08
+* [Review] [Review on: fix(trie,snap): slice pooled compact-path buffers and bound malformed GetTrieNodes paths](https://github.com/NethermindEth/nethermind/pull/16664#pullrequestreview-6244985484) - 2026-12-08
+* [Review] [Review on: chore(deps): update NuGet packages](https://github.com/NethermindEth/nethermind/pull/16780#pullrequestreview-6253161613) - 2026-12-09
+* [Review] [Review on: fix(tracing): resolve frame-target delegations in prestate tracer](https://github.com/NethermindEth/nethermind/pull/16779#pullrequestreview-6253160372) - 2026-12-09
+* [Review] [Review on: perf(network): reject p2p messages by id and size before decompressing](https://github.com/NethermindEth/nethermind/pull/16747#pullrequestreview-6244916331) - 2026-12-08
+* [Review] [Review on: fix(merge): reject slotNumber in engine_newPayloadV2](https://github.com/NethermindEth/nethermind/pull/16776#pullrequestreview-6251283514) - 2026-12-08
+* [Review] [Review on: feat: add EIP-8483 post-quantum registration requests](https://github.com/NethermindEth/nethermind/pull/16667#pullrequestreview-6251280631) - 2026-12-08
+* [Review] [Review on: fix(core): compute EIP-1559 fee delta without wrapping the product](https://github.com/NethermindEth/nethermind/pull/16693#pullrequestreview-6244868639) - 2026-12-08
+* [Review] [Review on: fix(tracing): report no storage slots for a deleted account in Parity stateDiff](https://github.com/NethermindEth/nethermind/pull/16756#pullrequestreview-6244627879) - 2026-12-08
+* [Review] [Review on: feat(evm): EIP-7851 code-controlled EOA delegation (SETSELFDELEGATE)](https://github.com/NethermindEth/nethermind/pull/12239#pullrequestreview-6251279724) - 2026-12-08
+* [Review] [Review on: ci(sync): lower Lodestar's peer target in sync master validation](https://github.com/NethermindEth/nethermind/pull/16764#pullrequestreview-6244923127) - 2026-12-08
+* [Review] [Review on: perf(evm): carry the running frame's memory in DispatchState](https://github.com/NethermindEth/nethermind/pull/16765#pullrequestreview-6245034718) - 2026-12-08
+* [Review] [Review on: feat(eip8483): add EIP-8483 and a HegotaDevnet0 fork for hegota-devnet-0](https://github.com/NethermindEth/nethermind/pull/16750#pullrequestreview-6244866857) - 2026-12-08
+* [Issue] [Legacy tx with a chain id wider than 64 bits in a synced block body disconnects the peer instead of invalidating the block](https://github.com/NethermindEth/nethermind/issues/16763) - 2026-12-08
+* [Commit] [perf(network): reject p2p messages by id and size before decompressing (#16747)](https://github.com/NethermindEth/nethermind/commit/ad6fbe5f35e8135bbb7950b9e28307a42373c6e0) - 2026-12-09
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

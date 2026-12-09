@@ -287,6 +287,11 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [docs: align the trace_* page with the code (#27425)](https://github.com/erigontech/erigon/commit/64d21e324847d66e804cbfcad0d07c057bfb14e3) - 2026-12-07
 * [Commit] [common/concurrent: skip a fresh value in CachedValue.Go (#27413)](https://github.com/erigontech/erigon/commit/040e4df6a3f03de344ba5d43d14b6cf8ff6764c0) - 2026-12-07
 * [Commit] [rpc/jsonrpc: reject unknown members in the tracerConfig of trace_* methods (#27427)](https://github.com/erigontech/erigon/commit/fc403b417c56cf633304858306ffb0e4f2d11376) - 2026-12-07
+* [Pull Request] [.github/workflows: show the client versions in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/27625) - 2026-12-09
+* [Review] [Review on: rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded](https://github.com/erigontech/erigon/pull/27379#pullrequestreview-6255217450) - 2026-12-09
+* [Review] [Review on: rpc/jsonrpc: accept short storage keys in eth_getStorageValues](https://github.com/erigontech/erigon/pull/27297#pullrequestreview-6245561860) - 2026-12-08
+* [Commit] [.github/workflows: show the client versions in RPC Performance Tests Latest (#27625)](https://github.com/erigontech/erigon/commit/ffd3b9cc0e67188145a8ea69af815b241fabcadc) - 2026-12-09
+* [Commit] [rpc/jsonrpc, docs: report pruned history in debug_* as 4444 (#27614)](https://github.com/erigontech/erigon/commit/df0eca15897588db7043e7fd67f2585eb7fbacbc) - 2026-12-09
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

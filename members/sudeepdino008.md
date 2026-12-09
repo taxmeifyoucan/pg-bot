@@ -33,6 +33,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Pull Request] [db/etl, db/state, db/kv/mdbx: write the flush puts in batches of one cgo call](https://github.com/erigontech/erigon/pull/27147) - 2026-12-01
 * [Pull Request] [db/kv/prune, db/kv/mdbx: run the prune scan loops in native code](https://github.com/erigontech/erigon/pull/27130) - 2026-12-01
 * [Commit] [cmd/integration: stage_custom_trace asks to enable persisted receipts when producing rcache (#27083)](https://github.com/erigontech/erigon/commit/f53a3fc08af90d117d4df05669ff281490148189) - 2026-12-01
+* [Issue] [bsc: check system transactions against the expected Parlia calls](https://github.com/erigontech/erigon/issues/27608) - 2026-12-08
 ## Q3 2026
 
 

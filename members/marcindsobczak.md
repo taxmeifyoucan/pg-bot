@@ -529,6 +529,12 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: refactor(network): merge protocol handler RegisterWith into Init](https://github.com/NethermindEth/nethermind/pull/16705#pullrequestreview-6220090704) - 2026-12-07
 * [Review] [Review on: refactor(network): remove dead virtual members from protocol handlers](https://github.com/NethermindEth/nethermind/pull/16704#pullrequestreview-6218707256) - 2026-12-07
 * [Review] [Review on: perf(zkevm): collapse constant-cost additive gas loops](https://github.com/NethermindEth/nethermind/pull/16708#pullrequestreview-6221013224) - 2026-12-07
+* [Review] [Review on: fix(sync): reject committed blocks with invalid wide legacy signatures](https://github.com/NethermindEth/nethermind/pull/16781#pullrequestreview-6257169342) - 2026-12-09
+* [Pull Request] [perf(evm): remove the EXP power-of-two path and count exponent bytes from the limbs](https://github.com/NethermindEth/nethermind/pull/16766) - 2026-12-08
+* [Review] [Review on: feat(rpc): add a hook for millisecond block timestamps](https://github.com/NethermindEth/nethermind/pull/16749#pullrequestreview-6239245148) - 2026-12-08
+* [Review] [Review on: perf(txpool): warm the best blob transactions after each head](https://github.com/NethermindEth/nethermind/pull/16770#pullrequestreview-6257183995) - 2026-12-09
+* [Review] [Review on: fix(snap): keep the repeat-offender guard when several peers fail in turn](https://github.com/NethermindEth/nethermind/pull/16761#pullrequestreview-6244072583) - 2026-12-08
+* [Commit] [perf(evm): remove the EXP power-of-two path and count exponent bytes from the limbs (#16766)](https://github.com/NethermindEth/nethermind/commit/1d7075bbc65cb4024be5ffa09d89a2d938d38f0a) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

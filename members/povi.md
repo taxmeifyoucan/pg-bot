@@ -142,6 +142,11 @@ Team: Grandine
 * [Pull Request] [Feature/delay verified envelopes until data](https://github.com/grandinetech/grandine/pull/1121) - 2026-12-07
 * [Review] [Review on: Feature/empty slot states by root](https://github.com/grandinetech/grandine/pull/1062#pullrequestreview-6219195319) - 2026-12-07
 * [Issue] [Investigate payload building](https://github.com/grandinetech/grandine/issues/1125) - 2026-12-08
+* [Review] [Review on: Speed up large JSON API responses](https://github.com/grandinetech/grandine/pull/1126#pullrequestreview-6242517771) - 2026-12-08
+* [Review] [Review on: Auto-assign people to issues and PRs](https://github.com/grandinetech/grandine/pull/1128#pullrequestreview-6242986235) - 2026-12-08
+* [Commit] [Report peers that send unrequested execution payload envelopes by root](https://github.com/grandinetech/grandine/commit/ddb5a39f4dd4a9a45be335497bc04a243750b24a) - 2026-12-08
+* [Commit] [Let sync refetch execution payload envelopes that fork choice ignored](https://github.com/grandinetech/grandine/commit/ff4ca13646e58e86a371a65978011ab1e4ab54d8) - 2026-12-08
+* [Commit] [Delay only verified execution payload envelopes until their data is available](https://github.com/grandinetech/grandine/commit/ac1ffd5d1a8f981edb900fd8a2e51854f5dc94dc) - 2026-12-08
 ## Q3 2026
 
 

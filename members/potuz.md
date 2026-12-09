@@ -65,6 +65,9 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Commit] [Update the Gloas fork upgrade to the latest spec (#18000)](https://github.com/OffchainLabs/prysm/commit/6272efe84ef5af291952f648574fc6efa2abe73c) - 2026-12-05
 * [Pull Request] [Add hidden --reject-attester-slashings flag](https://github.com/OffchainLabs/prysm/pull/18004) - 2026-12-05
 * [Review] [Review on: Request unknown attestation blocks as soon as an attestation is verified](https://github.com/OffchainLabs/prysm/pull/17858#pullrequestreview-6223071271) - 2026-12-07
+* [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6243617321) - 2026-12-08
+* [Review] [Review on: Reject nonzero attestation data index before the block lookup](https://github.com/OffchainLabs/prysm/pull/17974#pullrequestreview-6242068205) - 2026-12-08
+* [Commit] [Request unknown attestation blocks as soon as an attestation is verified (#17858)](https://github.com/OffchainLabs/prysm/commit/0ed4897cbce3d033bb01f83865fdad5340f87468) - 2026-12-08
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20
@@ -81,6 +84,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Separate builder and validator deposits at the Gloas fork](https://github.com/ethereum/consensus-specs/pull/5736#pullrequestreview-5631371289) - 2026-10-23
 * [Review] [Review on: Add optimistic sync spec for Gloas](https://github.com/ethereum/consensus-specs/pull/5781#pullrequestreview-5841222246) - 2026-11-10
 
+* [Review] [Review on: Allow 0x01 validators to submit PQ registrations](https://github.com/ethereum/consensus-specs/pull/5975#pullrequestreview-6248481534) - 2026-12-08
+* [Review] [Review on: Replace PTC vote thresholds with denominators](https://github.com/ethereum/consensus-specs/pull/5974#pullrequestreview-6245051474) - 2026-12-08
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12

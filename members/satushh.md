@@ -116,6 +116,10 @@ Github: [@satushh](https://github.com/satushh)
 * [Pull Request] [Accept a weak subjectivity checkpoint whose epoch starts with an empty slot](https://github.com/OffchainLabs/prysm/pull/18020) - 2026-12-07
 * [Commit] [Cap the initial sync target at the current slot (#17925)](https://github.com/OffchainLabs/prysm/commit/6acb9fa55b1c3da946799a61455bb912756813da) - 2026-12-07
 * [Commit] [Ignore payload envelopes for an already imported payload (#17952)](https://github.com/OffchainLabs/prysm/commit/75cbe16c3f7b49a17152a2a51af00c5f1e263306) - 2026-12-07
+* [Review] [Review on: Implement EIP-8365: disallow new 0x00 validators](https://github.com/OffchainLabs/prysm/pull/17679#pullrequestreview-6244758690) - 2026-12-08
+* [Pull Request] [Log blob pruning failures instead of panicking](https://github.com/OffchainLabs/prysm/pull/18032) - 2026-12-08
+* [Commit] [Implement EIP-8365: disallow new 0x00 validators (#17679)](https://github.com/OffchainLabs/prysm/commit/0ef0618d6f19286d832d2997c5ce173bb8d96ec8) - 2026-12-08
+* [Commit] [Reject out-of-range sync committee indices in subscriptions (#17960)](https://github.com/OffchainLabs/prysm/commit/59b5dfbdf5746ba09e59bf4a94f03a3869847c37) - 2026-12-08
 ## Q3 2026
 
 

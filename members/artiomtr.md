@@ -117,6 +117,14 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Review] [Review on: Look up sync committee aggregates without inserting entries](https://github.com/grandinetech/grandine/pull/1083#pullrequestreview-6128960719) - 2026-12-01
 * [Issue] [Syncing archival node with era files](https://github.com/grandinetech/grandine/issues/1085) - 2026-12-01
 * [Pull Request] [Fix flaky eth2_libp2p test](https://github.com/grandinetech/grandine/pull/1120) - 2026-12-07
+* [Pull Request] [Update serde_json for security advisories](https://github.com/grandinetech/grandine/pull/1127) - 2026-12-08
+* [Pull Request] [Speed up large JSON API responses](https://github.com/grandinetech/grandine/pull/1126) - 2026-12-08
+* [Pull Request] [Auto-assign people to issues and PRs](https://github.com/grandinetech/grandine/pull/1128) - 2026-12-08
+* [Review] [Review on: Feature/delay verified envelopes until data](https://github.com/grandinetech/grandine/pull/1121#pullrequestreview-6240911323) - 2026-12-08
+* [Commit] [Speed up large JSON API responses](https://github.com/grandinetech/grandine/commit/d48d06f290680e4c3b28b22876c7c7b5f3c7d104) - 2026-12-08
+* [Commit] [Update serde_json for security advisories](https://github.com/grandinetech/grandine/commit/c2c55a2b20c9878c81bbeab2d3fe7cfe203dda55) - 2026-12-08
+* [Commit] [Auto-assign people to issues and PRs](https://github.com/grandinetech/grandine/commit/8dcb355348a5a98c095e07f1553fc0b79a5dfba0) - 2026-12-08
+* [Commit] [Fix flaky eth2_libp2p test](https://github.com/grandinetech/grandine/commit/25082f3986c5b484418228c57c58cdbe2442412a) - 2026-12-08
 ## Q3 2026
 
 

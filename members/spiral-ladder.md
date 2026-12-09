@@ -161,6 +161,20 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: docs(fork-choice): trim native fork choice comments to AGENTS.md](https://github.com/ChainSafe/lodestar/pull/11043#pullrequestreview-6234110454) - 2026-12-08
 * [Review] [Review on: docs(fork-choice): rewrite native fork choice comments for readability](https://github.com/ChainSafe/lodestar/pull/11037#pullrequestreview-6221707190) - 2026-12-07
 * [Commit] [ci: cache fetched Zig packages separately from build output (#11027)](https://github.com/ChainSafe/lodestar/commit/d7644eea1e7cd59c90da57a5a60409f45763836e) - 2026-12-07
+* [Pull Request] [refactor(discv5): wrap the session nonce counter instead of retiring the session](https://github.com/ChainSafe/lodestar/pull/11080) - 2026-12-09
+* [Review] [Review on: refactor(discv5): wrap the session nonce counter instead of retiring the session](https://github.com/ChainSafe/lodestar/pull/11080#pullrequestreview-6255369044) - 2026-12-09
+* [Pull Request] [refactor(discv5): order struct declarations as fields, types, methods](https://github.com/ChainSafe/lodestar/pull/11089) - 2026-12-09
+* [Pull Request] [refactor(discv5): remove one-call forwards from Engine, Transport and SessionStore](https://github.com/ChainSafe/lodestar/pull/11081) - 2026-12-09
+* [Pull Request] [refactor(discv5): remove Channel.hasSession forward to the session store](https://github.com/ChainSafe/lodestar/pull/11079) - 2026-12-09
+* [Pull Request] [refactor(discv5): replace SessionStore.readKey and alternateReadKey with get](https://github.com/ChainSafe/lodestar/pull/11083) - 2026-12-09
+* [Pull Request] [refactor(discv5): rename SessionStore.touch to refresh and remove noteSessionTime](https://github.com/ChainSafe/lodestar/pull/11084) - 2026-12-09
+* [Pull Request] [refactor(discv5): remove SessionStore.challengeCount](https://github.com/ChainSafe/lodestar/pull/11087) - 2026-12-09
+* [Pull Request] [refactor(discv5): fold upsertVerified and upsertContact into RoutingTable.upsert](https://github.com/ChainSafe/lodestar/pull/11082) - 2026-12-09
+* [Review] [Review on: fix: throw from native nextProposers when next epoch proposers are missing](https://github.com/ChainSafe/lodestar/pull/11078#pullrequestreview-6253828880) - 2026-12-09
+* [Pull Request] [refactor(discv5): remove validateResponse from Engine.sendResponse](https://github.com/ChainSafe/lodestar/pull/11064) - 2026-12-08
+* [Pull Request] [refactor(discv5): remove Engine forwards to the routing table](https://github.com/ChainSafe/lodestar/pull/11060) - 2026-12-08
+* [Pull Request] [refactor(discv5): return routing entries by pointer from the table iterator](https://github.com/ChainSafe/lodestar/pull/11059) - 2026-12-08
+* [Review] [Review on: refactor(discv5): return routing entries by pointer from the table iterator](https://github.com/ChainSafe/lodestar/pull/11059#pullrequestreview-6239773587) - 2026-12-08
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

@@ -39,6 +39,7 @@ Team: Reth
 * [Commit] [ci(evm2): unlock conflicting pins when bumping evm2 (#28695)](https://github.com/paradigmxyz/reth/commit/26d9d4cfdf5fdd1f0b1e6cef8bc3b69f02768539) - 2026-11-24
 * [Commit] [ci(evm2): run bump job clippy on CI's nightly toolchain (#28727)](https://github.com/paradigmxyz/reth/commit/5537d6927c14d0be2d3b1505fd305097014233d0) - 2026-11-26
 * [Pull Request] [ci: send update-evm2 failures to incident.io](https://github.com/paradigmxyz/reth/pull/29056) - 2026-12-08
+* [Commit] [ci: send update-evm2 failures to incident.io (#29056)](https://github.com/paradigmxyz/reth/commit/deee8e5e2c68a335370be7a62ab8ffc38eb933e6) - 2026-12-08
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [docs: remove Dan Cline](https://github.com/protocolguild/documentation/pull/564) - 2026-10-06
 ## Q3 2026

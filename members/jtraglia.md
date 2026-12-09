@@ -141,6 +141,16 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Require PTC_SIZE_PQ to not exceed PTC_SIZE](https://github.com/ethereum/consensus-specs/pull/5963#pullrequestreview-6226620657) - 2026-12-07
 * [Review] [Review on: Update all dependencies](https://github.com/ethereum/consensus-specs/pull/5967#pullrequestreview-6226165928) - 2026-12-07
 * [Review] [Review on: Update leanXMSS to py-lean-pq 0.22.0](https://github.com/ethereum/consensus-specs/pull/5936#pullrequestreview-6221854256) - 2026-12-07
+* [Pull Request] [Let validators consolidate via PQ registrations](https://github.com/ethereum/consensus-specs/pull/5976) - 2026-12-09
+* [Review] [Review on: Fix attester slashing validation contexts](https://github.com/ethereum/consensus-specs/pull/5973#pullrequestreview-6245416779) - 2026-12-08
+* [Pull Request] [Allow 0x01 validators to submit PQ registrations](https://github.com/ethereum/consensus-specs/pull/5975) - 2026-12-08
+* [Review] [Review on: Set fork epochs in custom-state fast confirmation tests](https://github.com/ethereum/consensus-specs/pull/5972#pullrequestreview-6245296956) - 2026-12-08
+* [Review] [Review on: Register XMSS keys before yielding the PQ transition pre-state](https://github.com/ethereum/consensus-specs/pull/5959#pullrequestreview-6245518815) - 2026-12-08
+* [Review] [Review on: Use custody sampling size for custody_columns](https://github.com/ethereum/consensus-specs/pull/5971#pullrequestreview-6245502124) - 2026-12-08
+* [Pull Request] [Replace PTC vote thresholds with denominators](https://github.com/ethereum/consensus-specs/pull/5974) - 2026-12-08
+* [Commit] [Allow 0x01 validators to submit PQ registrations (#5975)](https://github.com/ethereum/consensus-specs/commit/bfc0d92d6f4e025a8c0e46269cee16bdf3ddd977) - 2026-12-08
+* [Commit] [Enforce progressive list limits in SSZ library (#5642)](https://github.com/ethereum/consensus-specs/commit/2465d6cdbd3a4e8961c54df5709db3eded6913dd) - 2026-12-08
+* [Commit] [Replace PTC vote thresholds with denominators (#5974)](https://github.com/ethereum/consensus-specs/commit/cf99ba994fe0a037d25a92e57709dec13cd46c75) - 2026-12-08
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

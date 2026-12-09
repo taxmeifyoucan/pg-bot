@@ -432,6 +432,13 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Remove WithdrawalParameter, use Withdrawal with BesuJsonModule](https://github.com/besu-eth/besu/pull/12203#pullrequestreview-6230209660) - 2026-12-07
 * [Review] [Review on: Upgrade graphql-java to 24.5](https://github.com/besu-eth/besu/pull/12197#pullrequestreview-6230069246) - 2026-12-07
 * [Commit] [Publish the new chain head only once its block is stored (#11896)](https://github.com/besu-eth/besu/commit/be02eb10ca96ed112af9bbe0d08c35df27b8a696) - 2026-12-08
+* [Review] [Review on: Compute the genesis blob base fee in eth_feeHistory from its excess blob gas](https://github.com/besu-eth/besu/pull/12133#pullrequestreview-6252922570) - 2026-12-09
+* [Pull Request] [Add Renovate to bump pinned GitHub Actions weekly](https://github.com/besu-eth/besu/pull/12239) - 2026-12-09
+* [Review] [Review on: fix(eth): route ETH/SNAP replies on arrival connection](https://github.com/besu-eth/besu/pull/12060#pullrequestreview-6251798184) - 2026-12-09
+* [Review] [Review on: Add IBFT2 to QBFT migration acceptance test](https://github.com/besu-eth/besu/pull/12216#pullrequestreview-6250891228) - 2026-12-08
+* [Pull Request] [Read unquoted TOML values for Optional<T> options](https://github.com/besu-eth/besu/pull/12221) - 2026-12-08
+* [Review] [Review on: Price the blob gas of later eth_simulateV1 blocks from their excess](https://github.com/besu-eth/besu/pull/12136#pullrequestreview-6251943674) - 2026-12-09
+* [Review] [Review on: Reject negative JSON numbers in UnsignedLongParameter](https://github.com/besu-eth/besu/pull/12177#pullrequestreview-6250475148) - 2026-12-08
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

@@ -39,6 +39,9 @@ Team: [ethresearch](https://ethresear.ch/u/soispoke/summary/)
 * [Pull Request] [Update EIP-8141: Remove PROOF_COMMIT_FLAG](https://github.com/ethereum/EIPs/pull/12848) - 2026-12-07
 * [Commit] [Update EIP-8141: reserve nonce_keys in the payload (#12852)](https://github.com/ethereum/EIPs/commit/d44d2fd4d748a6b5620529e377349d865e9fc7f0) - 2026-12-07
 * [Commit] [Update EIP-8141: Remove PROOF_COMMIT_FLAG (#12848)](https://github.com/ethereum/EIPs/commit/6eb8de50116f976c10c943acf149802e95592834) - 2026-12-07
+* [Pull Request] [Update EIP-8141: cap fee fields at 2**128](https://github.com/ethereum/EIPs/pull/12863) - 2026-12-08
+* [Pull Request] [Update EIP-8141: verifier-defined claims, claim/witness split](https://github.com/ethereum/EIPs/pull/12867) - 2026-12-08
+* [Pull Request] [Update EIP-8141: check nonce overflow in APPROVE](https://github.com/ethereum/EIPs/pull/12864) - 2026-12-08
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6090177944) - 2026-11-27
 

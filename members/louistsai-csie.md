@@ -123,6 +123,8 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: fix(tests): make a skipped write visible in the SLOTNUM gas test](https://github.com/ethereum/execution-specs/pull/4138#pullrequestreview-6223815729) - 2026-12-07
 * [Review] [Review on: feat(test-benchmark): add EIP-8141 frame transaction benchmarks](https://github.com/ethereum/execution-specs/pull/4056#pullrequestreview-6218940860) - 2026-12-07
 * [Review] [Review on: feat(test-benchmark): make the GT benchmark results unpredictable](https://github.com/ethereum/execution-specs/pull/4067#pullrequestreview-6218640929) - 2026-12-07
+* [Review] [Review on: feat(tests): add BLS12_PAIRING cases with 18 pairs not at infinity](https://github.com/ethereum/execution-specs/pull/4143#pullrequestreview-6256526690) - 2026-12-09
+* [Review] [Review on: fix(test-benchmark): benchmark LOG with logs that reach the receipts](https://github.com/ethereum/execution-specs/pull/4150#pullrequestreview-6256451668) - 2026-12-09
 ## Q3 2026
 
 

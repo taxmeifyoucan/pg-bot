@@ -314,6 +314,25 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Merge pull request #1129 from ethpandaops/feat/heze-hegota-devnet-0](https://github.com/ethpandaops/xatu/commit/801fa31175137c575a9da8bbb764013eb6903e05) - 2026-12-08
 * [Commit] [Merge pull request #1128 from ethpandaops/feat/frametx-blob-gas-price-master](https://github.com/ethpandaops/xatu/commit/ce33e4385389f00048bc477945531116ec4772d9) - 2026-12-07
 * [Commit] [Merge pull request #1126 from ethpandaops/feat/frametx-master](https://github.com/ethpandaops/xatu/commit/a033706e25bab44d0b8e80587563a8fb63400ec5) - 2026-12-07
+* [Pull Request] [ci: add xatu run E2E smoke test, migration reversibility/idempotency tests, and CI gate jobs](https://github.com/ethpandaops/xatu/pull/1142) - 2026-12-09
+* [Review] [Review on: fix(ethereum): count the time to the next epoch from now](https://github.com/ethpandaops/xatu/pull/1141#pullrequestreview-6253927479) - 2026-12-09
+* [Pull Request] [ci: overhaul workflows for speed, lower runner/cache cost, and richer PR signal](https://github.com/ethpandaops/xatu/pull/1139) - 2026-12-09
+* [Pull Request] [Merge master into release/pq-devnet-2](https://github.com/ethpandaops/xatu/pull/1138) - 2026-12-08
+* [Pull Request] [Merge master into release/daisugi-devnet-0](https://github.com/ethpandaops/xatu/pull/1136) - 2026-12-08
+* [Pull Request] [Merge master into release/pq-devnet-1](https://github.com/ethpandaops/xatu/pull/1137) - 2026-12-08
+* [Pull Request] [Merge master into release/bogota-devnet-2](https://github.com/ethpandaops/xatu/pull/1135) - 2026-12-08
+* [Pull Request] [fix(frametx): decode EIP-8141 frame transactions with reserved nonce_keys](https://github.com/ethpandaops/xatu/pull/1134) - 2026-12-08
+* [Commit] [ci: add xatu run E2E smoke test, migration reversibility/idempotency tests, and CI gate jobs (#1142)](https://github.com/ethpandaops/xatu/commit/e8252cc0017db186ad457c411b0054bdc8c09609) - 2026-12-09
+* [Commit] [Merge pull request #1139 from ethpandaops/ci/hill-climb-effectiveness](https://github.com/ethpandaops/xatu/commit/116030502ec76dc6c4384746f5c4659fef08d5c9) - 2026-12-09
+* [Commit] [ci: use dorny/paths-filter in build-cache.yaml to fix deploy/cryo matching](https://github.com/ethpandaops/xatu/commit/6c0734af2560448e3988473239cc4d897e09aa75) - 2026-12-09
+* [Commit] [ci: adopt master-only cache seeding from #1140 (no cancel on master, cache-on-failure on master, narrow release-cache seeding)](https://github.com/ethpandaops/xatu/commit/5d0dc4c6cc87a2dd678017371eb79834ba0f2f57) - 2026-12-09
+* [Commit] [ci: make PR caches strictly restore-only (master-only save) and explicit pipefail in go.yaml](https://github.com/ethpandaops/xatu/commit/a6ef766ad6b0b007dee59cdd5584237b40cbd320) - 2026-12-09
+* [Commit] [ci: address PR review comments (always verify images + cryo stage, fix clippy diagnostics, fix rust-cache key)](https://github.com/ethpandaops/xatu/commit/822d62a60561eb37da2ab8d789a832121a25e124) - 2026-12-09
+* [Commit] [ci: include root Cargo.toml hash in rust-cache keys so profile changes refresh caches](https://github.com/ethpandaops/xatu/commit/23bda0df47c5011f8ac05cc64b233d0d6db3df01) - 2026-12-09
+* [Commit] [ci: keep workspace crates unoptimized in profile.ci and unify --bins --tests build](https://github.com/ethpandaops/xatu/commit/d9efcd60a758b68625aff2ebda8c212fa60ad623) - 2026-12-09
+* [Commit] [ci: fix clickhouse-rowgen binary path, switch buf to Node-24 buf-action, overlap smoke image pulls](https://github.com/ethpandaops/xatu/commit/84a553214f52c0528af8ebf4b9508cc1a6bbeda4) - 2026-12-09
+* [Commit] [ci: unify workspace --all-features test build, skip devnets migration in CI, fix cargo-hack & yanked serde](https://github.com/ethpandaops/xatu/commit/c8645006ae0e19903c7218bdf91b152b9b275efd) - 2026-12-09
+* [Commit] [ci: unify Rust/smoke/image builds, move CI to arm64 + mold + zstd, and cut cache bloat](https://github.com/ethpandaops/xatu/commit/c5fa6912c02b22c5b31e32b47d4321aae5eff3af) - 2026-12-09
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -624,6 +643,12 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(sidebar): list Post-quantum first under Ethereum (#581)](https://github.com/ethpandaops/lab/commit/26b0edf2656fa64384b8571154465b55e64e5b9d) - 2026-12-08
 * [Commit] [feat(validators): consolidations page and post-quantum readiness (#580)](https://github.com/ethpandaops/lab/commit/ec4433a97e6ffd878f76563792f35a2a14c6c4dd) - 2026-12-08
 * [Commit] [fix(timings): count versions seen yesterday as current in daily rows (#579)](https://github.com/ethpandaops/lab/commit/cb276478a597c82cf6cf0debaf74d1a06e32be79) - 2026-12-08
+* [Pull Request] [fix(post-quantum): plain verdict question; one entity ranking, 100 rows](https://github.com/ethpandaops/lab/pull/585) - 2026-12-09
+* [Pull Request] [feat(post-quantum): exact per-entity moves, one entity table, no stat strips](https://github.com/ethpandaops/lab/pull/584) - 2026-12-08
+* [Pull Request] [feat(post-quantum): entity compounding tab, fully-on-0x02 entities, honest churn capacity](https://github.com/ethpandaops/lab/pull/583) - 2026-12-08
+* [Commit] [fix(post-quantum): verdict asks a plain question; one entity ranking, 100 rows (#585)](https://github.com/ethpandaops/lab/commit/f23232921c64d1d0ba72512076a698b320b37875) - 2026-12-09
+* [Commit] [feat(post-quantum): exact per-entity moves, one entity table, no stat strips (#584)](https://github.com/ethpandaops/lab/commit/6fc480995c4814d387d836667c4c2bd7593af45a) - 2026-12-08
+* [Commit] [feat(post-quantum): entity compounding tab, fully-on-0x02 entities, honest churn capacity (#583)](https://github.com/ethpandaops/lab/commit/4e3c0b2b35bb324484ea5eda9471c6ec77732992) - 2026-12-08
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

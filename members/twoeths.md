@@ -207,6 +207,11 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: use unfiltered block lookup in fork choice onAttestation](https://github.com/ChainSafe/lodestar/pull/11038#pullrequestreview-6235628572) - 2026-12-08
 * [Commit] [fix: stop caching one-time methods in NativeBeaconStateView (#11016)](https://github.com/ChainSafe/lodestar/commit/f1bb060c0e3edaa5b0ca4b4aa7326c6b51abe65a) - 2026-12-08
 * [Commit] [perf: remove heap allocation from bls signature aggregation binding (#11019)](https://github.com/ChainSafe/lodestar/commit/2f2214988742d0b7becab68b88e3d4589c43c291) - 2026-12-07
+* [Pull Request] [fix(native): retain stateBalanceIncrements fork choice callback](https://github.com/ChainSafe/lodestar/pull/11088) - 2026-12-09
+* [Pull Request] [fix: resolve dependent roots below the finalized block](https://github.com/ChainSafe/lodestar/pull/11057) - 2026-12-08
+* [Review] [Review on: fix: resolve dependent roots below the finalized block](https://github.com/ChainSafe/lodestar/pull/11057#pullrequestreview-6253961644) - 2026-12-09
+* [Review] [Review on: feat: use native LevelDB for database and peer storage](https://github.com/ChainSafe/lodestar/pull/10546#pullrequestreview-6237831205) - 2026-12-08
+* [Commit] [refactor: allocate epoch shuffling committees in one go (#11049)](https://github.com/ChainSafe/lodestar/commit/48e905b386650a27116a9c2f4fa76531557b54de) - 2026-12-08
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

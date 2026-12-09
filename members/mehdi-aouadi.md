@@ -71,6 +71,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Pull Request] [Bound PeerDAS sampler block retention](https://github.com/Consensys-Incorporated/teku/pull/11928) - 2026-12-08
 * [Review] [Review on: Refresh the cached validator indices on every lookup](https://github.com/Consensys-Incorporated/teku/pull/11922#pullrequestreview-6226570560) - 2026-12-07
 * [Review] [Review on: Limit the size of builder API responses and time out Gloas builder bids](https://github.com/Consensys-Incorporated/teku/pull/11813#pullrequestreview-6220697305) - 2026-12-07
+* [Pull Request] [Implement EIP-8483 PQ registration](https://github.com/Consensys-Incorporated/teku/pull/11934) - 2026-12-08
+* [Pull Request] [Heze PQ registration processing](https://github.com/Consensys-Incorporated/teku/pull/11936) - 2026-12-08
+* [Pull Request] [Add Heze PQ registration data structures and transport](https://github.com/Consensys-Incorporated/teku/pull/11935) - 2026-12-08
+* [Pull Request] [remove FOCIL](https://github.com/Consensys-Incorporated/teku/pull/11931) - 2026-12-08
+* [Review] [Review on: Bound PeerDAS sampler block retention](https://github.com/Consensys-Incorporated/teku/pull/11928#pullrequestreview-6237816099) - 2026-12-08
+* [Pull Request] [Merge branch master into hegota-devnet-0](https://github.com/Consensys-Incorporated/teku/pull/11929) - 2026-12-08
 ## Q3 2026
 
 
