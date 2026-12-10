@@ -22,6 +22,7 @@ Github: [@anacrolix](https://github.com/anacrolix)
 * [Review] [Review on: db/downloader: generate hybrid v1+v2 snapshot torrents](https://github.com/erigontech/erigon/pull/27293#pullrequestreview-6235456646) - 2026-12-08
 * [Commit] [go.mod: bump anacrolix/torrent to master (v1.64.0) (#27072)](https://github.com/erigontech/erigon/commit/b6dc473d564aaeb02cb338c8446995bebea9432b) - 2026-12-08
 * [Pull Request] [db/downloader: verify fail-fast through torrent VerifyDataContext](https://github.com/erigontech/erigon/pull/27627) - 2026-12-09
+* [Commit] [db/downloader: create metainfo in one place with 16 MiB pieces (#27518)](https://github.com/erigontech/erigon/commit/23e62b16796bfa7e471f8c009b2d09e2edee5442) - 2026-12-10
 ## Q3 2026
 
 

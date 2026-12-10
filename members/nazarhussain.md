@@ -146,6 +146,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(fork-choice): correct checkpoint-sync initialization](https://github.com/ChainSafe/lodestar/pull/10159#pullrequestreview-6221020382) - 2026-12-07
 * [Issue] [Native vs TS fork choice behavioral differences (tracking)](https://github.com/ChainSafe/lodestar/issues/11041) - 2026-12-07
 * [Commit] [docs(fork-choice): rewrite native fork choice comments for readability (#11037)](https://github.com/ChainSafe/lodestar/commit/fef99864eeec222c34b79257b75f7ee2618080b7) - 2026-12-07
+* [Review] [Review on: fix: validate `parent_root` filter of block headers](https://github.com/ChainSafe/lodestar/pull/10982#pullrequestreview-6278631355) - 2026-12-10
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

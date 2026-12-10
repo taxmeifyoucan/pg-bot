@@ -573,6 +573,22 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Issue] [execution/state: respect account deletion when checking a retained nonce](https://github.com/erigontech/erigon/issues/27549) - 2026-12-08
 * [Commit] [execution: remove EIP-4758 for Hegota devnet-0 (#27547)](https://github.com/erigontech/erigon/commit/624a21d1fbcf07a0f4e2fd399a71666489c2f4ff) - 2026-12-09
 * [Commit] [engineapi, execmodule, cl: set latestValidHash from confirmed ancestors on rejection (#27347)](https://github.com/erigontech/erigon/commit/799f2609367b56dc7fc55e1455f34f6a05697abf) - 2026-12-08
+* [Pull Request] [engineapi, cl: reject payloads with incorrect blobGasUsed before insertion](https://github.com/erigontech/erigon/pull/27348) - 2026-12-10
+* [Review] [Review on: engineapi, cl: reject payloads with incorrect blobGasUsed before insertion](https://github.com/erigontech/erigon/pull/27348#pullrequestreview-6263450607) - 2026-12-09
+* [Review] [Review on: execution: add the EIP-8483 PQ registration requests](https://github.com/erigontech/erigon/pull/27619#pullrequestreview-6279122758) - 2026-12-10
+* [Pull Request] [cl/beacon/handler: bound pool batch counts and add a default request body limit](https://github.com/erigontech/erigon/pull/27693) - 2026-12-10
+* [Pull Request] [p2p/sentry: pace pooled transaction requests and replies per peer](https://github.com/erigontech/erigon/pull/27694) - 2026-12-10
+* [Review] [Review on: p2p/sentry: pace pooled transaction requests and replies per peer](https://github.com/erigontech/erigon/pull/27694#pullrequestreview-6279615680) - 2026-12-10
+* [Pull Request] [execution, cl, txpool: use SSZ for EIP-8141 frame transactions and receipts](https://github.com/erigontech/erigon/pull/27691) - 2026-12-10
+* [Review] [Review on: txpool: reuse verified sidecars when the bytes match](https://github.com/erigontech/erigon/pull/26893#pullrequestreview-6276361890) - 2026-12-10
+* [Pull Request] [execution: remove the EIP-8253 nonce bump for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27646) - 2026-12-09
+* [Review] [Review on: execution: remove the EIP-8253 nonce bump for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27646#pullrequestreview-6276171273) - 2026-12-10
+* [Review] [Review on: execution/p2p: keep bad BAL replies from stalling the block download](https://github.com/erigontech/erigon/pull/27644#pullrequestreview-6262479440) - 2026-12-09
+* [Issue] [cl/phase1/stages: forward sync can advertise a head root and slot from different blocks](https://github.com/erigontech/erigon/issues/27645) - 2026-12-09
+* [Commit] [engineapi, cl: reject payloads with incorrect blobGasUsed before insertion (#27348)](https://github.com/erigontech/erigon/commit/f66e164b7f38c8da3c54701286c01764b0a25d74) - 2026-12-10
+* [Commit] [execution: remove the EIP-8253 nonce bump for Hegotá devnet-0 (#27646)](https://github.com/erigontech/erigon/commit/51b2cdc4312c0fb20f8cafc5e453c7be654253c1) - 2026-12-10
+* [Commit] [rpc/jsonrpc: make debug trace timeout and cancellation tests deterministic (#27649)](https://github.com/erigontech/erigon/commit/84ebec601641089af7030c8c00ef15783921b0a4) - 2026-12-10
+* [Commit] [txpool: apply remote sender penalties in input order (#26891)](https://github.com/erigontech/erigon/commit/c4e876a1af149cd5e937642e211beaa258ecdb63) - 2026-12-09
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

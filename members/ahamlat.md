@@ -55,6 +55,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aah
 * [Commit] [Bound EIP-7702 authorization lists from peers by the fork's gas rules (s264)](https://github.com/besu-eth/besu/commit/a154a53ceeaca01aaada3c977e44cfae83e3c91f) - 2026-11-24
 * [Pull Request] [Improve QBFT sustained single-transfer throughput (txpool, block selection, and gossip)](https://github.com/besu-eth/besu/pull/12049) - 2026-11-25
 * [Review] [Review on: Decode a large payload's transactions in parallel](https://github.com/besu-eth/besu/pull/11924#pullrequestreview-6228456009) - 2026-12-07
+* [Review] [Review on: Stop EVM execution on cancellation with a near-zero-cost kill switch](https://github.com/besu-eth/besu/pull/12040#pullrequestreview-6260364889) - 2026-12-09
+* [Pull Request] [Cut trie commit, trie node load and FCU persist overheads](https://github.com/besu-eth/besu/pull/12248) - 2026-12-09
+* [Pull Request] [fix(p2p): skip discv5 node records without an IP address when building peers](https://github.com/besu-eth/besu/pull/12244) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558) - 2026-10-05
 * [Review] [Review on: Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557#pullrequestreview-5410980411) - 2026-10-05

@@ -25,6 +25,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Syncer should not request genesis blocks.](https://github.com/status-im/nimbus-eth2/pull/9545) - 2026-12-04
 * [Pull Request] [Add post-filter to not request blocks which we already have in database.](https://github.com/status-im/nimbus-eth2/pull/9569) - 2026-12-07
 * [Pull Request] [Do not disconnect peers on empty responses.](https://github.com/status-im/nimbus-eth2/pull/9567) - 2026-12-07
+* [Review] [Review on: Check aggregation_bits length on every VC strategy](https://github.com/status-im/nimbus-eth2/pull/9557#pullrequestreview-6276277017) - 2026-12-10
+* [Review] [Review on: sync: skip redundant inclusion proof checks for sibling column sidecars](https://github.com/status-im/nimbus-eth2/pull/9580#pullrequestreview-6276321322) - 2026-12-10
+* [Pull Request] [Fix wakeup sleeping peers on missing root event.](https://github.com/status-im/nimbus-eth2/pull/9588) - 2026-12-09
 ## Q3 2026
 
 

@@ -171,6 +171,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Improve ForkChoiceUtil.getAncestors](https://github.com/Consensys-Incorporated/teku/pull/11918#pullrequestreview-6249929135) - 2026-12-08
 * [Pull Request] [Reject slashing protection imports from another network](https://github.com/Consensys-Incorporated/teku/pull/11930) - 2026-12-08
 * [Issue] [Payload-attestation gossip validated against the attested block state instead of the head state](https://github.com/Consensys-Incorporated/teku/issues/11941) - 2026-12-09
+* [Review] [Review on: Improve peer scoring in multipeer sync](https://github.com/Consensys-Incorporated/teku/pull/11920#pullrequestreview-6272845404) - 2026-12-10
+* [Review] [Review on: Add --Xblock-root-denylist option](https://github.com/Consensys-Incorporated/teku/pull/11946#pullrequestreview-6272841756) - 2026-12-10
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -210,6 +212,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Stop the protocol message adapter from releasing buffers it no longer owns (#565)](https://github.com/libp2p/jvm-libp2p/commit/76ea31de11423926b6fe038db9799d6a838b5c34) - 2026-12-09
 * [Commit] [Bump Netty to 4.2.21 so QUIC stream opens recover after running out of credit (#564)](https://github.com/libp2p/jvm-libp2p/commit/0ddd525ccf6257e1ddca6ec09de80c152997fada) - 2026-12-09
 * [Commit] [Ignore stream callbacks for a peer that was already dropped (#559)](https://github.com/libp2p/jvm-libp2p/commit/e531d3df00e535deb339e9f09960b70a2b68a785) - 2026-12-08
+* [Review] [Review on: Gossip score: keep topic params and caches when equal params are set](https://github.com/libp2p/jvm-libp2p/pull/560#pullrequestreview-6272535622) - 2026-12-10
+* [Review] [Review on: Log remote-triggered QUIC failures at debug instead of error](https://github.com/libp2p/jvm-libp2p/pull/550#pullrequestreview-6268165103) - 2026-12-09
+* [Issue] [QUIC hole punch never matches its inbound connection](https://github.com/libp2p/jvm-libp2p/issues/567) - 2026-12-09
+* [Issue] [TCP TLS handshake hangs when the peer cert expires between the two cert checks](https://github.com/libp2p/jvm-libp2p/issues/566) - 2026-12-09
+* [Commit] [Add Waggle transport (libp2p/specs#732 draft) (#562)](https://github.com/libp2p/jvm-libp2p/commit/3457e8c7e91e7cb71fa8e2417cf6ccb2f1b7c504) - 2026-12-09
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

@@ -212,6 +212,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: resolve dependent roots below the finalized block](https://github.com/ChainSafe/lodestar/pull/11057#pullrequestreview-6253961644) - 2026-12-09
 * [Review] [Review on: feat: use native LevelDB for database and peer storage](https://github.com/ChainSafe/lodestar/pull/10546#pullrequestreview-6237831205) - 2026-12-08
 * [Commit] [refactor: allocate epoch shuffling committees in one go (#11049)](https://github.com/ChainSafe/lodestar/commit/48e905b386650a27116a9c2f4fa76531557b54de) - 2026-12-08
+* [Pull Request] [feat: implement native BeaconChain](https://github.com/ChainSafe/lodestar/pull/11100) - 2026-12-09
+* [Review] [Review on: fix: always process head change when fork choice selects a new head](https://github.com/ChainSafe/lodestar/pull/11094#pullrequestreview-6272852166) - 2026-12-10
+* [Commit] [fix(native): retain stateBalanceIncrements fork choice callback (#11088)](https://github.com/ChainSafe/lodestar/commit/920d3650d1723601e5491f99ee9990a5bcb44077) - 2026-12-09
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

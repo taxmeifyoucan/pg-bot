@@ -118,6 +118,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Update EIP-8148: Store default sweep threshold explicitly](https://github.com/ethereum/EIPs/pull/12718) - 2026-11-26
 * [Commit] [Update EIP-8148: Store default sweep threshold explicitly](https://github.com/ethereum/EIPs/commit/fdb2d92d73d8118920889f6d0afa47169879a06f) - 2026-11-26
 * [Pull Request] [Update EIP-8282: correct top-up credential wording in Rationale](https://github.com/ethereum/EIPs/pull/12785) - 2026-12-01
+* [Pull Request] [Update EIP-7870: Specify required CPU instruction sets](https://github.com/ethereum/EIPs/pull/12886) - 2026-12-09
+* [Review] [Review on: Update EIP-7870: Specify required CPU instruction sets](https://github.com/ethereum/EIPs/pull/12886#pullrequestreview-6276773209) - 2026-12-10
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [fix: make the hcloud token optional when no hetzner nodes are defined](https://github.com/ethpandaops/template-devnets/pull/194) - 2026-10-02
 * [Commit] [fix: make the hcloud token optional when no hetzner nodes are defined (#194)](https://github.com/ethpandaops/template-devnets/commit/87dcea546c7381dd740132bd8b48152697816fbf) - 2026-10-02
@@ -209,6 +211,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [docs: keep unmerged EIPs off calls and default unsupported PFIs to DFI](https://github.com/ethereum/pm/pull/2275) - 2026-10-16
 
+* [Pull Request] [docs: add urgent mode to the protocol upgrade process](https://github.com/ethereum/pm/pull/2341) - 2026-12-09
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/tracoor/pull/71) - 2026-10-21
 * [Commit] [fix: build with Go 1.26.10 for the eMudhra CA compromise (#71)](https://github.com/ethpandaops/tracoor/commit/f5c51ae9fef3ff4c2d53f99d17219ab8a2465af7) - 2026-10-21

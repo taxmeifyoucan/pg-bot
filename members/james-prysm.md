@@ -114,6 +114,9 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Issue] [Return payload_status for each fork-choice leaf in debug beacon heads](https://github.com/OffchainLabs/prysm/issues/18033) - 2026-12-08
 * [Commit] [only take the first vote for payload attestations from the validator (#18026)](https://github.com/OffchainLabs/prysm/commit/f09baefc2737a94569c581b67ca361901fb820dd) - 2026-12-08
 * [Commit] [add TODO for debug beacon api change (#18027)](https://github.com/OffchainLabs/prysm/commit/1a782f4f1236f20f16a529381f9c3cef5c1a70b5) - 2026-12-08
+* [Review] [Review on: Check attester slashing indices and slashability before the proofs](https://github.com/OffchainLabs/prysm/pull/18015#pullrequestreview-6268541572) - 2026-12-09
+* [Pull Request] [count rate limit when it's accepted not when things are sent](https://github.com/OffchainLabs/prysm/pull/18036) - 2026-12-09
+* [Pull Request] [accept bids on empty head payload build on parent payload](https://github.com/OffchainLabs/prysm/pull/18035) - 2026-12-09
 ## Q3 2026
 
 

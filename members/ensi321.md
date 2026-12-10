@@ -113,6 +113,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(pq): do not subscribe to all attestation subnets before a pq proposal](https://github.com/ChainSafe/lodestar/pull/11044#pullrequestreview-6255235605) - 2026-12-09
 * [Review] [Review on: fix: persist metadata seq number across restarts](https://github.com/ChainSafe/lodestar/pull/10968#pullrequestreview-6247924826) - 2026-12-08
 * [Commit] [fix: persist metadata seq number across restarts (#10968)](https://github.com/ChainSafe/lodestar/commit/570157d30f4ec4e02a36bf2c8607c934fd8a3074) - 2026-12-08
+* [Pull Request] [fix: send IDONTWANT for messages of 1 KiB or more](https://github.com/ChainSafe/lodestar/pull/11106) - 2026-12-10
+* [Review] [Review on: feat(pq): add cl-ptc and cl-attestation telemetry profiles](https://github.com/ChainSafe/lodestar/pull/11077#pullrequestreview-6266663712) - 2026-12-09
+* [Review] [Review on: perf: omit WOOF announcements to peers that hold every chunk](https://github.com/ChainSafe/lodestar/pull/11096#pullrequestreview-6266298931) - 2026-12-09
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

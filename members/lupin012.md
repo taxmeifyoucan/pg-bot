@@ -292,6 +292,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Review] [Review on: rpc/jsonrpc: accept short storage keys in eth_getStorageValues](https://github.com/erigontech/erigon/pull/27297#pullrequestreview-6245561860) - 2026-12-08
 * [Commit] [.github/workflows: show the client versions in RPC Performance Tests Latest (#27625)](https://github.com/erigontech/erigon/commit/ffd3b9cc0e67188145a8ea69af815b241fabcadc) - 2026-12-09
 * [Commit] [rpc/jsonrpc, docs: report pruned history in debug_* as 4444 (#27614)](https://github.com/erigontech/erigon/commit/df0eca15897588db7043e7fd67f2585eb7fbacbc) - 2026-12-09
+* [Commit] [rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded (#27379)](https://github.com/erigontech/erigon/commit/8e722b4f4f380d810754566c60dde9b5bc2ad06d) - 2026-12-09
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -402,6 +403,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data (#673)](https://github.com/erigontech/rpc-tests/commit/c38166d06eefebdf796b0feb93f334906cc101c1) - 2026-12-04
 * [Pull Request] [rpc_perf: keep the eth_subscribe measures when the node fails a check request](https://github.com/erigontech/rpc-tests/pull/674) - 2026-12-06
 * [Commit] [rpc_perf: keep the eth_subscribe measures when the node fails a check request (#674)](https://github.com/erigontech/rpc-tests/commit/2b3f4c486af41a479f4bd1d4244ddb0b03c966a6) - 2026-12-08
+* [Review] [Review on: integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names)](https://github.com/erigontech/rpc-tests/pull/675#pullrequestreview-6267039499) - 2026-12-09
 ## Q3 2026
 
 

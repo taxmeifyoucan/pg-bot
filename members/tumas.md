@@ -107,6 +107,10 @@ Team: Grandine
 * [Commit] [Find states in empty slots by state root](https://github.com/grandinetech/grandine/commit/41c3c6c912c7c3831a5562ffce67ac44e6e703f9) - 2026-12-07
 * [Pull Request] [Run full gossip validation on envelopes published through the HTTP API](https://github.com/grandinetech/grandine/pull/1129) - 2026-12-08
 * [Review] [Review on: Update serde_json for security advisories](https://github.com/grandinetech/grandine/pull/1127#pullrequestreview-6242526686) - 2026-12-08
+* [Review] [Review on: Report pre-Gloas heads as full in `head_v2` events](https://github.com/grandinetech/grandine/pull/1122#pullrequestreview-6278876647) - 2026-12-10
+* [Review] [Review on: Dedup data column requests](https://github.com/grandinetech/grandine/pull/1132#pullrequestreview-6261602247) - 2026-12-09
+* [Review] [Review on: Return 400 for execution payload bids ignored by gossip validation](https://github.com/grandinetech/grandine/pull/960#pullrequestreview-6260482516) - 2026-12-09
+* [Commit] [Run full gossip validation on envelopes published through the HTTP API](https://github.com/grandinetech/grandine/commit/d306d6449914306c221e888931db334a0489cb05) - 2026-12-09
 ## Q3 2026
 
 

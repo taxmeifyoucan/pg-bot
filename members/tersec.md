@@ -150,6 +150,11 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [cache locally signed builder registrations in VC](https://github.com/status-im/nimbus-eth2/pull/9585) - 2026-12-09
 * [Pull Request] [add EIP-8483 types and functions](https://github.com/status-im/nimbus-eth2/pull/9583) - 2026-12-08
 * [Pull Request] [explicitly namespace FooExecutionPayloadEnvelope -> gloas.FooExecutionPayloadEnvelope](https://github.com/status-im/nimbus-eth2/pull/9578) - 2026-12-08
+* [Pull Request] [EIP-8483 execution payload envelopes](https://github.com/status-im/nimbus-eth2/pull/9593) - 2026-12-10
+* [Review] [Review on: sync: skip redundant inclusion proof checks for sibling column sidecars](https://github.com/status-im/nimbus-eth2/pull/9580#pullrequestreview-6276465164) - 2026-12-10
+* [Pull Request] [EIP-8483 PQ validator/builder registration engine API en/decoding](https://github.com/status-im/nimbus-eth2/pull/9591) - 2026-12-10
+* [Review] [Review on: Parse era file names of networks with hyphens in CONFIG_NAME](https://github.com/status-im/nimbus-eth2/pull/9584#pullrequestreview-6273860904) - 2026-12-10
+* [Commit] [version v26.12.0](https://github.com/status-im/nimbus-eth2/commit/51b25eb399f41c94937527c93669affba5664332) - 2026-12-09
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

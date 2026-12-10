@@ -73,6 +73,8 @@ Team: Codex DAS
 * [Pull Request] [Update EIP-8411: add a chunking descriptor, envelope root and Reed-Solomon scheme](https://github.com/ethereum/EIPs/pull/12674) - 2026-11-19
 * [Pull Request] [Add EIP: Pre-seeded Encrypted Execution Payloads](https://github.com/ethereum/EIPs/pull/12706) - 2026-11-23
 * [Pull Request] [Add EIP: Bounded Storage Credit and Debit](https://github.com/ethereum/EIPs/pull/12707) - 2026-11-23
+* [Review] [Review on: Update EIP-7870: Specify required CPU instruction sets](https://github.com/ethereum/EIPs/pull/12886#pullrequestreview-6275807971) - 2026-12-10
+* [Pull Request] [Add EIP: Fast Beacon Block Broadcast](https://github.com/ethereum/EIPs/pull/12890) - 2026-12-10
 ## Q3 2026
 
 

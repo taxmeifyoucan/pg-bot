@@ -186,6 +186,15 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Return false for a block proof whose epoch or slot is out of range](https://github.com/status-im/nimbus-eth1/pull/5254#pullrequestreview-6185947279) - 2026-12-04
 * [Pull Request] [eth: skip pooled transactions before queuing a Transactions packet](https://github.com/status-im/nimbus-eth1/pull/5256) - 2026-12-04
 * [Review] [Review on: aristo: reject a proof with a missing node instead of reading absence](https://github.com/status-im/nimbus-eth1/pull/5262#pullrequestreview-6201863347) - 2026-12-05
+* [Pull Request] [json-rpc: clean up eth_getProof key parsing and the base state check](https://github.com/status-im/nimbus-eth1/pull/5282) - 2026-12-09
+* [Pull Request] [txpool: verify the blob sidecar after the cheaper admission checks](https://github.com/status-im/nimbus-eth1/pull/5283) - 2026-12-09
+* [Pull Request] [eth: bound tx gossip work and memory](https://github.com/status-im/nimbus-eth1/pull/5280) - 2026-12-09
+* [Pull Request] [txpool: keep transactions in a Table instead of an OrderedTable](https://github.com/status-im/nimbus-eth1/pull/5278) - 2026-12-09
+* [Review] [Review on: rpc: align eth_getProof with execution-apis](https://github.com/status-im/nimbus-eth1/pull/5024#pullrequestreview-6261297558) - 2026-12-09
+* [Issue] [Use a shared nim-web3 type for eth_getProof storage keys](https://github.com/status-im/nimbus-eth1/issues/5281) - 2026-12-09
+* [Commit] [json-rpc: clean up eth_getProof key parsing and the base state check (#5282)](https://github.com/status-im/nimbus-eth1/commit/e2f4acfeb61cd8d995e7a907de9774ea1b5b8f44) - 2026-12-10
+* [Commit] [txpool: verify the blob sidecar after the cheaper admission checks (#5283)](https://github.com/status-im/nimbus-eth1/commit/d01eb893a90324771cf9aabb8ce420de036a99f1) - 2026-12-10
+* [Commit] [txpool: keep transactions in a Table instead of an OrderedTable (#5278)](https://github.com/status-im/nimbus-eth1/commit/0c22b636f1c23b61542649b4040fbe38739786c8) - 2026-12-09
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

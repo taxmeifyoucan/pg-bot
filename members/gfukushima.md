@@ -62,6 +62,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Commit] [Drop unmatched envelopes by range (#11917)](https://github.com/Consensys-Incorporated/teku/commit/fb7bfe74ff2ff9578b25056dd250e4fe22a835f6) - 2026-12-08
 * [Pull Request] [Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939) - 2026-12-09
 * [Review] [Review on: Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939#pullrequestreview-6254479083) - 2026-12-09
+* [Review] [Review on: Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939#pullrequestreview-6273765358) - 2026-12-10
 ## Q3 2026
 
 

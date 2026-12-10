@@ -105,6 +105,8 @@ Team: [STEEL](https://github.com/ethereum/execution-spec-tests)
 * [Review] [Review on: feat(spec-specs,test-types,tests): EIP-8141 - SSZ frame transactions](https://github.com/ethereum/execution-specs/pull/4145#pullrequestreview-6249555585) - 2026-12-08
 * [Review] [Review on: feat(test-forks,test-fill,tests): Add a `delegation_designations` fork method and parametrizer](https://github.com/ethereum/execution-specs/pull/4146#pullrequestreview-6249997700) - 2026-12-08
 * [Issue] [feat(test-fill): check the t8n's transactions root and tx hashes against the framework's](https://github.com/ethereum/execution-specs/issues/4147) - 2026-12-08
+* [Review] [Review on: fix(spec-specs): import the delegation constants inside EIP-8151's ecrecover](https://github.com/ethereum/execution-specs/pull/4158#pullrequestreview-6273142110) - 2026-12-10
+* [Pull Request] [feat(spec-specs,test-forks,test-vm,tests): EIP-7851 per EIPs PR 12853](https://github.com/ethereum/execution-specs/pull/4161) - 2026-12-10
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [Fix system calls in block access lists and contract creation (#11397)](https://github.com/besu-eth/besu/commit/a95be45c9f872f72901a05b50dfeee330c6ffc7a) - 2026-10-02
 

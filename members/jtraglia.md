@@ -172,6 +172,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Add EIP: Post-Quantum Consensus Signatures](https://github.com/ethereum/EIPs/commit/94433ac718cc93de3a0cc1ce674c019ccd4d1d5f) - 2026-12-03
 * [Review] [Review on: Update EIP-8483: require compounding credentials to register](https://github.com/ethereum/EIPs/pull/12849#pullrequestreview-6229963137) - 2026-12-07
 * [Review] [Review on: Update EIP-8483: align request types and names with consensus-specs](https://github.com/ethereum/EIPs/pull/12815#pullrequestreview-6229927069) - 2026-12-07
+* [Review] [Review on: Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/pull/12888#pullrequestreview-6273954350) - 2026-12-10
 ## Q3 2026
 
 

@@ -1676,11 +1676,47 @@ Team: Erigon
 * [Commit] [common/crypto/kzg, execution/commitment/v2/branchcache: two test follow-ups (#27529)](https://github.com/erigontech/erigon/commit/73d793c26c4b3fd3cb67deadb472e83b8736286d) - 2026-12-09
 * [Commit] [execution/stagedsync: make the pool re-run metrics test force a re-run (#27527)](https://github.com/erigontech/erigon/commit/23591185361bd672051831c73e1c971a510d302f) - 2026-12-08
 * [Commit] [execution/chain/spec: build the chain genesis on first use, not at init (#27530)](https://github.com/erigontech/erigon/commit/816c2a8b265ce924254a659dc93fae0cd9d91fae) - 2026-12-08
+* [Pull Request] [go.mod: bump mdbx-go to pass C handles to cgo as uintptr_t](https://github.com/erigontech/erigon/pull/27692) - 2026-12-10
+* [Pull Request] [rpc/jsonrpc: drop a removed storage subtree in eth_simulateV1 with commitment v3](https://github.com/erigontech/erigon/pull/27681) - 2026-12-10
+* [Pull Request] [db/state, rpc/jsonrpc: mark a removed storage in the memory batch for eth_simulateV1](https://github.com/erigontech/erigon/pull/27684) - 2026-12-10
+* [Pull Request] [cl/sentinel/service, execution/stagedsync: tests no longer recover a nil dereference](https://github.com/erigontech/erigon/pull/27690) - 2026-12-10
+* [Review] [Review on: cl/antiquary, cl/persistence, db: archive the Heze PQ registration lists](https://github.com/erigontech/erigon/pull/27541#pullrequestreview-6272192447) - 2026-12-10
+* [Review] [Review on: db/kv/prune, db/kv/mdbx: run the history values prune scan in native code](https://github.com/erigontech/erigon/pull/27130#pullrequestreview-6278316914) - 2026-12-10
+* [Pull Request] [cmd/downloader: look up the NAT IP without blocking startup](https://github.com/erigontech/erigon/pull/27680) - 2026-12-10
+* [Pull Request] [rpc/jsonrpc: erigon_getLatestLogs keeps topic and newest-log matches](https://github.com/erigontech/erigon/pull/27682) - 2026-12-10
+* [Pull Request] [execution/commitment/v3, internal/commitmenttest: cut test overhead in the witness and runner tests](https://github.com/erigontech/erigon/pull/27676) - 2026-12-10
+* [Pull Request] [cl/phase1/forkchoice: build the expected body-attestation store once per fixture](https://github.com/erigontech/erigon/pull/27678) - 2026-12-10
+* [Review] [Review on: [r3.9] cl/phase1/network/services: ignore envelopes on the admission-busy path instead of queueing them](https://github.com/erigontech/erigon/pull/27686#pullrequestreview-6277126044) - 2026-12-10
+* [Pull Request] [rpc: grow a large request body by the bytes read, up to its declared size](https://github.com/erigontech/erigon/pull/27668) - 2026-12-10
+* [Pull Request] [execution/types: encode stored receipts without reflection](https://github.com/erigontech/erigon/pull/27659) - 2026-12-10
+* [Pull Request] [execution/types: encode stored frame receipts without reflection](https://github.com/erigontech/erigon/pull/27687) - 2026-12-10
+* [Pull Request] [engine_types, ethjson: encode engine_newPayload results with jsongen](https://github.com/erigontech/erigon/pull/27665) - 2026-12-10
+* [Review] [Review on: [r3.9] db/downloader, go.mod: hybrid v1+v2 snapshot torrents and 16 MiB pieces](https://github.com/erigontech/erigon/pull/27683#pullrequestreview-6277131983) - 2026-12-10
+* [Review] [Review on: execution: remove the EIP-8253 nonce bump for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27646#pullrequestreview-6277032971) - 2026-12-10
+* [Pull Request] [execution/vm: skip the JUMPDEST analysis of initcode when no PUSH precedes the target](https://github.com/erigontech/erigon/pull/27672) - 2026-12-10
+* [Pull Request] [execution/commitment/trie: hash list-root leaves with SumMany256](https://github.com/erigontech/erigon/pull/27660) - 2026-12-10
+* [Pull Request] [execution/tests/testutil: import consecutive valid blocks with one forkchoice update](https://github.com/erigontech/erigon/pull/27673) - 2026-12-10
+* [Review] [Review on: execution/stagedsync: HPH branch prefetch no longer blocks the fold](https://github.com/erigontech/erigon/pull/27674#pullrequestreview-6275426471) - 2026-12-10
+* [Pull Request] [execution/state: change a promoted cell-store path in place under a lock](https://github.com/erigontech/erigon/pull/27669) - 2026-12-10
+* [Pull Request] [execution/state: skip the lifecycle walk for an account that was never destructed](https://github.com/erigontech/erigon/pull/27671) - 2026-12-10
+* [Commit] [rpc/jsonrpc: drop a removed storage subtree in eth_simulateV1 with commitment v3 (#27681)](https://github.com/erigontech/erigon/commit/373e2b39252108c82fffea419fb6a06443c6188d) - 2026-12-10
+* [Commit] [cl/sentinel/service, execution/stagedsync: tests no longer recover a nil dereference (#27690)](https://github.com/erigontech/erigon/commit/3806ca0fb21f615be600b0a29ada1bec5ae4b702) - 2026-12-10
+* [Commit] [rpc: grow a large request body by the bytes read, up to its declared size (#27668)](https://github.com/erigontech/erigon/commit/df74b193ce09a63c22d0acfc0dc33c079e3dcef9) - 2026-12-10
+* [Commit] [execution/types: encode stored receipts without reflection (#27659)](https://github.com/erigontech/erigon/commit/860fa707ba6340a18c00f252350042a21a786ea2) - 2026-12-10
+* [Commit] [engine_types, ethjson: encode engine_newPayload results with jsongen (#27665)](https://github.com/erigontech/erigon/commit/37542be8a7644cdc3171dca40b7c84312403c881) - 2026-12-10
+* [Commit] [execution/vm: skip the JUMPDEST analysis of initcode when no PUSH precedes the target (#27672)](https://github.com/erigontech/erigon/commit/b7ecb0ddc488503f8e74fba3d737c3037510adc3) - 2026-12-10
+* [Commit] [execution/commitment/trie: hash list-root leaves with SumMany256 (#27660)](https://github.com/erigontech/erigon/commit/4cfa1d4a41ca1d48635cd6a79b8b05ba15bfde08) - 2026-12-10
+* [Commit] [execution/tests/testutil: import consecutive valid blocks with one forkchoice update (#27673)](https://github.com/erigontech/erigon/commit/1826be5674117ed43bec61ff75f6c38b6e2c1606) - 2026-12-10
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03
 * [Pull Request] [integration: erigon_getLatestLogs returns block-level logIndex, as eth_getLogs](https://github.com/erigontech/rpc-tests/pull/650) - 2026-11-04
 * [Commit] [integration: erigon_getLatestLogs returns block-level logIndex, as eth_getLogs (#650)](https://github.com/erigontech/rpc-tests/commit/97f8dd7fd3574dcb2c0391d5f31ac3236c24185f) - 2026-11-04
+
+[ethereum/evmone](https://github.com/ethereum/evmone)
+* [Pull Request] [crypto: Force inlining of the span mul() and addmul() helpers](https://github.com/ipsilon/evmone/pull/1915) - 2026-12-10
+* [Issue] [evm: Osaka calls reach depth 1025 with uncapped gas and abort the process](https://github.com/ipsilon/evmone/issues/1916) - 2026-12-10
+* [Commit] [crypto: Force inlining of the span mul() and addmul() helpers (#1915)](https://github.com/ipsilon/evmone/commit/49d83264a4a88913a8ff909403b71738a3acc4da) - 2026-12-10
 ## Q3 2026
 
 

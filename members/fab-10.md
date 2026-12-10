@@ -168,6 +168,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Pull Request] [Remove WithdrawalParameter, use Withdrawal with BesuJsonModule](https://github.com/besu-eth/besu/pull/12203) - 2026-12-07
 * [Commit] [Remove WithdrawalParameter, use Withdrawal with BesuJsonModule (#12203)](https://github.com/besu-eth/besu/commit/30a516cf1810c65cd42a85e580132aa3fa24a742) - 2026-12-08
 * [Commit] [Always apply the promotion filter when promoting to the prioritized layer (#12113)](https://github.com/besu-eth/besu/commit/f9649906a1fd60631a275969440ecef6cf77d289) - 2026-12-08
+* [Review] [Review on: Base the Docker images on Ubuntu 26.04](https://github.com/besu-eth/besu/pull/12119#pullrequestreview-6279873797) - 2026-12-10
+* [Review] [Review on: Stop EVM execution on cancellation with a near-zero-cost kill switch](https://github.com/besu-eth/besu/pull/12040#pullrequestreview-6262718297) - 2026-12-09
+* [Commit] [Stop EVM execution on cancellation with a near-zero-cost kill switch (#12040)](https://github.com/besu-eth/besu/commit/dd85912da43a20c322e940deacc2f53f85657a47) - 2026-12-10
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

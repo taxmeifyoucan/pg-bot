@@ -38,6 +38,8 @@ Team: [NethermindEth contributions](https://github.com/cbermudez97?org=Nethermin
 * [Review] [Review on: ci(sync): lower Lodestar's peer target in sync master validation](https://github.com/NethermindEth/nethermind/pull/16764#pullrequestreview-6245024902) - 2026-12-08
 * [Commit] [ci(sync): lower Lodestar's peer target in sync master validation (#16764)](https://github.com/NethermindEth/nethermind/commit/001f1558464c7f13b5d97ab650a22a8bfd6c9dab) - 2026-12-08
 * [Commit] [ci(rpc): restore rpc-comparison nodes from a snapshot when one applies (#16650)](https://github.com/NethermindEth/nethermind/commit/3f59e0c12f0cab46f8102f70dfb6812a942ae050) - 2026-12-08
+* [Commit] [ci(gcp-runner): retry apt-get on transient failures during runner startup (#16800)](https://github.com/NethermindEth/nethermind/commit/bee577e3536c88f74e9d2c43a24713a9023ab349) - 2026-12-09
+* [Commit] [ci(gcp-runner): create runners in the core VPC network (#16767)](https://github.com/NethermindEth/nethermind/commit/e510a9490adb5a2f6941a451fecb5b170a474305) - 2026-12-09
 ## Q3 2026
 
 

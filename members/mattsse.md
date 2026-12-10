@@ -961,6 +961,19 @@ Team: Reth
 * [Pull Request] [fix(net): drop messages with unrecoverable txs](https://github.com/paradigmxyz/reth/pull/29085) - 2026-12-08
 * [Commit] [ci: rebalance the reth crate check (#29099)](https://github.com/paradigmxyz/reth/commit/c47bd1920c0cbfd45b1b7769b7ca0c071ac58bf7) - 2026-12-09
 * [Commit] [ci: skip book builds on PR close (#29100)](https://github.com/paradigmxyz/reth/commit/1e43cede234666a8c17b31bd0b5a5f286a4f9cbb) - 2026-12-09
+* [Review] [Review on: feat(engine): fetch blobs in full once asked to build](https://github.com/paradigmxyz/reth/pull/29138#pullrequestreview-6279244325) - 2026-12-10
+* [Review] [Review on: refactor(trie): retire legacy proof calculation](https://github.com/paradigmxyz/reth/pull/29115#pullrequestreview-6278954894) - 2026-12-10
+* [Review] [Review on: chore(deps): drop unused and single-use dependencies](https://github.com/paradigmxyz/reth/pull/29121#pullrequestreview-6278601116) - 2026-12-10
+* [Review] [Review on: fix(cli): filter storage changesets by address](https://github.com/paradigmxyz/reth/pull/29131#pullrequestreview-6277561087) - 2026-12-10
+* [Review] [Review on: fix(rpc): apply the rpc gas cap to trace_rawTransaction](https://github.com/paradigmxyz/reth/pull/29128#pullrequestreview-6277541502) - 2026-12-10
+* [Review] [Review on: perf(evm): replace moka in the precompile cache](https://github.com/paradigmxyz/reth/pull/28339#pullrequestreview-6276962095) - 2026-12-10
+* [Review] [Review on: fix(rpc): apply evm memory limit to all simulations](https://github.com/paradigmxyz/reth/pull/29124#pullrequestreview-6277585940) - 2026-12-10
+* [Review] [Review on: fix(rpc): compare shared origins as sets](https://github.com/paradigmxyz/reth/pull/29133#pullrequestreview-6277584129) - 2026-12-10
+* [Review] [Review on: fix(rpc): bound proof and storage params while decoding](https://github.com/paradigmxyz/reth/pull/29127#pullrequestreview-6277608947) - 2026-12-10
+* [Review] [Review on: fix(download): install only declared archive outputs](https://github.com/paradigmxyz/reth/pull/29049#pullrequestreview-6276771195) - 2026-12-10
+* [Pull Request] [docs: use tokio in remote exex snippet](https://github.com/paradigmxyz/reth/pull/29117) - 2026-12-09
+* [Commit] [docs: use tokio in remote exex snippet (#29117)](https://github.com/paradigmxyz/reth/commit/9e065204b59586273e479a256112a664177317fb) - 2026-12-10
+* [Commit] [ci: build only unit-test targets (#29098)](https://github.com/paradigmxyz/reth/commit/c25b9027119b6b25b603753c85cb81fc5fecc000) - 2026-12-09
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

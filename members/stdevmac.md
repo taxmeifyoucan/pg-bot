@@ -893,6 +893,16 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: feat(eip8483): add EIP-8483 and a HegotaDevnet0 fork for hegota-devnet-0](https://github.com/NethermindEth/nethermind/pull/16750#pullrequestreview-6244866857) - 2026-12-08
 * [Issue] [Legacy tx with a chain id wider than 64 bits in a synced block body disconnects the peer instead of invalidating the block](https://github.com/NethermindEth/nethermind/issues/16763) - 2026-12-08
 * [Commit] [perf(network): reject p2p messages by id and size before decompressing (#16747)](https://github.com/NethermindEth/nethermind/commit/ad6fbe5f35e8135bbb7950b9e28307a42373c6e0) - 2026-12-09
+* [Review] [Review on: feat(evm): EIP-7851 code-controlled EOA delegation (SETSELFDELEGATE)](https://github.com/NethermindEth/nethermind/pull/12239#pullrequestreview-6264935296) - 2026-12-09
+* [Review] [Review on: feat(crypto): verify the scalar Keccak-256 absorb against leanVM with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16806#pullrequestreview-6269256257) - 2026-12-09
+* [Review] [Review on: ci(verification): run the LeanCIL proof gates](https://github.com/NethermindEth/nethermind/pull/16804#pullrequestreview-6269256319) - 2026-12-09
+* [Review] [Review on: feat(evm): verify Bls12381Affine's limb helpers and divstep arithmetic with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16807#pullrequestreview-6269256472) - 2026-12-09
+* [Pull Request] [fix: resolve resources next to the executable when started through a link](https://github.com/NethermindEth/nethermind/pull/16811) - 2026-12-10
+* [Commit] [ci: skip heavy pull request jobs and AI reviews on drafts (#16062)](https://github.com/NethermindEth/nethermind/commit/31a7b9f1a54e7b02163ea6f9f9a8309bfcf83434) - 2026-12-09
+* [Commit] [ci(release): verify signed tags, publish signed checksums and attestations, make packages reproducible (#14893)](https://github.com/NethermindEth/nethermind/commit/3c1fa0b793ea6d31996b879fa2717e590f660bd9) - 2026-12-09
+* [Commit] [fix(ci): preserve subsecond sync phase timestamps (#16434)](https://github.com/NethermindEth/nethermind/commit/49c6a0652d20aaddd1d8e8391c3cdc0fbe68f108) - 2026-12-09
+* [Commit] [fix(receipts): use an ordered iterator to detect legacy keys (#16789)](https://github.com/NethermindEth/nethermind/commit/1a18413580133cfabcc89ea24f3a6a3d2d0b89b7) - 2026-12-09
+* [Commit] [feat(docgen): generate OpenRPC and supported networks, match docs to the wire (#16653)](https://github.com/NethermindEth/nethermind/commit/dfb88f0431c8464c52a5a3b49a0dd88fba2be473) - 2026-12-09
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 ## Q3 2026

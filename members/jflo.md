@@ -131,10 +131,16 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220) - 2026-12-08
 * [Pull Request] [Test that Bogota rejects the JOURNALED world updater mode](https://github.com/besu-eth/besu/pull/12225) - 2026-12-08
 * [Pull Request] [Reject legacy chain ids over 64 bits as an invalid signature](https://github.com/besu-eth/besu/pull/12224) - 2026-12-08
+* [Review] [Review on: Base the Docker images on Ubuntu 26.04](https://github.com/besu-eth/besu/pull/12119#pullrequestreview-6279408880) - 2026-12-10
+* [Review] [Review on: [neutral] EVM frame transaction context (EIP-8141)](https://github.com/besu-eth/besu/pull/12227#pullrequestreview-6261012547) - 2026-12-09
+* [Issue] [EIP-8141: frame transactions from different senders compare equal, so peers never receive some of them](https://github.com/besu-eth/besu/issues/12247) - 2026-12-09
+* [Issue] [EIP-8141: SSZ frame transactions and tree-hash roots (ethereum/EIPs#12845)](https://github.com/besu-eth/besu/issues/12245) - 2026-12-09
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 
 * [Commit] [feat(client-clis): add besu frames exception mappings (#3682)](https://github.com/ethereum/execution-specs/commit/9500a5bedfaffc50017a22e0ecab02571b318297) - 2026-11-24
+* [Pull Request] [fix(test-client-clis): map besu EIP-8141 proof frame rejections](https://github.com/ethereum/execution-specs/pull/4162) - 2026-12-10
+* [Commit] [fix(test-client-clis): map besu EIP-8141 proof frame rejections (#4162)](https://github.com/ethereum/execution-specs/commit/a6571521577f4c14deb6d04be0c4977dd1ec9197) - 2026-12-10
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [Encrypt The Mempool #12, November 11, 2026](https://github.com/ethereum/pm/issues/2300) - 2026-11-10
 
@@ -144,6 +150,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: raise MAX_VERIFY_GAS to 300_000](https://github.com/ethereum/EIPs/pull/12644#pullrequestreview-6191510121) - 2026-12-04
+* [Review] [Review on: Update EIP-8141: price frame and signature entries at the floor](https://github.com/ethereum/EIPs/pull/12559#pullrequestreview-6265359879) - 2026-12-09
 ## Q3 2026
 
 

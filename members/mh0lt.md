@@ -54,6 +54,17 @@ Team: Erigon
 * [Pull Request] [execution/exec: extract BlockContext + stateless workers [make workers stateless]](https://github.com/erigontech/erigon/pull/27353) - 2026-12-04
 * [Pull Request] [execution: rename the TransactionState receiver ibs -> ts [retire IBS 4/4]](https://github.com/erigontech/erigon/pull/27354) - 2026-12-04
 * [Commit] [execution, rpc: construct per-tx state instead of a reused IBS [retire IBS 1/4] (#27349)](https://github.com/erigontech/erigon/commit/e57e96738ee713c92aba44eb83458300729c27e1) - 2026-12-05
+* [Review] [Review on: cl/sentinel/service, execution/stagedsync: tests no longer recover a nil dereference](https://github.com/erigontech/erigon/pull/27690#pullrequestreview-6278219524) - 2026-12-10
+* [Review] [Review on: execution/state: change a promoted cell-store path in place under a lock](https://github.com/erigontech/erigon/pull/27669#pullrequestreview-6277195139) - 2026-12-10
+* [Review] [Review on: execution/state: skip the lifecycle walk for an account that was never destructed](https://github.com/erigontech/erigon/pull/27671#pullrequestreview-6277192340) - 2026-12-10
+* [Commit] [cl/phase1/forkchoice: reuse beacon-state copy buffers for checkpoint builds and gossip validation (#27167)](https://github.com/erigontech/erigon/commit/bc4ddc5a2d87a6cc32997b897fcfb1625c8d88bd) - 2026-12-10
+* [Commit] [node, execution: remove the experimental.bal flag; gate BAL on Amsterdam (#27658)](https://github.com/erigontech/erigon/commit/10770c64561ab48e0bdca4c303a0507be47cecb3) - 2026-12-10
+* [Commit] [p2p: keep the connection the lower node ID dialled (#27330)](https://github.com/erigontech/erigon/commit/e0371855c1d719a4f097e0076f2231cd27ad5f47) - 2026-12-10
+* [Commit] [p2p: pool the rlpx ReadMsg copy buffer (#27378)](https://github.com/erigontech/erigon/commit/7e4e8195c45c3849ea1420d17071b111be0d0f1f) - 2026-12-09
+
+[erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
+* [Pull Request] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names)](https://github.com/erigontech/rpc-tests/pull/675) - 2026-12-09
+* [Commit] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names) (#675)](https://github.com/erigontech/rpc-tests/commit/d134748112b2300231974173b8da78586c0dd6d8) - 2026-12-09
 ## Q3 2026
 
 

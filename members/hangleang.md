@@ -63,6 +63,7 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Issue] [Prototype PQ for devnet-0](https://github.com/grandinetech/grandine/issues/1059) - 2026-11-19
 * [Commit] [Unset fork slot payload availability in `upgrade_to_gloas`](https://github.com/grandinetech/grandine/commit/5683b39df750686a66825f6dab283a311b904c87) - 2026-12-01
 * [Commit] [Separate builder and validator deposits at the Gloas fork](https://github.com/grandinetech/grandine/commit/56ea4db6089d89c11132cda70a698883700a04ff) - 2026-12-01
+* [Review] [Review on: Skip gossip attester slashings fork choice already applied](https://github.com/grandinetech/grandine/pull/1119#pullrequestreview-6279087091) - 2026-12-10
 ## Q3 2026
 
 

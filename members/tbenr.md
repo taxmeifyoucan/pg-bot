@@ -201,6 +201,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Commit] [Reserve V6 schema identifiers for state diff storage (#11879)](https://github.com/Consensys-Incorporated/teku/commit/47fba6e1f7d432d8fc6640305e31a3cbf16c6449) - 2026-12-04
 * [Commit] [Hash rebuilt state diff supernodes in parallel before the root check (#11880)](https://github.com/Consensys-Incorporated/teku/commit/efdddcc5629522784471c199761b458e2bd9aae5) - 2026-12-04
 * [Commit] [Add the schema-aware state diff engine and versioned codec (#11866)](https://github.com/Consensys-Incorporated/teku/commit/ef563a83419f1ffa22ffb3d65a5541f89671bfeb) - 2026-12-04
+* [Pull Request] [Fix LevelDB iterator tracking races](https://github.com/Consensys-Incorporated/teku/pull/11945) - 2026-12-09
+* [Pull Request] [Add --Xblock-root-denylist option](https://github.com/Consensys-Incorporated/teku/pull/11946) - 2026-12-09
+* [Review] [Review on: Fix getBlobs: return blobs in correct order, all the blobs for duplicate blobs w/o filter](https://github.com/Consensys-Incorporated/teku/pull/11717#pullrequestreview-6262996387) - 2026-12-09
+* [Review] [Review on: Fail envelope verification for an unknown builder index](https://github.com/Consensys-Incorporated/teku/pull/11942#pullrequestreview-6260433410) - 2026-12-09
+* [Commit] [Fix LevelDB iterator tracking races (#11945)](https://github.com/Consensys-Incorporated/teku/commit/8c0ce6689fe59ef5e5e65215c02d48c8b5274797) - 2026-12-10
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 
@@ -226,6 +231,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Review] [Review on: Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551#pullrequestreview-5918591275) - 2026-11-16
 * [Review] [Review on: Ignore stream callbacks for a peer that was already dropped](https://github.com/libp2p/jvm-libp2p/pull/559#pullrequestreview-6187047202) - 2026-12-04
 * [Pull Request] [Gossip score: keep topic params and caches when equal params are set](https://github.com/libp2p/jvm-libp2p/pull/560) - 2026-12-04
+* [Pull Request] [Log remote-triggered QUIC failures at debug instead of error](https://github.com/libp2p/jvm-libp2p/pull/550) - 2026-12-10
+* [Commit] [Gossip score: keep topic params and caches when equal params are set (#560)](https://github.com/libp2p/jvm-libp2p/commit/0048b3f55b4f9db64bb5d8ad6c8146f880695f6a) - 2026-12-10
+* [Commit] [Log remote-triggered QUIC failures at debug instead of error (#550)](https://github.com/libp2p/jvm-libp2p/commit/cfe43ecc442cf34277148ff54a7dc1bc093ebfef) - 2026-12-10
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Read longs and ints in ArrayWrappingBytes through VarHandles](https://github.com/Consensys-Incorporated/tuweni/pull/78) - 2026-11-05
 ## Q3 2026

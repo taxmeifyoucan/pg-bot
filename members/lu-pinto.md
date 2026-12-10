@@ -63,6 +63,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Alu
 * [Review] [Review on: Add AGENTS.md and spec reference and evidence sections to the PR template](https://github.com/besu-eth/besu/pull/12140#pullrequestreview-6192847179) - 2026-12-04
 * [Review] [Review on: Make calls without value cheaper](https://github.com/besu-eth/besu/pull/11872#pullrequestreview-6225968582) - 2026-12-07
 * [Commit] [Fix operation tracer not fully guarded && fetch trace from TxValues (#12127)](https://github.com/besu-eth/besu/commit/ec4a46a2cfd6a3af1e55bbc04d1b600119727ccf) - 2026-12-07
+* [Review] [Review on: Register each fork's EVM v2 operations in MainnetEVMs](https://github.com/besu-eth/besu/pull/11879#pullrequestreview-6269825086) - 2026-12-09
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8037: Move to Review](https://github.com/ethereum/EIPs/pull/12717) - 2026-11-25
 ## Q3 2026

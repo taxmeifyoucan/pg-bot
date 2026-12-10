@@ -375,6 +375,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(sepolia,hoodi): drop the duplicate fusaka consensus fork (#121)](https://github.com/ethpandaops/cartographoor/commit/bff6616c00417634ae64a37239f578839361e803) - 2026-11-05
 * [Pull Request] [ci: stop publishing EIP-7870 reference nodes; jobs use the workflow token](https://github.com/ethpandaops/cartographoor/pull/124) - 2026-11-25
 * [Commit] [Merge pull request #124 from ethpandaops/drop-7870-private-reads](https://github.com/ethpandaops/cartographoor/commit/9130ae7c0fbb3e58da411839582a2baf1a47a0ae) - 2026-11-25
+* [Review] [Review on: feat(hoodi): schedule Gloas at epoch 143616](https://github.com/ethpandaops/cartographoor/pull/125#pullrequestreview-6271630105) - 2026-12-10
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [fix(agent): record blocks at their own slot, never at an empty slot after them](https://github.com/ethpandaops/tracoor/pull/70) - 2026-10-19
 * [Pull Request] [fix(agent): retry late gloas envelopes and outages instead of dropping them](https://github.com/ethpandaops/tracoor/pull/69) - 2026-10-19

@@ -712,6 +712,24 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [build: allow standalone builds of native fuzz test libraries (#11075)](https://github.com/ChainSafe/lodestar/commit/cf2d41da60f64776a5c39ee9f1fb668b754cb945) - 2026-12-08
 * [Commit] [test: exclude engine capability probes from abort request counts (#11047)](https://github.com/ChainSafe/lodestar/commit/601aee2f095cd5fb7c474d88f7404306f6ebb936) - 2026-12-08
 * [Commit] [fix: use unfiltered block lookup in fork choice onAttestation (#11038)](https://github.com/ChainSafe/lodestar/commit/0b19c60cdce9d4cef9c6bf3aebb7b08c458f4737) - 2026-12-08
+* [Review] [Review on: fix: send IDONTWANT for messages of 1 KiB or more](https://github.com/ChainSafe/lodestar/pull/11106#pullrequestreview-6279794985) - 2026-12-10
+* [Review] [Review on: fix: resolve dependent roots below the finalized block](https://github.com/ChainSafe/lodestar/pull/11057#pullrequestreview-6274358070) - 2026-12-10
+* [Review] [Review on: feat: implement EIP-8483 post-quantum registration in heze](https://github.com/ChainSafe/lodestar/pull/11005#pullrequestreview-6268498689) - 2026-12-09
+* [Pull Request] [fix: ignore gossip envelopes without a cached payload input before deserializing](https://github.com/ChainSafe/lodestar/pull/11108) - 2026-12-10
+* [Pull Request] [perf: compute gossip message ids with `node:crypto`](https://github.com/ChainSafe/lodestar/pull/11109) - 2026-12-10
+* [Review] [Review on: perf: compute gossip message ids with `node:crypto`](https://github.com/ChainSafe/lodestar/pull/11109#pullrequestreview-6278867213) - 2026-12-10
+* [Review] [Review on: refactor: align gloas progressive list limits with the spec](https://github.com/ChainSafe/lodestar/pull/10121#pullrequestreview-6270884310) - 2026-12-09
+* [Review] [Review on: fix: archive finalized blocks in one atomic batch](https://github.com/ChainSafe/lodestar/pull/11070#pullrequestreview-6260283244) - 2026-12-09
+* [Review] [Review on: chore: remove dead blob sidecar archive migration](https://github.com/ChainSafe/lodestar/pull/11101#pullrequestreview-6260650965) - 2026-12-09
+* [Review] [Review on: fix: always process head change when fork choice selects a new head](https://github.com/ChainSafe/lodestar/pull/11094#pullrequestreview-6274264561) - 2026-12-10
+* [Review] [Review on: refactor(config,preset,constants,consensus-types): remove dead code and removed spec constants](https://github.com/ChainSafe/lodestar/pull/11093#pullrequestreview-6264088304) - 2026-12-09
+* [Pull Request] [test: fuzz signed beacon block decoding](https://github.com/ChainSafe/lodestar/pull/11105) - 2026-12-09
+* [Pull Request] [test: adapt fuzz harnesses to Zig's C backend](https://github.com/ChainSafe/lodestar/pull/11104) - 2026-12-09
+* [Issue] [Dependent roots are wrong for the first epochs after starting from an unfinalized state](https://github.com/ChainSafe/lodestar/issues/11110) - 2026-12-10
+* [Commit] [fix: ignore gossip envelopes without a cached payload input before deserializing (#11108)](https://github.com/ChainSafe/lodestar/commit/fe5a23abf240e23717ca3af5513fa4e42f7b9e0d) - 2026-12-10
+* [Commit] [refactor: align gloas progressive list limits with the spec (#10121)](https://github.com/ChainSafe/lodestar/commit/739abfe24ac9be6e7a8de9c0fe696514ab50230e) - 2026-12-10
+* [Commit] [test: fuzz signed beacon block decoding (#11105)](https://github.com/ChainSafe/lodestar/commit/987dd62afc3502209490fcf5d3d472b549ddfdd8) - 2026-12-09
+* [Commit] [test: adapt fuzz harnesses to Zig's C backend (#11104)](https://github.com/ChainSafe/lodestar/commit/d203ed991b21f23ed9020609d2a3e93110823dfb) - 2026-12-09
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -757,6 +775,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Build the first Gloas payload on the last Fulu payload](https://github.com/ethereum/consensus-specs/pull/5969#pullrequestreview-6225433333) - 2026-12-07
 * [Pull Request] [Use custody sampling size for custody_columns](https://github.com/ethereum/consensus-specs/pull/5971) - 2026-12-07
 * [Review] [Review on: Set fork epochs in custom-state fast confirmation tests](https://github.com/ethereum/consensus-specs/pull/5972#pullrequestreview-6245338331) - 2026-12-08
+* [Pull Request] [Add ssz_limit suite to ssz_static tests](https://github.com/ethereum/consensus-specs/pull/5979) - 2026-12-10
+* [Pull Request] [Avoid O(n) state changes when removing PQ registrations](https://github.com/ethereum/consensus-specs/pull/5978) - 2026-12-10
+* [Review] [Review on: Use clock-based attester slashing verification views](https://github.com/ethereum/consensus-specs/pull/5973#pullrequestreview-6260730457) - 2026-12-09
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

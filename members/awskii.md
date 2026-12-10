@@ -1017,6 +1017,35 @@ Team: Erigon
 * [Commit] [cl/persistence, cl/antiquary, cmd/caplin/caplin1: reject short or partial history dumps and strict validator table loads (#27375)](https://github.com/erigontech/erigon/commit/7d8f9097d576e879ba7707e35f4619f0f6ceed44) - 2026-12-09
 * [Commit] [tools/qa-rpc-reference: stage the aura consensus DB with the reference copy (#27545)](https://github.com/erigontech/erigon/commit/8d2241f6479cc6a1889aa5c123786ebf5a3b74be) - 2026-12-08
 * [Commit] [execution/exec, execution/vm: warm pending txs with their own gas (#27501)](https://github.com/erigontech/erigon/commit/8f6cfbd8a973194ce9651abb8790317ac0ee79ee) - 2026-12-08
+* [Review] [Review on: rpc/jsonrpc: drop a removed storage subtree in eth_simulateV1 with commitment v3](https://github.com/erigontech/erigon/pull/27681#pullrequestreview-6277325853) - 2026-12-10
+* [Review] [Review on: cl: add EIP-8483 post-quantum material registration to Heze](https://github.com/erigontech/erigon/pull/27538#pullrequestreview-6275748869) - 2026-12-10
+* [Review] [Review on: cl/antiquary, cl/persistence, db: archive the Heze PQ registration lists](https://github.com/erigontech/erigon/pull/27541#pullrequestreview-6275755978) - 2026-12-10
+* [Review] [Review on: cmd/downloader: look up the NAT IP without blocking startup](https://github.com/erigontech/erigon/pull/27680#pullrequestreview-6277382619) - 2026-12-10
+* [Review] [Review on: rpc/jsonrpc: erigon_getLatestLogs keeps topic and newest-log matches](https://github.com/erigontech/erigon/pull/27682#pullrequestreview-6277419626) - 2026-12-10
+* [Review] [Review on: execution/commitment/v3, internal/commitmenttest: cut test overhead in the witness and runner tests](https://github.com/erigontech/erigon/pull/27676#pullrequestreview-6277350793) - 2026-12-10
+* [Review] [Review on: cl/phase1/forkchoice: build the expected body-attestation store once per fixture](https://github.com/erigontech/erigon/pull/27678#pullrequestreview-6277357827) - 2026-12-10
+* [Review] [Review on: rpc: grow a large request body by the bytes read, up to its declared size](https://github.com/erigontech/erigon/pull/27668#pullrequestreview-6275728116) - 2026-12-10
+* [Review] [Review on: execution/types: encode stored receipts without reflection](https://github.com/erigontech/erigon/pull/27659#pullrequestreview-6275770855) - 2026-12-10
+* [Review] [Review on: engine_types, ethjson: encode engine_newPayload results with jsongen](https://github.com/erigontech/erigon/pull/27665#pullrequestreview-6275785832) - 2026-12-10
+* [Pull Request] [[r3.9] db/downloader, go.mod: hybrid v1+v2 snapshot torrents and 16 MiB pieces](https://github.com/erigontech/erigon/pull/27683) - 2026-12-10
+* [Review] [Review on: execution: remove the EIP-8253 nonce bump for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27646#pullrequestreview-6277205617) - 2026-12-10
+* [Review] [Review on: execution/vm: skip the JUMPDEST analysis of initcode when no PUSH precedes the target](https://github.com/erigontech/erigon/pull/27672#pullrequestreview-6275801878) - 2026-12-10
+* [Review] [Review on: execution/commitment/trie: hash list-root leaves with SumMany256](https://github.com/erigontech/erigon/pull/27660#pullrequestreview-6275778530) - 2026-12-10
+* [Pull Request] [cl/clparams, cmd/caplin: add the EIP8483 and PQ forks and refuse to start on them](https://github.com/erigontech/erigon/pull/27652) - 2026-12-09
+* [Review] [Review on: execution/state: formally-backed consolidation of the parallel-executor cell store](https://github.com/erigontech/erigon/pull/27618#pullrequestreview-6277335398) - 2026-12-10
+* [Review] [Review on: execution/tests/testutil: import consecutive valid blocks with one forkchoice update](https://github.com/erigontech/erigon/pull/27673#pullrequestreview-6275851518) - 2026-12-10
+* [Pull Request] [cl/crypto/pq: verify XMSS, VRF and aggregate proofs through leanvm.org/go](https://github.com/erigontech/erigon/pull/27651) - 2026-12-09
+* [Pull Request] [execution/stagedsync: HPH branch prefetch no longer blocks the fold](https://github.com/erigontech/erigon/pull/27674) - 2026-12-10
+* [Review] [Review on: execution/stagedsync: HPH branch prefetch no longer blocks the fold](https://github.com/erigontech/erigon/pull/27674#pullrequestreview-6275310377) - 2026-12-10
+* [Review] [Review on: execution/state: skip the lifecycle walk for an account that was never destructed](https://github.com/erigontech/erigon/pull/27671#pullrequestreview-6275793232) - 2026-12-10
+* [Issue] [rpc/jsonrpc: erigon_getLatestLogs counts a block in blockCount before a log matches](https://github.com/erigontech/erigon/issues/27688) - 2026-12-10
+* [Issue] [cl/beacon/handler: publish a block and its column sidecars on the digest of the block slot](https://github.com/erigontech/erigon/issues/27677) - 2026-12-10
+* [Commit] [db/snapshotsync/freezeblocks, execution/types: build BodyRlp from stored txn bytes (#27550)](https://github.com/erigontech/erigon/commit/363a35e515177c7829b6d0d8e2cc689d73b6c442) - 2026-12-10
+* [Commit] [cl: replace HezeVersion ordering checks with fork-lineage predicates (#27640)](https://github.com/erigontech/erigon/commit/3b0c7f7abf898a3fc0241e887474a6a48d73c427) - 2026-12-10
+* [Commit] [cl: route sync committee processing through a StateVersion capability (#27641)](https://github.com/erigontech/erigon/commit/c3173fd160f2804d5e5abc0b4862c005e1de2a30) - 2026-12-10
+* [Commit] [txnprovider/txpool: take mined txn senders from the pool (#27560)](https://github.com/erigontech/erigon/commit/1826cb4adf86ea84ea9a0f25ffb7be74eca726cd) - 2026-12-10
+* [Commit] [cl/beacon/handler: duties answer spec-listed statuses while history is pending (#26895)](https://github.com/erigontech/erigon/commit/05d311aa8369e42dbe80bf1b7ce0b1f5ddf82fac) - 2026-12-10
+* [Commit] [rpc/jsonrpc: reuse the decoded txn hash in erigon_getLatestLogs (#27551)](https://github.com/erigontech/erigon/commit/429004209900e294b91b922362d8c0d8fa7adcf2) - 2026-12-09
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

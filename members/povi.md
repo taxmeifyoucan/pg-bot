@@ -147,6 +147,17 @@ Team: Grandine
 * [Commit] [Report peers that send unrequested execution payload envelopes by root](https://github.com/grandinetech/grandine/commit/ddb5a39f4dd4a9a45be335497bc04a243750b24a) - 2026-12-08
 * [Commit] [Let sync refetch execution payload envelopes that fork choice ignored](https://github.com/grandinetech/grandine/commit/ff4ca13646e58e86a371a65978011ab1e4ab54d8) - 2026-12-08
 * [Commit] [Delay only verified execution payload envelopes until their data is available](https://github.com/grandinetech/grandine/commit/ac1ffd5d1a8f981edb900fd8a2e51854f5dc94dc) - 2026-12-08
+* [Pull Request] [Verify builder cell proofs before publishing their data columns](https://github.com/grandinetech/grandine/pull/1134) - 2026-12-09
+* [Pull Request] [Feature/cap delayed data column sidecars](https://github.com/grandinetech/grandine/pull/1131) - 2026-12-09
+* [Pull Request] [Dedup data column requests](https://github.com/grandinetech/grandine/pull/1132) - 2026-12-09
+* [Commit] [Fix the failing CI windows build](https://github.com/grandinetech/grandine/commit/d40e1d4bc4e0cd182c61d9d9f97b81772553f8c4) - 2026-12-10
+* [Commit] [Verify builder cell proofs before publishing their data columns](https://github.com/grandinetech/grandine/commit/903b6f3ecff66c7031b95f60a8b37a511263e655) - 2026-12-09
+* [Commit] [Keep evicting the highest slot for synced sidecars delayed until state](https://github.com/grandinetech/grandine/commit/3542aaab0a8ee2f0eeb94f62222f13f92e5aa11e) - 2026-12-09
+* [Commit] [Evict the oldest sidecars delayed until state and report all pruned objects](https://github.com/grandinetech/grandine/commit/ac7d8ed6a1c045f313376f69522e1b55bb05102e) - 2026-12-09
+* [Commit] [Cap and prune data column sidecars delayed until state](https://github.com/grandinetech/grandine/commit/fc0ccef1c3ef931b081f2814616ccf0b6787b01a) - 2026-12-09
+* [Commit] [Drop duplicate columns in `DataColumnsByRange` requests](https://github.com/grandinetech/grandine/commit/4419f53fdf9f89bb752d7f1ffd3b24bd74efeeef) - 2026-12-09
+* [Commit] [Drop duplicate column identifiers in `DataColumnsByRoot` requests](https://github.com/grandinetech/grandine/commit/891d99f5741aeeefb89a42d6648bb979b696711c) - 2026-12-09
+* [Commit] [Updated AGENTS.md](https://github.com/grandinetech/grandine/commit/5eb4d1772a4a67c4b863cb4bc94858ee2470b9f7) - 2026-12-09
 ## Q3 2026
 
 

@@ -171,6 +171,16 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [test(sync): fix flaky Requests_keep_flowing_while_a_node_write_is_in_progress (#16755)](https://github.com/NethermindEth/nethermind/commit/8d6f5fe2db3f243dd450fc801c7f958dea485d3f) - 2026-12-08
 * [Commit] [refactor(rpc): enable nullable in Evm, Net, Parity and Clique RPC modules (#16754)](https://github.com/NethermindEth/nethermind/commit/e9f75175c9e625bc0fc92e0c7c12b3ef1a052eb7) - 2026-12-08
 * [Commit] [feat(beaconchain): subscribe to long-lived attestation subnets (#16702)](https://github.com/NethermindEth/nethermind/commit/819a3e69ffea304faf5ae4692e7a22ff77326f8e) - 2026-12-08
+* [Pull Request] [feat(beacon): add detailed performance histograms to the embedded beacon client](https://github.com/NethermindEth/nethermind/pull/16820) - 2026-12-10
+* [Review] [Review on: feat(beacon): add detailed performance histograms to the embedded beacon client](https://github.com/NethermindEth/nethermind/pull/16820#pullrequestreview-6278914215) - 2026-12-10
+* [Review] [Review on: fix(beaconchain): count a node a few missed slots behind as synced](https://github.com/NethermindEth/nethermind/pull/16570#pullrequestreview-6278818295) - 2026-12-10
+* [Pull Request] [fix(beaconchain): own discv5 resources before publishing pending attnets](https://github.com/NethermindEth/nethermind/pull/16815) - 2026-12-10
+* [Review] [Review on: refactor(network): handle every protocol message as a ZeroPacket](https://github.com/NethermindEth/nethermind/pull/16752#pullrequestreview-6274053599) - 2026-12-10
+* [Pull Request] [feat(beaconchain): accept SSZ request bodies on the beacon API](https://github.com/NethermindEth/nethermind/pull/16816) - 2026-12-10
+* [Pull Request] [feat(monitoring): expose thread pool metrics as detailed metrics](https://github.com/NethermindEth/nethermind/pull/16814) - 2026-12-10
+* [Pull Request] [fix(deps): pin Microsoft.Bcl.Cryptography to 11.0.1 (GHSA-jhxf-6qff-p2jg)](https://github.com/NethermindEth/nethermind/pull/16818) - 2026-12-10
+* [Review] [Review on: refactor(beaconchain): make BeaconFork a class carrying per-fork values](https://github.com/NethermindEth/nethermind/pull/16758#pullrequestreview-6275234255) - 2026-12-10
+* [Commit] [refactor(network): handle every protocol message as a ZeroPacket (#16752)](https://github.com/NethermindEth/nethermind/commit/89cae825c5d1015eb514102f778d250bebeb0a56) - 2026-12-10
 ## Q3 2026
 
 

@@ -125,6 +125,13 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: feat(test-benchmark): make the GT benchmark results unpredictable](https://github.com/ethereum/execution-specs/pull/4067#pullrequestreview-6218640929) - 2026-12-07
 * [Review] [Review on: feat(tests): add BLS12_PAIRING cases with 18 pairs not at infinity](https://github.com/ethereum/execution-specs/pull/4143#pullrequestreview-6256526690) - 2026-12-09
 * [Review] [Review on: fix(test-benchmark): benchmark LOG with logs that reach the receipts](https://github.com/ethereum/execution-specs/pull/4150#pullrequestreview-6256451668) - 2026-12-09
+* [Pull Request] [feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4163) - 2026-12-10
+* [Review] [Review on: fix(test-benchmark): read past the code end in EXTCODECOPY benchmark](https://github.com/ethereum/execution-specs/pull/4160#pullrequestreview-6274620554) - 2026-12-10
+* [Review] [Review on: fix(test-client-clis): map besu EIP-8141 proof frame rejections](https://github.com/ethereum/execution-specs/pull/4162#pullrequestreview-6274368786) - 2026-12-10
+* [Review] [Review on: fix(test-benchmark): merge CODECOPY benchmarks and read past the code end](https://github.com/ethereum/execution-specs/pull/4157#pullrequestreview-6274551579) - 2026-12-10
+* [Review] [Review on: fix(test-types,test-specs): expect the receipt of the sender's proof frame](https://github.com/ethereum/execution-specs/pull/4139#pullrequestreview-6262108482) - 2026-12-09
+* [Review] [Review on: fix(test-benchmark): use constant offsets in CALLDATACOPY from-call benchmark](https://github.com/ethereum/execution-specs/pull/4155#pullrequestreview-6260821952) - 2026-12-09
+* [Review] [Review on: fix(test-benchmark): use constant offsets in copy benchmarks](https://github.com/ethereum/execution-specs/pull/4153#pullrequestreview-6260315732) - 2026-12-09
 ## Q3 2026
 
 

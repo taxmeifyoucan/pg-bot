@@ -83,6 +83,8 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: feat(tests): align EIP-8298 tests with the merged text of EIPs#12716](https://github.com/ethereum/execution-specs/pull/4133#pullrequestreview-6218944029) - 2026-12-07
 * [Pull Request] [docs(spec-specs,test-types,tests): cite leanVM as the source of leanSPHINCS](https://github.com/ethereum/execution-specs/pull/4151) - 2026-12-09
 * [Review] [Review on: fix(spec-specs): return the signer from EIP-8151's ecrecover only for empty code or 0xef0100](https://github.com/ethereum/execution-specs/pull/4148#pullrequestreview-6255853629) - 2026-12-09
+* [Review] [Review on: feat(tests): cover two frames that redelegate an EIP-7851 account away and back](https://github.com/ethereum/execution-specs/pull/4156#pullrequestreview-6262656739) - 2026-12-09
+* [Commit] [fix(test-types,test-specs): expect the receipt of the sender's proof frame (#4139)](https://github.com/ethereum/execution-specs/commit/e88f0dbf31e675181a7a18916b2e11aa01d607c8) - 2026-12-09
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: set code from the default code in SENDER mode](https://github.com/ethereum/EIPs/pull/12506#pullrequestreview-6020064054) - 2026-11-23
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6147892881) - 2026-12-02

@@ -1428,6 +1428,7 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(zkevm): compress both SSZ Merkle blocks in one native call (#16725)](https://github.com/NethermindEth/nethermind/commit/4fa72e730136ea60ac36b8de42cf74add154c849) - 2026-12-08
 * [Commit] [perf(state): precompute low storage slot keys in zkVM guests (#16717)](https://github.com/NethermindEth/nethermind/commit/164cfca05e9dd2ace6f24c1c146217fd7d44452b) - 2026-12-08
 * [Commit] [perf(trie): reduce indexed leaf and ZisK child hash work (#16709)](https://github.com/NethermindEth/nethermind/commit/42d6f5e0819fc65e3de7ae2d9d5fb7f9a9cf3f99) - 2026-12-08
+* [Review] [Review on: fix(erae): find receipts and total difficulty by entry type in the index](https://github.com/NethermindEth/nethermind/pull/16608#pullrequestreview-6260692149) - 2026-12-09
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

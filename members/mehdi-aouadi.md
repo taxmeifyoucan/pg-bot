@@ -77,6 +77,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Pull Request] [remove FOCIL](https://github.com/Consensys-Incorporated/teku/pull/11931) - 2026-12-08
 * [Review] [Review on: Bound PeerDAS sampler block retention](https://github.com/Consensys-Incorporated/teku/pull/11928#pullrequestreview-6237816099) - 2026-12-08
 * [Pull Request] [Merge branch master into hegota-devnet-0](https://github.com/Consensys-Incorporated/teku/pull/11929) - 2026-12-08
+* [Pull Request] [Add Heze Engine API method resolution and PQ request encoding tests](https://github.com/Consensys-Incorporated/teku/pull/11944) - 2026-12-09
+* [Pull Request] [Add Heze reference test support and PQ registration specrefs](https://github.com/Consensys-Incorporated/teku/pull/11943) - 2026-12-09
+* [Review] [Review on: Add Heze reference test support and PQ registration specrefs](https://github.com/Consensys-Incorporated/teku/pull/11943#pullrequestreview-6263513429) - 2026-12-09
 ## Q3 2026
 
 

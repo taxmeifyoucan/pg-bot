@@ -421,6 +421,30 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [crypto: Decode the BN254 precompile inputs in the library (#1903)](https://github.com/ipsilon/evmone/commit/f1c279a70b88fecb53a6858e8f58e475fbde295a) - 2026-12-08
 * [Commit] [crypto: Compute the BLS12-381 pairing check in one Miller loop (#1901)](https://github.com/ipsilon/evmone/commit/d684433572611c435de5c71df359b5855298487e) - 2026-12-08
 * [Commit] [crypto: Reduce BLS12-381 multiplication scalars modulo the group order (#1900)](https://github.com/ipsilon/evmone/commit/67a815bb8cde5f93755cb0e8adea3a51d2d248ff) - 2026-12-08
+* [Pull Request] [test: Configure the VM through its C++ interface](https://github.com/ipsilon/evmone/pull/1921) - 2026-12-10
+* [Pull Request] [evmc: Remove evmc::VM](https://github.com/ipsilon/evmone/pull/1920) - 2026-12-10
+* [Pull Request] [crypto: Copy the 4-word modexp multiplication result word by word](https://github.com/ipsilon/evmone/pull/1911) - 2026-12-09
+* [Pull Request] [evm: Declare the VM in the public API](https://github.com/ipsilon/evmone/pull/1919) - 2026-12-10
+* [Pull Request] [evm: Add the EVMONE_EXPORT macro](https://github.com/ipsilon/evmone/pull/1918) - 2026-12-10
+* [Pull Request] [build: Raise the minimum Clang version to 19](https://github.com/ipsilon/evmone/pull/1914) - 2026-12-09
+* [Pull Request] [evm: Make Amsterdam the latest stable revision](https://github.com/ipsilon/evmone/pull/1917) - 2026-12-10
+* [Pull Request] [evmc: Replace evmc_revision with Revision](https://github.com/ipsilon/evmone/pull/1913) - 2026-12-09
+* [Pull Request] [test: Name the revisions in the test utilities](https://github.com/ipsilon/evmone/pull/1910) - 2026-12-09
+* [Pull Request] [test: Export the state tests with the current fork names](https://github.com/ipsilon/evmone/pull/1912) - 2026-12-09
+* [Pull Request] [test: Use the Revision type in the VM tests](https://github.com/ipsilon/evmone/pull/1909) - 2026-12-09
+* [Pull Request] [evm: Use the Revision type in the VM](https://github.com/ipsilon/evmone/pull/1908) - 2026-12-09
+* [Commit] [test: Configure the VM through its C++ interface (#1921)](https://github.com/ipsilon/evmone/commit/12825d8454c5f1ee1d73a8107883b229ebb82795) - 2026-12-10
+* [Commit] [evmc: Remove evmc::VM (#1920)](https://github.com/ipsilon/evmone/commit/723992672c8fd0ad08bc6fd3da4bd122605fafd0) - 2026-12-10
+* [Commit] [crypto: Copy the 4-word modexp multiplication result word by word (#1911)](https://github.com/ipsilon/evmone/commit/1e55377640abb0ba7f623a17e0ccc7a0c8bf1c71) - 2026-12-10
+* [Commit] [evm: Declare the VM in the public API (#1919)](https://github.com/ipsilon/evmone/commit/ebdfa0718f101ab6af9ca04729b44ea87f86ad1c) - 2026-12-10
+* [Commit] [evm: Add the EVMONE_EXPORT macro (#1918)](https://github.com/ipsilon/evmone/commit/a40bea3cf65d1e2d1d6be708581122f1e034557f) - 2026-12-10
+* [Commit] [evm: Make Amsterdam the latest stable revision (#1917)](https://github.com/ipsilon/evmone/commit/4e64a2a0a6125d4ccb0c9b6208296173aea0cf81) - 2026-12-10
+* [Commit] [build: Raise the minimum Clang version to 19 (#1914)](https://github.com/ipsilon/evmone/commit/3f0dcdaf75231875b580b9f3aa39d75068edad5a) - 2026-12-10
+* [Commit] [evmc: Replace evmc_revision with Revision (#1913)](https://github.com/ipsilon/evmone/commit/75231a8f57a544fea8311a242e3bdb85a14e67ce) - 2026-12-09
+* [Commit] [test: Name the revisions in the test utilities (#1910)](https://github.com/ipsilon/evmone/commit/3b44b1697d60f917e3526fc184d0a4036d49a542) - 2026-12-09
+* [Commit] [test: Export the state tests with the current fork names (#1912)](https://github.com/ipsilon/evmone/commit/6a70ebed5f76e36d82ebdb1ea5e0a4559c7b8215) - 2026-12-09
+* [Commit] [test: Use the Revision type in the VM tests (#1909)](https://github.com/ipsilon/evmone/commit/4bb861cb67ca56729db90918c88793c42f7c4d95) - 2026-12-09
+* [Commit] [evm: Use the Revision type in the VM (#1908)](https://github.com/ipsilon/evmone/commit/856d656bc2a9bcefe8953f40203cfafddd3ef93b) - 2026-12-09
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -465,6 +489,14 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [fix(test-benchmark): benchmark LOG with logs that reach the receipts](https://github.com/ethereum/execution-specs/pull/4150) - 2026-12-08
 * [Commit] [fix(test-benchmark): benchmark LOG with logs that reach the receipts (#4150)](https://github.com/ethereum/execution-specs/commit/5e9eadf171b401b0d82b0010ef0369fb9d30ec5f) - 2026-12-09
 * [Commit] [refactor(test-benchmark): build two more benchmark loops with JumpLoopGenerator (#4136)](https://github.com/ethereum/execution-specs/commit/cb01385c0df6d46915f5facea1e6d52e4c4f5a1c) - 2026-12-08
+* [Pull Request] [fix(test-benchmark): read past the code end in EXTCODECOPY benchmark](https://github.com/ethereum/execution-specs/pull/4160) - 2026-12-09
+* [Pull Request] [fix(test-benchmark): merge CODECOPY benchmarks and read past the code end](https://github.com/ethereum/execution-specs/pull/4157) - 2026-12-09
+* [Pull Request] [fix(test-benchmark): use constant offsets in CALLDATACOPY from-call benchmark](https://github.com/ethereum/execution-specs/pull/4155) - 2026-12-09
+* [Commit] [fix(test-benchmark): read past the code end in EXTCODECOPY benchmark (#4160)](https://github.com/ethereum/execution-specs/commit/ff8319abe6efbc25d9af8dd9c7067d2323bfbd7e) - 2026-12-10
+* [Commit] [fix(test-benchmark): merge CODECOPY benchmarks and read past the code end (#4157)](https://github.com/ethereum/execution-specs/commit/c53067621fac3e7d16646c3aabb4882340e00c91) - 2026-12-10
+* [Commit] [fix(test-benchmark): use constant offsets in CALLDATACOPY from-call benchmark (#4155)](https://github.com/ethereum/execution-specs/commit/641968492b87531b1845ac6530865863e54a81ff) - 2026-12-09
+* [Commit] [fix(test-benchmark): use constant offsets in copy benchmarks (#4153)](https://github.com/ethereum/execution-specs/commit/f0ec1cff006236925e1235df70d769760f980f31) - 2026-12-09
+* [Commit] [feat(tests): add BLS12_PAIRING cases with 18 pairs not at infinity (#4143)](https://github.com/ethereum/execution-specs/commit/a14aff22752dd8d43c42ef717d9c3191744dca00) - 2026-12-09
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

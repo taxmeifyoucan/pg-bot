@@ -98,6 +98,9 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Use jemalloc on linux](https://github.com/status-im/nimbus-eth1/pull/5274) - 2026-12-09
 * [Pull Request] [Log percentage progress for the parallel state root computation](https://github.com/status-im/nimbus-eth1/pull/5273) - 2026-12-09
 * [Commit] [Log percentage progress for the parallel state root computation (#5273)](https://github.com/status-im/nimbus-eth1/commit/f43182305578fa63b0374ce56086c4b84b528b9e) - 2026-12-09
+* [Pull Request] [Enable the parallel state root computation by default](https://github.com/status-im/nimbus-eth1/pull/5284) - 2026-12-09
+* [Commit] [Enable the parallel state root computation by default (#5284)](https://github.com/status-im/nimbus-eth1/commit/eb0d9a3c1edef0f68346a6b78d8c3bb7c82324f2) - 2026-12-09
+* [Commit] [Use jemalloc on linux (#5274)](https://github.com/status-im/nimbus-eth1/commit/7379542fc4a48f232f58a1aae45e9ffb4adf3678) - 2026-12-09
 ## Q3 2026
 
 

@@ -142,12 +142,14 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [feat(test-fixtures): say why a reorg fixture block is invalid (#4074)](https://github.com/ethereum/execution-specs/commit/71878e18c6af57ef88af304c652b8f7625ca1d61) - 2026-11-27
 * [Review] [Review on: perf(test-fill, ci): speed up the end of release fills](https://github.com/ethereum/execution-specs/pull/3808#pullrequestreview-6147201140) - 2026-12-02
 * [Pull Request] [feat(spec-specs,tests): let an account vouch for signatures in EIP-8151 ecrecover](https://github.com/ethereum/execution-specs/pull/4152) - 2026-12-09
+* [Pull Request] [feat(spec-specs,test-forks,test-types,tests): implement EIP-8151 account code restricted ecrecover](https://github.com/ethereum/execution-specs/pull/4164) - 2026-12-10
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/pull/12466) - 2026-10-09
 * [Commit] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/commit/fedcaf7ffbbcaa3e98326d3f9a3b2264e39e85f3) - 2026-10-09
 
 * [Pull Request] [Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711) - 2026-11-24
 * [Review] [Review on: Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711#pullrequestreview-6064230416) - 2026-11-25
+* [Review] [Review on: Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/pull/12854#pullrequestreview-6260321046) - 2026-12-09
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Pull Request] [clients/nethermind: map HIVE_SYNC_LOOP_INTERVAL_MS to the sync mode selector timer](https://github.com/ethereum/hive/pull/1621) - 2026-10-14
 
@@ -199,6 +201,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 
 * [Issue] [All Core Devs - Testing (ACDT) #103, November 16, 2026](https://github.com/ethereum/pm/issues/2299) - 2026-11-10
 * [Issue] [All Core Devs - Testing (ACDT) #105, November 30, 2026](https://github.com/ethereum/pm/issues/2320) - 2026-11-24
+* [Issue] [All Core Devs - Testing (ACDT) #107, December 14, 2026](https://github.com/ethereum/pm/issues/2342) - 2026-12-09
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Pull Request] [params: allow BPO forks to activate after Amsterdam](https://github.com/ethereum/go-ethereum/pull/35975) - 2026-10-19
 

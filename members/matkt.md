@@ -162,6 +162,15 @@ Github: [@matkt](https://github.com/matkt)
 * [Pull Request] [Raise the max reorg depth to the EIP-8252 window of 262,144 blocks](https://github.com/besu-eth/besu/pull/12196) - 2026-12-09
 * [Pull Request] [Do not read the sender account on a zero-value message call](https://github.com/besu-eth/besu/pull/12238) - 2026-12-09
 * [Commit] [Raise the max reorg depth to the EIP-8252 window of 262,144 blocks (#12196)](https://github.com/besu-eth/besu/commit/2736a827ba2d62ec503d31234e7f3c4b67df2ecb) - 2026-12-09
+* [Review] [Review on: Add per-request lookup cap to snap/2 GetBlockAccessLists](https://github.com/besu-eth/besu/pull/11487#pullrequestreview-6278451242) - 2026-12-10
+* [Review] [Review on: SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240#pullrequestreview-6278851298) - 2026-12-10
+* [Review] [Review on: Roll the head world state in batches and move deep fork choices in the background](https://github.com/besu-eth/besu/pull/11585#pullrequestreview-6261056801) - 2026-12-09
+* [Review] [Review on: [1/2] Parallel block roots: build the subtries of a long list trie in parallel](https://github.com/besu-eth/besu/pull/11925#pullrequestreview-6275915802) - 2026-12-10
+* [Review] [Review on: [inert] FRAMEDATALOAD, FRAMEDATACOPY and FRAMEPARAM (EIP-8141)](https://github.com/besu-eth/besu/pull/12228#pullrequestreview-6274998643) - 2026-12-10
+* [Review] [Review on: [neutral] EVM frame transaction context (EIP-8141)](https://github.com/besu-eth/besu/pull/12227#pullrequestreview-6274827026) - 2026-12-10
+* [Review] [Review on: Make deep chain reorgs linear, bounded in memory and committed in chunks](https://github.com/besu-eth/besu/pull/11586#pullrequestreview-6261057731) - 2026-12-09
+* [Review] [Review on: [4/5] Optimistic processor handoff: refresh settled read/write sets first, on three workers, with seeds on load](https://github.com/besu-eth/besu/pull/12179#pullrequestreview-6260783754) - 2026-12-09
+* [Commit] [SNAP2: keep the back-fill off syncing peers (#12064)](https://github.com/besu-eth/besu/commit/af034515666c69744ad34bdfff7d0adf643ee8b5) - 2026-12-10
 ## Q3 2026
 
 

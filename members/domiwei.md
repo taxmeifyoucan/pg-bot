@@ -549,6 +549,23 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/beacon/handler, cl/phase1/forkchoice: serve epoch-boundary duties from the precomputed next-epoch state (#27386)](https://github.com/erigontech/erigon/commit/c9c7031e6f184081ce25b4b1cc7f8a520fcfd88e) - 2026-12-08
 * [Commit] [cl/phase1/network/services, cmd/caplin: fetch a missing parent envelope by root when a child block needs it (#27392)](https://github.com/erigontech/erigon/commit/6744359802b8abd6c2a1dbb9e2a2efabbdd440a3) - 2026-12-08
 * [Review] [Review on: cl: reject out-of-range replies and advance forward sync only on accepted blocks](https://github.com/erigontech/erigon/pull/27510#pullrequestreview-6250615318) - 2026-12-08
+* [Review] [Review on: engineapi, cl: reject payloads with incorrect blobGasUsed before insertion](https://github.com/erigontech/erigon/pull/27348#pullrequestreview-6276828913) - 2026-12-10
+* [Review] [Review on: execution: add the EIP-8483 PQ registration requests](https://github.com/erigontech/erigon/pull/27619#pullrequestreview-6276880241) - 2026-12-10
+* [Review] [Review on: execution, txpool: replace EIP-8298 with EIP-7851 for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27615#pullrequestreview-6279869478) - 2026-12-10
+* [Pull Request] [cl: ban the peer that served an envelope with a bad signature found at apply time](https://github.com/erigontech/erigon/pull/27697) - 2026-12-10
+* [Review] [Review on: execution, txpool: support EIP-8151 signature vouching for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27616#pullrequestreview-6279857223) - 2026-12-10
+* [Review] [Review on: cl: add EIP-8483 post-quantum material registration to Heze](https://github.com/erigontech/erigon/pull/27538#pullrequestreview-6277058195) - 2026-12-10
+* [Review] [Review on: cl/antiquary, cl/persistence, db: archive the Heze PQ registration lists](https://github.com/erigontech/erigon/pull/27541#pullrequestreview-6279163557) - 2026-12-10
+* [Pull Request] [cl: ban peers that serve peer-invalid execution payload envelopes](https://github.com/erigontech/erigon/pull/27696) - 2026-12-10
+* [Review] [Review on: cl: validate block-range slots and advance forward sync only on accepted blocks](https://github.com/erigontech/erigon/pull/27510#pullrequestreview-6276816797) - 2026-12-10
+* [Pull Request] [[r3.9] cl/phase1/network/services: ignore envelopes on the admission-busy path instead of queueing them](https://github.com/erigontech/erigon/pull/27686) - 2026-12-10
+* [Review] [Review on: [r3.9] cl/phase1/stages: keep going when the finalized-state save fails at startup](https://github.com/erigontech/erigon/pull/27494#pullrequestreview-6276758763) - 2026-12-10
+* [Review] [Review on: cl/crypto/pq: verify XMSS, VRF and aggregate proofs through leanvm.org/go](https://github.com/erigontech/erigon/pull/27651#pullrequestreview-6276824078) - 2026-12-10
+* [Commit] [cl/phase1/network/gossip, cl/phase1/network/registry: subscribe each fork digest only to its fork's topics (#27393)](https://github.com/erigontech/erigon/commit/3dfa87978cacbceac4cfe1a44aef13c1b4298831) - 2026-12-10
+* [Commit] [cl/phase1/core/state/raw, cl/transition: keep the target-attesting balances in the state (#27543)](https://github.com/erigontech/erigon/commit/18b8034bff54461639238ca19ee3c03c8388b960) - 2026-12-10
+* [Commit] [cl/phase1/network/services: ignore envelopes on the admission-busy path instead of queueing them (#27639)](https://github.com/erigontech/erigon/commit/cee5c2ad9013fa68e93a4f59a117b17ba2ff9f76) - 2026-12-10
+* [Commit] [cl/beacon/handler, cl/phase1/forkchoice, cl/phase1/stages: use the canonical Gloas execution hash when publishing a block (#26809)](https://github.com/erigontech/erigon/commit/dce8f10a493de73149007d95d0009f61e0bbe98e) - 2026-12-09
+* [Commit] [go.mod: split the gossipsub hello into RPCs of at most 200 subscriptions (#27629)](https://github.com/erigontech/erigon/commit/34b42e868df619c5dfb9fb71e8d4ab43b6f166e6) - 2026-12-09
 ## Q3 2026
 
 

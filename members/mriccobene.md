@@ -86,6 +86,7 @@ Team: Erigon
 * [Pull Request] [qa-tests: fallback to default reference directories in workflows](https://github.com/erigontech/erigon/pull/27273) - 2026-12-03
 * [Review] [Review on: [r3.9] qa: use a compatible reference for mainnet RPC integration](https://github.com/erigontech/erigon/pull/27323#pullrequestreview-6187288204) - 2026-12-04
 * [Commit] [qa-tests: fallback to default reference directories in workflows (#27273)](https://github.com/erigontech/erigon/commit/b3b0c667f3bc172f69ea7bc5cf4391f9c53581ff) - 2026-12-04
+* [Pull Request] [qa-tests: run RPC remote and performance tests on a mirrored datadir](https://github.com/erigontech/erigon/pull/27695) - 2026-12-10
 ## Q3 2026
 
 

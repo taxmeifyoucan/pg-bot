@@ -15,6 +15,9 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Pull Request] [Update EIP-8025: Align execution layer with tests-zkevm@v21.0.1](https://github.com/ethereum/EIPs/pull/12411) - 2026-10-01
 * [Commit] [Update EIP-8025: Align execution layer with tests-zkevm@v21.0.1](https://github.com/ethereum/EIPs/commit/08500ae9941697c863cd93ec9858cf4d0f2e5998) - 2026-10-01
 
+* [Pull Request] [Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/pull/12888) - 2026-12-09
+* [Review] [Review on: Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/pull/12888#pullrequestreview-6270969440) - 2026-12-09
+* [Commit] [Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/commit/05c188b0d3a1181b7c2d24331ce8cf2db4089c1a) - 2026-12-10
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03
@@ -53,6 +56,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Pull Request] [chore(zkevm): merge tests@v21.0.3 into projects/zkevm](https://github.com/ethereum/execution-specs/pull/4040) - 2026-11-20
 * [Pull Request] [feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084) - 2026-11-26
 * [Issue] [Implement EIP-8483 (Post-Quantum Material Registration)](https://github.com/ethereum/execution-specs/issues/4083) - 2026-11-26
+* [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6268626502) - 2026-12-09
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add GET /payloads/{payloadId}/witness to REST + SSZ proposal](https://github.com/ethereum/execution-apis/pull/917) - 2026-10-05
 

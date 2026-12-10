@@ -270,6 +270,17 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Review] [Review on: EIP-8141: verify leanSPHINCS with nethermind-pq's managed verifier](https://github.com/NethermindEth/nethermind/pull/16778#pullrequestreview-6248465488) - 2026-12-08
 * [Pull Request] [fix(tracing): resolve frame-target delegations in prestate tracer](https://github.com/NethermindEth/nethermind/pull/16779) - 2026-12-08
 * [Review] [Review on: fix(tracing): resolve frame-target delegations in prestate tracer](https://github.com/NethermindEth/nethermind/pull/16779#pullrequestreview-6248666492) - 2026-12-08
+* [Pull Request] [feat(crypto): verify the scalar Keccak-256 absorb against leanVM with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16806) - 2026-12-09
+* [Review] [Review on: feat(crypto): verify the scalar Keccak-256 absorb against leanVM with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16806#pullrequestreview-6279635298) - 2026-12-10
+* [Pull Request] [ci(verification): run the LeanCIL proof gates](https://github.com/NethermindEth/nethermind/pull/16804) - 2026-12-09
+* [Review] [Review on: ci(verification): run the LeanCIL proof gates](https://github.com/NethermindEth/nethermind/pull/16804#pullrequestreview-6269569554) - 2026-12-09
+* [Review] [Review on: EIP-8141: verify leanSPHINCS of ethereum/lean-sphincs with nethermind-pq's managed verifier](https://github.com/NethermindEth/nethermind/pull/16778#pullrequestreview-6274530433) - 2026-12-10
+* [Pull Request] [EIP-8141: verify leanSPHINCS in the zkEVM guest](https://github.com/NethermindEth/nethermind/pull/16797) - 2026-12-09
+* [Pull Request] [Formal verification: ModExp gas helpers with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16817) - 2026-12-10
+* [Pull Request] [verification: prove the scalar BLAKE2f compression function](https://github.com/NethermindEth/nethermind/pull/16813) - 2026-12-10
+* [Pull Request] [feat(evm): verify Bls12381Affine's limb helpers and divstep arithmetic with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16807) - 2026-12-09
+* [Review] [Review on: feat(evm): verify Bls12381Affine's limb helpers and divstep arithmetic with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16807#pullrequestreview-6268603954) - 2026-12-09
+* [Pull Request] [Formal verification: EIP-8037 state gas with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16810) - 2026-12-10
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05

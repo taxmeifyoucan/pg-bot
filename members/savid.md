@@ -45,6 +45,21 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [cannon: keep the lockfile's windows-sys edges where master has them](https://github.com/ethpandaops/xatu/commit/6ddc9e4b84e3d6473586661711e31c3abd37f61d) - 2026-12-08
 * [Commit] [cannon: stop calling the receipt the sum of the gas dimensions](https://github.com/ethpandaops/xatu/commit/b40b6c7748a506a57353b0a0a1e49c12cb205c04) - 2026-12-08
 * [Commit] [cannon: collect a range the node serves after reporting it unavailable](https://github.com/ethpandaops/xatu/commit/2724d4c4933de73f8f7feda23246c475a08d414a) - 2026-12-08
+* [Pull Request] [cannon: hash a contract's init code and code into their own columns](https://github.com/ethpandaops/xatu/pull/1147) - 2026-12-10
+* [Pull Request] [deploy: add each precompile call's outcome and input to structlog_agg](https://github.com/ethpandaops/xatu/pull/1148) - 2026-12-10
+* [Pull Request] [cannon: bound what one EL collection may take, and split or skip what will not fit](https://github.com/ethpandaops/xatu/pull/1146) - 2026-12-10
+* [Review] [Review on: cannon: bound what one EL collection may take, and split or skip what will not fit](https://github.com/ethpandaops/xatu/pull/1146#pullrequestreview-6274037737) - 2026-12-10
+* [Pull Request] [cannon: keep an archive window's envelopes cached once the cache is full](https://github.com/ethpandaops/xatu/pull/1145) - 2026-12-09
+* [Pull Request] [cannon: fill a Gloas block's payload columns from the payload the chain applied](https://github.com/ethpandaops/xatu/pull/1144) - 2026-12-09
+* [Commit] [Merge pull request #1147 from ethpandaops/cannon-contract-code-hashes](https://github.com/ethpandaops/xatu/commit/93bdeacc693a09d56bd785fe210b5e9c6870a3f0) - 2026-12-10
+* [Commit] [cannon: hash a contract's init code and code into their own columns](https://github.com/ethpandaops/xatu/commit/99b6b0e084e7376c81d086c900d37d118e5684f0) - 2026-12-10
+* [Commit] [Merge pull request #1146 from ethpandaops/cannon-collection-budget](https://github.com/ethpandaops/xatu/commit/506df16c3386f86f0559fafcc96000cbd3a3afea) - 2026-12-10
+* [Commit] [Move off the yanked ecdsa 0.17.0](https://github.com/ethpandaops/xatu/commit/998cb80982b1cb1f54ac56272b971f37f334ae7a) - 2026-12-10
+* [Commit] [cannon: handle an oversized range that is also unavailable, and skip blocks once](https://github.com/ethpandaops/xatu/commit/872884cfdb29699ae70d19e54294dfa04f0309ee) - 2026-12-10
+* [Commit] [cannon: bound what one EL collection may take, and split or skip what will not fit](https://github.com/ethpandaops/xatu/commit/789d8fcfa5413bbe0fc5f22d5b766380e065a7ae) - 2026-12-10
+* [Commit] [Merge pull request #1145 from ethpandaops/cannon-envelope-cache-lru](https://github.com/ethpandaops/xatu/commit/a85d059b1d0c2fd66f11ed0c91e51b45c71f19da) - 2026-12-09
+* [Commit] [cannon: keep an archive window's envelopes cached once the cache is full](https://github.com/ethpandaops/xatu/commit/67809c37c3ed608f98d02e87569799dd604d0f7c) - 2026-12-09
+* [Commit] [Merge pull request #1144 from ethpandaops/cannon-gloas-payload-columns](https://github.com/ethpandaops/xatu/commit/48e7bdc0f980b9b47835ab32ff107f16e7c6d6e7) - 2026-12-09
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08
@@ -56,11 +71,19 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: chore: adopt skeleton's lint, typecheck, test, token and CI setup](https://github.com/ethpandaops/lab/pull/570#pullrequestreview-5868221400) - 2026-11-12
 * [Commit] [chore: adopt skeleton's lint, typecheck, test, token and CI setup (#570)](https://github.com/ethpandaops/lab/commit/9f4f88fbe08909fc14b0bcccd4f6d29312a07eff) - 2026-11-12
 
+* [Pull Request] [feat(glamsterdam): repricing, gas dimensions, builders and parallelism pages, and a fork scorecard](https://github.com/ethpandaops/lab/pull/586) - 2026-12-09
+* [Review] [Review on: feat(glamsterdam): repricing, gas dimensions, builders and parallelism pages, and a fork scorecard](https://github.com/ethpandaops/lab/pull/586#pullrequestreview-6272246686) - 2026-12-10
+* [Commit] [feat(glamsterdam): Repricing Watch, Gas Dimensions, Builders, Parallelism and the fork scorecard (#586)](https://github.com/ethpandaops/lab/commit/d1a3dabe244991574b933b17b83a4c9b7fc793d8) - 2026-12-10
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25
 * [Commit] [perf(server): give the blob collector's candidate scan a partial index (#76)](https://github.com/ethpandaops/tracoor/commit/22b62f53d8871a343bbffe9c880b223226fa9ba7) - 2026-11-25
 * [Commit] [perf(server): stop filters, sorts and counts from scanning whole tables (#75)](https://github.com/ethpandaops/tracoor/commit/4cf4af4e74fd364b0e38774bba104c071b10369c) - 2026-11-24
+
+[ethpandaops/cartographoor](https://github.com/ethpandaops/cartographoor)
+* [Pull Request] [feat(hoodi): schedule Gloas at epoch 143616](https://github.com/ethpandaops/cartographoor/pull/125) - 2026-12-09
+* [Commit] [Merge pull request #125 from ethpandaops/hoodi-gloas](https://github.com/ethpandaops/cartographoor/commit/e3de85435e6502d7426384d435b45d611de8c327) - 2026-12-10
+* [Commit] [feat(hoodi): schedule Gloas at epoch 143616](https://github.com/ethpandaops/cartographoor/commit/e1e5fdf80e58b9b66ef7f8d300b4d7a9f84892c3) - 2026-12-09
 ## Q3 2026
 
 

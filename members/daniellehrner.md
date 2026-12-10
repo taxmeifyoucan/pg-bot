@@ -339,6 +339,19 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Review] [Review on: Roll the head world state in batches and move deep fork choices in the background](https://github.com/besu-eth/besu/pull/11585#pullrequestreview-6190340502) - 2026-12-04
 * [Review] [Review on: SNAP2: keep the snap server from slowing block import](https://github.com/besu-eth/besu/pull/12085#pullrequestreview-6189386818) - 2026-12-04
 * [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6229175930) - 2026-12-07
+* [Review] [Review on: Run system calls with the beneficiary and blob gas price of their block](https://github.com/besu-eth/besu/pull/12078#pullrequestreview-6277859759) - 2026-12-10
+* [Review] [Review on: Roll the head world state in batches and move deep fork choices in the background](https://github.com/besu-eth/besu/pull/11585#pullrequestreview-6274403506) - 2026-12-10
+* [Review] [Review on: [1/2] Parallel block roots: build the subtries of a long list trie in parallel](https://github.com/besu-eth/besu/pull/11925#pullrequestreview-6274907673) - 2026-12-10
+* [Review] [Review on: Use a blob fee market for fixedBaseFee from Cancun](https://github.com/besu-eth/besu/pull/12120#pullrequestreview-6274926341) - 2026-12-10
+* [Review] [Review on: Register each fork's EVM v2 operations in MainnetEVMs](https://github.com/besu-eth/besu/pull/11879#pullrequestreview-6264916561) - 2026-12-09
+* [Pull Request] [[5/5] Optimistic processor handoff: run heavy transactions on threads of their own, wait for runs that started, preload taken results off block processing](https://github.com/besu-eth/besu/pull/12246) - 2026-12-09
+* [Review] [Review on: Clear empty accounts after a system call](https://github.com/besu-eth/besu/pull/12105#pullrequestreview-6274680149) - 2026-12-10
+* [Review] [Review on: Decode a large payload's transactions in parallel](https://github.com/besu-eth/besu/pull/11924#pullrequestreview-6274480146) - 2026-12-10
+* [Review] [Review on: Make deep chain reorgs linear, bounded in memory and committed in chunks](https://github.com/besu-eth/besu/pull/11586#pullrequestreview-6274409787) - 2026-12-10
+* [Review] [Review on: [4/5] Optimistic processor handoff: refresh settled read/write sets first, on three workers, with seeds on load](https://github.com/besu-eth/besu/pull/12179#pullrequestreview-6261919757) - 2026-12-09
+* [Commit] [[4/5] Optimistic processor handoff: refresh settled read/write sets first, on three workers, with seeds on load (#12179)](https://github.com/besu-eth/besu/commit/07eafabd6ba9ee737f46892fc3b1462c09152eca) - 2026-12-09
+* [Commit] [Record block access list touches without capturing lambdas (#12243)](https://github.com/besu-eth/besu/commit/8f192fe517fe2a8efd20e8eb0886f17b279c9722) - 2026-12-09
+* [Commit] [Warm only the upper-level SST files that fit in the RocksDB table cache (#12089)](https://github.com/besu-eth/besu/commit/4351f5b74e2bc70cdf0724085bcc1f04d3032dca) - 2026-12-09
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

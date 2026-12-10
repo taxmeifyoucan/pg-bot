@@ -125,6 +125,11 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Update serde_json for security advisories](https://github.com/grandinetech/grandine/commit/c2c55a2b20c9878c81bbeab2d3fe7cfe203dda55) - 2026-12-08
 * [Commit] [Auto-assign people to issues and PRs](https://github.com/grandinetech/grandine/commit/8dcb355348a5a98c095e07f1553fc0b79a5dfba0) - 2026-12-08
 * [Commit] [Fix flaky eth2_libp2p test](https://github.com/grandinetech/grandine/commit/25082f3986c5b484418228c57c58cdbe2442412a) - 2026-12-08
+* [Review] [Review on: Skip gossip attester slashings fork choice already applied](https://github.com/grandinetech/grandine/pull/1119#pullrequestreview-6277743448) - 2026-12-10
+* [Review] [Review on: Run full gossip validation on envelopes published through the HTTP API](https://github.com/grandinetech/grandine/pull/1129#pullrequestreview-6263502188) - 2026-12-09
+* [Review] [Review on: Verify builder cell proofs before publishing their data columns](https://github.com/grandinetech/grandine/pull/1134#pullrequestreview-6263375918) - 2026-12-09
+* [Review] [Review on: Feature/cap delayed data column sidecars](https://github.com/grandinetech/grandine/pull/1131#pullrequestreview-6263298162) - 2026-12-09
+* [Pull Request] [Document ERA sync and archive storage](https://github.com/grandinetech/grandine/pull/1133) - 2026-12-09
 ## Q3 2026
 
 

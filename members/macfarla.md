@@ -439,6 +439,15 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Pull Request] [Read unquoted TOML values for Optional<T> options](https://github.com/besu-eth/besu/pull/12221) - 2026-12-08
 * [Review] [Review on: Price the blob gas of later eth_simulateV1 blocks from their excess](https://github.com/besu-eth/besu/pull/12136#pullrequestreview-6251943674) - 2026-12-09
 * [Review] [Review on: Reject negative JSON numbers in UnsignedLongParameter](https://github.com/besu-eth/besu/pull/12177#pullrequestreview-6250475148) - 2026-12-08
+* [Review] [Review on: Fix QBFT total difficulty race between the round and NewBlock imports](https://github.com/besu-eth/besu/pull/12074#pullrequestreview-6274090539) - 2026-12-10
+* [Review] [Review on: EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220#pullrequestreview-6275468974) - 2026-12-10
+* [Review] [Review on: EIP-8483: Collect PQ registration requests in Bogota](https://github.com/besu-eth/besu/pull/12211#pullrequestreview-6274617793) - 2026-12-10
+* [Review] [Review on: EIP-8151: Add account-code restricted ecrecover to Bogota](https://github.com/besu-eth/besu/pull/12223#pullrequestreview-6275182751) - 2026-12-10
+* [Review] [Review on: Require the proof of the start key in a range proof](https://github.com/besu-eth/besu/pull/12182#pullrequestreview-6273311638) - 2026-12-10
+* [Review] [Review on: Map debug_traceCall invalid transaction errors like eth_call](https://github.com/besu-eth/besu/pull/12189#pullrequestreview-6274223111) - 2026-12-10
+* [Review] [Review on: Clamp eth_estimateGas optimistic gas limit to the upper bound](https://github.com/besu-eth/besu/pull/12206#pullrequestreview-6273496658) - 2026-12-10
+* [Issue] [DefaultBlockchain caches a block before it is stored, so contains() can be true for a block that isn't committed or failed to append](https://github.com/besu-eth/besu/issues/12249) - 2026-12-10
+* [Commit] [Read unquoted TOML values for Optional<T> options (#12221)](https://github.com/besu-eth/besu/commit/0cbfdfaa1fa6a8637edddc1cc38653831b988610) - 2026-12-10
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

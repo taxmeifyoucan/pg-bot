@@ -138,6 +138,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [perf(txpool): re-request transactions a pooled response left out at once](https://github.com/NethermindEth/nethermind/pull/16771) - 2026-12-08
 * [Review] [Review on: perf(txpool): re-request transactions a pooled response left out at once](https://github.com/NethermindEth/nethermind/pull/16771#pullrequestreview-6247125554) - 2026-12-08
 * [Commit] [perf(engine): send bounded streamed results in one piece with Content-Length (#16746)](https://github.com/NethermindEth/nethermind/commit/6b0b2d3337d3f2d716ba31ad9da0dfa8d16bfcc7) - 2026-12-08
+* [Commit] [ci(benchmarks): disable receipt transaction-hash backfill by default (#16734)](https://github.com/NethermindEth/nethermind/commit/3dc47b8da32c160a282f914690c4a6b6c598caf6) - 2026-12-09
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

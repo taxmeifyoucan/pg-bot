@@ -325,6 +325,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [perf: store pending deposits and builders as struct container nodes](https://github.com/ChainSafe/lodestar/pull/11062) - 2026-12-08
 * [Review] [Review on: refactor(discv5): return routing entries by pointer from the table iterator](https://github.com/ChainSafe/lodestar/pull/11059#pullrequestreview-6242395560) - 2026-12-08
 * [Commit] [chore: add oss-scanner build and guidance files (#11046)](https://github.com/ChainSafe/lodestar/commit/862b99d4d61815fe6892fa5d0268519aff8c409d) - 2026-12-08
+* [Review] [Review on: refactor(config,preset,constants,consensus-types): remove dead code and removed spec constants](https://github.com/ChainSafe/lodestar/pull/11093#pullrequestreview-6262877839) - 2026-12-09
+* [Review] [Review on: test: fuzz signed beacon block decoding](https://github.com/ChainSafe/lodestar/pull/11105#pullrequestreview-6270024443) - 2026-12-09
+* [Review] [Review on: test: adapt fuzz harnesses to Zig's C backend](https://github.com/ChainSafe/lodestar/pull/11104#pullrequestreview-6268616178) - 2026-12-09
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

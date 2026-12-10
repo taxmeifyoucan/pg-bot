@@ -175,6 +175,17 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Pull Request] [refactor(discv5): remove Engine forwards to the routing table](https://github.com/ChainSafe/lodestar/pull/11060) - 2026-12-08
 * [Pull Request] [refactor(discv5): return routing entries by pointer from the table iterator](https://github.com/ChainSafe/lodestar/pull/11059) - 2026-12-08
 * [Review] [Review on: refactor(discv5): return routing entries by pointer from the table iterator](https://github.com/ChainSafe/lodestar/pull/11059#pullrequestreview-6239773587) - 2026-12-08
+* [Review] [Review on: fix: ignore gossip envelopes without a cached payload input before deserializing](https://github.com/ChainSafe/lodestar/pull/11108#pullrequestreview-6279295917) - 2026-12-10
+* [Review] [Review on: perf: compute gossip message ids with `node:crypto`](https://github.com/ChainSafe/lodestar/pull/11109#pullrequestreview-6279266279) - 2026-12-10
+* [Pull Request] [refactor(discv5): reduce complexity in the way engine handles entropy](https://github.com/ChainSafe/lodestar/pull/11107) - 2026-12-10
+* [Review] [Review on: refactor(discv5): reduce complexity in the way engine handles entropy](https://github.com/ChainSafe/lodestar/pull/11107#pullrequestreview-6278320678) - 2026-12-10
+* [Review] [Review on: refactor: align gloas progressive list limits with the spec](https://github.com/ChainSafe/lodestar/pull/10121#pullrequestreview-6278757609) - 2026-12-10
+* [Pull Request] [refactor(persistent-merkle-tree): remove dead View abstraction](https://github.com/ChainSafe/lodestar/pull/11090) - 2026-12-10
+* [Pull Request] [refactor(config,preset,constants,consensus-types): remove dead code and removed spec constants](https://github.com/ChainSafe/lodestar/pull/11093) - 2026-12-09
+* [Review] [Review on: refactor(config,preset,constants,consensus-types): remove dead code and removed spec constants](https://github.com/ChainSafe/lodestar/pull/11093#pullrequestreview-6264192243) - 2026-12-09
+* [Commit] [refactor(persistent-merkle-tree): remove dead View abstraction (#11090)](https://github.com/ChainSafe/lodestar/commit/4ed70d90f51738e41187b7ae0711ea0def893b32) - 2026-12-10
+* [Commit] [refactor(config,preset,constants,consensus-types): remove dead code and removed spec constants (#11093)](https://github.com/ChainSafe/lodestar/commit/39e2425158ea01280ddd932fcf6d986a05c9246e) - 2026-12-09
+* [Commit] [refactor(ssz): remove legacy Hasher and dead SSZ helpers and imports (#11091)](https://github.com/ChainSafe/lodestar/commit/10049ec6dcc97b865e6f4942e549d11bdb576fca) - 2026-12-09
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

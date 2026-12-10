@@ -190,6 +190,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/16785#pullrequestreview-6251878288) - 2026-12-09
 * [Pull Request] [chore(deps): update Snappier to 1.3.3](https://github.com/NethermindEth/nethermind/pull/16782) - 2026-12-08
 * [Commit] [ci(zkevm): run the guests on the tests-zkevm fixtures nightly and before releases (#16109)](https://github.com/NethermindEth/nethermind/commit/9269f3440608817d4eeabef3cc7a253f0fbd9b5c) - 2026-12-08
+* [Review] [Review on: chore(deps): update Snappier to 1.3.3](https://github.com/NethermindEth/nethermind/pull/16782#pullrequestreview-6267464393) - 2026-12-09
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

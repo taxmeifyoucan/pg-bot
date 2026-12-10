@@ -49,6 +49,8 @@ Team: Nimbus
 * [Review] [Review on: snap: reject range proofs that do not cover the returned items](https://github.com/status-im/nimbus-eth1/pull/5243#pullrequestreview-6131692546) - 2026-12-01
 * [Pull Request] [Snap2 metrics and maint update](https://github.com/status-im/nimbus-eth1/pull/5270) - 2026-12-07
 * [Commit] [Snap2 metrics and maint update (#5270)](https://github.com/status-im/nimbus-eth1/commit/6f2802b61577091e688fdb8b8773db475afb9c5e) - 2026-12-07
+* [Pull Request] [Snap2 maint update](https://github.com/status-im/nimbus-eth1/pull/5279) - 2026-12-09
+* [Commit] [Snap2 maint update (#5279)](https://github.com/status-im/nimbus-eth1/commit/180a5baf9cf19474bd6a262544895175be896e93) - 2026-12-09
 ## Q3 2026
 
 

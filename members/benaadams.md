@@ -716,6 +716,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: perf(txpool): re-request transactions a pooled response left out at once](https://github.com/NethermindEth/nethermind/pull/16771#pullrequestreview-6247482158) - 2026-12-08
 * [Commit] [perf(evm): carry the running frame's memory in DispatchState (#16765)](https://github.com/NethermindEth/nethermind/commit/c685d5825b1870f871c2fc1ab38fcbba9d33ea72) - 2026-12-08
 * [Commit] [perf(evm): use per-thread lazily committed stack slab for operand stacks (#16697)](https://github.com/NethermindEth/nethermind/commit/a9adb38e6f4076d3c9d1b5d2bdc1748a884cb678) - 2026-12-08
+* [Review] [Review on: chore(deps): update Snappier to 1.3.3](https://github.com/NethermindEth/nethermind/pull/16782#pullrequestreview-6263118131) - 2026-12-09
+* [Review] [Review on: fix(beaconchain): count a node a few missed slots behind as synced](https://github.com/NethermindEth/nethermind/pull/16570#pullrequestreview-6275773125) - 2026-12-10
+* [Review] [Review on: feat(rpc): let the call processor decorator opt into each call-family method](https://github.com/NethermindEth/nethermind/pull/16788#pullrequestreview-6275773143) - 2026-12-10
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

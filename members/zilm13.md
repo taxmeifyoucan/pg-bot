@@ -132,6 +132,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Validate attestations against the attested chain's shuffling](https://github.com/Consensys-Incorporated/teku/pull/11856#pullrequestreview-6226046896) - 2026-12-07
 * [Issue] [`getBlobs` returns a shortened or empty list when blobs are missing, instead of an error](https://github.com/Consensys-Incorporated/teku/issues/11923) - 2026-12-07
 * [Commit] [Return JSON errors instead of 500 on octet-stream-default endpoints (#11799)](https://github.com/Consensys-Incorporated/teku/commit/dc00d2b2dff4b396927341af808c4bedf7061aa1) - 2026-12-07
+* [Review] [Review on: Fix LevelDB iterator tracking races](https://github.com/Consensys-Incorporated/teku/pull/11945#pullrequestreview-6267503200) - 2026-12-09
+* [Review] [Review on: Add --Xblock-root-denylist option](https://github.com/Consensys-Incorporated/teku/pull/11946#pullrequestreview-6267911805) - 2026-12-09
+* [Review] [Review on: Fix finalization flags for non-canonical block headers](https://github.com/Consensys-Incorporated/teku/pull/11884#pullrequestreview-6263154769) - 2026-12-09
+* [Commit] [Fix getBlobs: return blobs in correct order, all the blobs for duplicate blobs w/o filter (#11717)](https://github.com/Consensys-Incorporated/teku/commit/fb923bfab50ef82a325d5bb8a7100c412a083533) - 2026-12-09
 ## Q3 2026
 
 
