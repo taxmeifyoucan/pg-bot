@@ -63,6 +63,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Pull Request] [Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939) - 2026-12-09
 * [Review] [Review on: Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939#pullrequestreview-6254479083) - 2026-12-09
 * [Review] [Review on: Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939#pullrequestreview-6273765358) - 2026-12-10
+* [Pull Request] [Fix GetBlobs return when blobs aren't available](https://github.com/Consensys-Incorporated/teku/pull/11950) - 2026-12-10
+* [Commit] [Add clear-database command and complete --force-clear-db (#11939)](https://github.com/Consensys-Incorporated/teku/commit/750f6c9bb4d6ccf6c57173a9ac1661da652fb625) - 2026-12-11
 ## Q3 2026
 
 

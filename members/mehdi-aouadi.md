@@ -80,6 +80,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Pull Request] [Add Heze Engine API method resolution and PQ request encoding tests](https://github.com/Consensys-Incorporated/teku/pull/11944) - 2026-12-09
 * [Pull Request] [Add Heze reference test support and PQ registration specrefs](https://github.com/Consensys-Incorporated/teku/pull/11943) - 2026-12-09
 * [Review] [Review on: Add Heze reference test support and PQ registration specrefs](https://github.com/Consensys-Incorporated/teku/pull/11943#pullrequestreview-6263513429) - 2026-12-09
+* [Review] [Review on: Update discovery to 26.12.1](https://github.com/Consensys-Incorporated/teku/pull/11957#pullrequestreview-6297606415) - 2026-12-11
+* [Review] [Review on: Give the services stop its own timeout on node shutdown](https://github.com/Consensys-Incorporated/teku/pull/11956#pullrequestreview-6297695015) - 2026-12-11
+* [Review] [Review on: Fail a RocksDB read whose iterator ended on an error](https://github.com/Consensys-Incorporated/teku/pull/11955#pullrequestreview-6297583469) - 2026-12-11
 ## Q3 2026
 
 

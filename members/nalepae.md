@@ -188,6 +188,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 * [Review] [Review on: Schedule the Gloas fork on Hoodi](https://github.com/OffchainLabs/prysm/pull/17939#pullrequestreview-6086393705) - 2026-11-27
 * [Review] [Review on: Request unknown attestation blocks as soon as an attestation is verified](https://github.com/OffchainLabs/prysm/pull/17858#pullrequestreview-6236521742) - 2026-12-08
 * [Review] [Review on: Skip proposer boost when dependent root lookup fails](https://github.com/OffchainLabs/prysm/pull/17953#pullrequestreview-6224781544) - 2026-12-07
+* [Review] [Review on:  Fix payload envelope dropped at the Fulu to Gloas fork slot if block was not processed yet ](https://github.com/OffchainLabs/prysm/pull/18037#pullrequestreview-6295692144) - 2026-12-11
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 

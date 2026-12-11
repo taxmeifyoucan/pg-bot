@@ -23,6 +23,7 @@ Github: [@wolovim](https://github.com/wolovim)
 * [Commit] [acdbot: alter pqcl cadence](https://github.com/ethereum/pm/commit/6018266ae6d8603e26a040fb06903efb7de3afcf) - 2026-11-27
 * [Issue] [PQ-EL Breakout #1, December 8, 2026](https://github.com/ethereum/pm/issues/2334) - 2026-12-04
 * [Commit] [acdbot: introduce pqel breakout](https://github.com/ethereum/pm/commit/7ae715e8897d8b824ba9d945de41c490b2335e51) - 2026-12-04
+* [Issue] [PQAI Community Call: App and Wallet Impact, December 15, 2026](https://github.com/ethereum/pm/issues/2343) - 2026-12-10
 ## Q3 2026
 
 

@@ -111,6 +111,12 @@ Team: Grandine
 * [Review] [Review on: Dedup data column requests](https://github.com/grandinetech/grandine/pull/1132#pullrequestreview-6261602247) - 2026-12-09
 * [Review] [Review on: Return 400 for execution payload bids ignored by gossip validation](https://github.com/grandinetech/grandine/pull/960#pullrequestreview-6260482516) - 2026-12-09
 * [Commit] [Run full gossip validation on envelopes published through the HTTP API](https://github.com/grandinetech/grandine/commit/d306d6449914306c221e888931db334a0489cb05) - 2026-12-09
+* [Review] [Review on: Reject gossip blocks that do not descend from the finalized checkpoint](https://github.com/grandinetech/grandine/pull/1101#pullrequestreview-6299270099) - 2026-12-11
+* [Review] [Review on: Ignore a gossip block when the proposer already has one in the slot](https://github.com/grandinetech/grandine/pull/1092#pullrequestreview-6298797816) - 2026-12-11
+* [Review] [Review on: Cap delayed payload attestations](https://github.com/grandinetech/grandine/pull/1137#pullrequestreview-6283528460) - 2026-12-10
+* [Review] [Review on: Ignore duplicate payload attestations](https://github.com/grandinetech/grandine/pull/1136#pullrequestreview-6281253556) - 2026-12-10
+* [Review] [Review on: Keep each validator's latest record when pruning slashing protection](https://github.com/grandinetech/grandine/pull/1095#pullrequestreview-6282669477) - 2026-12-10
+* [Review] [Review on: Leave out slashings of validators already slashed in the same block](https://github.com/grandinetech/grandine/pull/1098#pullrequestreview-6280836209) - 2026-12-10
 ## Q3 2026
 
 

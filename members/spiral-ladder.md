@@ -186,6 +186,9 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Commit] [refactor(persistent-merkle-tree): remove dead View abstraction (#11090)](https://github.com/ChainSafe/lodestar/commit/4ed70d90f51738e41187b7ae0711ea0def893b32) - 2026-12-10
 * [Commit] [refactor(config,preset,constants,consensus-types): remove dead code and removed spec constants (#11093)](https://github.com/ChainSafe/lodestar/commit/39e2425158ea01280ddd932fcf6d986a05c9246e) - 2026-12-09
 * [Commit] [refactor(ssz): remove legacy Hasher and dead SSZ helpers and imports (#11091)](https://github.com/ChainSafe/lodestar/commit/10049ec6dcc97b865e6f4942e549d11bdb576fca) - 2026-12-09
+* [Pull Request] [refactor(fork-types): remove dead and superseded dynamic-dispatch APIs](https://github.com/ChainSafe/lodestar/pull/11092) - 2026-12-10
+* [Review] [Review on: perf: compute gossip message ids with `node:crypto`](https://github.com/ChainSafe/lodestar/pull/11109#pullrequestreview-6294743390) - 2026-12-11
+* [Commit] [refactor(fork-types): remove dead and superseded dynamic-dispatch APIs (#11092)](https://github.com/ChainSafe/lodestar/commit/75604e0359f7fd91b066b17a3973ae4c179b6545) - 2026-12-10
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

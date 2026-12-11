@@ -44,6 +44,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Ajimm
 * [Review] [Review on: Remove FOCIL](https://github.com/sigp/lighthouse/pull/10751#pullrequestreview-6251384086) - 2026-12-08
 * [Pull Request] [Fix columns getting published for a rejected block when it is sent again](https://github.com/sigp/lighthouse/pull/10786) - 2026-12-10
 * [Review] [Review on: Remove FOCIL](https://github.com/sigp/lighthouse/pull/10751#pullrequestreview-6275158373) - 2026-12-10
+* [Review] [Review on: Release v8.4.0-rc.2](https://github.com/sigp/lighthouse/pull/10793#pullrequestreview-6295601494) - 2026-12-11
+* [Pull Request] [Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791) - 2026-12-11
+* [Pull Request] [Add `--builder-bid-timeout` and a slot deadline for Gloas bid requests](https://github.com/sigp/lighthouse/pull/10789) - 2026-12-11
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Remove Jimmy](https://github.com/protocolguild/documentation/pull/560) - 2026-10-06
 

@@ -1429,6 +1429,54 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(state): precompute low storage slot keys in zkVM guests (#16717)](https://github.com/NethermindEth/nethermind/commit/164cfca05e9dd2ace6f24c1c146217fd7d44452b) - 2026-12-08
 * [Commit] [perf(trie): reduce indexed leaf and ZisK child hash work (#16709)](https://github.com/NethermindEth/nethermind/commit/42d6f5e0819fc65e3de7ae2d9d5fb7f9a9cf3f99) - 2026-12-08
 * [Review] [Review on: fix(erae): find receipts and total difficulty by entry type in the index](https://github.com/NethermindEth/nethermind/pull/16608#pullrequestreview-6260692149) - 2026-12-09
+* [Review] [Review on: feat(evm): EIP-7851 code-controlled EOA delegation (SETSELFDELEGATE)](https://github.com/NethermindEth/nethermind/pull/12239#pullrequestreview-6283634635) - 2026-12-10
+* [Pull Request] [fix(rpc): unhook the client Closed handler when its subscriptions are removed](https://github.com/NethermindEth/nethermind/pull/16838) - 2026-12-11
+* [Review] [Review on: fix(rpc): unhook the client Closed handler when its subscriptions are removed](https://github.com/NethermindEth/nethermind/pull/16838#pullrequestreview-6295369162) - 2026-12-11
+* [Review] [Review on: fix(specs): read unprefixed geth genesis alloc keys under strict hex format](https://github.com/NethermindEth/nethermind/pull/16819#pullrequestreview-6282946991) - 2026-12-10
+* [Review] [Review on: fix(rpc): reject a priority fee above the fee cap in eth_simulateV1 as geth does](https://github.com/NethermindEth/nethermind/pull/16787#pullrequestreview-6282929127) - 2026-12-10
+* [Pull Request] [perf(receipts): read and rewrite receipts without copies in the tx-hash pass](https://github.com/NethermindEth/nethermind/pull/16831) - 2026-12-10
+* [Review] [Review on: perf(receipts): read and rewrite receipts without copies in the tx-hash pass](https://github.com/NethermindEth/nethermind/pull/16831#pullrequestreview-6295349300) - 2026-12-11
+* [Pull Request] [perf(state): skip trie and cache work in read-only env scopes](https://github.com/NethermindEth/nethermind/pull/16847) - 2026-12-11
+* [Review] [Review on: perf(state): skip trie and cache work in read-only env scopes](https://github.com/NethermindEth/nethermind/pull/16847#pullrequestreview-6295885642) - 2026-12-11
+* [Pull Request] [fix(db): forward Compact from FullPruningDb to the current DB](https://github.com/NethermindEth/nethermind/pull/16834) - 2026-12-11
+* [Review] [Review on: fix(db): forward Compact from FullPruningDb to the current DB](https://github.com/NethermindEth/nethermind/pull/16834#pullrequestreview-6295363875) - 2026-12-11
+* [Pull Request] [fix(history): persist the delete pointer found on the first load](https://github.com/NethermindEth/nethermind/pull/16840) - 2026-12-11
+* [Review] [Review on: fix(history): persist the delete pointer found on the first load](https://github.com/NethermindEth/nethermind/pull/16840#pullrequestreview-6295371317) - 2026-12-11
+* [Review] [Review on: fix(state): withdraw stale cached levels after a delete or update lands](https://github.com/NethermindEth/nethermind/pull/16848#pullrequestreview-6298303695) - 2026-12-11
+* [Pull Request] [perf(prewarm): run prewarm and trie warmer on niced threads when configured](https://github.com/NethermindEth/nethermind/pull/16849) - 2026-12-11
+* [Review] [Review on: refactor(beaconchain): make BeaconFork a class carrying per-fork values](https://github.com/NethermindEth/nethermind/pull/16758#pullrequestreview-6282924749) - 2026-12-10
+* [Review] [Review on: docs(xdc): state V2-only scope upfront in the README](https://github.com/NethermindEth/nethermind/pull/16821#pullrequestreview-6282949337) - 2026-12-10
+* [Review] [Review on: fix(state): clear stored slots when an account is removed and recreated in the same block](https://github.com/NethermindEth/nethermind/pull/16777#pullrequestreview-6282923335) - 2026-12-10
+* [Review] [Review on: refactor(merge): remove dead terminal total difficulty check](https://github.com/NethermindEth/nethermind/pull/16846#pullrequestreview-6295383805) - 2026-12-11
+* [Review] [Review on: feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828#pullrequestreview-6295350785) - 2026-12-11
+* [Review] [Review on: test(tracing): pin seeded transaction traces on deleted, destroyed and deployed accounts](https://github.com/NethermindEth/nethermind/pull/16822#pullrequestreview-6282951720) - 2026-12-10
+* [Pull Request] [refactor(sync): remove the unread _barrierWhenStarted field](https://github.com/NethermindEth/nethermind/pull/16842) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unread _barrierWhenStarted field](https://github.com/NethermindEth/nethermind/pull/16842#pullrequestreview-6295374124) - 2026-12-11
+* [Pull Request] [refactor(sync): remove the unused tickTime parameter of SyncReport](https://github.com/NethermindEth/nethermind/pull/16841) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unused tickTime parameter of SyncReport](https://github.com/NethermindEth/nethermind/pull/16841#pullrequestreview-6295372469) - 2026-12-11
+* [Pull Request] [refactor(facade): remove unused BlockModel.ToBlock](https://github.com/NethermindEth/nethermind/pull/16839) - 2026-12-11
+* [Review] [Review on: refactor(facade): remove unused BlockModel.ToBlock](https://github.com/NethermindEth/nethermind/pull/16839#pullrequestreview-6295370153) - 2026-12-11
+* [Pull Request] [fix(sync): return no beacon pivot parent hash when there is no beacon pivot](https://github.com/NethermindEth/nethermind/pull/16837) - 2026-12-11
+* [Review] [Review on: fix(sync): return no beacon pivot parent hash when there is no beacon pivot](https://github.com/NethermindEth/nethermind/pull/16837#pullrequestreview-6295367857) - 2026-12-11
+* [Pull Request] [fix(config): parse hex values at the width of the target type](https://github.com/NethermindEth/nethermind/pull/16835) - 2026-12-11
+* [Review] [Review on: fix(config): parse hex values at the width of the target type](https://github.com/NethermindEth/nethermind/pull/16835#pullrequestreview-6295337507) - 2026-12-11
+* [Review] [Review on: fix(db): include RocksDB error message in fatal DB warnings](https://github.com/NethermindEth/nethermind/pull/16833#pullrequestreview-6295362774) - 2026-12-11
+* [Pull Request] [refactor(sync): remove the unused max header number from GetNextHeaders](https://github.com/NethermindEth/nethermind/pull/16836) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unused max header number from GetNextHeaders](https://github.com/NethermindEth/nethermind/pull/16836#pullrequestreview-6295366524) - 2026-12-11
+* [Review] [Review on: refactor(beaconchain): split the pools' memory-only mode behind interfaces](https://github.com/NethermindEth/nethermind/pull/16843#pullrequestreview-6295386290) - 2026-12-11
+* [Review] [Review on: fix(merge): answer early newPayload limit rejections with a null latest valid hash](https://github.com/NethermindEth/nethermind/pull/16799#pullrequestreview-6282399959) - 2026-12-10
+* [Review] [Review on: fix(beaconchain): serve a custom network's deposit contract and spec values](https://github.com/NethermindEth/nethermind/pull/16574#pullrequestreview-6295379305) - 2026-12-11
+* [Review] [Review on: feat(rpc): raise the default JsonRpc.GasCap to 200M](https://github.com/NethermindEth/nethermind/pull/16827#pullrequestreview-6295361434) - 2026-12-11
+* [Review] [Review on: fix(rpc): skip EIP-2935 write under a mismatched number override](https://github.com/NethermindEth/nethermind/pull/16791#pullrequestreview-6282931651) - 2026-12-10
+* [Commit] [fix(db): forward Compact from FullPruningDb to the current DB (#16834)](https://github.com/NethermindEth/nethermind/commit/c15047565ac2aeb05c19e1da304a0d9a15c88c38) - 2026-12-11
+* [Commit] [refactor(sync): remove the unread _barrierWhenStarted field (#16842)](https://github.com/NethermindEth/nethermind/commit/e028e6ed129d095657affd9057255e483b484943) - 2026-12-11
+* [Commit] [refactor(sync): remove the unused tickTime parameter of SyncReport (#16841)](https://github.com/NethermindEth/nethermind/commit/8dbbfc251b9da98f0b832b9c8a2ccd4ae99cacd3) - 2026-12-11
+* [Commit] [refactor(facade): remove unused BlockModel.ToBlock (#16839)](https://github.com/NethermindEth/nethermind/commit/2147c01f19efd9841a168ddf1271a610002c47c8) - 2026-12-11
+* [Commit] [fix(sync): return no beacon pivot parent hash when there is no beacon pivot (#16837)](https://github.com/NethermindEth/nethermind/commit/ebc626a3ec9e83bcbd309a199e5bff8942891372) - 2026-12-11
+* [Commit] [fix(config): parse hex values at the width of the target type (#16835)](https://github.com/NethermindEth/nethermind/commit/d1c4403ec72386c5b05058d3fcf1b2471119e9ae) - 2026-12-11
+* [Commit] [refactor(sync): remove the unused max header number from GetNextHeaders (#16836)](https://github.com/NethermindEth/nethermind/commit/a5e1f88d72db9f67d0618a9dbc8938dbc74662a8) - 2026-12-11
+* [Commit] [perf(flat): share the slot filter across competing same-head readers (#16727)](https://github.com/NethermindEth/nethermind/commit/8bc52dd3ebf32aa41d57c019e562da69bfb8cde5) - 2026-12-10
+* [Commit] [fix(debug)!: count debug_traceCall limit in opcode steps (#16177)](https://github.com/NethermindEth/nethermind/commit/07a6f48bfb5a77346d2b4616342c34bc454de4e2) - 2026-12-10
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

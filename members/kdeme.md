@@ -195,6 +195,25 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [json-rpc: clean up eth_getProof key parsing and the base state check (#5282)](https://github.com/status-im/nimbus-eth1/commit/e2f4acfeb61cd8d995e7a907de9774ea1b5b8f44) - 2026-12-10
 * [Commit] [txpool: verify the blob sidecar after the cheaper admission checks (#5283)](https://github.com/status-im/nimbus-eth1/commit/d01eb893a90324771cf9aabb8ce420de036a99f1) - 2026-12-10
 * [Commit] [txpool: keep transactions in a Table instead of an OrderedTable (#5278)](https://github.com/status-im/nimbus-eth1/commit/0c22b636f1c23b61542649b4040fbe38739786c8) - 2026-12-09
+* [Pull Request] [EIP-7851, EIP-8141: align SETSELFDELEGATE and the set-delegate operation](https://github.com/status-im/nimbus-eth1/pull/5307) - 2026-12-11
+* [Pull Request] [Validate a transaction before computing its intrinsic gas, as the specs do](https://github.com/status-im/nimbus-eth1/pull/5306) - 2026-12-11
+* [Pull Request] [txpool: skip the expiry pass of a full pool until a tx can have expired](https://github.com/status-im/nimbus-eth1/pull/5303) - 2026-12-11
+* [Review] [Review on: EIP-8141 - price every encoded frame byte at the floor](https://github.com/status-im/nimbus-eth1/pull/5301#pullrequestreview-6295010896) - 2026-12-11
+* [Pull Request] [EIP-8483: change the validator PQ registration predeploy](https://github.com/status-im/nimbus-eth1/pull/5300) - 2026-12-10
+* [Pull Request] [EIP-8141, EIP-7851: check frame tx nonces, commit pending delegations in the tx](https://github.com/status-im/nimbus-eth1/pull/5299) - 2026-12-10
+* [Pull Request] [EIP-8141: use the EIP's transaction hash for frame transactions](https://github.com/status-im/nimbus-eth1/pull/5298) - 2026-12-10
+* [Pull Request] [EIP-8483: invalidate the block if a PQ registration contract has no code](https://github.com/status-im/nimbus-eth1/pull/5291) - 2026-12-10
+* [Pull Request] [EIP-7851: fix operator precedence in delegation indicator checks](https://github.com/status-im/nimbus-eth1/pull/5290) - 2026-12-10
+* [Pull Request] [EIP-8141: fix secp256k1 and P256 protocol verifiers](https://github.com/status-im/nimbus-eth1/pull/5289) - 2026-12-10
+* [Pull Request] [EIP-8141: update the MAX_VERIFY_GAS txpool test to PROOF frames](https://github.com/status-im/nimbus-eth1/pull/5294) - 2026-12-10
+* [Pull Request] [eth: return eth/69 receipts in their stored form](https://github.com/status-im/nimbus-eth1/pull/5296) - 2026-12-10
+* [Pull Request] [rlpx: remove response handling for protocols without request ids](https://github.com/status-im/nimbus-eth1/pull/5295) - 2026-12-10
+* [Pull Request] [rlpx: check the request id of a response before decoding it](https://github.com/status-im/nimbus-eth1/pull/5287) - 2026-12-10
+* [Pull Request] [txpool: reject on fee and full pool before recovering the sender](https://github.com/status-im/nimbus-eth1/pull/5286) - 2026-12-10
+* [Commit] [eth: return eth/69 receipts in their stored form (#5296)](https://github.com/status-im/nimbus-eth1/commit/3a6e183c32998530eacbda081420684e5bc0e461) - 2026-12-10
+* [Commit] [rlpx: remove response handling for protocols without request ids (#5295)](https://github.com/status-im/nimbus-eth1/commit/b37e427b87f59a28b26beb5f8df5173f0d6a6c1a) - 2026-12-10
+* [Commit] [rlpx: check the request id of a response before decoding it (#5287)](https://github.com/status-im/nimbus-eth1/commit/21027c9d0e29b5256b9519c47d498b836bdd34f6) - 2026-12-10
+* [Commit] [txpool: reject on fee and full pool before recovering the sender (#5286)](https://github.com/status-im/nimbus-eth1/commit/24b9d1d128e01ad2b68580a3add274a9d4355a9c) - 2026-12-10
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22
@@ -205,6 +224,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Fix relative links in legacy specs and the uTP link](https://github.com/ethereum/portal-network-specs/pull/417#pullrequestreview-5626026347) - 2026-10-23
 * [Review] [Review on: jsonrpc: fix hexString and uint256 patterns](https://github.com/ethereum/portal-network-specs/pull/419#pullrequestreview-6014220467) - 2026-11-22
 * [Review] [Review on: Add the Gloas proof of HistoricalSummariesWithProof](https://github.com/ethereum/portal-network-specs/pull/420#pullrequestreview-6185940278) - 2026-12-04
+* [Review] [Review on: Update devp2p spec links after rename to ethereum/network-specs](https://github.com/ethereum/portal-network-specs/pull/421#pullrequestreview-6294870402) - 2026-12-11
 ## Q3 2026
 
 

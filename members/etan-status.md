@@ -82,6 +82,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Use ssz's JSON handling for bit fields in REST](https://github.com/status-im/nimbus-eth2/pull/9544) - 2026-12-04
 * [Pull Request] [Collect LC data backfill for finalized epochs](https://github.com/status-im/nimbus-eth2/pull/9553) - 2026-12-05
 * [Pull Request] [Avoid light client data copies](https://github.com/status-im/nimbus-eth2/pull/9581) - 2026-12-08
+* [Pull Request] [Construct the upgraded state in place in upgrade_to_next](https://github.com/status-im/nimbus-eth2/pull/9608) - 2026-12-11
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -125,6 +126,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Update EIP-8141: Use SSZ with Keccak-256 tree hashes](https://github.com/ethereum/EIPs/pull/12845) - 2026-12-07
 * [Pull Request] [Update EIP-8526: Add test vectors that pad, Union selector in proofs](https://github.com/ethereum/EIPs/pull/12889) - 2026-12-09
 * [Commit] [Update EIP-8526: Add test vectors that pad, Union selector in proofs](https://github.com/ethereum/EIPs/commit/7dbd3287cdcdc8b44a556348006ea7b078fe12aa) - 2026-12-10
+* [Review] [Review on: Update EIP-8141: Use SSZ with tree hashes](https://github.com/ethereum/EIPs/pull/12845#pullrequestreview-6284892245) - 2026-12-10
+* [Commit] [Update EIP-7773: Add Hoodi timestamp](https://github.com/ethereum/EIPs/commit/b8ced4e56e10f5c335991cde51bbcaf1c264f9ad) - 2026-12-11
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

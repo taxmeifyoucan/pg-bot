@@ -730,6 +730,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [refactor: align gloas progressive list limits with the spec (#10121)](https://github.com/ChainSafe/lodestar/commit/739abfe24ac9be6e7a8de9c0fe696514ab50230e) - 2026-12-10
 * [Commit] [test: fuzz signed beacon block decoding (#11105)](https://github.com/ChainSafe/lodestar/commit/987dd62afc3502209490fcf5d3d472b549ddfdd8) - 2026-12-09
 * [Commit] [test: adapt fuzz harnesses to Zig's C backend (#11104)](https://github.com/ChainSafe/lodestar/commit/d203ed991b21f23ed9020609d2a3e93110823dfb) - 2026-12-09
+* [Review] [Review on: feat: implement EIP-8483 post-quantum registration in heze](https://github.com/ChainSafe/lodestar/pull/11005#pullrequestreview-6296942516) - 2026-12-11
+* [Pull Request] [feat: add custom sweep threshold to heze (EIP-8148)](https://github.com/ChainSafe/lodestar/pull/11125) - 2026-12-11
+* [Pull Request] [fix: recompute fork choice head on every slot and before proposer boost](https://github.com/ChainSafe/lodestar/pull/11124) - 2026-12-11
+* [Review] [Review on: fix: recompute fork choice head on every slot and before proposer boost](https://github.com/ChainSafe/lodestar/pull/11124#pullrequestreview-6296908558) - 2026-12-11
+* [Pull Request] [chore: update consensus specs to v1.7.0-beta.6](https://github.com/ChainSafe/lodestar/pull/11120) - 2026-12-10
+* [Pull Request] [fix: serve each data column once per by-root request](https://github.com/ChainSafe/lodestar/pull/11116) - 2026-12-10
+* [Pull Request] [chore: run beacon api spec tests against v5.0.0-beta.1](https://github.com/ChainSafe/lodestar/pull/11115) - 2026-12-10
+* [Pull Request] [fix: count an old full parent's payment in the bid cover check](https://github.com/ChainSafe/lodestar/pull/11114) - 2026-12-10
+* [Review] [Review on: fix: count an old full parent's payment in the bid cover check](https://github.com/ChainSafe/lodestar/pull/11114#pullrequestreview-6287360287) - 2026-12-10
+* [Review] [Review on: fix: abort req/resp streams that open after the dial timeout (pq-devnet-2-waggle)](https://github.com/ChainSafe/lodestar/pull/11112#pullrequestreview-6282900763) - 2026-12-10
+* [Commit] [perf: compute gossip message ids with `node:crypto` (#11109)](https://github.com/ChainSafe/lodestar/commit/9a9ae351cf9e9bc0dc059a5e2173b9c0c36b0f85) - 2026-12-11
+* [Commit] [chore: run beacon api spec tests against v5.0.0-beta.1 (#11115)](https://github.com/ChainSafe/lodestar/commit/d8b99aa612b2e512c1356f335d20bdb8d77f7c4f) - 2026-12-10
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -778,6 +790,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Add ssz_limit suite to ssz_static tests](https://github.com/ethereum/consensus-specs/pull/5979) - 2026-12-10
 * [Pull Request] [Avoid O(n) state changes when removing PQ registrations](https://github.com/ethereum/consensus-specs/pull/5978) - 2026-12-10
 * [Review] [Review on: Use clock-based attester slashing verification views](https://github.com/ethereum/consensus-specs/pull/5973#pullrequestreview-6260730457) - 2026-12-09
+* [Commit] [Use a valid signature in builder index mismatch test (#5861)](https://github.com/ethereum/consensus-specs/commit/dbc6c68e3607c217009fcec8ef56db3461978ff7) - 2026-12-10
+* [Commit] [Avoid O(n) state changes when removing PQ registrations (#5978)](https://github.com/ethereum/consensus-specs/commit/195fdf383f08841c34cb3d2d1642b2b6d297ce80) - 2026-12-10
+* [Commit] [Add ssz_limit suite to ssz_static tests (#5979)](https://github.com/ethereum/consensus-specs/commit/d5c3ad13e788b976e54d2ffb7b15e43f165f845f) - 2026-12-10
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

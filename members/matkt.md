@@ -171,6 +171,18 @@ Github: [@matkt](https://github.com/matkt)
 * [Review] [Review on: Make deep chain reorgs linear, bounded in memory and committed in chunks](https://github.com/besu-eth/besu/pull/11586#pullrequestreview-6261057731) - 2026-12-09
 * [Review] [Review on: [4/5] Optimistic processor handoff: refresh settled read/write sets first, on three workers, with seeds on load](https://github.com/besu-eth/besu/pull/12179#pullrequestreview-6260783754) - 2026-12-09
 * [Commit] [SNAP2: keep the back-fill off syncing peers (#12064)](https://github.com/besu-eth/besu/commit/af034515666c69744ad34bdfff7d0adf643ee8b5) - 2026-12-10
+* [Review] [Review on: EIP-8151: Add account-code restricted ecrecover to Bogota](https://github.com/besu-eth/besu/pull/12223#pullrequestreview-6280765502) - 2026-12-10
+* [Review] [Review on: EIP-8483: Move the validator PQ registration predeploy to sys-asm#60 e00c527](https://github.com/besu-eth/besu/pull/12262#pullrequestreview-6297742807) - 2026-12-11
+* [Review] [Review on: Cut trie commit, trie node load and FCU persist overheads](https://github.com/besu-eth/besu/pull/12248#pullrequestreview-6294936263) - 2026-12-11
+* [Pull Request] [EIP-8141: Price every frame byte at the floor and add the default code's set-delegate](https://github.com/besu-eth/besu/pull/12261) - 2026-12-11
+* [Review] [Review on: EIP-8141: Price every frame byte at the floor and add the default code's set-delegate](https://github.com/besu-eth/besu/pull/12261#pullrequestreview-6298620841) - 2026-12-11
+* [Review] [Review on: SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240#pullrequestreview-6294486612) - 2026-12-11
+* [Review] [Review on: Decode a large payload's transactions in parallel](https://github.com/besu-eth/besu/pull/11924#pullrequestreview-6297655205) - 2026-12-11
+* [Review] [Review on: Make deep chain reorgs linear, bounded in memory and committed in chunks](https://github.com/besu-eth/besu/pull/11586#pullrequestreview-6294318355) - 2026-12-11
+* [Review] [Review on: [inert] FRAMEDATALOAD, FRAMEDATACOPY and FRAMEPARAM (EIP-8141)](https://github.com/besu-eth/besu/pull/12228#pullrequestreview-6296949386) - 2026-12-11
+* [Review] [Review on: [neutral] EVM frame transaction context (EIP-8141)](https://github.com/besu-eth/besu/pull/12227#pullrequestreview-6296948889) - 2026-12-11
+* [Review] [Review on: EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220#pullrequestreview-6280763977) - 2026-12-10
+* [Review] [Review on: EIP-8483: Collect PQ registration requests in Bogota](https://github.com/besu-eth/besu/pull/12211#pullrequestreview-6280761725) - 2026-12-10
 ## Q3 2026
 
 

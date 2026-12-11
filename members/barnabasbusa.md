@@ -104,6 +104,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat: fall back to the beacon nodes' single attestation events behind a flag (#947)](https://github.com/ethpandaops/dora/commit/f881eb07f767c8e14a25704d7dbc75f2f2f02f04) - 2026-12-07
 * [Commit] [fix: count head votes against the block at the attestation slot (#953)](https://github.com/ethpandaops/dora/commit/b0622bd508e04aa0bef2a4218a24d337622a1d0c) - 2026-12-07
 * [Pull Request] [fix: tell covered aggregators from missed ones in the epoch view](https://github.com/ethpandaops/dora/pull/965) - 2026-12-08
+* [Pull Request] [chore: use the vanity EIP-8483 PQ registration contract addresses](https://github.com/ethpandaops/dora/pull/968) - 2026-12-11
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392476841) - 2026-10-02
 
@@ -174,6 +175,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Store sweep threshold in withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5790) - 2026-11-30
 * [Commit] [Store sweep threshold in withdrawal credentials (#5790)](https://github.com/ethereum/consensus-specs/commit/f276071a863bd8dc94c874dc4ee009b74ad1590f) - 2026-11-30
 * [Pull Request] [Validate pre-fork parent execution requests in EIP-8148](https://github.com/ethereum/consensus-specs/pull/5921) - 2026-12-03
+* [Pull Request] [Update PQ data to be `Bytes72` and `Bytes36`](https://github.com/ethereum/consensus-specs/pull/5980) - 2026-12-10
+* [Commit] [Update PQ data to be `Bytes72` and `Bytes36` (#5980)](https://github.com/ethereum/consensus-specs/commit/eb29c6a9001bc76c5fad4ed4ee81b6f839bfcb01) - 2026-12-10
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [feat: add beacon API error check playbook](https://github.com/ethpandaops/assertoor/pull/241) - 2026-10-13
 * [Pull Request] [feat: aggregate and regex-match series in check_http_metrics](https://github.com/ethpandaops/assertoor/pull/240) - 2026-10-13

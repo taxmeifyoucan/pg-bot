@@ -333,6 +333,11 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [ci: fix clickhouse-rowgen binary path, switch buf to Node-24 buf-action, overlap smoke image pulls](https://github.com/ethpandaops/xatu/commit/84a553214f52c0528af8ebf4b9508cc1a6bbeda4) - 2026-12-09
 * [Commit] [ci: unify workspace --all-features test build, skip devnets migration in CI, fix cargo-hack & yanked serde](https://github.com/ethpandaops/xatu/commit/c8645006ae0e19903c7218bdf91b152b9b275efd) - 2026-12-09
 * [Commit] [ci: unify Rust/smoke/image builds, move CI to arm64 + mold + zstd, and cut cache bloat](https://github.com/ethpandaops/xatu/commit/c5fa6912c02b22c5b31e32b47d4321aae5eff3af) - 2026-12-09
+* [Pull Request] [fix(frametx): EIP-8141 at 4ac9c0fd: reserved nonce_keys and the frame-byte floor](https://github.com/ethpandaops/xatu/pull/1154) - 2026-12-11
+* [Pull Request] [libp2p: add attester slashing, proposer slashing, voluntary exit and BLS change gossip events](https://github.com/ethpandaops/xatu/pull/1153) - 2026-12-11
+* [Pull Request] [feat(heze): follow consensus-specs v1.7.0-beta.6 PQ registration sizes](https://github.com/ethpandaops/xatu/pull/1149) - 2026-12-10
+* [Pull Request] [feat(heze): decode EIP-8483 PQ data as 72 and 36 bytes](https://github.com/ethpandaops/xatu/pull/1150) - 2026-12-10
+* [Commit] [Merge pull request #1153 from ethpandaops/gossipsub-operation-events](https://github.com/ethpandaops/xatu/commit/6f3911ec5aa8ce0674e7bb5f181a61534c187cba) - 2026-12-11
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -650,6 +655,12 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(post-quantum): verdict asks a plain question; one entity ranking, 100 rows (#585)](https://github.com/ethpandaops/lab/commit/f23232921c64d1d0ba72512076a698b320b37875) - 2026-12-09
 * [Commit] [feat(post-quantum): exact per-entity moves, one entity table, no stat strips (#584)](https://github.com/ethpandaops/lab/commit/6fc480995c4814d387d836667c4c2bd7593af45a) - 2026-12-08
 * [Commit] [feat(post-quantum): entity compounding tab, fully-on-0x02 entities, honest churn capacity (#583)](https://github.com/ethpandaops/lab/commit/4e3c0b2b35bb324484ea5eda9471c6ec77732992) - 2026-12-08
+* [Pull Request] [feat(post-quantum): Bunker Mode ranges end on the latest recorded day, linkable largest-addresses filter](https://github.com/ethpandaops/lab/pull/591) - 2026-12-11
+* [Pull Request] [fix(clients): count P2P peers that advertise no version as could-be-any](https://github.com/ethpandaops/lab/pull/588) - 2026-12-11
+* [Pull Request] [feat(post-quantum): bunker mode page](https://github.com/ethpandaops/lab/pull/587) - 2026-12-10
+* [Commit] [feat(post-quantum): Bunker Mode ranges end on the latest recorded day, linkable largest-addresses filter (#591)](https://github.com/ethpandaops/lab/commit/c310786d40316cae49d8a4a89e47ad292c1f0399) - 2026-12-11
+* [Commit] [fix(clients): count P2P peers that advertise no version as could-be-any (#588)](https://github.com/ethpandaops/lab/commit/a0d97a2907ac3c43d7f7e952fd8bafe9841b71d3) - 2026-12-11
+* [Commit] [feat(post-quantum): bunker mode page (#587)](https://github.com/ethpandaops/lab/commit/2d8fe56e236c3444b6457b81bbbb1ce3735285a4) - 2026-12-10
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

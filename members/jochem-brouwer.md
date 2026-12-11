@@ -98,6 +98,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Update EIP-7851: assign opcode 0xA7 to SETSELFDELEGATE](https://github.com/ethereum/EIPs/pull/12871#pullrequestreview-6248131923) - 2026-12-08
 * [Commit] [Config: add execution-apis as allowed URLs](https://github.com/ethereum/EIPs/commit/cfa9f96ab268700f12a6ebf29006b27205072bf7) - 2026-12-08
 * [Review] [Review on: Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/pull/12854#pullrequestreview-6271322327) - 2026-12-09
+* [Review] [Review on: Add EIP: Post-quantum-ready deposit contract](https://github.com/ethereum/EIPs/pull/12235#pullrequestreview-6296086508) - 2026-12-11
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

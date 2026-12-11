@@ -155,6 +155,19 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [EIP-8483 PQ validator/builder registration engine API en/decoding](https://github.com/status-im/nimbus-eth2/pull/9591) - 2026-12-10
 * [Review] [Review on: Parse era file names of networks with hyphens in CONFIG_NAME](https://github.com/status-im/nimbus-eth2/pull/9584#pullrequestreview-6273860904) - 2026-12-10
 * [Commit] [version v26.12.0](https://github.com/status-im/nimbus-eth2/commit/51b25eb399f41c94937527c93669affba5664332) - 2026-12-09
+* [Pull Request] [enable Heze fork choice and fast confirmation rule tests](https://github.com/status-im/nimbus-eth2/pull/9610) - 2026-12-11
+* [Pull Request] [run complete Heze fork tests](https://github.com/status-im/nimbus-eth2/pull/9609) - 2026-12-11
+* [Review] [Review on: sync: skip redundant inclusion proof checks for sibling column sidecars](https://github.com/status-im/nimbus-eth2/pull/9580#pullrequestreview-6298223509) - 2026-12-11
+* [Pull Request] [rest of Heze envelope importing](https://github.com/status-im/nimbus-eth2/pull/9607) - 2026-12-11
+* [Pull Request] [implement remaining Heze gossip validation test fixtures](https://github.com/status-im/nimbus-eth2/pull/9606) - 2026-12-11
+* [Pull Request] [add Heze random block sanity tests](https://github.com/status-im/nimbus-eth2/pull/9605) - 2026-12-11
+* [Pull Request] [req/resp for Heze envelopes](https://github.com/status-im/nimbus-eth2/pull/9602) - 2026-12-11
+* [Pull Request] [import Heze envelopes](https://github.com/status-im/nimbus-eth2/pull/9601) - 2026-12-11
+* [Pull Request] [Heze payload envelope orphaning, validation, and publishing](https://github.com/status-im/nimbus-eth2/pull/9600) - 2026-12-11
+* [Pull Request] [use v1.7.0-beta.6 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9599) - 2026-12-11
+* [Pull Request] [Heze datacolumn assembly](https://github.com/status-im/nimbus-eth2/pull/9598) - 2026-12-10
+* [Pull Request] [allow transition to Heze gossip](https://github.com/status-im/nimbus-eth2/pull/9597) - 2026-12-10
+* [Pull Request] [Heze payload envelopes](https://github.com/status-im/nimbus-eth2/pull/9595) - 2026-12-10
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

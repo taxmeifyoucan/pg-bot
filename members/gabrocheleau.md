@@ -20,6 +20,25 @@ Team: EthereumJS
 * [Commit] [deps: resolve Dependabot alerts (follow-redirects, vite, vitest, markdown-it) (#4427)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/94bb808c266e9b5e14d58cb16f5f7e9be57aba9c) - 2026-11-02
 * [Pull Request] [deps: scope minimatch ^11.0.1 overrides (GHSA-g3hv-75wg-m249)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4452) - 2026-11-23
 * [Commit] [deps: scope minimatch ^11.0.1 overrides for GHSA-g3hv-75wg-m249 (#4452)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/c08497b20955f7f5efb81d00b3cc3322e8427250) - 2026-11-23
+* [Pull Request] [ethy: wait for every custody bucket in the genesis-bal devnet test](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4499) - 2026-12-10
+* [Pull Request] [CI: run tx API tests once when collecting coverage](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4496) - 2026-12-10
+* [Pull Request] [Typecheck package examples / Replace broken embedme with a README snippet sync script](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4495) - 2026-12-10
+* [Pull Request] [e2store tests in PR CI / Every package in the Node-versions nightly](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4494) - 2026-12-10
+* [Pull Request] [Zero-copy ERA1 / E2HS block tuple reads (e2store)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4493) - 2026-12-10
+* [Pull Request] [Biome 2 upgrade and reformat / Import cycles and syntactic rules moved from ESLint to Biome](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4492) - 2026-12-10
+* [Pull Request] [BAL undo open-world misses / estimateGas unsigned sender / admission, RPC data, and hash set hardening / devp2p Common clone changelog](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4488) - 2026-12-10
+* [Pull Request] [ESLint autofixes / unused util test imports](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4491) - 2026-12-10
+* [Pull Request] [Browser-safe beacon-light entry (lazy Node builtins in store) / beacon-light browser test config](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4489) - 2026-12-10
+* [Pull Request] [Real TypeScript 7 tsc / Blocking ESLint with a suppressions baseline / One reusable package-test workflow](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4490) - 2026-12-10
+* [Commit] [CI: run tx API tests once when collecting coverage (#4496)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/9172d82283315e2fc06df0585804a93862f93f3f) - 2026-12-10
+* [Commit] [Typecheck package examples / Replace broken embedme with a README snippet sync script (#4495)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/976cbc46b70cb395975dd78a52f4d1109230890b) - 2026-12-10
+* [Commit] [e2store tests in PR CI / Every package in the Node-versions nightly (#4494)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/8cef6401758966c5b4f022e1463ac3b79ad23d10) - 2026-12-10
+* [Commit] [e2store: read ERA1/E2HS block tuples without copying the rest of the file (#4493)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/3890418942da886d7222161aaa2e71c669b4b47a) - 2026-12-10
+* [Commit] [Biome 2 upgrade and reformat / Import cycles and syntactic rules moved from ESLint to Biome (#4492)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/b8d08ea8a384e174292ea22e8d4e8856d55049c1) - 2026-12-10
+* [Commit] [BAL undo open-world misses / estimateGas unsigned sender / admission, RPC data, and hash set hardening / devp2p Common clone changelog (#4488)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/9a1ed4061951fc5e7a41cd2da20a7b32a8a4e21a) - 2026-12-10
+* [Commit] [Lint: autofix and remove unused util test imports, prune ESLint suppressions (#4491)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/8650e42b530d4510db44109869331fff2197a97e) - 2026-12-10
+* [Commit] [Browser-safe beacon-light entry (lazy Node builtins in store) / beacon-light browser test config (#4489)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/a6ae41a7ed17071a7756a92c058a3262e2655756) - 2026-12-10
+* [Commit] [Dev tooling: real TS 7 tsc, working blocking ESLint, one reusable package-test workflow (#4490)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/3cac97ae7f82ca31929cad5e79c87f368f0c1df4) - 2026-12-10
 ## Q3 2026
 
 

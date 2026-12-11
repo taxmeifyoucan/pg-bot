@@ -82,6 +82,11 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [EIP-8453: update fast and slow lock rules](https://github.com/ethereum/consensus-specs/pull/5806) - 2026-11-07
+* [Pull Request] [Count attester slashing signatures in `compute_block_attestations`](https://github.com/ethereum/consensus-specs/pull/5985) - 2026-12-10
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
+* [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11
 ## Q3 2026
 
 

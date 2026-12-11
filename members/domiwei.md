@@ -566,6 +566,18 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/phase1/network/services: ignore envelopes on the admission-busy path instead of queueing them (#27639)](https://github.com/erigontech/erigon/commit/cee5c2ad9013fa68e93a4f59a117b17ba2ff9f76) - 2026-12-10
 * [Commit] [cl/beacon/handler, cl/phase1/forkchoice, cl/phase1/stages: use the canonical Gloas execution hash when publishing a block (#26809)](https://github.com/erigontech/erigon/commit/dce8f10a493de73149007d95d0009f61e0bbe98e) - 2026-12-09
 * [Commit] [go.mod: split the gossipsub hello into RPCs of at most 200 subscriptions (#27629)](https://github.com/erigontech/erigon/commit/34b42e868df619c5dfb9fb71e8d4ab43b6f166e6) - 2026-12-09
+* [Review] [Review on: cl/phase1/network/services: test Fulu column deduplication across block roots](https://github.com/erigontech/erigon/pull/27648#pullrequestreview-6294539403) - 2026-12-11
+* [Review] [Review on: cl/beacon/handler: serve the state at a slot without a block](https://github.com/erigontech/erigon/pull/27633#pullrequestreview-6294560175) - 2026-12-11
+* [Review] [Review on: cl/phase1/forkchoice: keep inline payloads marked INVALID after cache eviction](https://github.com/erigontech/erigon/pull/27650#pullrequestreview-6294552447) - 2026-12-11
+* [Pull Request] [cl/cltypes/solid, cl/phase1/core/state/raw, cl/transition: write epoch rewards to the balances one chunk at a time](https://github.com/erigontech/erigon/pull/27754) - 2026-12-11
+* [Pull Request] [cl/phase1/forkchoice: store latest messages in 40-byte compact entries](https://github.com/erigontech/erigon/pull/27755) - 2026-12-11
+* [Review] [Review on: cl/das, cl/phase1/network/services: start the EL column import on the first gossip column before Gloas](https://github.com/erigontech/erigon/pull/27703#pullrequestreview-6294442580) - 2026-12-11
+* [Pull Request] [[r3.8] cl/p2p, go.mod: send the gossipsub hello in RPCs of at most 128 subscriptions](https://github.com/erigontech/erigon/pull/27745) - 2026-12-11
+* [Pull Request] [[r3.9] cl/p2p, go.mod: send the gossipsub hello in RPCs of at most 128 subscriptions](https://github.com/erigontech/erigon/pull/27744) - 2026-12-11
+* [Review] [Review on: [r3.9] cl/phase1/forkchoice: run the missing slot starts under the head-selection lock and in block admission (#27481, #27631)](https://github.com/erigontech/erigon/pull/27705#pullrequestreview-6294406458) - 2026-12-11
+* [Review] [Review on: cl/clparams, cmd/caplin: add the EIP8483 and PQ forks and refuse to start on them](https://github.com/erigontech/erigon/pull/27652#pullrequestreview-6294819325) - 2026-12-11
+* [Review] [Review on: cl/phase1: use the shared shuffle cache only where its key fixes the shuffle](https://github.com/erigontech/erigon/pull/27713#pullrequestreview-6294593225) - 2026-12-11
+* [Commit] [cl/p2p, go.mod: send the gossipsub hello in RPCs of at most 128 subscriptions (#27719)](https://github.com/erigontech/erigon/commit/51e075458a35474754c9bfe9da9042dfcc245a2b) - 2026-12-11
 ## Q3 2026
 
 

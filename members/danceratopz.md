@@ -150,6 +150,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711) - 2026-11-24
 * [Review] [Review on: Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711#pullrequestreview-6064230416) - 2026-11-25
 * [Review] [Review on: Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/pull/12854#pullrequestreview-6260321046) - 2026-12-09
+* [Review] [Review on: Update EIP-7773: Add Hoodi timestamp](https://github.com/ethereum/EIPs/pull/12781#pullrequestreview-6295008485) - 2026-12-11
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Pull Request] [clients/nethermind: map HIVE_SYNC_LOOP_INTERVAL_MS to the sync mode selector timer](https://github.com/ethereum/hive/pull/1621) - 2026-10-14
 
@@ -196,6 +197,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [clients/ethrex: import the blocks directory in one process (#1661)](https://github.com/ethereum/hive/commit/a235c763eee0c0a61fe78340458251fd2b367a53) - 2026-11-19
 * [Review] [Review on: simulators/ethereum/engine: remove the remaining re-org tests](https://github.com/ethereum/hive/pull/1668#pullrequestreview-5989545022) - 2026-11-20
 * [Review] [Review on: clients/reth: allow enabling snap v2](https://github.com/ethereum/hive/pull/1638#pullrequestreview-6170089852) - 2026-12-03
+* [Review] [Review on: clients/reth, clients/nethermind: fix the source builds](https://github.com/ethereum/hive/pull/1676#pullrequestreview-6298432142) - 2026-12-11
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: docs: keep unmerged EIPs off calls and default unsupported PFIs to DFI](https://github.com/ethereum/pm/pull/2275#pullrequestreview-5550585793) - 2026-10-16
 
@@ -224,6 +226,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [Require uv 0.13.4 or newer to avoid a compromised root CA](https://github.com/ethereum/consensus-specs/pull/5752) - 2026-10-21
 * [Commit] [Require uv 0.13.4 or newer to avoid a compromised root CA (#5752)](https://github.com/ethereum/consensus-specs/commit/75428da3274397af7254f40814c00e243f792d3d) - 2026-10-21
 
+* [Pull Request] [Generate Slow Reference Tests on Self-hosted Runners](https://github.com/ethereum/consensus-specs/pull/5986) - 2026-12-11
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Pull Request] [cmd/utils, node/cli, docs: add --override.genesis to start from a genesis file](https://github.com/erigontech/erigon/pull/25386) - 2026-11-02
 * [Review] [Review on: cmd/utils, node/cli, docs: add --override.genesis to start from a genesis file](https://github.com/erigontech/erigon/pull/25386#pullrequestreview-5736056022) - 2026-11-02

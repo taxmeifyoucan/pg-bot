@@ -974,6 +974,18 @@ Team: Reth
 * [Pull Request] [docs: use tokio in remote exex snippet](https://github.com/paradigmxyz/reth/pull/29117) - 2026-12-09
 * [Commit] [docs: use tokio in remote exex snippet (#29117)](https://github.com/paradigmxyz/reth/commit/9e065204b59586273e479a256112a664177317fb) - 2026-12-10
 * [Commit] [ci: build only unit-test targets (#29098)](https://github.com/paradigmxyz/reth/commit/c25b9027119b6b25b603753c85cb81fc5fecc000) - 2026-12-09
+* [Review] [Review on: feat(concurrency): add concurrent map aliases](https://github.com/paradigmxyz/reth/pull/29144#pullrequestreview-6281574570) - 2026-12-10
+* [Pull Request] [feat(discv5): native discv5.1 implementation](https://github.com/paradigmxyz/reth/pull/29165) - 2026-12-10
+* [Pull Request] [feat(net): add reth-net-kbucket routing table](https://github.com/paradigmxyz/reth/pull/29164) - 2026-12-10
+* [Pull Request] [chore(deps): drop direct page_size dependency](https://github.com/paradigmxyz/reth/pull/29161) - 2026-12-10
+* [Pull Request] [chore(deps): inline fdlimit](https://github.com/paradigmxyz/reth/pull/29159) - 2026-12-10
+* [Pull Request] [chore(deps): replace backon with a retry helper](https://github.com/paradigmxyz/reth/pull/29157) - 2026-12-10
+* [Pull Request] [chore(deps): replace rpds with imbl](https://github.com/paradigmxyz/reth/pull/29156) - 2026-12-10
+* [Pull Request] [chore(deps): replace comfy-table in db stats](https://github.com/paradigmxyz/reth/pull/29160) - 2026-12-10
+* [Commit] [chore(deps): drop direct page_size dependency (#29161)](https://github.com/paradigmxyz/reth/commit/2d6eb5f195da4573ca4a0da47bd1f42f78459367) - 2026-12-11
+* [Commit] [chore(deps): replace backon with a retry helper (#29157)](https://github.com/paradigmxyz/reth/commit/fdec0d045e4c8126e8b7de57227aab61bc1cfed6) - 2026-12-11
+* [Commit] [chore(deps): replace rpds with imbl (#29156)](https://github.com/paradigmxyz/reth/commit/25f4620bb478083a38aa5a3e3bb6be3e8dfdfdc4) - 2026-12-11
+* [Commit] [chore(deps): replace comfy-table in db stats (#29160)](https://github.com/paradigmxyz/reth/commit/0d6ab04760d2f282f9b262d06582f852705d2af0) - 2026-12-11
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

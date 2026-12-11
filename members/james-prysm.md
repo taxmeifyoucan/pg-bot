@@ -117,6 +117,13 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Review] [Review on: Check attester slashing indices and slashability before the proofs](https://github.com/OffchainLabs/prysm/pull/18015#pullrequestreview-6268541572) - 2026-12-09
 * [Pull Request] [count rate limit when it's accepted not when things are sent](https://github.com/OffchainLabs/prysm/pull/18036) - 2026-12-09
 * [Pull Request] [accept bids on empty head payload build on parent payload](https://github.com/OffchainLabs/prysm/pull/18035) - 2026-12-09
+* [Pull Request] [ Fix payload envelope dropped at the Fulu to Gloas fork slot if block was not processed yet ](https://github.com/OffchainLabs/prysm/pull/18037) - 2026-12-10
+* [Review] [Review on: Fix logging bugs found in review](https://github.com/OffchainLabs/prysm/pull/17904#pullrequestreview-6284972848) - 2026-12-10
+* [Review] [Review on: Mark gossip execution payload bids seen only after every check passes](https://github.com/OffchainLabs/prysm/pull/17923#pullrequestreview-6286416637) - 2026-12-10
+* [Review] [Review on: Bump the state-diff anchor generation when setAnchor replaces an anchor](https://github.com/OffchainLabs/prysm/pull/17920#pullrequestreview-6284991994) - 2026-12-10
+* [Review] [Review on: Skip epoch-mismatched blob files during the cache warm-up](https://github.com/OffchainLabs/prysm/pull/18021#pullrequestreview-6286984794) - 2026-12-10
+* [Commit] [updating apis to use balance instead of effective balance for withdrawal status  (#17987)](https://github.com/OffchainLabs/prysm/commit/727567dfa33b77dd718c9bc9da2434b072f67ce5) - 2026-12-10
+* [Commit] [count rate limit when it's accepted not when things are sent (#18036)](https://github.com/OffchainLabs/prysm/commit/7ad1238d8fffc2774d8bf5530fdc20bec548d0eb) - 2026-12-10
 ## Q3 2026
 
 

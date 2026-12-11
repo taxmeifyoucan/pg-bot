@@ -18,6 +18,8 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Pull Request] [Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/pull/12888) - 2026-12-09
 * [Review] [Review on: Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/pull/12888#pullrequestreview-6270969440) - 2026-12-09
 * [Commit] [Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/commit/05c188b0d3a1181b7c2d24331ce8cf2db4089c1a) - 2026-12-10
+* [Commit] [Update EIP-8483: increase validator pq_data to 72 bytes](https://github.com/ethereum/EIPs/commit/03b1c726e1f3c8a2a3ad3a9793e7253c110bb811) - 2026-12-10
+* [Commit] [Update EIP-8483: warn against reusing leaf 0 for proofs of possession](https://github.com/ethereum/EIPs/commit/15e76462f860307c5386af18aa963727bb6e893e) - 2026-12-10
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03
@@ -57,6 +59,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Pull Request] [feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084) - 2026-11-26
 * [Issue] [Implement EIP-8483 (Post-Quantum Material Registration)](https://github.com/ethereum/execution-specs/issues/4083) - 2026-11-26
 * [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6268626502) - 2026-12-09
+* [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6283289941) - 2026-12-10
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add GET /payloads/{payloadId}/witness to REST + SSZ proposal](https://github.com/ethereum/execution-apis/pull/917) - 2026-10-05
 
@@ -127,6 +130,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Pull Request] [clients/reth, clients/nethermind: fix the source builds](https://github.com/ethereum/hive/pull/1676) - 2026-11-26
 
+* [Commit] [clients/reth, clients/nethermind: fix the source builds (#1676)](https://github.com/ethereum/hive/commit/28abc34dfd2a8199560f0faee3a847a411b88ab4) - 2026-12-11
 [eth-act/zkboost](https://github.com/eth-act/zkboost)
 * [Pull Request] [fix: update ere-guests to v0.20.2](https://github.com/eth-act/zkboost/pull/107) - 2026-11-28
 * [Review] [Review on: fix: update ere-guests to v0.20.2](https://github.com/eth-act/zkboost/pull/107#pullrequestreview-6098912738) - 2026-11-28

@@ -903,8 +903,14 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(ci): preserve subsecond sync phase timestamps (#16434)](https://github.com/NethermindEth/nethermind/commit/49c6a0652d20aaddd1d8e8391c3cdc0fbe68f108) - 2026-12-09
 * [Commit] [fix(receipts): use an ordered iterator to detect legacy keys (#16789)](https://github.com/NethermindEth/nethermind/commit/1a18413580133cfabcc89ea24f3a6a3d2d0b89b7) - 2026-12-09
 * [Commit] [feat(docgen): generate OpenRPC and supported networks, match docs to the wire (#16653)](https://github.com/NethermindEth/nethermind/commit/dfb88f0431c8464c52a5a3b49a0dd88fba2be473) - 2026-12-09
+* [Pull Request] [fix(db): include RocksDB error message in fatal DB warnings](https://github.com/NethermindEth/nethermind/pull/16833) - 2026-12-11
+* [Commit] [fix(sync): reject committed blocks with invalid wide legacy signatures (#16781)](https://github.com/NethermindEth/nethermind/commit/79111da2cf341ab52cf47dc6c266d9a5638b0ec3) - 2026-12-11
+* [Commit] [fix: resolve resources next to the executable when started through a link (#16811)](https://github.com/NethermindEth/nethermind/commit/3224de966b78edb4cf3dbd11510158d71856b46d) - 2026-12-10
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Pull Request] [Update EIP-7954: note transaction pool size limit](https://github.com/ethereum/EIPs/pull/12900) - 2026-12-10
 ## Q3 2026
 
 

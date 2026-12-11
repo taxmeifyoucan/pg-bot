@@ -59,6 +59,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: chore: update zkevm reference tests to tests-zkevm@v21.0.7](https://github.com/besu-eth/besu/pull/12226#pullrequestreview-6251361880) - 2026-12-08
 * [Commit] [Add IBFT2 to QBFT migration acceptance test (#12216)](https://github.com/besu-eth/besu/commit/4e3a2c331bdab6b1dac10cbe1ce8bb09a3457f38) - 2026-12-09
 * [Review] [Review on: Accept an EIP-1898 blockNumber object in eth_estimateGas, eth_createAccessList and debug_traceCall](https://github.com/besu-eth/besu/pull/12208#pullrequestreview-6275038925) - 2026-12-10
+* [Pull Request] [Keep archive capture when a sync restart interrupts block import](https://github.com/besu-eth/besu/pull/12257) - 2026-12-11
+* [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6293794708) - 2026-12-11
 ## Q3 2026
 
 

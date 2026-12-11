@@ -32,6 +32,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Issue] [Block building can be blocked by slow transactions](https://github.com/besu-eth/besu/issues/12209) - 2026-12-07
 * [Review] [Review on: fix(evmtool): correct CPU frequency reporting in benchmark output](https://github.com/besu-eth/besu/pull/12184#pullrequestreview-6252317871) - 2026-12-09
 * [Pull Request] [fix: Return partial block proposal before finalization timeout deadline](https://github.com/besu-eth/besu/pull/12222) - 2026-12-08
+* [Review] [Review on: EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220#pullrequestreview-6293011742) - 2026-12-11
+* [Review] [Review on: fix: Return partial block proposal before finalization timeout deadline](https://github.com/besu-eth/besu/pull/12222#pullrequestreview-6284108671) - 2026-12-10
+* [Commit] [fix: Return partial block proposal before finalization timeout deadline (#12222)](https://github.com/besu-eth/besu/commit/c28251e6053f2ac8dc7dda5df2e83120e119c731) - 2026-12-10
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558#pullrequestreview-5432630857) - 2026-10-06
 
@@ -46,6 +49,10 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Commit] [remove constantine from the besu-native build (#331)](https://github.com/besu-eth/besu-native/commit/ddb4a14638bbdd4f870ef6df54b902a8ce8dced6) - 2026-12-03
 * [Pull Request] [API hardening of gnark EIP-2537 and EIP-196 precompile implementations](https://github.com/besu-eth/besu-native/pull/333) - 2026-12-04
 * [Commit] [API hardening of gnark EIP-2537 and EIP-196 precompile implementations (#333)](https://github.com/besu-eth/besu-native/commit/77146853dfd33181cbdadea61cda0f17602982e8) - 2026-12-04
+
+[Consensys/discovery](https://github.com/Consensys/discovery)
+* [Pull Request] [feat: record session lifecycle, and add hook overload for findNode](https://github.com/Consensys-Incorporated/discovery/pull/255) - 2026-12-11
+* [Commit] [feat: record session lifecycle, and add hook overload for findNode (#255)](https://github.com/Consensys-Incorporated/discovery/commit/c0dfd3d30d0b5ebc43748a4006888ee5a8f456b8) - 2026-12-11
 ## Q3 2026
 
 

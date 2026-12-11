@@ -328,6 +328,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: refactor(config,preset,constants,consensus-types): remove dead code and removed spec constants](https://github.com/ChainSafe/lodestar/pull/11093#pullrequestreview-6262877839) - 2026-12-09
 * [Review] [Review on: test: fuzz signed beacon block decoding](https://github.com/ChainSafe/lodestar/pull/11105#pullrequestreview-6270024443) - 2026-12-09
 * [Review] [Review on: test: adapt fuzz harnesses to Zig's C backend](https://github.com/ChainSafe/lodestar/pull/11104#pullrequestreview-6268616178) - 2026-12-09
+* [Review] [Review on: refactor(fork-types): remove dead and superseded dynamic-dispatch APIs](https://github.com/ChainSafe/lodestar/pull/11092#pullrequestreview-6289053418) - 2026-12-10
+* [Review] [Review on: fix: send IDONTWANT for messages of 1 KiB or more](https://github.com/ChainSafe/lodestar/pull/11106#pullrequestreview-6289195876) - 2026-12-10
+* [Review] [Review on: chore: run beacon api spec tests against v5.0.0-beta.1](https://github.com/ChainSafe/lodestar/pull/11115#pullrequestreview-6288151104) - 2026-12-10
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

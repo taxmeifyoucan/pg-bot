@@ -171,6 +171,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Review] [Review on: Base the Docker images on Ubuntu 26.04](https://github.com/besu-eth/besu/pull/12119#pullrequestreview-6279873797) - 2026-12-10
 * [Review] [Review on: Stop EVM execution on cancellation with a near-zero-cost kill switch](https://github.com/besu-eth/besu/pull/12040#pullrequestreview-6262718297) - 2026-12-09
 * [Commit] [Stop EVM execution on cancellation with a near-zero-cost kill switch (#12040)](https://github.com/besu-eth/besu/commit/dd85912da43a20c322e940deacc2f53f85657a47) - 2026-12-10
+* [Review] [Review on: EIP-8483: Move the validator PQ registration predeploy to sys-asm#60 e00c527](https://github.com/besu-eth/besu/pull/12262#pullrequestreview-6297790288) - 2026-12-11
+* [Review] [Review on: EIP-8141: Price every frame byte at the floor and add the default code's set-delegate](https://github.com/besu-eth/besu/pull/12261#pullrequestreview-6297753437) - 2026-12-11
+* [Review] [Review on: fix: Return partial block proposal before finalization timeout deadline](https://github.com/besu-eth/besu/pull/12222#pullrequestreview-6280644318) - 2026-12-10
+* [Pull Request] [Keep a replacement that fails the promotion filter out of the prioritized layer](https://github.com/besu-eth/besu/pull/12253) - 2026-12-10
+* [Review] [Review on: EIP-8070: Keep a blob transaction out of block building until its blobs are held](https://github.com/besu-eth/besu/pull/12106#pullrequestreview-6284349959) - 2026-12-10
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

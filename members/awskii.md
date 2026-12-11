@@ -1046,6 +1046,21 @@ Team: Erigon
 * [Commit] [txnprovider/txpool: take mined txn senders from the pool (#27560)](https://github.com/erigontech/erigon/commit/1826cb4adf86ea84ea9a0f25ffb7be74eca726cd) - 2026-12-10
 * [Commit] [cl/beacon/handler: duties answer spec-listed statuses while history is pending (#26895)](https://github.com/erigontech/erigon/commit/05d311aa8369e42dbe80bf1b7ce0b1f5ddf82fac) - 2026-12-10
 * [Commit] [rpc/jsonrpc: reuse the decoded txn hash in erigon_getLatestLogs (#27551)](https://github.com/erigontech/erigon/commit/429004209900e294b91b922362d8c0d8fa7adcf2) - 2026-12-09
+* [Review] [Review on: cl/phase1/network/services: test Fulu column deduplication across block roots](https://github.com/erigontech/erigon/pull/27648#pullrequestreview-6290963218) - 2026-12-11
+* [Review] [Review on: cl/phase1/forkchoice: keep inline payloads marked INVALID after cache eviction](https://github.com/erigontech/erigon/pull/27650#pullrequestreview-6290755325) - 2026-12-11
+* [Review] [Review on: [r3.9] cl/phase1/forkchoice: run the missing slot starts under the head-selection lock and in block admission (#27481, #27631)](https://github.com/erigontech/erigon/pull/27705#pullrequestreview-6290957954) - 2026-12-11
+* [Review] [Review on: cl/crypto/pq: verify XMSS, VRF and aggregate proofs through leanvm.org/go](https://github.com/erigontech/erigon/pull/27651#pullrequestreview-6281717546) - 2026-12-10
+* [Pull Request] [execution/stagedsync: start late heavy txs before the dispatch window reaches them](https://github.com/erigontech/erigon/pull/27706) - 2026-12-10
+* [Pull Request] [cl/phase1: use the shared shuffle cache only where its key fixes the shuffle](https://github.com/erigontech/erigon/pull/27713) - 2026-12-10
+* [Pull Request] [execution/commitment/v2/branchcache: check tail capacity only after an eviction](https://github.com/erigontech/erigon/pull/27710) - 2026-12-10
+* [Issue] [cl/phase1/forkchoice: status by root misses an INVALID inline payload after its root leaves the caches](https://github.com/erigontech/erigon/issues/27716) - 2026-12-11
+* [Commit] [rpc/jsonrpc: select the Otterscan transaction by its txNum index (#27508)](https://github.com/erigontech/erigon/commit/87b9cba7ee471103df497f8ee4b2fc426517e8cb) - 2026-12-11
+* [Commit] [txnprovider/txpool: drop the heap fixes from the gas-limit walk (#27593)](https://github.com/erigontech/erigon/commit/77f7a35b1596d08081ab21fe66c37c01bace44c9) - 2026-12-11
+* [Commit] [cl/phase1/forkchoice: collect blob hashes without decoding every txn (#27592)](https://github.com/erigontech/erigon/commit/6821623d17a92a6a0dbec11ea55dd5d1495d11c4) - 2026-12-11
+* [Commit] [.github/workflows: bump rpc-tests to v2.42.6 (#27717)](https://github.com/erigontech/erigon/commit/3db24cd5479bc5707180f563097ea4997723643a) - 2026-12-11
+* [Commit] [txnprovider/txpool: follow-ups to taking mined senders from the pool (#27712)](https://github.com/erigontech/erigon/commit/0e955c407f935365b9f984e62ef828ef8181003f) - 2026-12-11
+* [Commit] [execution/stagedsync: HPH branch prefetch no longer blocks the fold (#27674)](https://github.com/erigontech/erigon/commit/aca1611f7cfba8b7ed4e6c9e46f8ba643706df34) - 2026-12-11
+* [Commit] [txnprovider/txpool: name the refresh marks and tests after refresh and beforeCommit (#27711)](https://github.com/erigontech/erigon/commit/97f94078270b92781e8bf3430c14b3600fa3f130) - 2026-12-11
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

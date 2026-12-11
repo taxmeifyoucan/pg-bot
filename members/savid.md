@@ -60,6 +60,20 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Merge pull request #1145 from ethpandaops/cannon-envelope-cache-lru](https://github.com/ethpandaops/xatu/commit/a85d059b1d0c2fd66f11ed0c91e51b45c71f19da) - 2026-12-09
 * [Commit] [cannon: keep an archive window's envelopes cached once the cache is full](https://github.com/ethpandaops/xatu/commit/67809c37c3ed608f98d02e87569799dd604d0f7c) - 2026-12-09
 * [Commit] [Merge pull request #1144 from ethpandaops/cannon-gloas-payload-columns](https://github.com/ethpandaops/xatu/commit/48e7bdc0f980b9b47835ab32ff107f16e7c6d6e7) - 2026-12-09
+* [Pull Request] [deploy: skip execution_engine_new_payload granules by event_date_time](https://github.com/ethpandaops/xatu/pull/1152) - 2026-12-11
+* [Pull Request] [Bump Go to 1.26.12 and x/net to v0.64.0 to clear govulncheck](https://github.com/ethpandaops/xatu/pull/1151) - 2026-12-11
+* [Commit] [Merge pull request #1148 from ethpandaops/structlog-agg-precompile-columns](https://github.com/ethpandaops/xatu/commit/46d7c62576d110f1548cf7782822f026b313f368) - 2026-12-11
+* [Commit] [deploy: renumber the structlog_agg precompile migration to 045](https://github.com/ethpandaops/xatu/commit/2dbd283a1f456921fa3854fa39dbc319331e0c07) - 2026-12-11
+* [Commit] [deploy: say structlog_agg's precompile columns are NULL from writers before v0.7.1](https://github.com/ethpandaops/xatu/commit/11c377bd9d4d595f8a0b58a9aae32e208ae3bdce) - 2026-12-11
+* [Commit] [deploy: say structlog_agg's modexp input is stored unpadded, and every reason it is NULL](https://github.com/ethpandaops/xatu/commit/58ee05b24ab8bddc04da53e61ec58fc7dbf33018) - 2026-12-11
+* [Commit] [deploy: describe structlog_agg's precompile columns as execution-processor now fills them](https://github.com/ethpandaops/xatu/commit/b97805aba41079095d86f84c2bd086a6cb1db05b) - 2026-12-11
+* [Commit] [deploy: say when structlog_agg's precompile columns are NULL or misleading](https://github.com/ethpandaops/xatu/commit/2f6b329de0eafed997db5ac5ccfaf5456867095e) - 2026-12-11
+* [Commit] [deploy: add each precompile call's outcome and input to structlog_agg](https://github.com/ethpandaops/xatu/commit/fbd37e0e35cf8b08e429f578b1392df101fcb486) - 2026-12-11
+* [Commit] [Merge pull request #1152 from ethpandaops/engine-new-payload-time-index](https://github.com/ethpandaops/xatu/commit/73699ee482102de1b63afe24f1ca6a3bc2d55086) - 2026-12-11
+* [Commit] [deploy: take migration 044 for the engine newPayload index, and wait for every replica](https://github.com/ethpandaops/xatu/commit/d8a9b48ed52f50160c90d8003e8abd347549e85d) - 2026-12-11
+* [Commit] [deploy: skip execution_engine_new_payload granules by event_date_time](https://github.com/ethpandaops/xatu/commit/6faed248d39d14ad24d7ecd987bdf31e0bde842c) - 2026-12-11
+* [Commit] [Merge pull request #1151 from ethpandaops/bump-go-vulns](https://github.com/ethpandaops/xatu/commit/c1b992710f05f189cd6282c31a33c17b1f0e9722) - 2026-12-11
+* [Commit] [Bump Go to 1.26.12 and golang.org/x/net to v0.64.0 for GO-2026-7049, 7051 and 7052](https://github.com/ethpandaops/xatu/commit/3a2663b25f41be12c287a2e37daa8a187434f6ab) - 2026-12-11
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08
@@ -74,6 +88,12 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(glamsterdam): repricing, gas dimensions, builders and parallelism pages, and a fork scorecard](https://github.com/ethpandaops/lab/pull/586) - 2026-12-09
 * [Review] [Review on: feat(glamsterdam): repricing, gas dimensions, builders and parallelism pages, and a fork scorecard](https://github.com/ethpandaops/lab/pull/586#pullrequestreview-6272246686) - 2026-12-10
 * [Commit] [feat(glamsterdam): Repricing Watch, Gas Dimensions, Builders, Parallelism and the fork scorecard (#586)](https://github.com/ethpandaops/lab/commit/d1a3dabe244991574b933b17b83a4c9b7fc793d8) - 2026-12-10
+* [Pull Request] [feat(glamsterdam): hourly views of the four Glamsterdam pages for watching a fork](https://github.com/ethpandaops/lab/pull/592) - 2026-12-11
+* [Review] [Review on: feat(glamsterdam): hourly views of the four Glamsterdam pages for watching a fork](https://github.com/ethpandaops/lab/pull/592#pullrequestreview-6299132806) - 2026-12-11
+* [Pull Request] [feat(glamsterdam): make the five Glamsterdam pages say what the fork changed](https://github.com/ethpandaops/lab/pull/590) - 2026-12-11
+* [Pull Request] [feat(builders): name builders by operator and count effective operators](https://github.com/ethpandaops/lab/pull/589) - 2026-12-11
+* [Commit] [feat(glamsterdam): make the five Glamsterdam pages say what the fork changed (#590)](https://github.com/ethpandaops/lab/commit/3c91cbfb946afca218ed4a691dd2e5d157d25bf5) - 2026-12-11
+* [Commit] [feat(builders): name builders by operator and count effective operators (#589)](https://github.com/ethpandaops/lab/commit/7e4790cdcc36276eaf265da925cd57a96710e516) - 2026-12-11
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

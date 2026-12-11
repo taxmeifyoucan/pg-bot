@@ -68,6 +68,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6243617321) - 2026-12-08
 * [Review] [Review on: Reject nonzero attestation data index before the block lookup](https://github.com/OffchainLabs/prysm/pull/17974#pullrequestreview-6242068205) - 2026-12-08
 * [Commit] [Request unknown attestation blocks as soon as an attestation is verified (#17858)](https://github.com/OffchainLabs/prysm/commit/0ed4897cbce3d033bb01f83865fdad5340f87468) - 2026-12-08
+* [Commit] [Bump consensus-specs version to `v1.7.0-beta.5` (#17999)](https://github.com/OffchainLabs/prysm/commit/fd284e6f536a1d99f1fdc17119309698b9ad4ab5) - 2026-12-10
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20

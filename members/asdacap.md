@@ -181,6 +181,18 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [fix(deps): pin Microsoft.Bcl.Cryptography to 11.0.1 (GHSA-jhxf-6qff-p2jg)](https://github.com/NethermindEth/nethermind/pull/16818) - 2026-12-10
 * [Review] [Review on: refactor(beaconchain): make BeaconFork a class carrying per-fork values](https://github.com/NethermindEth/nethermind/pull/16758#pullrequestreview-6275234255) - 2026-12-10
 * [Commit] [refactor(network): handle every protocol message as a ZeroPacket (#16752)](https://github.com/NethermindEth/nethermind/commit/89cae825c5d1015eb514102f778d250bebeb0a56) - 2026-12-10
+* [Pull Request] [fix(state): withdraw stale cached levels after a delete or update lands](https://github.com/NethermindEth/nethermind/pull/16848) - 2026-12-11
+* [Pull Request] [refactor(merge): remove dead terminal total difficulty check](https://github.com/NethermindEth/nethermind/pull/16846) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unread _barrierWhenStarted field](https://github.com/NethermindEth/nethermind/pull/16842#pullrequestreview-6292385588) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unused tickTime parameter of SyncReport](https://github.com/NethermindEth/nethermind/pull/16841#pullrequestreview-6292386978) - 2026-12-11
+* [Review] [Review on: refactor(facade): remove unused BlockModel.ToBlock](https://github.com/NethermindEth/nethermind/pull/16839#pullrequestreview-6292388993) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unused max header number from GetNextHeaders](https://github.com/NethermindEth/nethermind/pull/16836#pullrequestreview-6292391187) - 2026-12-11
+* [Pull Request] [refactor(beaconchain): split the pools' memory-only mode behind interfaces](https://github.com/NethermindEth/nethermind/pull/16843) - 2026-12-11
+* [Commit] [fix(beaconchain): count a node a few missed slots behind as synced (#16570)](https://github.com/NethermindEth/nethermind/commit/17db7619fb4f42389d6c7b0d1d376435e034c460) - 2026-12-11
+* [Commit] [fix(beaconchain): send the genesis anchor's execution hash in the first forkchoice update (#16577)](https://github.com/NethermindEth/nethermind/commit/a2b7f5b4ec23da9e814fa795879ee0a0054615db) - 2026-12-11
+* [Commit] [feat(beacon): add detailed performance histograms to the embedded beacon client (#16820)](https://github.com/NethermindEth/nethermind/commit/df1821598b1150d17627e94f8c5d78de56fe3e24) - 2026-12-11
+* [Commit] [feat(monitoring): expose thread pool metrics as detailed metrics (#16814)](https://github.com/NethermindEth/nethermind/commit/9359fadcede41aeb730590d8b0b4984aa434119a) - 2026-12-11
+* [Commit] [fix(beaconchain): own discv5 resources before publishing pending attnets (#16815)](https://github.com/NethermindEth/nethermind/commit/5e7b7f26a78dc9b33f2dcb12a8c73d0b862ab3d6) - 2026-12-10
 ## Q3 2026
 
 

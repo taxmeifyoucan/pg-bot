@@ -87,6 +87,13 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Review] [Review on: Update EIP-8141, EIP-7851: add a set-delegate operation to the defaul…](https://github.com/ethereum/EIPs/pull/12853#pullrequestreview-6228027168) - 2026-12-07
 * [Review] [Review on: Update EIP-7851: make SETSELFDELEGATE end the call frame](https://github.com/ethereum/EIPs/pull/12873#pullrequestreview-6257090229) - 2026-12-09
 * [Commit] [Update EIP-8151: let a rejected account vouch for single signatures](https://github.com/ethereum/EIPs/commit/78597b809ff30dec636687e60885710b3d227972) - 2026-12-09
+* [Pull Request] [Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/ethereum/EIPs/pull/12912) - 2026-12-11
+* [Pull Request] [Update EIP-8483: add consolidation target and sweep threshold fields](https://github.com/ethereum/EIPs/pull/12911) - 2026-12-11
+* [Pull Request] [Update EIP-8483: note block access list items added by the dequeue](https://github.com/ethereum/EIPs/pull/12910) - 2026-12-11
+* [Pull Request] [Update EIP-8483: charge a constant registration fee](https://github.com/ethereum/EIPs/pull/12906) - 2026-12-11
+* [Pull Request] [Update EIP-8141: drop the SETCODEFROM conditionals](https://github.com/ethereum/EIPs/pull/12905) - 2026-12-11
+* [Commit] [Update EIP-8141: price all frame bytes and blob hashes at the floor](https://github.com/ethereum/EIPs/commit/4ac9c0fd0002975c199cfdecc49f9c025d036bd6) - 2026-12-10
+* [Commit] [Update EIP-7851: set-delegate in the default code](https://github.com/ethereum/EIPs/commit/3e077bf4a72708a04cf0afeb98eabf66eeabe190) - 2026-12-10
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

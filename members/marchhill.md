@@ -281,6 +281,12 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Pull Request] [feat(evm): verify Bls12381Affine's limb helpers and divstep arithmetic with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16807) - 2026-12-09
 * [Review] [Review on: feat(evm): verify Bls12381Affine's limb helpers and divstep arithmetic with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16807#pullrequestreview-6268603954) - 2026-12-09
 * [Pull Request] [Formal verification: EIP-8037 state gas with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16810) - 2026-12-10
+* [Review] [Review on: feat(evm): EIP-7851 code-controlled EOA delegation (SETSELFDELEGATE)](https://github.com/NethermindEth/nethermind/pull/12239#pullrequestreview-6286682128) - 2026-12-10
+* [Pull Request] [verification: prove memory growth and the 63/64 call gas rule against EthLib](https://github.com/NethermindEth/nethermind/pull/16852) - 2026-12-11
+* [Pull Request] [fix(evm): report blob fee overflow only when the fee exceeds 256 bits](https://github.com/NethermindEth/nethermind/pull/16853) - 2026-12-11
+* [Pull Request] [verification(fees): base fee, blob base fee and gas limit bounds against EthLib](https://github.com/NethermindEth/nethermind/pull/16851) - 2026-12-11
+* [Pull Request] [feat(crypto): verify the zkEVM guest's Keccak-256 sponge with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16823) - 2026-12-10
+* [Pull Request] [verification: transaction validity against EthLib](https://github.com/NethermindEth/nethermind/pull/16829) - 2026-12-10
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05
@@ -313,6 +319,7 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Pull Request] [Add EIP: eth/76 - Aggregated Proof Propagation](https://github.com/ethereum/EIPs/pull/12713) - 2026-11-24
 * [Pull Request] [Update EIP-8437: Scope eth/75 to Direct Witness Propagation](https://github.com/ethereum/EIPs/pull/12712) - 2026-11-24
 * [Pull Request] [Update EIP-8437: eth/75 aggregate-only propagation](https://github.com/ethereum/EIPs/pull/12784) - 2026-12-01
+* [Pull Request] [Add EIP: ML-DSA-44 Protocol Verifier](https://github.com/ethereum/EIPs/pull/12902) - 2026-12-10
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(specs,test-specs,tests): support FOCIL frame inclusion claims](https://github.com/ethereum/execution-specs/pull/3777) - 2026-10-12
 * [Pull Request] [feat(spec-specs,tests): implement EIP-4758 SENDALL in Bogota](https://github.com/ethereum/execution-specs/pull/3778) - 2026-10-12

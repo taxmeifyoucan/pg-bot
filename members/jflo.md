@@ -135,6 +135,12 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: [neutral] EVM frame transaction context (EIP-8141)](https://github.com/besu-eth/besu/pull/12227#pullrequestreview-6261012547) - 2026-12-09
 * [Issue] [EIP-8141: frame transactions from different senders compare equal, so peers never receive some of them](https://github.com/besu-eth/besu/issues/12247) - 2026-12-09
 * [Issue] [EIP-8141: SSZ frame transactions and tree-hash roots (ethereum/EIPs#12845)](https://github.com/besu-eth/besu/issues/12245) - 2026-12-09
+* [Review] [Review on: EIP-8141: Price every frame byte at the floor and add the default code's set-delegate](https://github.com/besu-eth/besu/pull/12261#pullrequestreview-6298508972) - 2026-12-11
+* [Pull Request] [EIP-8141: Add the default code's set-delegate operation](https://github.com/besu-eth/besu/pull/12266) - 2026-12-11
+* [Review] [Review on: EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220#pullrequestreview-6292469608) - 2026-12-11
+* [Pull Request] [EIP-8141: Encode frame transactions and receipts in SSZ](https://github.com/besu-eth/besu/pull/12256) - 2026-12-11
+* [Review] [Review on: Add Renovate to bump pinned GitHub Actions weekly](https://github.com/besu-eth/besu/pull/12239#pullrequestreview-6282089903) - 2026-12-10
+* [Review] [Review on: EIP-8483: Collect PQ registration requests in Bogota](https://github.com/besu-eth/besu/pull/12211#pullrequestreview-6285503754) - 2026-12-10
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

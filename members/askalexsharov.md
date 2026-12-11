@@ -1707,6 +1707,29 @@ Team: Erigon
 * [Commit] [execution/vm: skip the JUMPDEST analysis of initcode when no PUSH precedes the target (#27672)](https://github.com/erigontech/erigon/commit/b7ecb0ddc488503f8e74fba3d737c3037510adc3) - 2026-12-10
 * [Commit] [execution/commitment/trie: hash list-root leaves with SumMany256 (#27660)](https://github.com/erigontech/erigon/commit/4cfa1d4a41ca1d48635cd6a79b8b05ba15bfde08) - 2026-12-10
 * [Commit] [execution/tests/testutil: import consecutive valid blocks with one forkchoice update (#27673)](https://github.com/erigontech/erigon/commit/1826be5674117ed43bec61ff75f6c38b6e2c1606) - 2026-12-10
+* [Pull Request] [execution/vm: faster MODEXP inversions modulo secp256k1, P-256, BLS12-381 and BN254 primes](https://github.com/erigontech/erigon/pull/27724) - 2026-12-11
+* [Review] [Review on: node/ethconfig, rpc/rpccfg, cmd/rpcdaemon/cli: raise default RPC gas cap to 200M](https://github.com/erigontech/erigon/pull/27707#pullrequestreview-6292895116) - 2026-12-11
+* [Review] [Review on: execution/p2p: keep bad BAL replies from stalling the block download](https://github.com/erigontech/erigon/pull/27644#pullrequestreview-6295137468) - 2026-12-11
+* [Review] [Review on: [r3.8] cl/p2p, go.mod: send the gossipsub hello in RPCs of at most 128 subscriptions](https://github.com/erigontech/erigon/pull/27745#pullrequestreview-6297324089) - 2026-12-11
+* [Review] [Review on: [r3.9] cl/phase1/forkchoice: drop the released-votes clause from the slot-start comments](https://github.com/erigontech/erigon/pull/27747#pullrequestreview-6297321593) - 2026-12-11
+* [Review] [Review on: [r3.9] cl/p2p, go.mod: send the gossipsub hello in RPCs of at most 128 subscriptions](https://github.com/erigontech/erigon/pull/27744#pullrequestreview-6297327093) - 2026-12-11
+* [Pull Request] [common/bitutil: delete unused ANDBytes, ORBytes, CompressBytes and DecompressBytes](https://github.com/erigontech/erigon/pull/27735) - 2026-12-11
+* [Pull Request] [node/app, execution/execmodule: use upstream github.com/gammazero/workerpool](https://github.com/erigontech/erigon/pull/27734) - 2026-12-11
+* [Pull Request] [common/crypto/blake2b, cl/pool: keep only F; hash with x/crypto blake2b](https://github.com/erigontech/erigon/pull/27732) - 2026-12-11
+* [Pull Request] [execution/vm: precompiles append their output to the reused call output buffer](https://github.com/erigontech/erigon/pull/27739) - 2026-12-11
+* [Review] [Review on: execution/vm: precompiles append their output to the reused call output buffer](https://github.com/erigontech/erigon/pull/27739#pullrequestreview-6297415822) - 2026-12-11
+* [Pull Request] [execution/vm: faster EXP for powers of two and even bases that wrap to zero](https://github.com/erigontech/erigon/pull/27723) - 2026-12-11
+* [Pull Request] [go.mod: bump afero and gopsutil](https://github.com/erigontech/erigon/pull/27731) - 2026-12-11
+* [Review] [Review on: cl/phase1/forkchoice/optimistic: keep optimistic roots of other forks when a block is validated](https://github.com/erigontech/erigon/pull/27018#pullrequestreview-6296627867) - 2026-12-11
+* [Pull Request] [execution/stagedsync: re-run a tx when its writer validates, or after its stale writer commits](https://github.com/erigontech/erigon/pull/27738) - 2026-12-11
+* [Pull Request] [ci: run the regular assertoor suite with 4 s slots](https://github.com/erigontech/erigon/pull/27733) - 2026-12-11
+* [Pull Request] [go.mod: bump fastkeccak to clear finished lanes in the SumMany256 kernels](https://github.com/erigontech/erigon/pull/27728) - 2026-12-11
+* [Commit] [execution/types: encode stored frame receipts without reflection (#27687)](https://github.com/erigontech/erigon/commit/4cd27bc872f18d230d314e253e2f64507d1c98a6) - 2026-12-11
+* [Commit] [go.mod: bump mdbx-go to pass C handles to cgo as uintptr_t (#27692)](https://github.com/erigontech/erigon/commit/cb7b0e872a9ddfe88f03ffab87a8b6cbcb144ee9) - 2026-12-11
+* [Commit] [cmd/downloader: look up the NAT IP without blocking startup (#27680)](https://github.com/erigontech/erigon/commit/e4ea7ed79de03c641d05319bd46f76d366cd66eb) - 2026-12-11
+* [Commit] [cl/phase1/forkchoice: faster body-attestation test, one store per run (#27678)](https://github.com/erigontech/erigon/commit/f3be2cf42708c353e60002190e0c28b6126f7938) - 2026-12-11
+* [Commit] [commitment/v3, commitmenttest: faster witness and runner tests (#27676)](https://github.com/erigontech/erigon/commit/edf2b2ae9f558070cf86cf44257cbd0c483a2a64) - 2026-12-11
+* [Commit] [rpc/jsonrpc: erigon_getLatestLogs keeps topic and newest-log matches (#27682)](https://github.com/erigontech/erigon/commit/f9782738e9707dd78c727766fb209012f6b0a81b) - 2026-12-11
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

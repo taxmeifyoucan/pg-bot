@@ -175,6 +175,9 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [Update EIP-8037: add Gary Rong as co-author](https://github.com/ethereum/EIPs/commit/5d012887e611d295d800a2031f6af9119f4f0737) - 2026-10-02
 * [Commit] [Update EIP-8037: add Spencer Taylor-Brown as co-author](https://github.com/ethereum/EIPs/commit/eb9f828d6d80800c9823b34d47b0c8e46e06c463) - 2026-10-02
 
+* [Pull Request] [Update EIP-8141: name the zero scope APPROVE_SCOPE_NONE](https://github.com/ethereum/EIPs/pull/12909) - 2026-12-11
+* [Pull Request] [Update EIP-8141: approve only in VERIFY frames](https://github.com/ethereum/EIPs/pull/12907) - 2026-12-11
+* [Pull Request] [Update EIP-8141: apply EIP-6780 per frame](https://github.com/ethereum/EIPs/pull/12898) - 2026-12-10
 [ethereum/evmone](https://github.com/ethereum/evmone)
 * [Pull Request] [Implement EIP-8037 transaction gas limit cap](https://github.com/ipsilon/evmone/pull/1744) - 2026-10-05
 * [Pull Request] [state: Revert a failed block-start system call](https://github.com/ipsilon/evmone/pull/1745) - 2026-10-05
@@ -445,6 +448,7 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [test: Export the state tests with the current fork names (#1912)](https://github.com/ipsilon/evmone/commit/6a70ebed5f76e36d82ebdb1ea5e0a4559c7b8215) - 2026-12-09
 * [Commit] [test: Use the Revision type in the VM tests (#1909)](https://github.com/ipsilon/evmone/commit/4bb861cb67ca56729db90918c88793c42f7c4d95) - 2026-12-09
 * [Commit] [evm: Use the Revision type in the VM (#1908)](https://github.com/ipsilon/evmone/commit/856d656bc2a9bcefe8953f40203cfafddd3ef93b) - 2026-12-09
+* [Pull Request] [crypto: Unroll the modexp multiplication of 1 to 4 words](https://github.com/ipsilon/evmone/pull/1922) - 2026-12-11
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -497,6 +501,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [fix(test-benchmark): use constant offsets in CALLDATACOPY from-call benchmark (#4155)](https://github.com/ethereum/execution-specs/commit/641968492b87531b1845ac6530865863e54a81ff) - 2026-12-09
 * [Commit] [fix(test-benchmark): use constant offsets in copy benchmarks (#4153)](https://github.com/ethereum/execution-specs/commit/f0ec1cff006236925e1235df70d769760f980f31) - 2026-12-09
 * [Commit] [feat(tests): add BLS12_PAIRING cases with 18 pairs not at infinity (#4143)](https://github.com/ethereum/execution-specs/commit/a14aff22752dd8d43c42ef717d9c3191744dca00) - 2026-12-09
+* [Pull Request] [feat(tests): add modexp cases with mostly all-ones words](https://github.com/ethereum/execution-specs/pull/4171) - 2026-12-11
+* [Pull Request] [feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction](https://github.com/ethereum/execution-specs/pull/4166) - 2026-12-10
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

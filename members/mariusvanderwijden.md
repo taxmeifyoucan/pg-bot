@@ -74,6 +74,9 @@ Team: Geth
 * [Review] [Review on: internal/ethapi: apply the EIP-7825 gas cap in eth_simulateV1 with validation](https://github.com/ethereum/go-ethereum/pull/36337#pullrequestreview-6222093807) - 2026-12-07
 * [Review] [Review on: add ux improvement changes](https://github.com/ethereum/go-ethereum/pull/34885#pullrequestreview-6218758777) - 2026-12-07
 * [Review] [Review on: core/vm: scale precompile cache entry overhead with word size](https://github.com/ethereum/go-ethereum/pull/36323#pullrequestreview-6257078678) - 2026-12-09
+* [Review] [Review on: core/txpool/legacypool: serve Pending from a per-account cache](https://github.com/ethereum/go-ethereum/pull/35999#pullrequestreview-6296489306) - 2026-12-11
+* [Review] [Review on: core, eth: fix the refund counter in tracer](https://github.com/ethereum/go-ethereum/pull/36370#pullrequestreview-6280858813) - 2026-12-10
+* [Review] [Review on: cmd, core: modify OnExitV2 API interface](https://github.com/ethereum/go-ethereum/pull/36310#pullrequestreview-6280758460) - 2026-12-10
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5376973346) - 2026-10-01
 ## Q3 2026

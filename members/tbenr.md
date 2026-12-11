@@ -206,6 +206,17 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Review] [Review on: Fix getBlobs: return blobs in correct order, all the blobs for duplicate blobs w/o filter](https://github.com/Consensys-Incorporated/teku/pull/11717#pullrequestreview-6262996387) - 2026-12-09
 * [Review] [Review on: Fail envelope verification for an unknown builder index](https://github.com/Consensys-Incorporated/teku/pull/11942#pullrequestreview-6260433410) - 2026-12-09
 * [Commit] [Fix LevelDB iterator tracking races (#11945)](https://github.com/Consensys-Incorporated/teku/commit/8c0ce6689fe59ef5e5e65215c02d48c8b5274797) - 2026-12-10
+* [Pull Request] [Update discovery to 26.12.1](https://github.com/Consensys-Incorporated/teku/pull/11957) - 2026-12-11
+* [Pull Request] [Give the services stop its own timeout on node shutdown](https://github.com/Consensys-Incorporated/teku/pull/11956) - 2026-12-11
+* [Pull Request] [Fail a RocksDB read whose iterator ended on an error](https://github.com/Consensys-Incorporated/teku/pull/11955) - 2026-12-11
+* [Review] [Review on: Add --Xblock-root-denylist option](https://github.com/Consensys-Incorporated/teku/pull/11946#pullrequestreview-6288745891) - 2026-12-10
+* [Review] [Review on: Fix GetBlobs return when blobs aren't available](https://github.com/Consensys-Incorporated/teku/pull/11950#pullrequestreview-6296519569) - 2026-12-11
+* [Pull Request] [Validate Gloas EMPTY nodes when their BASE is validated](https://github.com/Consensys-Incorporated/teku/pull/11948) - 2026-12-10
+* [Issue] [Teku fails to start with --p2p-enabled=false on networks that support Fulu (NPE in custody group setup)](https://github.com/Consensys-Incorporated/teku/issues/11954) - 2026-12-11
+* [Commit] [Update discovery to 26.12.1 (#11957)](https://github.com/Consensys-Incorporated/teku/commit/0249208ad308b186a14545d30cdb8846fa9c8d1b) - 2026-12-11
+* [Commit] [Give the services stop its own timeout on node shutdown (#11956)](https://github.com/Consensys-Incorporated/teku/commit/a7f853bd3b34358d6083f3ebafbf763995d4d8e1) - 2026-12-11
+* [Commit] [Fail a RocksDB read whose iterator ended on an error (#11955)](https://github.com/Consensys-Incorporated/teku/commit/c30c0591fa01bd62d65f65fb5763aa22429255f6) - 2026-12-11
+* [Commit] [Validate Gloas EMPTY nodes when their BASE is validated (#11948)](https://github.com/Consensys-Incorporated/teku/commit/061ad18f90795decf182ac34d38917bc51cb4090) - 2026-12-10
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 
@@ -236,6 +247,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Commit] [Log remote-triggered QUIC failures at debug instead of error (#550)](https://github.com/libp2p/jvm-libp2p/commit/cfe43ecc442cf34277148ff54a7dc1bc093ebfef) - 2026-12-10
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Read longs and ints in ArrayWrappingBytes through VarHandles](https://github.com/Consensys-Incorporated/tuweni/pull/78) - 2026-11-05
+
+[Consensys/discovery](https://github.com/Consensys/discovery)
+* [Review] [Review on: fix: drop outgoing packets when the channel is not writable](https://github.com/Consensys-Incorporated/discovery/pull/257#pullrequestreview-6295785493) - 2026-12-11
+* [Review] [Review on: feat: apply the source-aware address policy to handshake records](https://github.com/Consensys-Incorporated/discovery/pull/256#pullrequestreview-6295777982) - 2026-12-11
 ## Q3 2026
 
 

@@ -158,6 +158,14 @@ Team: Grandine
 * [Commit] [Drop duplicate columns in `DataColumnsByRange` requests](https://github.com/grandinetech/grandine/commit/4419f53fdf9f89bb752d7f1ffd3b24bd74efeeef) - 2026-12-09
 * [Commit] [Drop duplicate column identifiers in `DataColumnsByRoot` requests](https://github.com/grandinetech/grandine/commit/891d99f5741aeeefb89a42d6648bb979b696711c) - 2026-12-09
 * [Commit] [Updated AGENTS.md](https://github.com/grandinetech/grandine/commit/5eb4d1772a4a67c4b863cb4bc94858ee2470b9f7) - 2026-12-09
+* [Review] [Review on: Pin ZKM toolchain in CI](https://github.com/grandinetech/grandine/pull/1135#pullrequestreview-6283043660) - 2026-12-10
+* [Pull Request] [Cap delayed payload attestations](https://github.com/grandinetech/grandine/pull/1137) - 2026-12-10
+* [Pull Request] [Ignore duplicate payload attestations](https://github.com/grandinetech/grandine/pull/1136) - 2026-12-10
+* [Issue] [Update to consensus specs v1.7.0-beta.6](https://github.com/grandinetech/grandine/issues/1138) - 2026-12-11
+* [Commit] [Count payload attestation messages as delayed only when queued](https://github.com/grandinetech/grandine/commit/bb4a77650fec3781c868af6a7c187ada01fb0fbf) - 2026-12-10
+* [Commit] [Cap gossip payload attestations delayed until their block](https://github.com/grandinetech/grandine/commit/302b40f62797f4259cfb6761393e6166bdc324ed) - 2026-12-10
+* [Commit] [Count duplicate payload attestations as ignored](https://github.com/grandinetech/grandine/commit/f16770ad4344d436fe07256cfdcbf087534eca45) - 2026-12-10
+* [Commit] [Ignore payload attestations after the first one from a validator](https://github.com/grandinetech/grandine/commit/42b54d743f9959c204780539d0c0a702b437c04b) - 2026-12-10
 ## Q3 2026
 
 

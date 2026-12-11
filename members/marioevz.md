@@ -119,6 +119,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: feat(tests): add BLS12_PAIRING cases with 18 pairs not at infinity](https://github.com/ethereum/execution-specs/pull/4143#pullrequestreview-6241913694) - 2026-12-08
 * [Pull Request] [feat(test-forks,test-fill,tests): Add a `delegation_designations` fork method and parametrizer](https://github.com/ethereum/execution-specs/pull/4146) - 2026-12-08
 * [Commit] [feat(test-forks,test-fill,tests): Add a `delegation_designations` fork method and parametrizer (#4146)](https://github.com/ethereum/execution-specs/commit/cd005b0504ea07caf7f57b294577dea09e4654a1) - 2026-12-08
+* [Review] [Review on: feat(spec-specs,test-forks,test-vm,tests): EIP-7851 per EIPs PR 12853](https://github.com/ethereum/execution-specs/pull/4161#pullrequestreview-6290754199) - 2026-12-11
+* [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6289364454) - 2026-12-10
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building](https://github.com/ethereum/hive/pull/1610#pullrequestreview-5435808997) - 2026-10-06
 

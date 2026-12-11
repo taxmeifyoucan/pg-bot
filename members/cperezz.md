@@ -74,6 +74,8 @@ Github: [@cperezz](https://github.com/cperezz)
 * [Pull Request] [feat(tests): cover EIP-7851 in frame transactions and edge cases](https://github.com/ethereum/execution-specs/pull/4149) - 2026-12-08
 * [Pull Request] [fix(spec-specs): import the delegation constants inside EIP-8151's ecrecover](https://github.com/ethereum/execution-specs/pull/4158) - 2026-12-09
 * [Pull Request] [feat(tests): cover two frames that redelegate an EIP-7851 account away and back](https://github.com/ethereum/execution-specs/pull/4156) - 2026-12-09
+* [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4163#pullrequestreview-6283044562) - 2026-12-10
+* [Review] [Review on: feat(test-benchmark): benchmark ECRECOVER on keyless signers stepped by s](https://github.com/ethereum/execution-specs/pull/4165#pullrequestreview-6283060258) - 2026-12-10
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Pull Request] [core, core/vm, core/state: implement EIP-8298 SETCODEFROM](https://github.com/ethereum/go-ethereum/pull/35941) - 2026-10-12
 * [Pull Request] [core, trie/pbt, triedb: add EIP-8297 partitioned binary tree](https://github.com/ethereum/go-ethereum/pull/35955) - 2026-10-15

@@ -448,6 +448,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Clamp eth_estimateGas optimistic gas limit to the upper bound](https://github.com/besu-eth/besu/pull/12206#pullrequestreview-6273496658) - 2026-12-10
 * [Issue] [DefaultBlockchain caches a block before it is stored, so contains() can be true for a block that isn't committed or failed to append](https://github.com/besu-eth/besu/issues/12249) - 2026-12-10
 * [Commit] [Read unquoted TOML values for Optional<T> options (#12221)](https://github.com/besu-eth/besu/commit/0cbfdfaa1fa6a8637edddc1cc38653831b988610) - 2026-12-10
+* [Pull Request] [EIP-8483: Move the validator PQ registration predeploy to sys-asm#60 e00c527](https://github.com/besu-eth/besu/pull/12262) - 2026-12-11
+* [Review] [Review on: EIP-8141: Price every frame byte at the floor and add the default code's set-delegate](https://github.com/besu-eth/besu/pull/12261#pullrequestreview-6297806488) - 2026-12-11
+* [Commit] [Base the Docker images on Ubuntu 26.04 (#12119)](https://github.com/besu-eth/besu/commit/7b1b50dcf83acbd7d8fe5feb4a463a558d23a048) - 2026-12-10
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01
@@ -463,6 +466,22 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: API hardening of gnark EIP-2537 and EIP-196 precompile implementations](https://github.com/besu-eth/besu-native/pull/333#pullrequestreview-6181877354) - 2026-12-04
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: clients/besu: run the version check without the flight recording](https://github.com/ethereum/hive/pull/1664#pullrequestreview-5948945058) - 2026-11-18
+
+[Consensys/discovery](https://github.com/Consensys/discovery)
+* [Pull Request] [fix: drop outgoing packets when the channel is not writable](https://github.com/Consensys-Incorporated/discovery/pull/257) - 2026-12-11
+* [Review] [Review on: fix: drop outgoing packets when the channel is not writable](https://github.com/Consensys-Incorporated/discovery/pull/257#pullrequestreview-6296134692) - 2026-12-11
+* [Pull Request] [feat: apply the source-aware address policy to handshake records](https://github.com/Consensys-Incorporated/discovery/pull/256) - 2026-12-11
+* [Review] [Review on: feat: apply the source-aware address policy to handshake records](https://github.com/Consensys-Incorporated/discovery/pull/256#pullrequestreview-6296133301) - 2026-12-11
+* [Pull Request] [updated repo links](https://github.com/Consensys-Incorporated/discovery/pull/259) - 2026-12-11
+* [Pull Request] [update guava version to 33.8.0-jre](https://github.com/Consensys-Incorporated/discovery/pull/258) - 2026-12-11
+* [Pull Request] [Suppress ReferenceComparison note on intentional identity check](https://github.com/Consensys-Incorporated/discovery/pull/254) - 2026-12-10
+* [Pull Request] [Update Gradle wrapper to 9.9.3](https://github.com/Consensys-Incorporated/discovery/pull/253) - 2026-12-10
+* [Issue] [Client keeps sending on the old channel after the server recreates a closed one](https://github.com/Consensys-Incorporated/discovery/issues/261) - 2026-12-11
+* [Issue] [AddressAccessPolicy.allow(NodeRecord) default only checks the IPv4 TCP address](https://github.com/Consensys-Incorporated/discovery/issues/260) - 2026-12-11
+* [Commit] [fix: drop outgoing packets when the channel is not writable (#257)](https://github.com/Consensys-Incorporated/discovery/commit/b717cef8b61a2570b63e3919d94d223859a29ea4) - 2026-12-11
+* [Commit] [feat: apply the source-aware address policy to handshake records (#256)](https://github.com/Consensys-Incorporated/discovery/commit/ed9a0d517ccc79e31fe269dc2954a41ed24a8a54) - 2026-12-11
+* [Commit] [Suppress ReferenceComparison note on intentional identity check (#254)](https://github.com/Consensys-Incorporated/discovery/commit/202e7bf35b8ec62c14131c8605ca376a7eac89c9) - 2026-12-11
+* [Commit] [Update Gradle wrapper to 9.9.3 (#253)](https://github.com/Consensys-Incorporated/discovery/commit/8ea72723c39e4d7a2f08c52caf1afc63ae7351cf) - 2026-12-11
 ## Q3 2026
 
 

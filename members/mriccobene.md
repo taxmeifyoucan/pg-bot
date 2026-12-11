@@ -64,6 +64,9 @@ Team: Erigon
 * [Review] [Review on: integration: debug_trace* expect the error and zero gasCost on an exceptionally halting step](https://github.com/erigontech/rpc-tests/pull/671#pullrequestreview-6075517825) - 2026-11-26
 * [Review] [Review on: integration: debug_traceCall test_51 uses only block override keys that the spec defines](https://github.com/erigontech/rpc-tests/pull/672#pullrequestreview-6140602182) - 2026-12-01
 * [Review] [Review on: integration: trace_callMany test_13 and test_14 expect the failing item's index in error.data](https://github.com/erigontech/rpc-tests/pull/673#pullrequestreview-6164688365) - 2026-12-03
+* [Review] [Review on: rpc_perf: read each eth_subscribe connection from the end of its subscribes](https://github.com/erigontech/rpc-tests/pull/676#pullrequestreview-6298311334) - 2026-12-11
+* [Review] [Review on: integration: erigon_getLatestLogs expects the newest logs of a transaction and any topic with ignoreTopicsOrder](https://github.com/erigontech/rpc-tests/pull/678#pullrequestreview-6298317851) - 2026-12-11
+* [Review] [Review on: rpc_perf: describe the blocks of the eth_subscribe errors](https://github.com/erigontech/rpc-tests/pull/677#pullrequestreview-6298314668) - 2026-12-11
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Review] [Review on: QA: read the rpc-tests version from rpc_version.env in the RPC perf workflows; run the latest perf test with rpc_perf](https://github.com/erigontech/erigon/pull/24539#pullrequestreview-5426655801) - 2026-10-06
 * [Review] [Review on: QA: read the rpc-tests version from rpc_version.env in the RPC perf workflows; run the latest perf test with rpc_perf](https://github.com/erigontech/erigon/pull/24539#pullrequestreview-5440541702) - 2026-10-07
@@ -87,6 +90,7 @@ Team: Erigon
 * [Review] [Review on: [r3.9] qa: use a compatible reference for mainnet RPC integration](https://github.com/erigontech/erigon/pull/27323#pullrequestreview-6187288204) - 2026-12-04
 * [Commit] [qa-tests: fallback to default reference directories in workflows (#27273)](https://github.com/erigontech/erigon/commit/b3b0c667f3bc172f69ea7bc5cf4391f9c53581ff) - 2026-12-04
 * [Pull Request] [qa-tests: run RPC remote and performance tests on a mirrored datadir](https://github.com/erigontech/erigon/pull/27695) - 2026-12-10
+* [Commit] [qa-tests: run RPC remote and performance tests on a mirrored datadir (#27695)](https://github.com/erigontech/erigon/commit/08ad757aece7e29c3dae9fcbee4deb77c7916df0) - 2026-12-11
 ## Q3 2026
 
 

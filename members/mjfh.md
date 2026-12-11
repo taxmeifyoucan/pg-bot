@@ -51,6 +51,8 @@ Team: Nimbus
 * [Commit] [Snap2 metrics and maint update (#5270)](https://github.com/status-im/nimbus-eth1/commit/6f2802b61577091e688fdb8b8773db475afb9c5e) - 2026-12-07
 * [Pull Request] [Snap2 maint update](https://github.com/status-im/nimbus-eth1/pull/5279) - 2026-12-09
 * [Commit] [Snap2 maint update (#5279)](https://github.com/status-im/nimbus-eth1/commit/180a5baf9cf19474bd6a262544895175be896e93) - 2026-12-09
+* [Pull Request] [Snap2 session resume and other updates](https://github.com/status-im/nimbus-eth1/pull/5285) - 2026-12-10
+* [Commit] [Snap2 session resume and other updates (#5285)](https://github.com/status-im/nimbus-eth1/commit/0f91b47e626e42e06915299786b35bb88df869c5) - 2026-12-10
 ## Q3 2026
 
 

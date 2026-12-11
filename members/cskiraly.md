@@ -64,6 +64,7 @@ Team: Codex DAS
 * [Commit] [triedb/pathdb: delete stale journal in Recover (#36041)](https://github.com/ethereum/go-ethereum/commit/07df1296edbeb4b3eaed29176f2bce112caadc62) - 2026-11-19
 * [Commit] [core/txpool/legacypool: count pending transactions as the lists change (#35966)](https://github.com/ethereum/go-ethereum/commit/27b341588faaa2bc8f8349a25750d7940b431900) - 2026-12-03
 * [Commit] [triedb/pathdb: revert storage tries concurrently (#36067)](https://github.com/ethereum/go-ethereum/commit/5ad7582d7a29457af6733522413a0d9f80312e8d) - 2026-12-04
+* [Commit] [core/txpool/legacypool: serve Pending from a per-account cache (#35999)](https://github.com/ethereum/go-ethereum/commit/5bfd5e211de24477d7c9ad43106eb8705bd161d7) - 2026-12-11
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08

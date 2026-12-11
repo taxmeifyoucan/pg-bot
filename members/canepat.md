@@ -54,6 +54,9 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Review] [Review on: eez: attest settlement windows as a validator/prover](https://github.com/erigontech/erigon/pull/27234#pullrequestreview-6186409795) - 2026-12-04
 * [Commit] [p2p: release what a failed Server.Start opened, bind discovery apart for port 0 (#27287)](https://github.com/erigontech/erigon/commit/f50c0a5d7062ca803d0b33ea64ed5717aa956afe) - 2026-12-04
 * [Review] [Review on: eez: harden the attester: settled parent, mutual TLS, shadow mode, client limits](https://github.com/erigontech/erigon/pull/27355#pullrequestreview-6210481061) - 2026-12-06
+* [Pull Request] [eez: settlement and composition split along compose.v1](https://github.com/erigontech/erigon/pull/27715) - 2026-12-10
+* [Review] [Review on: eez: settlement and composition split along compose.v1](https://github.com/erigontech/erigon/pull/27715#pullrequestreview-6296818967) - 2026-12-11
+* [Pull Request] [eez: test overlapping windows and resumed batches](https://github.com/erigontech/erigon/pull/27737) - 2026-12-11
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: rpc_pattern_gen: eth_getLogs filter families and or-lists, profiles drawn from the window](https://github.com/erigontech/rpc-tests/pull/624#pullrequestreview-5556942658) - 2026-10-17
 * [Review] [Review on: rpc_pattern_gen: gzip the output tar when --out ends in .tar.gz or .tgz](https://github.com/erigontech/rpc-tests/pull/625#pullrequestreview-5556945322) - 2026-10-17

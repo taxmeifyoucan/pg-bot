@@ -58,6 +58,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aah
 * [Review] [Review on: Stop EVM execution on cancellation with a near-zero-cost kill switch](https://github.com/besu-eth/besu/pull/12040#pullrequestreview-6260364889) - 2026-12-09
 * [Pull Request] [Cut trie commit, trie node load and FCU persist overheads](https://github.com/besu-eth/besu/pull/12248) - 2026-12-09
 * [Pull Request] [fix(p2p): skip discv5 node records without an IP address when building peers](https://github.com/besu-eth/besu/pull/12244) - 2026-12-09
+* [Pull Request] [Load trie children in parallel and stop re-storing committed subtrees](https://github.com/besu-eth/besu/pull/12263) - 2026-12-11
+* [Pull Request] [Persist Bonsai world state through a RocksDB write batch](https://github.com/besu-eth/besu/pull/12264) - 2026-12-11
+* [Pull Request] [Decode hashed trie branches directly and key the node cache by longs](https://github.com/besu-eth/besu/pull/12265) - 2026-12-11
+* [Review] [Review on: fix: Return partial block proposal before finalization timeout deadline](https://github.com/besu-eth/besu/pull/12222#pullrequestreview-6281000109) - 2026-12-10
+* [Review] [Review on: Remove logging from transaction processing downwards](https://github.com/besu-eth/besu/pull/11919#pullrequestreview-6283738661) - 2026-12-10
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558) - 2026-10-05
 * [Review] [Review on: Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557#pullrequestreview-5410980411) - 2026-10-05

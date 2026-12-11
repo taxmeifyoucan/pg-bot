@@ -151,6 +151,17 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Allow 0x01 validators to submit PQ registrations (#5975)](https://github.com/ethereum/consensus-specs/commit/bfc0d92d6f4e025a8c0e46269cee16bdf3ddd977) - 2026-12-08
 * [Commit] [Enforce progressive list limits in SSZ library (#5642)](https://github.com/ethereum/consensus-specs/commit/2465d6cdbd3a4e8961c54df5709db3eded6913dd) - 2026-12-08
 * [Commit] [Replace PTC vote thresholds with denominators (#5974)](https://github.com/ethereum/consensus-specs/commit/cf99ba994fe0a037d25a92e57709dec13cd46c75) - 2026-12-08
+* [Review] [Review on: Clarify envelope backfill handling](https://github.com/ethereum/consensus-specs/pull/5771#pullrequestreview-6288505806) - 2026-12-10
+* [Pull Request] [Derive PTC size from vote list in payload threshold checks](https://github.com/ethereum/consensus-specs/pull/5984) - 2026-12-10
+* [Review] [Review on: Use a valid signature in builder index mismatch test](https://github.com/ethereum/consensus-specs/pull/5861#pullrequestreview-6285366923) - 2026-12-10
+* [Pull Request] [Update EIP-8483 link to latest commit](https://github.com/ethereum/consensus-specs/pull/5983) - 2026-12-10
+* [Review] [Review on: Avoid O(n) state changes when removing PQ registrations](https://github.com/ethereum/consensus-specs/pull/5978#pullrequestreview-6285075205) - 2026-12-10
+* [Pull Request] [Bump version to v1.7.0-beta.6](https://github.com/ethereum/consensus-specs/pull/5981) - 2026-12-10
+* [Review] [Review on: Add ssz_limit suite to ssz_static tests](https://github.com/ethereum/consensus-specs/pull/5979#pullrequestreview-6283090643) - 2026-12-10
+* [Review] [Review on: Update PQ data to be `Bytes72` and `Bytes36`](https://github.com/ethereum/consensus-specs/pull/5980#pullrequestreview-6281114231) - 2026-12-10
+* [Commit] [Derive PTC size from vote list in payload threshold checks (#5984)](https://github.com/ethereum/consensus-specs/commit/7bbd2cb74459c9221041079f24b828ef71280012) - 2026-12-10
+* [Commit] [Update EIP-8483 link to latest commit (#5983)](https://github.com/ethereum/consensus-specs/commit/f49c97621f8ec9b62132cdbce6d1ba1313239ee0) - 2026-12-10
+* [Commit] [Bump version to v1.7.0-beta.6 (#5981)](https://github.com/ethereum/consensus-specs/commit/325cdfc2cc5be2a7a15f95e0f548b362f15705f6) - 2026-12-10
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

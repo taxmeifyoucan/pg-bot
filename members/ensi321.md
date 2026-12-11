@@ -116,6 +116,11 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix: send IDONTWANT for messages of 1 KiB or more](https://github.com/ChainSafe/lodestar/pull/11106) - 2026-12-10
 * [Review] [Review on: feat(pq): add cl-ptc and cl-attestation telemetry profiles](https://github.com/ChainSafe/lodestar/pull/11077#pullrequestreview-6266663712) - 2026-12-09
 * [Review] [Review on: perf: omit WOOF announcements to peers that hold every chunk](https://github.com/ChainSafe/lodestar/pull/11096#pullrequestreview-6266298931) - 2026-12-09
+* [Pull Request] [fix: spread pushed WOOF chunks over peers](https://github.com/ChainSafe/lodestar/pull/11121) - 2026-12-11
+* [Pull Request] [fix: forget waggle objects the aggregate engine does not track](https://github.com/ChainSafe/lodestar/pull/11118) - 2026-12-10
+* [Pull Request] [perf: key tracked aggregates by their object ID bytes](https://github.com/ChainSafe/lodestar/pull/11117) - 2026-12-10
+* [Review] [Review on: fix: persist metadata seq number across restarts (pq-devnet-2-waggle)](https://github.com/ChainSafe/lodestar/pull/11113#pullrequestreview-6287414690) - 2026-12-10
+* [Commit] [fix: send IDONTWANT for messages of 1 KiB or more (#11106)](https://github.com/ChainSafe/lodestar/commit/4ccea14c100161b5eed0dda40f2e2a765bdc37f9) - 2026-12-10
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

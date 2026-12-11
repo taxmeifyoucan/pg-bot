@@ -719,6 +719,27 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: chore(deps): update Snappier to 1.3.3](https://github.com/NethermindEth/nethermind/pull/16782#pullrequestreview-6263118131) - 2026-12-09
 * [Review] [Review on: fix(beaconchain): count a node a few missed slots behind as synced](https://github.com/NethermindEth/nethermind/pull/16570#pullrequestreview-6275773125) - 2026-12-10
 * [Review] [Review on: feat(rpc): let the call processor decorator opt into each call-family method](https://github.com/NethermindEth/nethermind/pull/16788#pullrequestreview-6275773143) - 2026-12-10
+* [Review] [Review on: feat(evm): EIP-7851 code-controlled EOA delegation (SETSELFDELEGATE)](https://github.com/NethermindEth/nethermind/pull/12239#pullrequestreview-6292635888) - 2026-12-11
+* [Review] [Review on: fix(rpc): unhook the client Closed handler when its subscriptions are removed](https://github.com/NethermindEth/nethermind/pull/16838#pullrequestreview-6292637503) - 2026-12-11
+* [Review] [Review on: fix(specs): read unprefixed geth genesis alloc keys under strict hex format](https://github.com/NethermindEth/nethermind/pull/16819#pullrequestreview-6292649899) - 2026-12-11
+* [Review] [Review on: perf(receipts): read and rewrite receipts without copies in the tx-hash pass](https://github.com/NethermindEth/nethermind/pull/16831#pullrequestreview-6292449932) - 2026-12-11
+* [Review] [Review on: perf(state): skip trie and cache work in read-only env scopes](https://github.com/NethermindEth/nethermind/pull/16847#pullrequestreview-6296200851) - 2026-12-11
+* [Review] [Review on: fix(db): forward Compact from FullPruningDb to the current DB](https://github.com/NethermindEth/nethermind/pull/16834#pullrequestreview-6292644966) - 2026-12-11
+* [Review] [Review on: fix(history): persist the delete pointer found on the first load](https://github.com/NethermindEth/nethermind/pull/16840#pullrequestreview-6292645556) - 2026-12-11
+* [Review] [Review on: fix(state): withdraw stale cached levels after a delete or update lands](https://github.com/NethermindEth/nethermind/pull/16848#pullrequestreview-6297960977) - 2026-12-11
+* [Review] [Review on: docs(xdc): state V2-only scope upfront in the README](https://github.com/NethermindEth/nethermind/pull/16821#pullrequestreview-6282419633) - 2026-12-10
+* [Review] [Review on: fix(state): clear stored slots when an account is removed and recreated in the same block](https://github.com/NethermindEth/nethermind/pull/16777#pullrequestreview-6282468194) - 2026-12-10
+* [Review] [Review on: feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828#pullrequestreview-6292637516) - 2026-12-11
+* [Review] [Review on: test(tracing): pin seeded transaction traces on deleted, destroyed and deployed accounts](https://github.com/NethermindEth/nethermind/pull/16822#pullrequestreview-6282466901) - 2026-12-10
+* [Review] [Review on: refactor(sync): remove the unread _barrierWhenStarted field](https://github.com/NethermindEth/nethermind/pull/16842#pullrequestreview-6292646333) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unused tickTime parameter of SyncReport](https://github.com/NethermindEth/nethermind/pull/16841#pullrequestreview-6292646334) - 2026-12-11
+* [Review] [Review on: refactor(facade): remove unused BlockModel.ToBlock](https://github.com/NethermindEth/nethermind/pull/16839#pullrequestreview-6292645554) - 2026-12-11
+* [Review] [Review on: fix(sync): return no beacon pivot parent hash when there is no beacon pivot](https://github.com/NethermindEth/nethermind/pull/16837#pullrequestreview-6292645525) - 2026-12-11
+* [Review] [Review on: fix(config): parse hex values at the width of the target type](https://github.com/NethermindEth/nethermind/pull/16835#pullrequestreview-6292644954) - 2026-12-11
+* [Review] [Review on: fix(db): include RocksDB error message in fatal DB warnings](https://github.com/NethermindEth/nethermind/pull/16833#pullrequestreview-6292634787) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unused max header number from GetNextHeaders](https://github.com/NethermindEth/nethermind/pull/16836#pullrequestreview-6292645000) - 2026-12-11
+* [Review] [Review on: refactor(beaconchain): split the pools' memory-only mode behind interfaces](https://github.com/NethermindEth/nethermind/pull/16843#pullrequestreview-6296200934) - 2026-12-11
+* [Review] [Review on: fix(merge): answer early newPayload limit rejections with a null latest valid hash](https://github.com/NethermindEth/nethermind/pull/16799#pullrequestreview-6292644445) - 2026-12-11
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

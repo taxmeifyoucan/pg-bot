@@ -77,6 +77,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Commit] [Limit the size of builder API responses and time out Gloas builder bids (#11813)](https://github.com/Consensys-Incorporated/teku/commit/cd26b4f778877bd2df795c62fa86a9cd7ec6c65f) - 2026-12-07
 * [Pull Request] [Fail envelope verification for an unknown builder index](https://github.com/Consensys-Incorporated/teku/pull/11942) - 2026-12-09
 * [Commit] [Fail envelope verification for an unknown builder index (#11942)](https://github.com/Consensys-Incorporated/teku/commit/cb8da0e4b3ed46f0080000be58f02d1f737afa52) - 2026-12-09
+* [Pull Request] [Upgrade to consensus-specs v1.7.0-beta.6](https://github.com/Consensys-Incorporated/teku/pull/11958) - 2026-12-11
+* [Review] [Review on: Upgrade to consensus-specs v1.7.0-beta.6](https://github.com/Consensys-Incorporated/teku/pull/11958#pullrequestreview-6299122316) - 2026-12-11
+* [Review] [Review on: Validate Gloas EMPTY nodes when their BASE is validated](https://github.com/Consensys-Incorporated/teku/pull/11948#pullrequestreview-6283823400) - 2026-12-10
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

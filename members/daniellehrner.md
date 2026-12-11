@@ -352,6 +352,12 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Commit] [[4/5] Optimistic processor handoff: refresh settled read/write sets first, on three workers, with seeds on load (#12179)](https://github.com/besu-eth/besu/commit/07eafabd6ba9ee737f46892fc3b1462c09152eca) - 2026-12-09
 * [Commit] [Record block access list touches without capturing lambdas (#12243)](https://github.com/besu-eth/besu/commit/8f192fe517fe2a8efd20e8eb0886f17b279c9722) - 2026-12-09
 * [Commit] [Warm only the upper-level SST files that fit in the RocksDB table cache (#12089)](https://github.com/besu-eth/besu/commit/4351f5b74e2bc70cdf0724085bcc1f04d3032dca) - 2026-12-09
+* [Review] [Review on: SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240#pullrequestreview-6280950746) - 2026-12-10
+* [Pull Request] [Raise the cross-block trie node cache to 3M entries](https://github.com/besu-eth/besu/pull/12260) - 2026-12-11
+* [Pull Request] [Use lossy direct-mapped caches for address and storage slot hashes](https://github.com/besu-eth/besu/pull/12259) - 2026-12-11
+* [Commit] [Roll the head world state in batches and move deep fork choices in the background (#11585)](https://github.com/besu-eth/besu/commit/496038671e33a76adeeb791ebeba9eb5a322ed59) - 2026-12-11
+* [Commit] [[1/2] Parallel block roots: build the subtries of a long list trie in parallel (#11925)](https://github.com/besu-eth/besu/commit/d94a675cd4eda9a91abdd6a8d2a85e84f5ad91a3) - 2026-12-11
+* [Commit] [SNAP2: Write the back-filled blocks past the write-ahead log (#12107)](https://github.com/besu-eth/besu/commit/3d66db76ba70aac978b0e73e799de7071ab9a21f) - 2026-12-10
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

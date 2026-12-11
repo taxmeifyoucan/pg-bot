@@ -546,6 +546,28 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: fix(erae): find receipts and total difficulty by entry type in the index](https://github.com/NethermindEth/nethermind/pull/16608#pullrequestreview-6275667457) - 2026-12-10
 * [Review] [Review on: fix: resolve resources next to the executable when started through a link](https://github.com/NethermindEth/nethermind/pull/16811#pullrequestreview-6275761719) - 2026-12-10
 * [Review] [Review on: feat(eip8483): sync #16667 into hegota-devnet-0](https://github.com/NethermindEth/nethermind/pull/16773#pullrequestreview-6260843930) - 2026-12-09
+* [Review] [Review on: feat(evm): EIP-7851 code-controlled EOA delegation (SETSELFDELEGATE)](https://github.com/NethermindEth/nethermind/pull/12239#pullrequestreview-6287332166) - 2026-12-10
+* [Review] [Review on: fix(rpc): unhook the client Closed handler when its subscriptions are removed](https://github.com/NethermindEth/nethermind/pull/16838#pullrequestreview-6297804604) - 2026-12-11
+* [Review] [Review on: fix(specs): read unprefixed geth genesis alloc keys under strict hex format](https://github.com/NethermindEth/nethermind/pull/16819#pullrequestreview-6280797219) - 2026-12-10
+* [Review] [Review on: fix(eip8141): ignore delegations at protocol verifiers on hegota-devnet-0](https://github.com/NethermindEth/nethermind/pull/16845#pullrequestreview-6296489078) - 2026-12-11
+* [Review] [Review on: fix(db): forward Compact from FullPruningDb to the current DB](https://github.com/NethermindEth/nethermind/pull/16834#pullrequestreview-6295610402) - 2026-12-11
+* [Review] [Review on: fix(history): persist the delete pointer found on the first load](https://github.com/NethermindEth/nethermind/pull/16840#pullrequestreview-6295848498) - 2026-12-11
+* [Review] [Review on: fix(state): withdraw stale cached levels after a delete or update lands](https://github.com/NethermindEth/nethermind/pull/16848#pullrequestreview-6297798000) - 2026-12-11
+* [Review] [Review on: docs(xdc): state V2-only scope upfront in the README](https://github.com/NethermindEth/nethermind/pull/16821#pullrequestreview-6283162292) - 2026-12-10
+* [Review] [Review on: refactor(merge): remove dead terminal total difficulty check](https://github.com/NethermindEth/nethermind/pull/16846#pullrequestreview-6297435069) - 2026-12-11
+* [Review] [Review on: feat(eip8483): sync #16667 up to 2934ea7ee into hegota-devnet-0](https://github.com/NethermindEth/nethermind/pull/16844#pullrequestreview-6297215083) - 2026-12-11
+* [Pull Request] [feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828) - 2026-12-10
+* [Review] [Review on: feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828#pullrequestreview-6295236153) - 2026-12-11
+* [Pull Request] [test(tracing): pin seeded transaction traces on deleted, destroyed and deployed accounts](https://github.com/NethermindEth/nethermind/pull/16822) - 2026-12-10
+* [Review] [Review on: test(tracing): pin seeded transaction traces on deleted, destroyed and deployed accounts](https://github.com/NethermindEth/nethermind/pull/16822#pullrequestreview-6281755456) - 2026-12-10
+* [Review] [Review on: refactor(sync): remove the unread _barrierWhenStarted field](https://github.com/NethermindEth/nethermind/pull/16842#pullrequestreview-6295380638) - 2026-12-11
+* [Review] [Review on: refactor(sync): remove the unused tickTime parameter of SyncReport](https://github.com/NethermindEth/nethermind/pull/16841#pullrequestreview-6295604478) - 2026-12-11
+* [Review] [Review on: fix(sync): return no beacon pivot parent hash when there is no beacon pivot](https://github.com/NethermindEth/nethermind/pull/16837#pullrequestreview-6296217117) - 2026-12-11
+* [Review] [Review on: fix(config): parse hex values at the width of the target type](https://github.com/NethermindEth/nethermind/pull/16835#pullrequestreview-6295241396) - 2026-12-11
+* [Review] [Review on: fix(db): include RocksDB error message in fatal DB warnings](https://github.com/NethermindEth/nethermind/pull/16833#pullrequestreview-6296261360) - 2026-12-11
+* [Review] [Review on: feat(rpc): raise the default JsonRpc.GasCap to 200M](https://github.com/NethermindEth/nethermind/pull/16827#pullrequestreview-6287355199) - 2026-12-10
+* [Review] [Review on: fix(rpc): skip EIP-2935 write under a mismatched number override](https://github.com/NethermindEth/nethermind/pull/16791#pullrequestreview-6280958408) - 2026-12-10
+* [Commit] [test(tracing): pin seeded transaction traces on deleted, destroyed and deployed accounts (#16822)](https://github.com/NethermindEth/nethermind/commit/c9fc6e4dbefd76abe2a8a321c4abfa023bac4cbf) - 2026-12-11
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

@@ -8,6 +8,11 @@ Team: Consensus R&D (EF)
 
 ## Contributions
 
+## Q4 2026
+
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [PQ-orbit spec](https://github.com/ethereum/consensus-specs/pull/5982) - 2026-12-10
 ## Q2 2026
 
 

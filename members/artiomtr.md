@@ -130,6 +130,13 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Review] [Review on: Verify builder cell proofs before publishing their data columns](https://github.com/grandinetech/grandine/pull/1134#pullrequestreview-6263375918) - 2026-12-09
 * [Review] [Review on: Feature/cap delayed data column sidecars](https://github.com/grandinetech/grandine/pull/1131#pullrequestreview-6263298162) - 2026-12-09
 * [Pull Request] [Document ERA sync and archive storage](https://github.com/grandinetech/grandine/pull/1133) - 2026-12-09
+* [Review] [Review on: Use a 128-bit counter for keystore AES-128-CTR](https://github.com/grandinetech/grandine/pull/1100#pullrequestreview-6297274407) - 2026-12-11
+* [Review] [Review on: Gate PQ signing on doppelganger protection](https://github.com/grandinetech/grandine/pull/1116#pullrequestreview-6281440171) - 2026-12-10
+* [Review] [Review on: Skip PQ attesters under doppelganger detection](https://github.com/grandinetech/grandine/pull/1118#pullrequestreview-6280631948) - 2026-12-10
+* [Review] [Review on: Refuse the zero fee recipient in the keymanager API](https://github.com/grandinetech/grandine/pull/1106#pullrequestreview-6281565056) - 2026-12-10
+* [Pull Request] [Pin ZKM toolchain in CI](https://github.com/grandinetech/grandine/pull/1135) - 2026-12-10
+* [Issue] [Back-sync stalls or never starts in several common situations](https://github.com/grandinetech/grandine/issues/1139) - 2026-12-11
+* [Commit] [Pin ZKM toolchain in CI](https://github.com/grandinetech/grandine/commit/45147e73b491bec72474311a1ddcdb5ea4a6d3e6) - 2026-12-10
 ## Q3 2026
 
 

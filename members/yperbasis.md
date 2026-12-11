@@ -589,6 +589,25 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [execution: remove the EIP-8253 nonce bump for Hegotá devnet-0 (#27646)](https://github.com/erigontech/erigon/commit/51b2cdc4312c0fb20f8cafc5e453c7be654253c1) - 2026-12-10
 * [Commit] [rpc/jsonrpc: make debug trace timeout and cancellation tests deterministic (#27649)](https://github.com/erigontech/erigon/commit/84ebec601641089af7030c8c00ef15783921b0a4) - 2026-12-10
 * [Commit] [txpool: apply remote sender penalties in input order (#26891)](https://github.com/erigontech/erigon/commit/c4e876a1af149cd5e937642e211beaa258ecdb63) - 2026-12-09
+* [Review] [Review on: txpool: protect parked frames from rejected copies and report nonce and sender conflicts](https://github.com/erigontech/erigon/pull/26889#pullrequestreview-6295296817) - 2026-12-11
+* [Review] [Review on: cl/phase1/network/services: test Fulu column deduplication across block roots](https://github.com/erigontech/erigon/pull/27648#pullrequestreview-6298348102) - 2026-12-11
+* [Pull Request] [cl/phase1/forkchoice: keep inline payloads marked INVALID after cache eviction](https://github.com/erigontech/erigon/pull/27650) - 2026-12-11
+* [Review] [Review on: cl/phase1/forkchoice: keep inline payloads marked INVALID after cache eviction](https://github.com/erigontech/erigon/pull/27650#pullrequestreview-6297331961) - 2026-12-11
+* [Review] [Review on: cl: use forkchoiceUpdated replies to mark Gloas payloads valid or invalid](https://github.com/erigontech/erigon/pull/27698#pullrequestreview-6280795812) - 2026-12-10
+* [Pull Request] [execmodule, cl: retain forkchoice header rejections after a timeout](https://github.com/erigontech/erigon/pull/27753) - 2026-12-11
+* [Pull Request] [execution/stagedsync: publish restored storage values after an unwind](https://github.com/erigontech/erigon/pull/27752) - 2026-12-11
+* [Review] [Review on: node/app, execution/execmodule: use upstream github.com/gammazero/workerpool](https://github.com/erigontech/erigon/pull/27734#pullrequestreview-6297477014) - 2026-12-11
+* [Review] [Review on: common/crypto/blake2b, cl/pool: keep only F; hash with x/crypto blake2b](https://github.com/erigontech/erigon/pull/27732#pullrequestreview-6297057142) - 2026-12-11
+* [Review] [Review on: go.mod: bump afero and gopsutil](https://github.com/erigontech/erigon/pull/27731#pullrequestreview-6296891799) - 2026-12-11
+* [Review] [Review on: execution, txpool: replace EIP-8298 with EIP-7851 for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27615#pullrequestreview-6283746662) - 2026-12-10
+* [Review] [Review on: execution: add the EIP-8483 PQ registration requests](https://github.com/erigontech/erigon/pull/27619#pullrequestreview-6281041166) - 2026-12-10
+* [Review] [Review on: cl/crypto/pq: verify XMSS, VRF and aggregate proofs through leanvm.org/go](https://github.com/erigontech/erigon/pull/27651#pullrequestreview-6284285351) - 2026-12-10
+* [Issue] [engineapi: retain the failed header when a rejected branch exceeds the cache](https://github.com/erigontech/erigon/issues/27740) - 2026-12-11
+* [Issue] [txpool: align authority nonce reservations with EIP-7702 authorization eligibility](https://github.com/erigontech/erigon/issues/27708) - 2026-12-10
+* [Issue] [txpool: checks in an admission batch do not see the batch's earlier insertions](https://github.com/erigontech/erigon/issues/27700) - 2026-12-10
+* [Commit] [cl/phase1/forkchoice: keep inline payloads marked INVALID after cache eviction (#27650)](https://github.com/erigontech/erigon/commit/5f7fb47c1cb063e2f3d88dcf45bacf29e1043ae0) - 2026-12-11
+* [Commit] [txpool: reuse verified sidecars when the bytes match (#26893)](https://github.com/erigontech/erigon/commit/0b4a0d1f03334e77476a5d4b546b08df3844e5df) - 2026-12-11
+* [Commit] [types: hash execution requests without copying payloads (#27704)](https://github.com/erigontech/erigon/commit/ef4414304c3bc85b0ab06882bd7a54834858e9e1) - 2026-12-11
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 
