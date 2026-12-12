@@ -105,6 +105,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix: count head votes against the block at the attestation slot (#953)](https://github.com/ethpandaops/dora/commit/b0622bd508e04aa0bef2a4218a24d337622a1d0c) - 2026-12-07
 * [Pull Request] [fix: tell covered aggregators from missed ones in the epoch view](https://github.com/ethpandaops/dora/pull/965) - 2026-12-08
 * [Pull Request] [chore: use the vanity EIP-8483 PQ registration contract addresses](https://github.com/ethpandaops/dora/pull/968) - 2026-12-11
+* [Review] [Review on: hoodi: name Nethermind compounding validators by withdrawal address](https://github.com/ethpandaops/dora/pull/969#pullrequestreview-6304824483) - 2026-12-11
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392476841) - 2026-10-02
 

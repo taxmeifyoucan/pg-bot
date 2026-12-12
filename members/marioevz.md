@@ -121,6 +121,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [feat(test-forks,test-fill,tests): Add a `delegation_designations` fork method and parametrizer (#4146)](https://github.com/ethereum/execution-specs/commit/cd005b0504ea07caf7f57b294577dea09e4654a1) - 2026-12-08
 * [Review] [Review on: feat(spec-specs,test-forks,test-vm,tests): EIP-7851 per EIPs PR 12853](https://github.com/ethereum/execution-specs/pull/4161#pullrequestreview-6290754199) - 2026-12-11
 * [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6289364454) - 2026-12-10
+* [Review] [Review on: feat(specs,tests): EIP-8141 - update leanSPHINCS parameters](https://github.com/ethereum/execution-specs/pull/4175#pullrequestreview-6302821277) - 2026-12-11
+* [Pull Request] [feat(tests): EIP-8141 - System address as sender tests](https://github.com/ethereum/execution-specs/pull/4176) - 2026-12-11
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building](https://github.com/ethereum/hive/pull/1610#pullrequestreview-5435808997) - 2026-10-06
 

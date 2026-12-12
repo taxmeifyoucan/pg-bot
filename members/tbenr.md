@@ -217,6 +217,13 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Commit] [Give the services stop its own timeout on node shutdown (#11956)](https://github.com/Consensys-Incorporated/teku/commit/a7f853bd3b34358d6083f3ebafbf763995d4d8e1) - 2026-12-11
 * [Commit] [Fail a RocksDB read whose iterator ended on an error (#11955)](https://github.com/Consensys-Incorporated/teku/commit/c30c0591fa01bd62d65f65fb5763aa22429255f6) - 2026-12-11
 * [Commit] [Validate Gloas EMPTY nodes when their BASE is validated (#11948)](https://github.com/Consensys-Incorporated/teku/commit/061ad18f90795decf182ac34d38917bc51cb4090) - 2026-12-10
+* [Pull Request] [Reserve database identifiers for the split state diff layout](https://github.com/Consensys-Incorporated/teku/pull/11965) - 2026-12-12
+* [Pull Request] [Stop the node on terminal async storage update failures](https://github.com/Consensys-Incorporated/teku/pull/11960) - 2026-12-11
+* [Review] [Review on: Add --Xblock-root-denylist option](https://github.com/Consensys-Incorporated/teku/pull/11946#pullrequestreview-6302905560) - 2026-12-11
+* [Issue] [Evaluate rolling retention for state diff archive nodes](https://github.com/Consensys-Incorporated/teku/issues/11966) - 2026-12-12
+* [Issue] [Audit fatal exit paths that can block a worker needed by shutdown hooks](https://github.com/Consensys-Incorporated/teku/issues/11962) - 2026-12-11
+* [Issue] [Escalate OOM errors caught by the storage update retry loop](https://github.com/Consensys-Incorporated/teku/issues/11961) - 2026-12-11
+* [Commit] [Stop the node on terminal async storage update failures (#11960)](https://github.com/Consensys-Incorporated/teku/commit/dab62cc9011281ff1ec4b689d379a65efcdb8af1) - 2026-12-11
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

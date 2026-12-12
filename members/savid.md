@@ -94,6 +94,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(builders): name builders by operator and count effective operators](https://github.com/ethpandaops/lab/pull/589) - 2026-12-11
 * [Commit] [feat(glamsterdam): make the five Glamsterdam pages say what the fork changed (#590)](https://github.com/ethpandaops/lab/commit/3c91cbfb946afca218ed4a691dd2e5d157d25bf5) - 2026-12-11
 * [Commit] [feat(builders): name builders by operator and count effective operators (#589)](https://github.com/ethpandaops/lab/commit/7e4790cdcc36276eaf265da925cd57a96710e516) - 2026-12-11
+* [Pull Request] [feat(glamsterdam): pick hourly or daily from the range, like the other lab pages](https://github.com/ethpandaops/lab/pull/594) - 2026-12-12
+* [Commit] [feat(glamsterdam): pick hourly or daily from the range, like the other lab pages (#594)](https://github.com/ethpandaops/lab/commit/9e281bebac64da2ef0f11ddc6fb15e7b1177c5c1) - 2026-12-12
+* [Commit] [feat(glamsterdam): hourly views of the four Glamsterdam pages for watching a fork (#592)](https://github.com/ethpandaops/lab/commit/5282297f2f08ca89e8ee1703939e021fa6cf4ce7) - 2026-12-11
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

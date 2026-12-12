@@ -451,6 +451,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Pull Request] [EIP-8483: Move the validator PQ registration predeploy to sys-asm#60 e00c527](https://github.com/besu-eth/besu/pull/12262) - 2026-12-11
 * [Review] [Review on: EIP-8141: Price every frame byte at the floor and add the default code's set-delegate](https://github.com/besu-eth/besu/pull/12261#pullrequestreview-6297806488) - 2026-12-11
 * [Commit] [Base the Docker images on Ubuntu 26.04 (#12119)](https://github.com/besu-eth/besu/commit/7b1b50dcf83acbd7d8fe5feb4a463a558d23a048) - 2026-12-10
+* [Review] [Review on: Map debug_traceCall invalid transaction errors like eth_call](https://github.com/besu-eth/besu/pull/12189#pullrequestreview-6309376250) - 2026-12-12
+* [Review] [Review on: EIP-8141: Remove the P-256 protocol verifier](https://github.com/besu-eth/besu/pull/12273#pullrequestreview-6310464168) - 2026-12-12
+* [Review] [Review on: Report EIP-8037 gas fields in debug_trace* callTracer and opcode tracer](https://github.com/besu-eth/besu/pull/12201#pullrequestreview-6309439918) - 2026-12-12
+* [Review] [Review on: Lift the execution gas cap in eth_call, debug_traceCall and trace_call](https://github.com/besu-eth/besu/pull/12252#pullrequestreview-6309353742) - 2026-12-12
+* [Review] [Review on: Raise the default rpc-gas-cap to 200M](https://github.com/besu-eth/besu/pull/12251#pullrequestreview-6309292702) - 2026-12-12
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

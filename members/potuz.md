@@ -87,6 +87,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 
 * [Review] [Review on: Allow 0x01 validators to submit PQ registrations](https://github.com/ethereum/consensus-specs/pull/5975#pullrequestreview-6248481534) - 2026-12-08
 * [Review] [Review on: Replace PTC vote thresholds with denominators](https://github.com/ethereum/consensus-specs/pull/5974#pullrequestreview-6245051474) - 2026-12-08
+* [Pull Request] [Pq orbit registration consolidations](https://github.com/ethereum/consensus-specs/pull/5989) - 2026-12-11
+* [Review] [Review on: Pq orbit registration consolidations](https://github.com/ethereum/consensus-specs/pull/5989#pullrequestreview-6308371168) - 2026-12-11
+* [Pull Request] [Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987) - 2026-12-11
+* [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6301578566) - 2026-12-11
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12

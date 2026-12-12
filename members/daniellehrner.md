@@ -358,6 +358,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Commit] [Roll the head world state in batches and move deep fork choices in the background (#11585)](https://github.com/besu-eth/besu/commit/496038671e33a76adeeb791ebeba9eb5a322ed59) - 2026-12-11
 * [Commit] [[1/2] Parallel block roots: build the subtries of a long list trie in parallel (#11925)](https://github.com/besu-eth/besu/commit/d94a675cd4eda9a91abdd6a8d2a85e84f5ad91a3) - 2026-12-11
 * [Commit] [SNAP2: Write the back-filled blocks past the write-ahead log (#12107)](https://github.com/besu-eth/besu/commit/3d66db76ba70aac978b0e73e799de7071ab9a21f) - 2026-12-10
+* [Review] [Review on: SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240#pullrequestreview-6299887596) - 2026-12-11
+* [Commit] [Make deep chain reorgs linear, bounded in memory and committed in chunks (#11586)](https://github.com/besu-eth/besu/commit/49b3d0069bec2b70a41fdd8e4779a80ffc16224e) - 2026-12-11
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

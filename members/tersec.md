@@ -168,6 +168,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Heze datacolumn assembly](https://github.com/status-im/nimbus-eth2/pull/9598) - 2026-12-10
 * [Pull Request] [allow transition to Heze gossip](https://github.com/status-im/nimbus-eth2/pull/9597) - 2026-12-10
 * [Pull Request] [Heze payload envelopes](https://github.com/status-im/nimbus-eth2/pull/9595) - 2026-12-10
+* [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6310763449) - 2026-12-12
+* [Review] [Review on: Count only verified columns as seen in data column gossip](https://github.com/status-im/nimbus-eth2/pull/9509#pullrequestreview-6310554831) - 2026-12-12
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

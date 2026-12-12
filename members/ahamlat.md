@@ -63,6 +63,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aah
 * [Pull Request] [Decode hashed trie branches directly and key the node cache by longs](https://github.com/besu-eth/besu/pull/12265) - 2026-12-11
 * [Review] [Review on: fix: Return partial block proposal before finalization timeout deadline](https://github.com/besu-eth/besu/pull/12222#pullrequestreview-6281000109) - 2026-12-10
 * [Review] [Review on: Remove logging from transaction processing downwards](https://github.com/besu-eth/besu/pull/11919#pullrequestreview-6283738661) - 2026-12-10
+* [Pull Request] [Record RocksDB latency metrics in histograms](https://github.com/besu-eth/besu/pull/12272) - 2026-12-11
+* [Review] [Review on: Give the Engine API its own Vert.x instance and worker pool](https://github.com/besu-eth/besu/pull/11764#pullrequestreview-6301871029) - 2026-12-11
+* [Review] [Review on: Skip executing blocks built by this node in engine_newPayload](https://github.com/besu-eth/besu/pull/11767#pullrequestreview-6299540188) - 2026-12-11
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558) - 2026-10-05
 * [Review] [Review on: Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557#pullrequestreview-5410980411) - 2026-10-05

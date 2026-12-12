@@ -608,6 +608,14 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/phase1/forkchoice: keep inline payloads marked INVALID after cache eviction (#27650)](https://github.com/erigontech/erigon/commit/5f7fb47c1cb063e2f3d88dcf45bacf29e1043ae0) - 2026-12-11
 * [Commit] [txpool: reuse verified sidecars when the bytes match (#26893)](https://github.com/erigontech/erigon/commit/0b4a0d1f03334e77476a5d4b546b08df3844e5df) - 2026-12-11
 * [Commit] [types: hash execution requests without copying payloads (#27704)](https://github.com/erigontech/erigon/commit/ef4414304c3bc85b0ab06882bd7a54834858e9e1) - 2026-12-11
+* [Review] [Review on: txpool: announce at most 4096 executable txns to a new peer and lower the default queued limit](https://github.com/erigontech/erigon/pull/27742#pullrequestreview-6301065423) - 2026-12-11
+* [Review] [Review on: txpool: verify remote sidecars before reporting duplicates](https://github.com/erigontech/erigon/pull/26892#pullrequestreview-6302171961) - 2026-12-11
+* [Review] [Review on: execution/vm: precompiles append their output to external buf](https://github.com/erigontech/erigon/pull/27739#pullrequestreview-6300368310) - 2026-12-11
+* [Review] [Review on: cl, execution: preserve forkchoice header rejections across cleanup](https://github.com/erigontech/erigon/pull/27753#pullrequestreview-6301955010) - 2026-12-11
+* [Pull Request] [[r3.9] cl/sentinel/service, execution/stagedsync: tests no longer recover a nil dereference](https://github.com/erigontech/erigon/pull/27776) - 2026-12-12
+* [Issue] [db/snapshots: handle repeated canonical transaction hashes during indexing](https://github.com/erigontech/erigon/issues/27777) - 2026-12-12
+* [Issue] [execution/p2p: an incomplete BAL batch holds downloaded bodies for up to BALsBatchFetchTimeout](https://github.com/erigontech/erigon/issues/27761) - 2026-12-11
+* [Commit] [execution: check blob gas in headers and cache rejections for forkchoice retries (#27204)](https://github.com/erigontech/erigon/commit/238f9dba14cf5909be8e1406ccf2a93428d71e88) - 2026-12-11
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 
@@ -648,6 +656,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [fix(test-client-clis): map Erigon EIP-8141 frame transaction rejections](https://github.com/ethereum/execution-specs/commit/9dec2ca752176ba5ce961ed44e7005e24d37cecb) - 2026-11-24
 * [Issue] [Clarify EIP-8298 source eligibility across system calls at the same BAL index](https://github.com/ethereum/execution-specs/issues/4110) - 2026-12-01
 * [Commit] [fix(test-client-clis): map Erigon total frame fee errors (#4007)](https://github.com/ethereum/execution-specs/commit/98748fd20a43b43ac24ef425f8943f5c30f4c2ae) - 2026-12-08
+* [Pull Request] [perf(test-consume): split oversized WireX fixture groups across workers](https://github.com/ethereum/execution-specs/pull/4179) - 2026-12-12
+* [Pull Request] [fix(test-client-clis): map Erigon frame nonce key list errors](https://github.com/ethereum/execution-specs/pull/4178) - 2026-12-12
 ## Q3 2026
 
 

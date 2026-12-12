@@ -742,6 +742,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: abort req/resp streams that open after the dial timeout (pq-devnet-2-waggle)](https://github.com/ChainSafe/lodestar/pull/11112#pullrequestreview-6282900763) - 2026-12-10
 * [Commit] [perf: compute gossip message ids with `node:crypto` (#11109)](https://github.com/ChainSafe/lodestar/commit/9a9ae351cf9e9bc0dc059a5e2173b9c0c36b0f85) - 2026-12-11
 * [Commit] [chore: run beacon api spec tests against v5.0.0-beta.1 (#11115)](https://github.com/ChainSafe/lodestar/commit/d8b99aa612b2e512c1356f335d20bdb8d77f7c4f) - 2026-12-10
+* [Pull Request] [feat: add izar fork definition and boilerplate](https://github.com/ChainSafe/lodestar/pull/11133) - 2026-12-12
+* [Pull Request] [fix: return correct `canonical` flag for block header by id](https://github.com/ChainSafe/lodestar/pull/11132) - 2026-12-12
+* [Pull Request] [deathstar](https://github.com/ChainSafe/lodestar/pull/11130) - 2026-12-11
+* [Pull Request] [feat: record the slot of the latest write in PQ registrations](https://github.com/ChainSafe/lodestar/pull/11131) - 2026-12-11
+* [Pull Request] [perf: store PQ registrations as struct containers](https://github.com/ChainSafe/lodestar/pull/11129) - 2026-12-11
+* [Pull Request] [ci: page through PR reviews in project board reconciler](https://github.com/ChainSafe/lodestar/pull/11127) - 2026-12-11
+* [Issue] [Support Heze in the REST engine API](https://github.com/ChainSafe/lodestar/issues/11126) - 2026-12-11
+* [Commit] [ci: page through PR reviews in project board reconciler (#11127)](https://github.com/ChainSafe/lodestar/commit/15ef066ae221a60d77d3dbeff5a49d35276d1423) - 2026-12-11
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -793,12 +801,15 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Use a valid signature in builder index mismatch test (#5861)](https://github.com/ethereum/consensus-specs/commit/dbc6c68e3607c217009fcec8ef56db3461978ff7) - 2026-12-10
 * [Commit] [Avoid O(n) state changes when removing PQ registrations (#5978)](https://github.com/ethereum/consensus-specs/commit/195fdf383f08841c34cb3d2d1642b2b6d297ce80) - 2026-12-10
 * [Commit] [Add ssz_limit suite to ssz_static tests (#5979)](https://github.com/ethereum/consensus-specs/commit/d5c3ad13e788b976e54d2ffb7b15e43f165f845f) - 2026-12-10
+* [Pull Request] [Move EIP-8148 to Heze](https://github.com/ethereum/consensus-specs/pull/5988) - 2026-12-11
+* [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6300325188) - 2026-12-11
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
 * [Commit] [Update EIP-7928: align BAL retention with the history expiry window](https://github.com/ethereum/EIPs/commit/068e50ad2afa94c3bd967ce584867fb27d371c01) - 2026-10-19
 * [Review] [Review on: Update EIP-7732: fix fork-choice tiebreak summary and describe the fork transition](https://github.com/ethereum/EIPs/pull/12574#pullrequestreview-5629573678) - 2026-10-23
 * [Review] [Review on: Update EIP-8282: require the builder credential prefix and document locked funds](https://github.com/ethereum/EIPs/pull/12572#pullrequestreview-5630699799) - 2026-10-23
+* [Pull Request] [Update EIP-8148: Move request type to 0x07](https://github.com/ethereum/EIPs/pull/12915) - 2026-12-11
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Review] [Review on: core: better caching for jumpdest analysis](https://github.com/ethereum/go-ethereum/pull/35881#pullrequestreview-5418545030) - 2026-10-05
 

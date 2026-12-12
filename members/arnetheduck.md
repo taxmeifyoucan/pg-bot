@@ -58,6 +58,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: MPT rlp encoding helper templates](https://github.com/status-im/nimbus-eth1/pull/4145#pullrequestreview-6206219012) - 2026-12-05
 * [Commit] [eth: use allocation-free `Header.extraData` (#5230)](https://github.com/status-im/nimbus-eth1/commit/78517c0eebc4cd4f26cb6a11f2d120b734922296) - 2026-12-05
 * [Commit] [blocks: move validation out of `processBlock` (#5229)](https://github.com/status-im/nimbus-eth1/commit/e5e473d4b7f41b476053de2470e68385da40ffff) - 2026-12-05
+* [Pull Request] [eth: rlpbuf bump](https://github.com/status-im/nimbus-eth1/pull/5313) - 2026-12-11
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [fix regular payloads not being sent](https://github.com/status-im/nimbus-eth2/pull/9330) - 2026-10-20
 * [Pull Request] [unified client docs](https://github.com/status-im/nimbus-eth2/pull/9339) - 2026-10-22

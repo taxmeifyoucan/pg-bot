@@ -80,6 +80,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Pull Request] [Upgrade to consensus-specs v1.7.0-beta.6](https://github.com/Consensys-Incorporated/teku/pull/11958) - 2026-12-11
 * [Review] [Review on: Upgrade to consensus-specs v1.7.0-beta.6](https://github.com/Consensys-Incorporated/teku/pull/11958#pullrequestreview-6299122316) - 2026-12-11
 * [Review] [Review on: Validate Gloas EMPTY nodes when their BASE is validated](https://github.com/Consensys-Incorporated/teku/pull/11948#pullrequestreview-6283823400) - 2026-12-10
+* [Commit] [Upgrade to consensus-specs v1.7.0-beta.6 (#11958)](https://github.com/Consensys-Incorporated/teku/commit/57a2d22844c47ea2ea33d6db3d38a5c0ff70fcec) - 2026-12-11
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

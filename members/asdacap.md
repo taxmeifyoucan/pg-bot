@@ -193,6 +193,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [feat(beacon): add detailed performance histograms to the embedded beacon client (#16820)](https://github.com/NethermindEth/nethermind/commit/df1821598b1150d17627e94f8c5d78de56fe3e24) - 2026-12-11
 * [Commit] [feat(monitoring): expose thread pool metrics as detailed metrics (#16814)](https://github.com/NethermindEth/nethermind/commit/9359fadcede41aeb730590d8b0b4984aa434119a) - 2026-12-11
 * [Commit] [fix(beaconchain): own discv5 resources before publishing pending attnets (#16815)](https://github.com/NethermindEth/nethermind/commit/5e7b7f26a78dc9b33f2dcb12a8c73d0b862ab3d6) - 2026-12-10
+* [Commit] [refactor(beaconchain): make BeaconFork a class carrying per-fork values (#16758)](https://github.com/NethermindEth/nethermind/commit/2b88ba0e3aa0e12426b509dc781313cd1ef2c108) - 2026-12-11
 ## Q3 2026
 
 

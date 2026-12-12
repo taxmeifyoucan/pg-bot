@@ -65,6 +65,11 @@ Team: Codex DAS
 * [Commit] [core/txpool/legacypool: count pending transactions as the lists change (#35966)](https://github.com/ethereum/go-ethereum/commit/27b341588faaa2bc8f8349a25750d7940b431900) - 2026-12-03
 * [Commit] [triedb/pathdb: revert storage tries concurrently (#36067)](https://github.com/ethereum/go-ethereum/commit/5ad7582d7a29457af6733522413a0d9f80312e8d) - 2026-12-04
 * [Commit] [core/txpool/legacypool: serve Pending from a per-account cache (#35999)](https://github.com/ethereum/go-ethereum/commit/5bfd5e211de24477d7c9ad43106eb8705bd161d7) - 2026-12-11
+* [Pull Request] [core/txpool/legacypool: don't reheap in demoteUnexecutables](https://github.com/ethereum/go-ethereum/pull/36391) - 2026-12-12
+* [Pull Request] [core/types: avoid big.Int fallback when fee caps are below the base fee](https://github.com/ethereum/go-ethereum/pull/36390) - 2026-12-12
+* [Pull Request] [core/txpool/legacypool: compute effective tips once per reheap](https://github.com/ethereum/go-ethereum/pull/36389) - 2026-12-12
+* [Pull Request] [triedb/pathdb: test reverts of accounts with unchanged storage](https://github.com/ethereum/go-ethereum/pull/36388) - 2026-12-12
+* [Pull Request] [triedb/pathdb: sync the persistent state id before truncating history](https://github.com/ethereum/go-ethereum/pull/36387) - 2026-12-12
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08

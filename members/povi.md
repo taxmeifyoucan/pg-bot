@@ -166,6 +166,16 @@ Team: Grandine
 * [Commit] [Cap gossip payload attestations delayed until their block](https://github.com/grandinetech/grandine/commit/302b40f62797f4259cfb6761393e6166bdc324ed) - 2026-12-10
 * [Commit] [Count duplicate payload attestations as ignored](https://github.com/grandinetech/grandine/commit/f16770ad4344d436fe07256cfdcbf087534eca45) - 2026-12-10
 * [Commit] [Ignore payload attestations after the first one from a validator](https://github.com/grandinetech/grandine/commit/42b54d743f9959c204780539d0c0a702b437c04b) - 2026-12-10
+* [Pull Request] [Implement changes for consensus specs v1.7.0 beta.6](https://github.com/grandinetech/grandine/pull/1141) - 2026-12-11
+* [Review] [Review on: Fix nim installation script](https://github.com/grandinetech/grandine/pull/1142#pullrequestreview-6300648401) - 2026-12-11
+* [Review] [Review on: Add missing client codes](https://github.com/grandinetech/grandine/pull/1140#pullrequestreview-6300152129) - 2026-12-11
+* [Commit] [Update consensus spec tests to v1.7.0-beta.6](https://github.com/grandinetech/grandine/commit/4043bbb2a19e43f117044718553d940bb862eb5e) - 2026-12-11
+* [Commit] [Skip validators missing from the state in `get_validator_custody_requirement`](https://github.com/grandinetech/grandine/commit/8b87bd9b0961ffe68178c778f5940e4bde24cc1e) - 2026-12-11
+* [Commit] [Derive `MaxCellProofsPerBlock` from `CellsPerExtBlob`](https://github.com/grandinetech/grandine/commit/ac3a5d60449519617d41042c4e64fb69fa6206b9) - 2026-12-11
+* [Commit] [Remove Gloas gossip size presets dropped in v1.7.0-beta.6](https://github.com/grandinetech/grandine/commit/543b267f69b48887d1b412fe97552efa00e4ba89) - 2026-12-11
+* [Commit] [Compute payload timeliness thresholds with denominators](https://github.com/grandinetech/grandine/commit/060fd377b5b0e8245f31952f367089a14903a807) - 2026-12-11
+* [Commit] [Give Gloas progressive lists the limits declared in the spec](https://github.com/grandinetech/grandine/commit/d2d0552a4244adc4b1b0c3f740f12561b30f49aa) - 2026-12-11
+* [Commit] [Add a limit parameter to progressive lists](https://github.com/grandinetech/grandine/commit/c62b54ec3087c9dc4028330e6c9952de16dcb92a) - 2026-12-11
 ## Q3 2026
 
 

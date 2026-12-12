@@ -35,6 +35,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Review] [Review on: EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220#pullrequestreview-6293011742) - 2026-12-11
 * [Review] [Review on: fix: Return partial block proposal before finalization timeout deadline](https://github.com/besu-eth/besu/pull/12222#pullrequestreview-6284108671) - 2026-12-10
 * [Commit] [fix: Return partial block proposal before finalization timeout deadline (#12222)](https://github.com/besu-eth/besu/commit/c28251e6053f2ac8dc7dda5df2e83120e119c731) - 2026-12-10
+* [Review] [Review on: EIP-8141: Follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/besu-eth/besu/pull/12271#pullrequestreview-6306285631) - 2026-12-11
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558#pullrequestreview-5432630857) - 2026-10-06
 

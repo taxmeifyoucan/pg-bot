@@ -83,6 +83,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Review] [Review on: Update discovery to 26.12.1](https://github.com/Consensys-Incorporated/teku/pull/11957#pullrequestreview-6297606415) - 2026-12-11
 * [Review] [Review on: Give the services stop its own timeout on node shutdown](https://github.com/Consensys-Incorporated/teku/pull/11956#pullrequestreview-6297695015) - 2026-12-11
 * [Review] [Review on: Fail a RocksDB read whose iterator ended on an error](https://github.com/Consensys-Incorporated/teku/pull/11955#pullrequestreview-6297583469) - 2026-12-11
+* [Review] [Review on: Stop the node on terminal async storage update failures](https://github.com/Consensys-Incorporated/teku/pull/11960#pullrequestreview-6303553132) - 2026-12-11
+* [Pull Request] [align Heze with beta.6 and enable its reference tests](https://github.com/Consensys-Incorporated/teku/pull/11959) - 2026-12-11
+* [Review] [Review on: align Heze with beta.6 and enable its reference tests](https://github.com/Consensys-Incorporated/teku/pull/11959#pullrequestreview-6302114709) - 2026-12-11
+* [Review] [Review on: Upgrade to consensus-specs v1.7.0-beta.6](https://github.com/Consensys-Incorporated/teku/pull/11958#pullrequestreview-6299446411) - 2026-12-11
 ## Q3 2026
 
 

@@ -21,6 +21,9 @@ Github: [@misilva73](https://github.com/misilva73)
 * [Review] [Review on: Update EIP-2780: correct the floor reference and state the delegation-target warming rule](https://github.com/ethereum/EIPs/pull/12622#pullrequestreview-6075987080) - 2026-11-26
 * [Review] [Review on: Update EIP-8038: qualify the ACCOUNT_WRITE rule and the worst-case-client claim](https://github.com/ethereum/EIPs/pull/12626#pullrequestreview-6075902893) - 2026-11-26
 * [Review] [Review on: Update EIP-8037: correct statements contradicted by the specification](https://github.com/ethereum/EIPs/pull/12624#pullrequestreview-6071657210) - 2026-11-26
+
+[ethereum/execution-specs](https://github.com/ethereum/execution-specs)
+* [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4163#pullrequestreview-6300450928) - 2026-12-11
 ## Q3 2026
 
 

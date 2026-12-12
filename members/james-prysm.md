@@ -124,6 +124,9 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Review] [Review on: Skip epoch-mismatched blob files during the cache warm-up](https://github.com/OffchainLabs/prysm/pull/18021#pullrequestreview-6286984794) - 2026-12-10
 * [Commit] [updating apis to use balance instead of effective balance for withdrawal status  (#17987)](https://github.com/OffchainLabs/prysm/commit/727567dfa33b77dd718c9bc9da2434b072f67ce5) - 2026-12-10
 * [Commit] [count rate limit when it's accepted not when things are sent (#18036)](https://github.com/OffchainLabs/prysm/commit/7ad1238d8fffc2774d8bf5530fdc20bec548d0eb) - 2026-12-10
+* [Review] [Review on: Skip aggregates whose signature is the point at infinity](https://github.com/OffchainLabs/prysm/pull/18040#pullrequestreview-6307381897) - 2026-12-11
+* [Pull Request] [fix next sync committee duties](https://github.com/OffchainLabs/prysm/pull/18049) - 2026-12-11
+* [Commit] [ Fix payload envelope dropped at the Fulu to Gloas fork slot if block was not processed yet  (#18037)](https://github.com/OffchainLabs/prysm/commit/d9cb24087ccb58619f185f05aca4d87ddfca1173) - 2026-12-11
 ## Q3 2026
 
 

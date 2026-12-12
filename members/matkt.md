@@ -183,6 +183,7 @@ Github: [@matkt](https://github.com/matkt)
 * [Review] [Review on: [neutral] EVM frame transaction context (EIP-8141)](https://github.com/besu-eth/besu/pull/12227#pullrequestreview-6296948889) - 2026-12-11
 * [Review] [Review on: EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220#pullrequestreview-6280763977) - 2026-12-10
 * [Review] [Review on: EIP-8483: Collect PQ registration requests in Bogota](https://github.com/besu-eth/besu/pull/12211#pullrequestreview-6280761725) - 2026-12-10
+* [Review] [Review on: SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240#pullrequestreview-6299374169) - 2026-12-11
 ## Q3 2026
 
 

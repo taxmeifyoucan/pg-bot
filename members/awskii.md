@@ -1061,6 +1061,19 @@ Team: Erigon
 * [Commit] [txnprovider/txpool: follow-ups to taking mined senders from the pool (#27712)](https://github.com/erigontech/erigon/commit/0e955c407f935365b9f984e62ef828ef8181003f) - 2026-12-11
 * [Commit] [execution/stagedsync: HPH branch prefetch no longer blocks the fold (#27674)](https://github.com/erigontech/erigon/commit/aca1611f7cfba8b7ed4e6c9e46f8ba643706df34) - 2026-12-11
 * [Commit] [txnprovider/txpool: name the refresh marks and tests after refresh and beforeCommit (#27711)](https://github.com/erigontech/erigon/commit/97f94078270b92781e8bf3430c14b3600fa3f130) - 2026-12-11
+* [Review] [Review on: cl/cltypes/solid, cl/phase1/core/state/raw, cl/transition: write epoch rewards to the balances one chunk at a time](https://github.com/erigontech/erigon/pull/27754#pullrequestreview-6312451023) - 2026-12-12
+* [Review] [Review on: cl: ban the peer that served an envelope with a bad signature found at apply time](https://github.com/erigontech/erigon/pull/27697#pullrequestreview-6312516668) - 2026-12-12
+* [Review] [Review on: cl: ban peers that serve peer-invalid execution payload envelopes](https://github.com/erigontech/erigon/pull/27696#pullrequestreview-6312509037) - 2026-12-12
+* [Review] [Review on: cl/phase1/stages: check a child's proposer signature before fetching its parent's envelope](https://github.com/erigontech/erigon/pull/27722#pullrequestreview-6312473851) - 2026-12-12
+* [Review] [Review on: cl/phase1/forkchoice: store latest messages in 40-byte compact entries](https://github.com/erigontech/erigon/pull/27755#pullrequestreview-6312464553) - 2026-12-12
+* [Review] [Review on: [r3.9] go.mod: bump miekg/dns, x/crypto, x/net, x/sys, x/text, x/tools](https://github.com/erigontech/erigon/pull/27730#pullrequestreview-6312421315) - 2026-12-12
+* [Review] [Review on: go.mod: bump fastkeccak to clear finished lanes in the SumMany256 kernels](https://github.com/erigontech/erigon/pull/27728#pullrequestreview-6312419138) - 2026-12-12
+* [Review] [Review on: cl/cltypes/solid: cache element roots of the PQ registration lists](https://github.com/erigontech/erigon/pull/27718#pullrequestreview-6312406649) - 2026-12-12
+* [Review] [Review on: execution/types, cl/phase1/forkchoice: read blob txn hashes without decoding; #27592 review follow-up](https://github.com/erigontech/erigon/pull/27736#pullrequestreview-6312481032) - 2026-12-12
+* [Review] [Review on: cl/phase1/stages: hand a chain-tip gap below the ancestor lookup window to forward sync](https://github.com/erigontech/erigon/pull/27751#pullrequestreview-6312445058) - 2026-12-12
+* [Review] [Review on: execution/vm: faster MODEXP inversions modulo secp256k1, P-256, BLS12-381 and BN254 primes](https://github.com/erigontech/erigon/pull/27724#pullrequestreview-6312415955) - 2026-12-12
+* [Review] [Review on: execution/vm: faster EXP for powers of two and even bases that wrap to zero](https://github.com/erigontech/erigon/pull/27723#pullrequestreview-6312411019) - 2026-12-12
+* [Review] [Review on: db/state, rpc/jsonrpc: eth_simulateV1 marks storage removal in memory](https://github.com/erigontech/erigon/pull/27684#pullrequestreview-6312397538) - 2026-12-12
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

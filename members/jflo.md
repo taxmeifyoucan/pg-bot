@@ -141,6 +141,13 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [EIP-8141: Encode frame transactions and receipts in SSZ](https://github.com/besu-eth/besu/pull/12256) - 2026-12-11
 * [Review] [Review on: Add Renovate to bump pinned GitHub Actions weekly](https://github.com/besu-eth/besu/pull/12239#pullrequestreview-6282089903) - 2026-12-10
 * [Review] [Review on: EIP-8483: Collect PQ registration requests in Bogota](https://github.com/besu-eth/besu/pull/12211#pullrequestreview-6285503754) - 2026-12-10
+* [Pull Request] [EIP-8141: Remove the P-256 protocol verifier](https://github.com/besu-eth/besu/pull/12273) - 2026-12-12
+* [Pull Request] [EIP-8141: Follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/besu-eth/besu/pull/12271) - 2026-12-11
+* [Review] [Review on: EIP-8141: Follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/besu-eth/besu/pull/12271#pullrequestreview-6305826383) - 2026-12-11
+* [Pull Request] [EIP-8141: Map PROOF frame rejections in the engine-test exception map](https://github.com/besu-eth/besu/pull/12268) - 2026-12-11
+* [Review] [Review on: EIP-8141: Map PROOF frame rejections in the engine-test exception map](https://github.com/besu-eth/besu/pull/12268#pullrequestreview-6301816337) - 2026-12-11
+* [Review] [Review on: EIP-8151: Add account-code restricted ecrecover to Bogota](https://github.com/besu-eth/besu/pull/12223#pullrequestreview-6300581397) - 2026-12-11
+* [Pull Request] [EIP-8483: Move the validator predeploy to the tests-hegota-devnet address](https://github.com/besu-eth/besu/pull/12267) - 2026-12-11
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

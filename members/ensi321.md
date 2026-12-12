@@ -121,6 +121,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [perf: key tracked aggregates by their object ID bytes](https://github.com/ChainSafe/lodestar/pull/11117) - 2026-12-10
 * [Review] [Review on: fix: persist metadata seq number across restarts (pq-devnet-2-waggle)](https://github.com/ChainSafe/lodestar/pull/11113#pullrequestreview-6287414690) - 2026-12-10
 * [Commit] [fix: send IDONTWANT for messages of 1 KiB or more (#11106)](https://github.com/ChainSafe/lodestar/commit/4ccea14c100161b5eed0dda40f2e2a765bdc37f9) - 2026-12-10
+* [Pull Request] [feat: announce WOOF aggregates to ANNOUNCE_PEERS peers per round](https://github.com/ChainSafe/lodestar/pull/11128) - 2026-12-11
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

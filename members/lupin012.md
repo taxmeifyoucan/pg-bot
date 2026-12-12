@@ -294,6 +294,10 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc/jsonrpc, docs: report pruned history in debug_* as 4444 (#27614)](https://github.com/erigontech/erigon/commit/df0eca15897588db7043e7fd67f2585eb7fbacbc) - 2026-12-09
 * [Commit] [rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded (#27379)](https://github.com/erigontech/erigon/commit/8e722b4f4f380d810754566c60dde9b5bc2ad06d) - 2026-12-09
 * [Pull Request] [execution/tracing, execution/vm: speed up the struct logger per step](https://github.com/erigontech/erigon/pull/27743) - 2026-12-11
+* [Pull Request] [[r3.9] rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded](https://github.com/erigontech/erigon/pull/27781) - 2026-12-12
+* [Pull Request] [rpc/jsonrpc: give the head cache fills their own read transaction](https://github.com/erigontech/erigon/pull/27763) - 2026-12-11
+* [Pull Request] [db/rawdb, execution/types, rpc/jsonrpc: derive the bloom of cached block receipts on demand](https://github.com/erigontech/erigon/pull/27774) - 2026-12-12
+* [Commit] [.github/workflows: bump rpc-tests to v2.42.7 (#27758)](https://github.com/erigontech/erigon/commit/b34960c0e7295cee0adaf80761febe77b8710850) - 2026-12-11
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -410,6 +414,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [rpc_perf: describe the blocks of the eth_subscribe errors](https://github.com/erigontech/rpc-tests/pull/677) - 2026-12-11
 * [Commit] [rpc_perf: read each eth_subscribe connection from the end of its subscribes (#676)](https://github.com/erigontech/rpc-tests/commit/63eadf0ac2e01a83220c9d2e2f37ef943fe47f65) - 2026-12-11
 * [Commit] [integration: erigon_getLatestLogs expects the newest logs of a transaction and any topic with ignoreTopicsOrder (#678)](https://github.com/erigontech/rpc-tests/commit/759e2b7cc0cdecd1193c07ce1bcba75434ff01e1) - 2026-12-11
+* [Commit] [rpc_perf: describe the blocks of the eth_subscribe errors (#677)](https://github.com/erigontech/rpc-tests/commit/418a8d4c46c6aa876837646e418d0f80eb426a83) - 2026-12-11
 ## Q3 2026
 
 

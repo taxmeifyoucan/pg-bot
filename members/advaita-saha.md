@@ -41,6 +41,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/pulls?q=a
 * [Review] [Review on: nim leanSPHINCS](https://github.com/status-im/nimbus-eth1/pull/5272#pullrequestreview-6279600994) - 2026-12-10
 * [Review] [Review on: txpool: verify the blob sidecar after the cheaper admission checks](https://github.com/status-im/nimbus-eth1/pull/5283#pullrequestreview-6267426003) - 2026-12-09
 * [Review] [Review on: nim leanSPHINCS](https://github.com/status-im/nimbus-eth1/pull/5272#pullrequestreview-6281372328) - 2026-12-10
+* [Commit] [nim leanSPHINCS (#5272)](https://github.com/status-im/nimbus-eth1/commit/9397a273d10ce321dd6b3e3de97f7d466d7ee655) - 2026-12-12
 ## Q3 2026
 
 

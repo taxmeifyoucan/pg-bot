@@ -13,6 +13,7 @@ Team: Consensus R&D (EF)
 
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [PQ-orbit spec](https://github.com/ethereum/consensus-specs/pull/5982) - 2026-12-10
+* [Review] [Review on: Pq orbit registration consolidations](https://github.com/ethereum/consensus-specs/pull/5989#pullrequestreview-6307829566) - 2026-12-11
 ## Q2 2026
 
 

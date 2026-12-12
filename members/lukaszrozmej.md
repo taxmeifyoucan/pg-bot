@@ -1477,6 +1477,10 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [refactor(sync): remove the unused max header number from GetNextHeaders (#16836)](https://github.com/NethermindEth/nethermind/commit/a5e1f88d72db9f67d0618a9dbc8938dbc74662a8) - 2026-12-11
 * [Commit] [perf(flat): share the slot filter across competing same-head readers (#16727)](https://github.com/NethermindEth/nethermind/commit/8bc52dd3ebf32aa41d57c019e562da69bfb8cde5) - 2026-12-10
 * [Commit] [fix(debug)!: count debug_traceCall limit in opcode steps (#16177)](https://github.com/NethermindEth/nethermind/commit/07a6f48bfb5a77346d2b4616342c34bc454de4e2) - 2026-12-10
+* [Pull Request] [perf(keccak): keep the AVX2 4-way state in an aligned stack buffer](https://github.com/NethermindEth/nethermind/pull/16868) - 2026-12-11
+* [Review] [Review on: perf(keccak): keep the AVX2 4-way state in an aligned stack buffer](https://github.com/NethermindEth/nethermind/pull/16868#pullrequestreview-6310148713) - 2026-12-12
+* [Pull Request] [perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869) - 2026-12-11
+* [Review] [Review on: perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869#pullrequestreview-6308777648) - 2026-12-12
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

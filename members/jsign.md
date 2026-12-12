@@ -20,6 +20,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Commit] [Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/commit/05c188b0d3a1181b7c2d24331ce8cf2db4089c1a) - 2026-12-10
 * [Commit] [Update EIP-8483: increase validator pq_data to 72 bytes](https://github.com/ethereum/EIPs/commit/03b1c726e1f3c8a2a3ad3a9793e7253c110bb811) - 2026-12-10
 * [Commit] [Update EIP-8483: warn against reusing leaf 0 for proofs of possession](https://github.com/ethereum/EIPs/commit/15e76462f860307c5386af18aa963727bb6e893e) - 2026-12-10
+* [Review] [Review on: Update EIP-8483: note block access list items added by the dequeue](https://github.com/ethereum/EIPs/pull/12910#pullrequestreview-6306453210) - 2026-12-11
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03

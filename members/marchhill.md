@@ -287,6 +287,15 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Pull Request] [verification(fees): base fee, blob base fee and gas limit bounds against EthLib](https://github.com/NethermindEth/nethermind/pull/16851) - 2026-12-11
 * [Pull Request] [feat(crypto): verify the zkEVM guest's Keccak-256 sponge with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16823) - 2026-12-10
 * [Pull Request] [verification: transaction validity against EthLib](https://github.com/NethermindEth/nethermind/pull/16829) - 2026-12-10
+* [Pull Request] [verification: prove the trie's child references against EthLib](https://github.com/NethermindEth/nethermind/pull/16867) - 2026-12-11
+* [Pull Request] [verification: eth and snap wire message serializers against EthLib](https://github.com/NethermindEth/nethermind/pull/16886) - 2026-12-12
+* [Pull Request] [Verification: snap range check against EthLib, and a gate for Bytes.AreEqual32](https://github.com/NethermindEth/nethermind/pull/16878) - 2026-12-12
+* [Pull Request] [verification: EIP-2537 precompile inputs and gas against EthLib](https://github.com/NethermindEth/nethermind/pull/16887) - 2026-12-12
+* [Pull Request] [verification: prove the SSZ uint readers against EthLib](https://github.com/NethermindEth/nethermind/pull/16864) - 2026-12-11
+* [Pull Request] [fix(enr): reject a record that repeats the empty key](https://github.com/NethermindEth/nethermind/pull/16889) - 2026-12-12
+* [Pull Request] [fix(discovery): reject discv4 signature recovery ids above 1](https://github.com/NethermindEth/nethermind/pull/16888) - 2026-12-12
+* [Pull Request] [verification: prove the discv4 layout and expiration checks and the ENR size limit against EthLib](https://github.com/NethermindEth/nethermind/pull/16885) - 2026-12-12
+* [Pull Request] [verification: prove the RLPx frame decoder and Snappy block check against EthLib](https://github.com/NethermindEth/nethermind/pull/16884) - 2026-12-12
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05

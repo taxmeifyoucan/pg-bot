@@ -137,6 +137,11 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Pull Request] [Pin ZKM toolchain in CI](https://github.com/grandinetech/grandine/pull/1135) - 2026-12-10
 * [Issue] [Back-sync stalls or never starts in several common situations](https://github.com/grandinetech/grandine/issues/1139) - 2026-12-11
 * [Commit] [Pin ZKM toolchain in CI](https://github.com/grandinetech/grandine/commit/45147e73b491bec72474311a1ddcdb5ea4a6d3e6) - 2026-12-10
+* [Review] [Review on: Implement changes for consensus specs v1.7.0 beta.6](https://github.com/grandinetech/grandine/pull/1141#pullrequestreview-6301207379) - 2026-12-11
+* [Pull Request] [Fix nim installation script](https://github.com/grandinetech/grandine/pull/1142) - 2026-12-11
+* [Review] [Review on: Use a 128-bit counter for keystore AES-128-CTR](https://github.com/grandinetech/grandine/pull/1100#pullrequestreview-6299901985) - 2026-12-11
+* [Commit] [Make list conversion to unlimited non-panicking](https://github.com/grandinetech/grandine/commit/eb27a3dbcdac5ed2d48ad3c5540ad8717795b5bd) - 2026-12-11
+* [Commit] [Fix nim installation script](https://github.com/grandinetech/grandine/commit/66fca3332165c7fa98bd2f09ac5a3951b99ec01a) - 2026-12-11
 ## Q3 2026
 
 

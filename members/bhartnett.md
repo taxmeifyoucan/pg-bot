@@ -101,6 +101,7 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Enable the parallel state root computation by default](https://github.com/status-im/nimbus-eth1/pull/5284) - 2026-12-09
 * [Commit] [Enable the parallel state root computation by default (#5284)](https://github.com/status-im/nimbus-eth1/commit/eb0d9a3c1edef0f68346a6b78d8c3bb7c82324f2) - 2026-12-09
 * [Commit] [Use jemalloc on linux (#5274)](https://github.com/status-im/nimbus-eth1/commit/7379542fc4a48f232f58a1aae45e9ffb4adf3678) - 2026-12-09
+* [Pull Request] [Store Aristo vertex keys in sibling order](https://github.com/status-im/nimbus-eth1/pull/5311) - 2026-12-11
 ## Q3 2026
 
 

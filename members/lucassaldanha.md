@@ -178,6 +178,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Pull Request] [Do not serialize the chunks of an aggregate to compute its request timeout](https://github.com/Consensys-Incorporated/teku/pull/11951) - 2026-12-11
 * [Review] [Review on: Resolve votes for pre-Gloas blocks to the base node](https://github.com/Consensys-Incorporated/teku/pull/11803#pullrequestreview-6290863586) - 2026-12-11
 * [Commit] [Update discovery to 26.12.0 (#11952)](https://github.com/Consensys-Incorporated/teku/commit/3f6c335ff981145a8c285ff28508b5d83b8ddf38) - 2026-12-11
+* [Pull Request] [Announce waggle chunks to six peers per round (wap)](https://github.com/Consensys-Incorporated/teku/pull/11964) - 2026-12-11
+* [Pull Request] [Announce waggle chunks to six peers per round](https://github.com/Consensys-Incorporated/teku/pull/11963) - 2026-12-11
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -222,6 +224,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Issue] [QUIC hole punch never matches its inbound connection](https://github.com/libp2p/jvm-libp2p/issues/567) - 2026-12-09
 * [Issue] [TCP TLS handshake hangs when the peer cert expires between the two cert checks](https://github.com/libp2p/jvm-libp2p/issues/566) - 2026-12-09
 * [Commit] [Add Waggle transport (libp2p/specs#732 draft) (#562)](https://github.com/libp2p/jvm-libp2p/commit/3457e8c7e91e7cb71fa8e2417cf6ccb2f1b7c504) - 2026-12-09
+* [Pull Request] [Use the host's stream multistream protocol for QUIC streams](https://github.com/libp2p/jvm-libp2p/pull/568) - 2026-12-12
+* [Pull Request] [Add an xray probe for per-protocol bandwidth profiling](https://github.com/libp2p/jvm-libp2p/pull/569) - 2026-12-12
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

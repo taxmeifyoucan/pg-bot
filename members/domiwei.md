@@ -578,6 +578,9 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/clparams, cmd/caplin: add the EIP8483 and PQ forks and refuse to start on them](https://github.com/erigontech/erigon/pull/27652#pullrequestreview-6294819325) - 2026-12-11
 * [Review] [Review on: cl/phase1: use the shared shuffle cache only where its key fixes the shuffle](https://github.com/erigontech/erigon/pull/27713#pullrequestreview-6294593225) - 2026-12-11
 * [Commit] [cl/p2p, go.mod: send the gossipsub hello in RPCs of at most 128 subscriptions (#27719)](https://github.com/erigontech/erigon/commit/51e075458a35474754c9bfe9da9042dfcc245a2b) - 2026-12-11
+* [Review] [Review on: cl: ban peers that serve peer-invalid execution payload envelopes](https://github.com/erigontech/erigon/pull/27696#pullrequestreview-6312769044) - 2026-12-12
+* [Review] [Review on: cl/phase1/stages: check a child's proposer signature before fetching its parent's envelope](https://github.com/erigontech/erigon/pull/27722#pullrequestreview-6312650711) - 2026-12-12
+* [Commit] [cl/cltypes/solid, cl/phase1/core/state/raw, cl/transition: write epoch rewards to the balances one chunk at a time (#27754)](https://github.com/erigontech/erigon/commit/9d16f7791e0fb6bb55fdee2fb38616d7ad2fc330) - 2026-12-12
 ## Q3 2026
 
 

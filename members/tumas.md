@@ -117,6 +117,11 @@ Team: Grandine
 * [Review] [Review on: Ignore duplicate payload attestations](https://github.com/grandinetech/grandine/pull/1136#pullrequestreview-6281253556) - 2026-12-10
 * [Review] [Review on: Keep each validator's latest record when pruning slashing protection](https://github.com/grandinetech/grandine/pull/1095#pullrequestreview-6282669477) - 2026-12-10
 * [Review] [Review on: Leave out slashings of validators already slashed in the same block](https://github.com/grandinetech/grandine/pull/1098#pullrequestreview-6280836209) - 2026-12-10
+* [Review] [Review on: Implement syncing from Era files](https://github.com/grandinetech/grandine/pull/1130#pullrequestreview-6301972909) - 2026-12-11
+* [Review] [Review on: Implement changes for consensus specs v1.7.0 beta.6](https://github.com/grandinetech/grandine/pull/1141#pullrequestreview-6300768300) - 2026-12-11
+* [Pull Request] [Add missing client codes](https://github.com/grandinetech/grandine/pull/1140) - 2026-12-11
+* [Commit] [Add the `SV` client code for silver](https://github.com/grandinetech/grandine/commit/9937835eba517f86f3fc78d56c4807fcd5832c18) - 2026-12-11
+* [Commit] [Add the `LA` client code for ethlambda](https://github.com/grandinetech/grandine/commit/9c282152a16f4241d1662a61941898fb9d13a933) - 2026-12-11
 ## Q3 2026
 
 

@@ -214,6 +214,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [rlpx: remove response handling for protocols without request ids (#5295)](https://github.com/status-im/nimbus-eth1/commit/b37e427b87f59a28b26beb5f8df5173f0d6a6c1a) - 2026-12-10
 * [Commit] [rlpx: check the request id of a response before decoding it (#5287)](https://github.com/status-im/nimbus-eth1/commit/21027c9d0e29b5256b9519c47d498b836bdd34f6) - 2026-12-10
 * [Commit] [txpool: reject on fee and full pool before recovering the sender (#5286)](https://github.com/status-im/nimbus-eth1/commit/24b9d1d128e01ad2b68580a3add274a9d4355a9c) - 2026-12-10
+* [Pull Request] [Hegota eest devnet fixtures](https://github.com/status-im/nimbus-eth1/pull/5314) - 2026-12-12
+* [Pull Request] [snap: accept ByteCodes replies that skip unavailable codes](https://github.com/status-im/nimbus-eth1/pull/5312) - 2026-12-11
+* [Pull Request] [EIP-8141: compute the intrinsic gas before the frame exec gas wrap check](https://github.com/status-im/nimbus-eth1/pull/5310) - 2026-12-11
+* [Pull Request] [EIP-8141: halt FRAMEDATALOAD, FRAMEDATACOPY and HASCLAIM outside frame txs](https://github.com/status-im/nimbus-eth1/pull/5309) - 2026-12-11
+* [Pull Request] [EIP-8141: reject frame exec. gas that wraps on intrinsic gas is add](https://github.com/status-im/nimbus-eth1/pull/5308) - 2026-12-11
+* [Commit] [snap: accept ByteCodes replies that skip unavailable codes (#5312)](https://github.com/status-im/nimbus-eth1/commit/6bd89437ac119eaf3ca1717e31a1afdf74721857) - 2026-12-11
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

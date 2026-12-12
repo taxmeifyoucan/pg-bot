@@ -1730,6 +1730,17 @@ Team: Erigon
 * [Commit] [cl/phase1/forkchoice: faster body-attestation test, one store per run (#27678)](https://github.com/erigontech/erigon/commit/f3be2cf42708c353e60002190e0c28b6126f7938) - 2026-12-11
 * [Commit] [commitment/v3, commitmenttest: faster witness and runner tests (#27676)](https://github.com/erigontech/erigon/commit/edf2b2ae9f558070cf86cf44257cbd0c483a2a64) - 2026-12-11
 * [Commit] [rpc/jsonrpc: erigon_getLatestLogs keeps topic and newest-log matches (#27682)](https://github.com/erigontech/erigon/commit/f9782738e9707dd78c727766fb209012f6b0a81b) - 2026-12-11
+* [Pull Request] [[r3.9] go.mod: bump miekg/dns, x/crypto, x/net, x/sys, x/text, x/tools](https://github.com/erigontech/erigon/pull/27730) - 2026-12-12
+* [Review] [Review on: execution/vm: precompiles append their output to external buf](https://github.com/erigontech/erigon/pull/27739#pullrequestreview-6305165959) - 2026-12-11
+* [Review] [Review on: execution/vm: faster MODEXP inversions modulo secp256k1, P-256, BLS12-381 and BN254 primes](https://github.com/erigontech/erigon/pull/27724#pullrequestreview-6305021535) - 2026-12-11
+* [Review] [Review on: db/state, rpc/jsonrpc: eth_simulateV1 marks storage removal in memory](https://github.com/erigontech/erigon/pull/27684#pullrequestreview-6305102254) - 2026-12-11
+* [Commit] [go.mod: bump fastkeccak to clear finished lanes in the SumMany256 kernels (#27728)](https://github.com/erigontech/erigon/commit/4ad8f229224f454974a3247f152cddce46520ca2) - 2026-12-12
+* [Commit] [common/crypto/blake2b, cl/pool: keep only F; hash with x/crypto blake2b (#27732)](https://github.com/erigontech/erigon/commit/f6971704c069ed1481a1cbf89d39370f8f3eaef0) - 2026-12-11
+* [Commit] [ci: run the regular assertoor suite with 4 s slots (#27733)](https://github.com/erigontech/erigon/commit/348e883894840f4f2e60817f5fd0f0bc27130973) - 2026-12-11
+* [Commit] [rpc/jsonrpc: erigon_getLatestLogs counts a block only when one of its logs matches (#27720)](https://github.com/erigontech/erigon/commit/1998b3d3bbd78d9bd6af9d2d4ae91ba197e40fe0) - 2026-12-11
+* [Commit] [go.mod: bump afero and gopsutil (#27731)](https://github.com/erigontech/erigon/commit/88ca7ca797448de1fdcc1443a77133101bd14bb2) - 2026-12-11
+* [Commit] [node/app, execution/execmodule: use upstream github.com/gammazero/workerpool (#27734)](https://github.com/erigontech/erigon/commit/63445b2f9f335cdcf7ff0b60a92937bdb6563347) - 2026-12-11
+* [Commit] [common/bitutil: delete unused ANDBytes, ORBytes, CompressBytes and DecompressBytes (#27735)](https://github.com/erigontech/erigon/commit/3842c6266caa7a1f9c9c3a12503ad3815061d77c) - 2026-12-11
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

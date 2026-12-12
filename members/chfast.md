@@ -449,6 +449,7 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [test: Use the Revision type in the VM tests (#1909)](https://github.com/ipsilon/evmone/commit/4bb861cb67ca56729db90918c88793c42f7c4d95) - 2026-12-09
 * [Commit] [evm: Use the Revision type in the VM (#1908)](https://github.com/ipsilon/evmone/commit/856d656bc2a9bcefe8953f40203cfafddd3ef93b) - 2026-12-09
 * [Pull Request] [crypto: Unroll the modexp multiplication of 1 to 4 words](https://github.com/ipsilon/evmone/pull/1922) - 2026-12-11
+* [Pull Request] [state: Add the Address type to the public API](https://github.com/ipsilon/evmone/pull/1923) - 2026-12-11
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -503,6 +504,7 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [feat(tests): add BLS12_PAIRING cases with 18 pairs not at infinity (#4143)](https://github.com/ethereum/execution-specs/commit/a14aff22752dd8d43c42ef717d9c3191744dca00) - 2026-12-09
 * [Pull Request] [feat(tests): add modexp cases with mostly all-ones words](https://github.com/ethereum/execution-specs/pull/4171) - 2026-12-11
 * [Pull Request] [feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction](https://github.com/ethereum/execution-specs/pull/4166) - 2026-12-10
+* [Pull Request] [fix(test-benchmark): merge KECCAK256 benchmarks and hash whole blocks](https://github.com/ethereum/execution-specs/pull/4174) - 2026-12-11
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 
