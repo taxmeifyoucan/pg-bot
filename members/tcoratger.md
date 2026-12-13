@@ -630,6 +630,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [cl/phase1/stages: compute the pre-Gloas payload_attributes event at the proposal slot (#27505)](https://github.com/erigontech/erigon/commit/f7fe8e49569fe67c6bc1112b7a20b3b7738dd2d9) - 2026-12-10
 * [Commit] [rpc/jsonrpc, rpc/rpchelper: return null for unresolved safe and finalized blocks (#27237)](https://github.com/erigontech/erigon/commit/7ca4b60d360fcbc8811cb161e1bf013eef28eb12) - 2026-12-10
 * [Commit] [execution/engineapi: return null from engine_getBlobsV2-V4 while syncing (#27269)](https://github.com/erigontech/erigon/commit/e5db1f4a1d21bf098ced952b8ed3b8bd1975f0ff) - 2026-12-10
+* [Review] [Review on: rpc/jsonrpc: zero the blob base fee in eth_simulateV1 without validation](https://github.com/erigontech/erigon/pull/27238#pullrequestreview-6318152541) - 2026-12-13
+* [Commit] [rpc/jsonrpc: zero the blob base fee in eth_simulateV1 without validation (#27238)](https://github.com/erigontech/erigon/commit/acefe880d5dead6c5b12f6be3bc66f5f7c7d2672) - 2026-12-13
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
@@ -811,6 +813,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: Serve DataColumnSidecarsByRange in (slot, column_index) order](https://github.com/status-im/nimbus-eth2/pull/9490#pullrequestreview-6232390785) - 2026-12-08
 * [Review] [Review on: Return no slashing protection data for keys that failed to be deleted](https://github.com/status-im/nimbus-eth2/pull/9522#pullrequestreview-6222441205) - 2026-12-07
 * [Review] [Review on: Count only verified columns as seen in data column gossip](https://github.com/status-im/nimbus-eth2/pull/9509#pullrequestreview-6310686302) - 2026-12-12
+* [Review] [Review on: Reject SingleAttestation from an unknown attester index regardless of shuffling cache](https://github.com/status-im/nimbus-eth2/pull/9514#pullrequestreview-6314406752) - 2026-12-12
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/Consensys-Incorporated/teku/issues/11749) - 2026-11-25
 * [Issue] [Gloas: replace the first-bid-per-builder gossip rule with the builder bid limit](https://github.com/Consensys-Incorporated/teku/issues/11748) - 2026-11-25

@@ -70,6 +70,7 @@ Team: Codex DAS
 * [Pull Request] [core/txpool/legacypool: compute effective tips once per reheap](https://github.com/ethereum/go-ethereum/pull/36389) - 2026-12-12
 * [Pull Request] [triedb/pathdb: test reverts of accounts with unchanged storage](https://github.com/ethereum/go-ethereum/pull/36388) - 2026-12-12
 * [Pull Request] [triedb/pathdb: sync the persistent state id before truncating history](https://github.com/ethereum/go-ethereum/pull/36387) - 2026-12-12
+* [Commit] [triedb/pathdb: test reverts of accounts with unchanged storage (#36388)](https://github.com/ethereum/go-ethereum/commit/9faf70a4ae5a47c570572d2cb38a75b38b0470a3) - 2026-12-12
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08

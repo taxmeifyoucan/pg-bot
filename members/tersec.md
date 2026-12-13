@@ -38,6 +38,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [schedule Hoodi Glamsterdam activation](https://github.com/status-im/nimbus-eth1/pull/5233) - 2026-11-30
 * [Commit] [version v0.4.5](https://github.com/status-im/nimbus-eth1/commit/13599af3830d84403060453afdb33baa4fed1c73) - 2026-12-01
 * [Commit] [schedule Hoodi Glamsterdam activation (#5233)](https://github.com/status-im/nimbus-eth1/commit/2b16c7ef308d2399d6b35eabd22a31cbe42aaa70) - 2026-11-30
+* [Pull Request] [target Nim 2.4.x as next Nim version](https://github.com/status-im/nimbus-eth1/pull/5317) - 2026-12-13
+* [Pull Request] [bump nimbus-eth2 to v26.12.0](https://github.com/status-im/nimbus-eth1/pull/5316) - 2026-12-13
+* [Commit] [target Nim 2.4.x as next Nim version (#5317)](https://github.com/status-im/nimbus-eth1/commit/ad4a794e3a666d737627e088f0b47336aafc9b68) - 2026-12-13
+* [Commit] [bump nimbus-eth2 to v26.12.0 (#5316)](https://github.com/status-im/nimbus-eth1/commit/f29239f828172b993f6dea2a2cbe3bf57a778b30) - 2026-12-13
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -170,6 +174,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Heze payload envelopes](https://github.com/status-im/nimbus-eth2/pull/9595) - 2026-12-10
 * [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6310763449) - 2026-12-12
 * [Review] [Review on: Count only verified columns as seen in data column gossip](https://github.com/status-im/nimbus-eth2/pull/9509#pullrequestreview-6310554831) - 2026-12-12
+* [Review] [Review on: Compute validator custody requirement from effective balances](https://github.com/status-im/nimbus-eth2/pull/9513#pullrequestreview-6319439295) - 2026-12-13
+* [Review] [Review on:  envelope validation, fcu recovery and deposit signature caching fixes](https://github.com/status-im/nimbus-eth2/pull/9574#pullrequestreview-6314392463) - 2026-12-12
+* [Review] [Review on: Fix wakeup sleeping peers on missing root event.](https://github.com/status-im/nimbus-eth2/pull/9588#pullrequestreview-6317044164) - 2026-12-13
+* [Review] [Review on: fix(vc): publish batched attestations and record activity metrics](https://github.com/status-im/nimbus-eth2/pull/9611#pullrequestreview-6314862597) - 2026-12-12
+* [Pull Request] [mark some Heze TODOs as done](https://github.com/status-im/nimbus-eth2/pull/9612) - 2026-12-12
+* [Review] [Review on: Reject SingleAttestation from an unknown attester index regardless of shuffling cache](https://github.com/status-im/nimbus-eth2/pull/9514#pullrequestreview-6314144750) - 2026-12-12
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

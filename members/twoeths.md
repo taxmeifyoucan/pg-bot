@@ -217,6 +217,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix(native): retain stateBalanceIncrements fork choice callback (#11088)](https://github.com/ChainSafe/lodestar/commit/920d3650d1723601e5491f99ee9990a5bcb44077) - 2026-12-09
 * [Pull Request] [fix: always process head change when fork choice selects a new head](https://github.com/ChainSafe/lodestar/pull/11094) - 2026-12-11
 * [Commit] [fix: always process head change when fork choice selects a new head (#11094)](https://github.com/ChainSafe/lodestar/commit/be51d30b9f4084aab1cf292efedc2bdbe6b477ea) - 2026-12-11
+* [Review] [Review on: feat: add QUIC transport for native networking](https://github.com/ChainSafe/lodestar/pull/10670#pullrequestreview-6318394963) - 2026-12-13
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

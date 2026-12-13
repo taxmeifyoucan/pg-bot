@@ -98,6 +98,8 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Pull Request] [Update EIP-8141: price the default transaction like other types](https://github.com/ethereum/EIPs/pull/12919) - 2026-12-12
 * [Review] [Review on: Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/ethereum/EIPs/pull/12912#pullrequestreview-6304359431) - 2026-12-11
 * [Commit] [Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/ethereum/EIPs/commit/2a8d5a46622e01fe04eb602965c33fdd1cc6d57f) - 2026-12-11
+* [Review] [Review on: Update EIP-8483: add consolidation target and sweep threshold fields](https://github.com/ethereum/EIPs/pull/12911#pullrequestreview-6314978196) - 2026-12-12
+* [Commit] [Update EIP-8483: note block access list items added by the dequeue](https://github.com/ethereum/EIPs/commit/c589aaac4f1efe01237401e7e0be517eda256ce3) - 2026-12-12
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

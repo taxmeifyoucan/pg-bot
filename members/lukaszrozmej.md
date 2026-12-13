@@ -1481,6 +1481,7 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Review] [Review on: perf(keccak): keep the AVX2 4-way state in an aligned stack buffer](https://github.com/NethermindEth/nethermind/pull/16868#pullrequestreview-6310148713) - 2026-12-12
 * [Pull Request] [perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869) - 2026-12-11
 * [Review] [Review on: perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869#pullrequestreview-6308777648) - 2026-12-12
+* [Pull Request] [perf(zkevm): sender hints and native SSZ merkleization for the Airbender SSZ guest](https://github.com/NethermindEth/nethermind/pull/16935) - 2026-12-13
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

@@ -298,6 +298,10 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [rpc/jsonrpc: give the head cache fills their own read transaction](https://github.com/erigontech/erigon/pull/27763) - 2026-12-11
 * [Pull Request] [db/rawdb, execution/types, rpc/jsonrpc: derive the bloom of cached block receipts on demand](https://github.com/erigontech/erigon/pull/27774) - 2026-12-12
 * [Commit] [.github/workflows: bump rpc-tests to v2.42.7 (#27758)](https://github.com/erigontech/erigon/commit/b34960c0e7295cee0adaf80761febe77b8710850) - 2026-12-11
+* [Review] [Review on: rpc/jsonrpc: test the EIP-7825 check in eth_simulateV1 with a used-up gas cap](https://github.com/erigontech/erigon/pull/27773#pullrequestreview-6319036076) - 2026-12-13
+* [Pull Request] [[r3.9] execution/vm, execution/tracing: run masked opcode hooks on the fast path](https://github.com/erigontech/erigon/pull/27796) - 2026-12-13
+* [Pull Request] [execution/vm, execution/tracing: run masked opcode hooks on the fast path](https://github.com/erigontech/erigon/pull/27783) - 2026-12-12
+* [Commit] [execution/vm, execution/tracing: run masked opcode hooks on the fast path (#27783)](https://github.com/erigontech/erigon/commit/629c226fea1547a26a76ea5b0315edbe65bdc98f) - 2026-12-13
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

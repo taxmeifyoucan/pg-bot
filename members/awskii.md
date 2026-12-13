@@ -1074,6 +1074,9 @@ Team: Erigon
 * [Review] [Review on: execution/vm: faster MODEXP inversions modulo secp256k1, P-256, BLS12-381 and BN254 primes](https://github.com/erigontech/erigon/pull/27724#pullrequestreview-6312415955) - 2026-12-12
 * [Review] [Review on: execution/vm: faster EXP for powers of two and even bases that wrap to zero](https://github.com/erigontech/erigon/pull/27723#pullrequestreview-6312411019) - 2026-12-12
 * [Review] [Review on: db/state, rpc/jsonrpc: eth_simulateV1 marks storage removal in memory](https://github.com/erigontech/erigon/pull/27684#pullrequestreview-6312397538) - 2026-12-12
+* [Review] [Review on: cl/phase1: use the shared shuffle cache only where its key fixes the shuffle](https://github.com/erigontech/erigon/pull/27713#pullrequestreview-6318549200) - 2026-12-13
+* [Pull Request] [commitment/v2: remove unused deferred update method](https://github.com/erigontech/erigon/pull/27794) - 2026-12-13
+* [Issue] [cl/crypto/pq: build the leanVM archive from source in CI](https://github.com/erigontech/erigon/issues/27793) - 2026-12-13
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

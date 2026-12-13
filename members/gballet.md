@@ -41,6 +41,7 @@ Team: [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum/pulls?q=is%
 * [Commit] [internal/memlimit, metrics: fix FreeBSD tests after v1.17.11 release (#36312)](https://github.com/ethereum/go-ethereum/commit/e0b7db153829b36517929ffea3f334bf8a369ecb) - 2026-12-04
 * [Pull Request] [cmd/fetchpayload: accept RLP-encoded witness headers](https://github.com/ethereum/go-ethereum/pull/36352) - 2026-12-07
 * [Commit] [core/state: size the access list for the addresses Prepare adds (#36320)](https://github.com/ethereum/go-ethereum/commit/3ffef733ca1a5135d2de461a14e177373a4b7af4) - 2026-12-10
+* [Review] [Review on: accounts/scwallet: write the pairing file with 0600 permissions](https://github.com/ethereum/go-ethereum/pull/36383#pullrequestreview-6315779010) - 2026-12-12
 ## Q3 2026
 
 

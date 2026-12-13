@@ -339,6 +339,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(heze): decode EIP-8483 PQ data as 72 and 36 bytes](https://github.com/ethpandaops/xatu/pull/1150) - 2026-12-10
 * [Commit] [Merge pull request #1153 from ethpandaops/gossipsub-operation-events](https://github.com/ethpandaops/xatu/commit/6f3911ec5aa8ce0674e7bb5f181a61534c187cba) - 2026-12-11
 * [Pull Request] [Merge master into release/pq-devnet-3](https://github.com/ethpandaops/xatu/pull/1155) - 2026-12-11
+* [Pull Request] [test(sentry): check WAP acceleration records against the reference checker's verdicts](https://github.com/ethpandaops/xatu/pull/1159) - 2026-12-13
+* [Pull Request] [fix(cannon): decode EIP-8298 code hash changes in block access lists](https://github.com/ethpandaops/xatu/pull/1157) - 2026-12-13
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -664,6 +666,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(post-quantum): bunker mode page (#587)](https://github.com/ethpandaops/lab/commit/2d8fe56e236c3444b6457b81bbbb1ce3735285a4) - 2026-12-10
 * [Pull Request] [fix(navigation): keep a ScrollAnchor's offset when the browser scrolls to it](https://github.com/ethpandaops/lab/pull/593) - 2026-12-11
 * [Commit] [fix(navigation): keep a ScrollAnchor's offset when the browser scrolls to it (#593)](https://github.com/ethpandaops/lab/commit/8012de95003c15d475b70641148c01fe65eeef1e) - 2026-12-11
+* [Pull Request] [feat(post-quantum): Bunker Mode idle exposed keys and who signs again; paginate every table that grew in place](https://github.com/ethpandaops/lab/pull/595) - 2026-12-13
+* [Commit] [feat(post-quantum): Bunker Mode idle exposed keys and who signs again; paginate every table that grew in place (#595)](https://github.com/ethpandaops/lab/commit/7fb55ae45b3c69bf77f5366a36c6d669559b68af) - 2026-12-13
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

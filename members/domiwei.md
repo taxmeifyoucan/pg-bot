@@ -581,6 +581,10 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl: ban peers that serve peer-invalid execution payload envelopes](https://github.com/erigontech/erigon/pull/27696#pullrequestreview-6312769044) - 2026-12-12
 * [Review] [Review on: cl/phase1/stages: check a child's proposer signature before fetching its parent's envelope](https://github.com/erigontech/erigon/pull/27722#pullrequestreview-6312650711) - 2026-12-12
 * [Commit] [cl/cltypes/solid, cl/phase1/core/state/raw, cl/transition: write epoch rewards to the balances one chunk at a time (#27754)](https://github.com/erigontech/erigon/commit/9d16f7791e0fb6bb55fdee2fb38616d7ad2fc330) - 2026-12-12
+* [Review] [Review on: cl/cltypes/solid: cache element roots of the PQ registration lists](https://github.com/erigontech/erigon/pull/27718#pullrequestreview-6319410076) - 2026-12-13
+* [Pull Request] [cl/p2p, cl/sentinel, cl/beacon/handler: refuse validator duties while most peers are an epoch ahead](https://github.com/erigontech/erigon/pull/27797) - 2026-12-13
+* [Review] [Review on: cl/phase1/forkchoice: store latest messages in 40-byte compact entries](https://github.com/erigontech/erigon/pull/27755#pullrequestreview-6315397899) - 2026-12-12
+* [Commit] [cl/phase1/forkchoice: store latest messages in 40-byte compact entries (#27755)](https://github.com/erigontech/erigon/commit/7e0a73464e34963277ac6fc1feffb7344bd1c1f3) - 2026-12-12
 ## Q3 2026
 
 

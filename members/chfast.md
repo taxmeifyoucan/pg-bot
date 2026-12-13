@@ -171,6 +171,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [execution/state: publish no storage origin for a contract the tx created](https://github.com/erigontech/erigon/pull/26823) - 2026-12-03
 * [Commit] [execution/state: publish no storage origin for a contract the tx created (#26823)](https://github.com/erigontech/erigon/commit/0094f11822774b23ed51270021d486f30f291134) - 2026-12-03
 * [Commit] [execution/state: re-version an equal balance write with another status (#26784)](https://github.com/erigontech/erigon/commit/4c9a24eec7773c05d50bee306ed653eec1b64b24) - 2026-12-06
+* [Pull Request] [ci: build with GCC 14 or newer on Linux](https://github.com/erigontech/erigon/pull/27194) - 2026-12-13
+* [Commit] [ci: build with GCC 14 or newer on Linux (#27194)](https://github.com/erigontech/erigon/commit/e616a968a16378a6aff13aea20e93ea2e0d8ea6e) - 2026-12-13
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8037: add Gary Rong as co-author](https://github.com/ethereum/EIPs/commit/5d012887e611d295d800a2031f6af9119f4f0737) - 2026-10-02
 * [Commit] [Update EIP-8037: add Spencer Taylor-Brown as co-author](https://github.com/ethereum/EIPs/commit/eb9f828d6d80800c9823b34d47b0c8e46e06c463) - 2026-10-02

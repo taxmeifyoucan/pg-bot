@@ -1741,6 +1741,20 @@ Team: Erigon
 * [Commit] [go.mod: bump afero and gopsutil (#27731)](https://github.com/erigontech/erigon/commit/88ca7ca797448de1fdcc1443a77133101bd14bb2) - 2026-12-11
 * [Commit] [node/app, execution/execmodule: use upstream github.com/gammazero/workerpool (#27734)](https://github.com/erigontech/erigon/commit/63445b2f9f335cdcf7ff0b60a92937bdb6563347) - 2026-12-11
 * [Commit] [common/bitutil: delete unused ANDBytes, ORBytes, CompressBytes and DecompressBytes (#27735)](https://github.com/erigontech/erigon/commit/3842c6266caa7a1f9c9c3a12503ad3815061d77c) - 2026-12-11
+* [Review] [Review on: execution/vm, execution/tracing: run masked opcode hooks on the fast path](https://github.com/erigontech/erigon/pull/27783#pullrequestreview-6317791317) - 2026-12-13
+* [Review] [Review on: [r3.9] rpc/jsonrpc, rpc/ethapi: serve the head block of eth_getBlockByNumber already encoded](https://github.com/erigontech/erigon/pull/27781#pullrequestreview-6317782774) - 2026-12-13
+* [Review] [Review on: rpc/jsonrpc: zero the blob base fee in eth_simulateV1 without validation](https://github.com/erigontech/erigon/pull/27238#pullrequestreview-6318070450) - 2026-12-13
+* [Pull Request] [cl, execution/types: read blob hashes without decoding the txn](https://github.com/erigontech/erigon/pull/27736) - 2026-12-13
+* [Review] [Review on: cl, execution/types: read blob hashes without decoding the txn](https://github.com/erigontech/erigon/pull/27736#pullrequestreview-6313570186) - 2026-12-12
+* [Pull Request] [rpc/jsonrpc: bound the memory of one eth_simulateV1 request](https://github.com/erigontech/erigon/pull/27790) - 2026-12-13
+* [Pull Request] [ci: run the recorded RPC tests with the 50M gas cap they were recorded with](https://github.com/erigontech/erigon/pull/27792) - 2026-12-13
+* [Pull Request] [[r3.9] rpc/jsonrpc, db/state: bound the memory of eth_simulateV1 storage removals (#27681, #27684, #27790)](https://github.com/erigontech/erigon/pull/27791) - 2026-12-13
+* [Review] [Review on: common/crypto/leansphincs, execution: follow the EIP-8141 leanSPHINCS verifier of EIPs#12912](https://github.com/erigontech/erigon/pull/27764#pullrequestreview-6317986077) - 2026-12-13
+* [Review] [Review on: [r3.9] db/downloader, common/dbg: build hybrid snapshot torrents by default](https://github.com/erigontech/erigon/pull/27767#pullrequestreview-6313567421) - 2026-12-12
+* [Commit] [cl, execution/types: read blob hashes without decoding the txn (#27736)](https://github.com/erigontech/erigon/commit/71d9992152c6e1eaffd3672dd9ece6e33e26b7fe) - 2026-12-13
+* [Commit] [execution/vm: faster EXP for power-of-two and even bases (#27723)](https://github.com/erigontech/erigon/commit/bf4afbe442738dea9e7cad4c5bb373265a6bf189) - 2026-12-13
+* [Commit] [execution/vm: faster MODEXP inversion modulo common curve primes (#27724)](https://github.com/erigontech/erigon/commit/4ec2f847f93292856c11dc3ffe79e24ecb49cd13) - 2026-12-13
+* [Commit] [db/state, rpc/jsonrpc: eth_simulateV1 marks storage removal in memory (#27684)](https://github.com/erigontech/erigon/commit/e3cacb24ca780af5186880adde2a41c35152324f) - 2026-12-13
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

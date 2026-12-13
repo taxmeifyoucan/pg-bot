@@ -803,6 +803,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Add ssz_limit suite to ssz_static tests (#5979)](https://github.com/ethereum/consensus-specs/commit/d5c3ad13e788b976e54d2ffb7b15e43f165f845f) - 2026-12-10
 * [Pull Request] [Move EIP-8148 to Heze](https://github.com/ethereum/consensus-specs/pull/5988) - 2026-12-11
 * [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6300325188) - 2026-12-11
+* [Pull Request] [Record the slot of the latest write in PQ registrations](https://github.com/ethereum/consensus-specs/pull/5990) - 2026-12-12
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

@@ -123,6 +123,9 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6289364454) - 2026-12-10
 * [Review] [Review on: feat(specs,tests): EIP-8141 - update leanSPHINCS parameters](https://github.com/ethereum/execution-specs/pull/4175#pullrequestreview-6302821277) - 2026-12-11
 * [Pull Request] [feat(tests): EIP-8141 - System address as sender tests](https://github.com/ethereum/execution-specs/pull/4176) - 2026-12-11
+* [Review] [Review on: fix(test-client-clis): map Reth frame validation errors](https://github.com/ethereum/execution-specs/pull/4180#pullrequestreview-6314190585) - 2026-12-12
+* [Pull Request] [chore(ci): Add Reth to outside contributor gate bypass list](https://github.com/ethereum/execution-specs/pull/4182) - 2026-12-12
+* [Commit] [chore(ci): extend outside contributor gate bypass list (#4182)](https://github.com/ethereum/execution-specs/commit/94b194e04b2913cc18bff8ad9ce2837a82c9d762) - 2026-12-12
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building](https://github.com/ethereum/hive/pull/1610#pullrequestreview-5435808997) - 2026-10-06
 

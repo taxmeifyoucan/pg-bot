@@ -907,6 +907,10 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(sync): reject committed blocks with invalid wide legacy signatures (#16781)](https://github.com/NethermindEth/nethermind/commit/79111da2cf341ab52cf47dc6c266d9a5638b0ec3) - 2026-12-11
 * [Commit] [fix: resolve resources next to the executable when started through a link (#16811)](https://github.com/NethermindEth/nethermind/commit/3224de966b78edb4cf3dbd11510158d71856b46d) - 2026-12-10
 * [Commit] [fix(merge): consume the parent removal wait in MergeBlockDownloader (#16859)](https://github.com/NethermindEth/nethermind/commit/2bdae41b0ac68985e4784d9e45460ff9da321b2f) - 2026-12-11
+* [Pull Request] [fix(sync): find the synced state when verification outlasts the state lookback](https://github.com/NethermindEth/nethermind/pull/16933) - 2026-12-12
+* [Review] [Review on: fix(sync): find the synced state when verification outlasts the state lookback](https://github.com/NethermindEth/nethermind/pull/16933#pullrequestreview-6315952537) - 2026-12-12
+* [Commit] [fix(sync): find the synced state when verification outlasts the state lookback (#16933)](https://github.com/NethermindEth/nethermind/commit/f45ac407415c7e241aebe893b8ee82d58ecd0e29) - 2026-12-13
+* [Commit] [fix(db): include RocksDB error message in fatal DB warnings (#16833)](https://github.com/NethermindEth/nethermind/commit/9c2da8cc7b5e9546028829360d3bc2e0385cb5dc) - 2026-12-12
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

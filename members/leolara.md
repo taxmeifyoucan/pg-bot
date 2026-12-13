@@ -6,6 +6,11 @@ Github: [@leolara](https://github.com/leolara)
 
 ## Contributions
 
+## Q4 2026
+
+
+[protocolguild/documentation](https://github.com/protocolguild/documentation)
+* [Pull Request] [Remove Leo Lara](https://github.com/protocolguild/documentation/pull/591) - 2026-12-13
 ## Q3 2026
 
 

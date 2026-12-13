@@ -456,6 +456,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Report EIP-8037 gas fields in debug_trace* callTracer and opcode tracer](https://github.com/besu-eth/besu/pull/12201#pullrequestreview-6309439918) - 2026-12-12
 * [Review] [Review on: Lift the execution gas cap in eth_call, debug_traceCall and trace_call](https://github.com/besu-eth/besu/pull/12252#pullrequestreview-6309353742) - 2026-12-12
 * [Review] [Review on: Raise the default rpc-gas-cap to 200M](https://github.com/besu-eth/besu/pull/12251#pullrequestreview-6309292702) - 2026-12-12
+* [Review] [Review on: EIP-8141: Map PROOF frame rejections in the engine-test exception map](https://github.com/besu-eth/besu/pull/12268#pullrequestreview-6318563758) - 2026-12-13
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

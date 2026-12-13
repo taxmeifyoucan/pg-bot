@@ -50,6 +50,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [feat(otlp): accept PQ measurement wire 0.6](https://github.com/ethpandaops/xatu/pull/1068) - 2026-12-04
 * [Pull Request] [feat(otlp): ingest protocol and per-object bandwidth accounting](https://github.com/ethpandaops/xatu/pull/1101) - 2026-12-06
 * [Pull Request] [feat(otlp): ingest sampled PTC and attestation timing profiles](https://github.com/ethpandaops/xatu/pull/1130) - 2026-12-08
+* [Pull Request] [feat(otlp): ingest WAP covering-proof acceleration telemetry](https://github.com/ethpandaops/xatu/pull/1158) - 2026-12-13
+* [Pull Request] [feat(otlp): ingest WAP request and suppression measurements](https://github.com/ethpandaops/xatu/pull/1156) - 2026-12-13
 ## Q3 2026
 
 

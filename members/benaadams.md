@@ -740,6 +740,22 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: refactor(sync): remove the unused max header number from GetNextHeaders](https://github.com/NethermindEth/nethermind/pull/16836#pullrequestreview-6292645000) - 2026-12-11
 * [Review] [Review on: refactor(beaconchain): split the pools' memory-only mode behind interfaces](https://github.com/NethermindEth/nethermind/pull/16843#pullrequestreview-6296200934) - 2026-12-11
 * [Review] [Review on: fix(merge): answer early newPayload limit rejections with a null latest valid hash](https://github.com/NethermindEth/nethermind/pull/16799#pullrequestreview-6292644445) - 2026-12-11
+* [Review] [Review on: fix(flat): store contract-scoped commitments for shallow storage tries](https://github.com/NethermindEth/nethermind/pull/16926#pullrequestreview-6314693223) - 2026-12-12
+* [Review] [Review on: fix(state): withdraw stale cached levels after a delete or update lands](https://github.com/NethermindEth/nethermind/pull/16848#pullrequestreview-6318674132) - 2026-12-13
+* [Review] [Review on: fix(consensus): bound authority header timestamps against the local clock](https://github.com/NethermindEth/nethermind/pull/16918#pullrequestreview-6314460885) - 2026-12-12
+* [Review] [Review on: perf(rpc): keep pooled timeout sources off the timer queue on rent and return](https://github.com/NethermindEth/nethermind/pull/16855#pullrequestreview-6318859717) - 2026-12-13
+* [Review] [Review on: fix(evm): report blob fee overflow only when the fee exceeds 256 bits](https://github.com/NethermindEth/nethermind/pull/16853#pullrequestreview-6318859586) - 2026-12-13
+* [Review] [Review on: fix(history): persist the delete pointer found on the first load](https://github.com/NethermindEth/nethermind/pull/16840#pullrequestreview-6318859461) - 2026-12-13
+* [Review] [Review on: feat(tracing): report EIP-8037 state gas in Parity traces](https://github.com/NethermindEth/nethermind/pull/16757#pullrequestreview-6318858003) - 2026-12-13
+* [Review] [Review on: fix(beaconchain): serve a custom network's deposit contract and spec values](https://github.com/NethermindEth/nethermind/pull/16574#pullrequestreview-6318857833) - 2026-12-13
+* [Review] [Review on: fix(aura): Wait for the local step before importing blocks](https://github.com/NethermindEth/nethermind/pull/16927#pullrequestreview-6314696391) - 2026-12-12
+* [Review] [Review on: fix(flat): keep proof coverage across large capture rounds](https://github.com/NethermindEth/nethermind/pull/16922#pullrequestreview-6314693411) - 2026-12-12
+* [Review] [Review on: fix(sync): verify unresolved snap children before stitching boundaries](https://github.com/NethermindEth/nethermind/pull/16912#pullrequestreview-6314459763) - 2026-12-12
+* [Review] [Review on: fix(sync): find the synced state when verification outlasts the state lookback](https://github.com/NethermindEth/nethermind/pull/16933#pullrequestreview-6317977844) - 2026-12-13
+* [Review] [Review on: fix(xdc): align TC, extra data and pre-1559 base fee validation with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/16856#pullrequestreview-6317980901) - 2026-12-13
+* [Review] [Review on: fix(aura): recalculate finality on a sibling branch](https://github.com/NethermindEth/nethermind/pull/16923#pullrequestreview-6314693318) - 2026-12-12
+* [Review] [Review on: fix(producer): select complete blob nonce chains within the block limit](https://github.com/NethermindEth/nethermind/pull/16913#pullrequestreview-6314450000) - 2026-12-12
+* [Review] [Review on: fix(xdc): align vote, timeout and seal signature checks with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/16858#pullrequestreview-6317974715) - 2026-12-13
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

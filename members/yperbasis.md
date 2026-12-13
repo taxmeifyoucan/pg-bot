@@ -616,6 +616,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Issue] [db/snapshots: handle repeated canonical transaction hashes during indexing](https://github.com/erigontech/erigon/issues/27777) - 2026-12-12
 * [Issue] [execution/p2p: an incomplete BAL batch holds downloaded bodies for up to BALsBatchFetchTimeout](https://github.com/erigontech/erigon/issues/27761) - 2026-12-11
 * [Commit] [execution: check blob gas in headers and cache rejections for forkchoice retries (#27204)](https://github.com/erigontech/erigon/commit/238f9dba14cf5909be8e1406ccf2a93428d71e88) - 2026-12-11
+* [Review] [Review on: txpool: verify remote sidecars before reporting duplicates](https://github.com/erigontech/erigon/pull/26892#pullrequestreview-6313186971) - 2026-12-12
+* [Issue] [db/state: pruning can delete receipt rows after an interrupted first snapshot build](https://github.com/erigontech/erigon/issues/27782) - 2026-12-12
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 
