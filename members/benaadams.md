@@ -756,6 +756,8 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(aura): recalculate finality on a sibling branch](https://github.com/NethermindEth/nethermind/pull/16923#pullrequestreview-6314693318) - 2026-12-12
 * [Review] [Review on: fix(producer): select complete blob nonce chains within the block limit](https://github.com/NethermindEth/nethermind/pull/16913#pullrequestreview-6314450000) - 2026-12-12
 * [Review] [Review on: fix(xdc): align vote, timeout and seal signature checks with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/16858#pullrequestreview-6317974715) - 2026-12-13
+* [Review] [Review on: fix(xdc): anchor previous penalties on the validated block and read candidates from storage](https://github.com/NethermindEth/nethermind/pull/16939#pullrequestreview-6320079179) - 2026-12-13
+* [Review] [Review on: perf(zkevm): native state and storage tries and the handler cache on ZisK](https://github.com/NethermindEth/nethermind/pull/16772#pullrequestreview-6320079153) - 2026-12-13
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

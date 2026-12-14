@@ -302,6 +302,11 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [[r3.9] execution/vm, execution/tracing: run masked opcode hooks on the fast path](https://github.com/erigontech/erigon/pull/27796) - 2026-12-13
 * [Pull Request] [execution/vm, execution/tracing: run masked opcode hooks on the fast path](https://github.com/erigontech/erigon/pull/27783) - 2026-12-12
 * [Commit] [execution/vm, execution/tracing: run masked opcode hooks on the fast path (#27783)](https://github.com/erigontech/erigon/commit/629c226fea1547a26a76ea5b0315edbe65bdc98f) - 2026-12-13
+* [Pull Request] [node/eth, cmd/rpcdaemon/cli, execution/engineapi: open the Engine API port before the RPC port](https://github.com/erigontech/erigon/pull/27802) - 2026-12-13
+* [Commit] [rpc/jsonrpc: hash a block's txns in one batch for ots_getBlockTransactions (#27533)](https://github.com/erigontech/erigon/commit/fb772b611d7d7c84e90ccb1d6e3441dcf4375495) - 2026-12-14
+* [Commit] [execution/tracing, execution/vm: speed up the struct logger per step (#27743)](https://github.com/erigontech/erigon/commit/502bb7cae9e648d7f4db623e093aa5937c26cdde) - 2026-12-14
+* [Commit] [execution/tracing, rpc/jsonrpc: keep slots of excluded addresses when seeding the access list (#27803)](https://github.com/erigontech/erigon/commit/d74c1b232aba99ae1caf80a050d170731e16269f) - 2026-12-14
+* [Commit] [QA: disable debug_traceBlockByNumber/test_24 in RPC Integration Tests Latest (#27809)](https://github.com/erigontech/erigon/commit/63513726810b155dfd5b31a2b7e357856da65081) - 2026-12-14
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

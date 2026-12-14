@@ -66,6 +66,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aah
 * [Pull Request] [Record RocksDB latency metrics in histograms](https://github.com/besu-eth/besu/pull/12272) - 2026-12-11
 * [Review] [Review on: Give the Engine API its own Vert.x instance and worker pool](https://github.com/besu-eth/besu/pull/11764#pullrequestreview-6301871029) - 2026-12-11
 * [Review] [Review on: Skip executing blocks built by this node in engine_newPayload](https://github.com/besu-eth/besu/pull/11767#pullrequestreview-6299540188) - 2026-12-11
+* [Review] [Review on: Raise the cross-block trie node cache to 3M entries](https://github.com/besu-eth/besu/pull/12260#pullrequestreview-6328327803) - 2026-12-14
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558) - 2026-10-05
 * [Review] [Review on: Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557#pullrequestreview-5410980411) - 2026-10-05

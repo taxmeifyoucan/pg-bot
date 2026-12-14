@@ -371,6 +371,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939#pullrequestreview-6290307762) - 2026-12-10
 * [Commit] [Resolve votes for pre-Gloas blocks to the base node (#11803)](https://github.com/Consensys-Incorporated/teku/commit/b4f1df09f7911bc7d6181c4ce4cace9209c77b59) - 2026-12-11
 * [Review] [Review on: Reserve database identifiers for the split state diff layout](https://github.com/Consensys-Incorporated/teku/pull/11965#pullrequestreview-6319160693) - 2026-12-13
+* [Review] [Review on: Reject slashing protection imports from another network](https://github.com/Consensys-Incorporated/teku/pull/11930#pullrequestreview-6324203675) - 2026-12-14
+* [Review] [Review on: Retrieve blobs from archive when archive is enabled](https://github.com/Consensys-Incorporated/teku/pull/11973#pullrequestreview-6324457242) - 2026-12-14
+* [Pull Request] [Skip state regeneration for payload attributes when not our proposer](https://github.com/Consensys-Incorporated/teku/pull/11971) - 2026-12-14
+* [Review] [Review on: Give the Gloas-upgraded state its own validator caches](https://github.com/Consensys-Incorporated/teku/pull/11969#pullrequestreview-6322865874) - 2026-12-13
+* [Review] [Review on: Reserve database identifiers for the split state diff layout](https://github.com/Consensys-Incorporated/teku/pull/11965#pullrequestreview-6322009493) - 2026-12-13
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

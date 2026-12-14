@@ -674,6 +674,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Renumber TXPARAM state gas left to 0x0B and the EIP-8250 fields to 0x0C-0x0F](https://github.com/NethermindEth/nethermind/pull/16732) - 2026-12-07
 * [Review] [Review on: fix(erae): find receipts and total difficulty by entry type in the index](https://github.com/NethermindEth/nethermind/pull/16608#pullrequestreview-6276373180) - 2026-12-10
 * [Commit] [fix(network): accept an empty eth/70 receipts continuation as no data (#16636)](https://github.com/NethermindEth/nethermind/commit/b6e6604a712200c53cb1c1a7399e0e366fbd1184) - 2026-12-09
+* [Commit] [Snap sync: accept an account range proof of absence (#16630)](https://github.com/NethermindEth/nethermind/commit/3a2356c37efed78cc7016a93407c6e3578ae5bd2) - 2026-12-14
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 
@@ -757,6 +758,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Keep each validator's latest record when pruning slashing protection](https://github.com/grandinetech/grandine/commit/bdf0c98b60bc7c98399838b8f7c36d16c45c5daf) - 2026-12-10
 * [Commit] [Leave out slashings of validators already slashed in the same block](https://github.com/grandinetech/grandine/commit/3276d36f6be64361197d3bc192b7632944231eeb) - 2026-12-10
 * [Commit] [Check the genesis block root during back-sync](https://github.com/grandinetech/grandine/commit/a1901b7edc7d651dbf55f946f099b262d4814e56) - 2026-12-11
+* [Commit] [Keep the 32-bit counter for internal files and check the keystore pubkey](https://github.com/grandinetech/grandine/commit/9c7e6745b12d7db8034fc6a2ec7977bf87df3b9a) - 2026-12-14
+* [Commit] [Use a 128-bit counter for keystore AES-128-CTR](https://github.com/grandinetech/grandine/commit/ae4f71244507f5459028df8bc37565786f16befe) - 2026-12-14
+* [Commit] [End by-range requests at the last slot instead of failing on overflow](https://github.com/grandinetech/grandine/commit/c14d3c35748a6da24b96a0d02a1bec81d71d479f) - 2026-12-14
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 
@@ -968,6 +972,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: Reject nonzero attestation data index before the block lookup](https://github.com/OffchainLabs/prysm/pull/17974#pullrequestreview-6242659580) - 2026-12-08
 * [Commit] [Compute block rewards on the parent's post-state (#17967)](https://github.com/OffchainLabs/prysm/commit/500a96304fb65f5e6e9be32502d50d35311cc6bd) - 2026-12-08
 * [Commit] [Update keystorev4 so keystore passwords keep combining marks (#17969)](https://github.com/OffchainLabs/prysm/commit/867bef4dd1acac35ee6ca8b8add66af4ee4b58e4) - 2026-12-08
+* [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6329483536) - 2026-12-14
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
@@ -1050,6 +1055,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Apply the GRAFT flood penalty within graftFloodThreshold of the PRUNE](https://github.com/libp2p/jvm-libp2p/pull/556) - 2026-12-03
 * [Pull Request] [Accept yamux frames that carry several flags](https://github.com/libp2p/jvm-libp2p/pull/555) - 2026-12-03
 
+* [Commit] [Keep the yamux send window an unsigned 32-bit quantity (#558)](https://github.com/libp2p/jvm-libp2p/commit/110b83a69af1f52a834bf8f90b0ad0394525066f) - 2026-12-14
+* [Commit] [Accept yamux frames that carry several flags (#555)](https://github.com/libp2p/jvm-libp2p/commit/f0f990824c8c8b225a4465f08c1d19ebeba5b73e) - 2026-12-14
+* [Commit] [Apply the GRAFT flood penalty within graftFloodThreshold of the PRUNE (#556)](https://github.com/libp2p/jvm-libp2p/commit/8d3717489e6b4ff76925a300c64bb2232f6796a6) - 2026-12-14
+* [Commit] [Drop the previous IP of a reconnecting peer from the P6 colocation set (#557)](https://github.com/libp2p/jvm-libp2p/commit/07c26150495387ab49fdd83d14cade9823efd577) - 2026-12-14
 [crate-crypto/rust-eth-kzg](https://github.com/crate-crypto/rust-eth-kzg)
 * [Pull Request] [fix: truncate the recovered polynomial like the spec](https://github.com/crate-crypto/rust-eth-kzg/pull/436) - 2026-12-03
 

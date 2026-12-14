@@ -224,6 +224,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Issue] [Audit fatal exit paths that can block a worker needed by shutdown hooks](https://github.com/Consensys-Incorporated/teku/issues/11962) - 2026-12-11
 * [Issue] [Escalate OOM errors caught by the storage update retry loop](https://github.com/Consensys-Incorporated/teku/issues/11961) - 2026-12-11
 * [Commit] [Stop the node on terminal async storage update failures (#11960)](https://github.com/Consensys-Incorporated/teku/commit/dab62cc9011281ff1ec4b689d379a65efcdb8af1) - 2026-12-11
+* [Review] [Review on: Update jvm-libp2p to 1.4.1](https://github.com/Consensys-Incorporated/teku/pull/11974#pullrequestreview-6329203237) - 2026-12-14
+* [Pull Request] [Add the beacon state adapter for the state diff engine](https://github.com/Consensys-Incorporated/teku/pull/11975) - 2026-12-14
+* [Review] [Review on: Reserve database identifiers for the split state diff layout](https://github.com/Consensys-Incorporated/teku/pull/11965#pullrequestreview-6321390320) - 2026-12-13
+* [Commit] [Reserve database identifiers for the split state diff layout (#11965)](https://github.com/Consensys-Incorporated/teku/commit/fb9cadf662a8f8a65363c45127bf27375ba8fe45) - 2026-12-13
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 
@@ -252,6 +256,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Pull Request] [Log remote-triggered QUIC failures at debug instead of error](https://github.com/libp2p/jvm-libp2p/pull/550) - 2026-12-10
 * [Commit] [Gossip score: keep topic params and caches when equal params are set (#560)](https://github.com/libp2p/jvm-libp2p/commit/0048b3f55b4f9db64bb5d8ad6c8146f880695f6a) - 2026-12-10
 * [Commit] [Log remote-triggered QUIC failures at debug instead of error (#550)](https://github.com/libp2p/jvm-libp2p/commit/cfe43ecc442cf34277148ff54a7dc1bc093ebfef) - 2026-12-10
+* [Review] [Review on: Release 1.4.1](https://github.com/libp2p/jvm-libp2p/pull/575#pullrequestreview-6328983070) - 2026-12-14
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Read longs and ints in ArrayWrappingBytes through VarHandles](https://github.com/Consensys-Incorporated/tuweni/pull/78) - 2026-11-05
 

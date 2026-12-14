@@ -22,6 +22,9 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Commit] [Update EIP-8483: warn against reusing leaf 0 for proofs of possession](https://github.com/ethereum/EIPs/commit/15e76462f860307c5386af18aa963727bb6e893e) - 2026-12-10
 * [Review] [Review on: Update EIP-8483: note block access list items added by the dequeue](https://github.com/ethereum/EIPs/pull/12910#pullrequestreview-6306453210) - 2026-12-11
 * [Review] [Review on: Update EIP-8483: note block access list items added by the dequeue](https://github.com/ethereum/EIPs/pull/12910#pullrequestreview-6313034938) - 2026-12-12
+* [Review] [Review on: Update EIP-8483: charge a constant registration fee](https://github.com/ethereum/EIPs/pull/12906#pullrequestreview-6319609160) - 2026-12-13
+* [Pull Request] [Update EIP-8483: accept proofs of possession at any leaf](https://github.com/ethereum/EIPs/pull/12923) - 2026-12-13
+* [Commit] [Update EIP-8483: accept proofs of possession at any leaf](https://github.com/ethereum/EIPs/commit/c0a4ab4c1b25230ed5325e41b2d664dbd8296d38) - 2026-12-13
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03
@@ -62,6 +65,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Issue] [Implement EIP-8483 (Post-Quantum Material Registration)](https://github.com/ethereum/execution-specs/issues/4083) - 2026-11-26
 * [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6268626502) - 2026-12-09
 * [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6283289941) - 2026-12-10
+* [Pull Request] [feat(spec-specs,test-forks,test-types,tests): update EIP-8483 to constant fee and any-leaf proofs](https://github.com/ethereum/execution-specs/pull/4183) - 2026-12-13
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add GET /payloads/{payloadId}/witness to REST + SSZ proposal](https://github.com/ethereum/execution-apis/pull/917) - 2026-10-05
 
@@ -137,6 +141,9 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Pull Request] [fix: update ere-guests to v0.20.2](https://github.com/eth-act/zkboost/pull/107) - 2026-11-28
 * [Review] [Review on: fix: update ere-guests to v0.20.2](https://github.com/eth-act/zkboost/pull/107#pullrequestreview-6098912738) - 2026-11-28
 * [Commit] [fix: update ere-guests to v0.20.2 (#107)](https://github.com/eth-act/zkboost/commit/f49de58709f4305d13a5b96b162664708096a704) - 2026-11-29
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Update XMSS leaf notes for EIP-8483 proofs of possession](https://github.com/ethereum/consensus-specs/pull/5995) - 2026-12-13
 ## Q3 2026
 
 

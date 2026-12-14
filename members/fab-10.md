@@ -177,6 +177,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Pull Request] [Keep a replacement that fails the promotion filter out of the prioritized layer](https://github.com/besu-eth/besu/pull/12253) - 2026-12-10
 * [Review] [Review on: EIP-8070: Keep a blob transaction out of block building until its blobs are held](https://github.com/besu-eth/besu/pull/12106#pullrequestreview-6284349959) - 2026-12-10
 * [Review] [Review on: EIP-8151: Add account-code restricted ecrecover to Bogota](https://github.com/besu-eth/besu/pull/12223#pullrequestreview-6301069313) - 2026-12-11
+* [Pull Request] [Close the pre-execution system calls with a transaction boundary](https://github.com/besu-eth/besu/pull/12281) - 2026-12-13
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

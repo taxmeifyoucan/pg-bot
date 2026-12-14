@@ -103,6 +103,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Review] [Review on: nim leanSPHINCS](https://github.com/status-im/nimbus-eth1/pull/5272#pullrequestreview-6279557077) - 2026-12-10
 * [Pull Request] [EIP-8141 - price every encoded frame byte at the floor](https://github.com/status-im/nimbus-eth1/pull/5301) - 2026-12-11
 * [Pull Request] [Add EEST engine reorg test](https://github.com/status-im/nimbus-eth1/pull/5315) - 2026-12-12
+* [Commit] [Add EEST engine reorg test (#5315)](https://github.com/status-im/nimbus-eth1/commit/a6ebd0b888fa22767126a3b283723f916e34c411) - 2026-12-14
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

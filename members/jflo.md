@@ -148,6 +148,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: EIP-8141: Map PROOF frame rejections in the engine-test exception map](https://github.com/besu-eth/besu/pull/12268#pullrequestreview-6301816337) - 2026-12-11
 * [Review] [Review on: EIP-8151: Add account-code restricted ecrecover to Bogota](https://github.com/besu-eth/besu/pull/12223#pullrequestreview-6300581397) - 2026-12-11
 * [Pull Request] [EIP-8483: Move the validator predeploy to the tests-hegota-devnet address](https://github.com/besu-eth/besu/pull/12267) - 2026-12-11
+* [Review] [Review on: Close the pre-execution system calls with a transaction boundary](https://github.com/besu-eth/besu/pull/12281#pullrequestreview-6322225981) - 2026-12-13
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

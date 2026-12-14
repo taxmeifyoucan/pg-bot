@@ -218,6 +218,13 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix: always process head change when fork choice selects a new head](https://github.com/ChainSafe/lodestar/pull/11094) - 2026-12-11
 * [Commit] [fix: always process head change when fork choice selects a new head (#11094)](https://github.com/ChainSafe/lodestar/commit/be51d30b9f4084aab1cf292efedc2bdbe6b477ea) - 2026-12-11
 * [Review] [Review on: feat: add QUIC transport for native networking](https://github.com/ChainSafe/lodestar/pull/10670#pullrequestreview-6318394963) - 2026-12-13
+* [Review] [Review on: refactor: move PQ registration positions to the cached state](https://github.com/ChainSafe/lodestar/pull/11148#pullrequestreview-6329671403) - 2026-12-14
+* [Pull Request] [refactor(quic): move connection bookkeeping from Engine into Registry](https://github.com/ChainSafe/lodestar/pull/11143) - 2026-12-14
+* [Review] [Review on: refactor(quic): move connection bookkeeping from Engine into Registry](https://github.com/ChainSafe/lodestar/pull/11143#pullrequestreview-6328873318) - 2026-12-14
+* [Pull Request] [fix: report payload finality for gloas payload endpoints](https://github.com/ChainSafe/lodestar/pull/11144) - 2026-12-14
+* [Review] [Review on: fix: return correct `canonical` flag for block header by id](https://github.com/ChainSafe/lodestar/pull/11132#pullrequestreview-6324617813) - 2026-12-14
+* [Review] [Review on: refactor: dedupe committee sampling and move it into state_transition](https://github.com/ChainSafe/lodestar/pull/11122#pullrequestreview-6324577528) - 2026-12-14
+* [Commit] [fix: report payload finality for gloas payload endpoints (#11144)](https://github.com/ChainSafe/lodestar/commit/fd1c07e3c820bba935124ab71d6c7ab22c220ba9) - 2026-12-14
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

@@ -28,6 +28,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Check aggregation_bits length on every VC strategy](https://github.com/status-im/nimbus-eth2/pull/9557#pullrequestreview-6276277017) - 2026-12-10
 * [Review] [Review on: sync: skip redundant inclusion proof checks for sibling column sidecars](https://github.com/status-im/nimbus-eth2/pull/9580#pullrequestreview-6276321322) - 2026-12-10
 * [Pull Request] [Fix wakeup sleeping peers on missing root event.](https://github.com/status-im/nimbus-eth2/pull/9588) - 2026-12-09
+* [Review] [Review on: Fix wakeup sleeping peers on missing root event.](https://github.com/status-im/nimbus-eth2/pull/9588#pullrequestreview-6322031982) - 2026-12-13
 ## Q3 2026
 
 

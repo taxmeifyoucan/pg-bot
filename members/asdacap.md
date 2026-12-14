@@ -195,6 +195,13 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [fix(beaconchain): own discv5 resources before publishing pending attnets (#16815)](https://github.com/NethermindEth/nethermind/commit/5e7b7f26a78dc9b33f2dcb12a8c73d0b862ab3d6) - 2026-12-10
 * [Commit] [refactor(beaconchain): make BeaconFork a class carrying per-fork values (#16758)](https://github.com/NethermindEth/nethermind/commit/2b88ba0e3aa0e12426b509dc781313cd1ef2c108) - 2026-12-11
 * [Review] [Review on: fix(sync): verify unresolved snap children before stitching boundaries](https://github.com/NethermindEth/nethermind/pull/16912#pullrequestreview-6316940380) - 2026-12-13
+* [Pull Request] [refactor(blockchain): compute total difficulty from a block info skip list](https://github.com/NethermindEth/nethermind/pull/16967) - 2026-12-14
+* [Review] [Review on: fix(beaconchain): count attestation gossip under the canonical subnet topic name](https://github.com/NethermindEth/nethermind/pull/16969#pullrequestreview-6329287885) - 2026-12-14
+* [Review] [Review on: chore(deps): update libp2p to 1.2.3](https://github.com/NethermindEth/nethermind/pull/16968#pullrequestreview-6329293410) - 2026-12-14
+* [Pull Request] [refactor(txpool)!: move Timestamp from Transaction to MempoolTransaction](https://github.com/NethermindEth/nethermind/pull/16962) - 2026-12-14
+* [Pull Request] [refactor(sync): remove unused FixedTotalDifficultyStrategy](https://github.com/NethermindEth/nethermind/pull/16963) - 2026-12-14
+* [Commit] [refactor(sync): remove unused FixedTotalDifficultyStrategy (#16963)](https://github.com/NethermindEth/nethermind/commit/8a239b9a4cb892629d8e9f12a1ab925275d41fa0) - 2026-12-14
+* [Commit] [fix(state): withdraw stale cached levels after a delete or update lands (#16848)](https://github.com/NethermindEth/nethermind/commit/c79194a5744dcc57f8a2e74a549c4796d809fd39) - 2026-12-13
 ## Q3 2026
 
 

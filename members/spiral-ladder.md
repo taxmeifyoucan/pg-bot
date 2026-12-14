@@ -189,6 +189,12 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Pull Request] [refactor(fork-types): remove dead and superseded dynamic-dispatch APIs](https://github.com/ChainSafe/lodestar/pull/11092) - 2026-12-10
 * [Review] [Review on: perf: compute gossip message ids with `node:crypto`](https://github.com/ChainSafe/lodestar/pull/11109#pullrequestreview-6294743390) - 2026-12-11
 * [Commit] [refactor(fork-types): remove dead and superseded dynamic-dispatch APIs (#11092)](https://github.com/ChainSafe/lodestar/commit/75604e0359f7fd91b066b17a3973ae4c179b6545) - 2026-12-10
+* [Review] [Review on: ci: cover native state transitions in nightly spec tests](https://github.com/ChainSafe/lodestar/pull/10854#pullrequestreview-6328553794) - 2026-12-14
+* [Review] [Review on: refactor(quic): move connection bookkeeping from Engine into Registry](https://github.com/ChainSafe/lodestar/pull/11143#pullrequestreview-6326844124) - 2026-12-14
+* [Review] [Review on: fix: track forwarded light client updates in gossip validation](https://github.com/ChainSafe/lodestar/pull/11138#pullrequestreview-6324036837) - 2026-12-14
+* [Review] [Review on: perf: scan pending partial withdrawals with a readonly iterator](https://github.com/ChainSafe/lodestar/pull/11141#pullrequestreview-6327189617) - 2026-12-14
+* [Pull Request] [refactor(discv5): use std for RLP integer helpers](https://github.com/ChainSafe/lodestar/pull/11146) - 2026-12-14
+* [Review] [Review on: fix(discv5): use array hash map for sessions](https://github.com/ChainSafe/lodestar/pull/11142#pullrequestreview-6325267112) - 2026-12-14
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

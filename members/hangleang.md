@@ -66,6 +66,7 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Review] [Review on: Skip gossip attester slashings fork choice already applied](https://github.com/grandinetech/grandine/pull/1119#pullrequestreview-6279087091) - 2026-12-10
 * [Review] [Review on: Verify gossip attester slashings off the validator loop](https://github.com/grandinetech/grandine/pull/1117#pullrequestreview-6296417573) - 2026-12-11
 * [Review] [Review on: Skip PQ attesters under doppelganger detection](https://github.com/grandinetech/grandine/pull/1118#pullrequestreview-6280574109) - 2026-12-10
+* [Commit] [Return 400 only for payload bids that cannot be used](https://github.com/grandinetech/grandine/commit/3aa4b9e86fd240407a21ee2d345b5079be1033bb) - 2026-12-14
 ## Q3 2026
 
 

@@ -134,6 +134,11 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: fix(test-benchmark): use constant offsets in copy benchmarks](https://github.com/ethereum/execution-specs/pull/4153#pullrequestreview-6260315732) - 2026-12-09
 * [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4163#pullrequestreview-6299141674) - 2026-12-11
 * [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4163#pullrequestreview-6299637875) - 2026-12-11
+* [Review] [Review on: fix(test-benchmark): merge KECCAK256 benchmarks and hash whole blocks](https://github.com/ethereum/execution-specs/pull/4174#pullrequestreview-6330060052) - 2026-12-14
+* [Review] [Review on: feat(tests): add modexp cases with mostly all-ones words](https://github.com/ethereum/execution-specs/pull/4171#pullrequestreview-6326280488) - 2026-12-14
+* [Review] [Review on: feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction](https://github.com/ethereum/execution-specs/pull/4166#pullrequestreview-6325609631) - 2026-12-14
+* [Review] [Review on: feat(tests): cover invalid fee caps, block numbers and BAL edge cases](https://github.com/ethereum/execution-specs/pull/3875#pullrequestreview-6325089181) - 2026-12-14
+* [Review] [Review on: fix(test-client-clis): map Erigon frame nonce key list errors](https://github.com/ethereum/execution-specs/pull/4178#pullrequestreview-6323556799) - 2026-12-14
 ## Q3 2026
 
 

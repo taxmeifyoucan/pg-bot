@@ -65,6 +65,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Review] [Review on: Add clear-database command and complete --force-clear-db](https://github.com/Consensys-Incorporated/teku/pull/11939#pullrequestreview-6273765358) - 2026-12-10
 * [Pull Request] [Fix GetBlobs return when blobs aren't available](https://github.com/Consensys-Incorporated/teku/pull/11950) - 2026-12-10
 * [Commit] [Add clear-database command and complete --force-clear-db (#11939)](https://github.com/Consensys-Incorporated/teku/commit/750f6c9bb4d6ccf6c57173a9ac1661da652fb625) - 2026-12-11
+* [Pull Request] [Retrieve blobs from archive when archive is enabled](https://github.com/Consensys-Incorporated/teku/pull/11973) - 2026-12-14
+* [Review] [Review on: Retrieve blobs from archive when archive is enabled](https://github.com/Consensys-Incorporated/teku/pull/11973#pullrequestreview-6325009498) - 2026-12-14
+* [Review] [Review on: Derive the node id from the p2p key when p2p is disabled](https://github.com/Consensys-Incorporated/teku/pull/11970#pullrequestreview-6322942992) - 2026-12-13
+* [Commit] [Fix GetBlobs return when blobs aren't available (#11950)](https://github.com/Consensys-Incorporated/teku/commit/b33d4e6bed46497d7a41ae20f6c252a2933d1278) - 2026-12-14
 ## Q3 2026
 
 

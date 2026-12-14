@@ -569,6 +569,23 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: fix(rpc): skip EIP-2935 write under a mismatched number override](https://github.com/NethermindEth/nethermind/pull/16791#pullrequestreview-6280958408) - 2026-12-10
 * [Commit] [test(tracing): pin seeded transaction traces on deleted, destroyed and deployed accounts (#16822)](https://github.com/NethermindEth/nethermind/commit/c9fc6e4dbefd76abe2a8a321c4abfa023bac4cbf) - 2026-12-11
 * [Review] [Review on: hegota-devnet-0: move the EIP-8483 validator registration predeploy to sys-asm fa4dbd6](https://github.com/NethermindEth/nethermind/pull/16850#pullrequestreview-6306016782) - 2026-12-11
+* [Review] [Review on: fix(config): exclude the mining signer URL from configuration output](https://github.com/NethermindEth/nethermind/pull/16891#pullrequestreview-6329776180) - 2026-12-14
+* [Review] [Review on: fix(jsonrpc): grow the request body buffer with the bytes received](https://github.com/NethermindEth/nethermind/pull/16880#pullrequestreview-6329763588) - 2026-12-14
+* [Review] [Review on: fix(engine-api-proxy): record request data only after the execution client accepts it](https://github.com/NethermindEth/nethermind/pull/16879#pullrequestreview-6329748617) - 2026-12-14
+* [Review] [Review on: fix(rpc): reject null withdrawals and null bundle transactions in simulate and traceCallMany](https://github.com/NethermindEth/nethermind/pull/16876#pullrequestreview-6329756949) - 2026-12-14
+* [Review] [Review on: fix(tracing): bound the nesting depth of JS tracer results](https://github.com/NethermindEth/nethermind/pull/16875#pullrequestreview-6329769729) - 2026-12-14
+* [Review] [Review on: fix(producers): keep blob knapsack fees in 256 bits](https://github.com/NethermindEth/nethermind/pull/16874#pullrequestreview-6329739900) - 2026-12-14
+* [Pull Request] [fix(beaconchain): count attestation gossip under the canonical subnet topic name](https://github.com/NethermindEth/nethermind/pull/16969) - 2026-12-14
+* [Review] [Review on: refactor(txpool)!: move Timestamp from Transaction to MempoolTransaction](https://github.com/NethermindEth/nethermind/pull/16962#pullrequestreview-6327952135) - 2026-12-14
+* [Review] [Review on: perf(trie): batch short and long encoded leaves by padded length](https://github.com/NethermindEth/nethermind/pull/16964#pullrequestreview-6328994407) - 2026-12-14
+* [Review] [Review on: refactor(sync): remove unused FixedTotalDifficultyStrategy](https://github.com/NethermindEth/nethermind/pull/16963#pullrequestreview-6328721793) - 2026-12-14
+* [Review] [Review on: perf(merge): compute withdrawals while the transaction trie is running](https://github.com/NethermindEth/nethermind/pull/16947#pullrequestreview-6328823607) - 2026-12-14
+* [Review] [Review on: perf(engine): prepare a served block access list for one import](https://github.com/NethermindEth/nethermind/pull/16953#pullrequestreview-6328746046) - 2026-12-14
+* [Review] [Review on: perf(state): cache repeated reads of alternating mapping slots](https://github.com/NethermindEth/nethermind/pull/16943#pullrequestreview-6328188788) - 2026-12-14
+* [Review] [Review on: perf(consensus): batch transaction hashing and sender recovery claims](https://github.com/NethermindEth/nethermind/pull/16952#pullrequestreview-6328139489) - 2026-12-14
+* [Review] [Review on: perf(keccak): keep the AVX2 4-way state in an aligned stack buffer](https://github.com/NethermindEth/nethermind/pull/16868#pullrequestreview-6327750728) - 2026-12-14
+* [Review] [Review on: perf(core): allocate frame fields only for transactions that use them](https://github.com/NethermindEth/nethermind/pull/16946#pullrequestreview-6327739771) - 2026-12-14
+* [Review] [Review on: perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869#pullrequestreview-6327257785) - 2026-12-14
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

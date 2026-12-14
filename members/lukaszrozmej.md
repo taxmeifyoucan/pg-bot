@@ -1482,6 +1482,19 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Pull Request] [perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869) - 2026-12-11
 * [Review] [Review on: perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869#pullrequestreview-6308777648) - 2026-12-12
 * [Pull Request] [perf(zkevm): sender hints and native SSZ merkleization for the Airbender SSZ guest](https://github.com/NethermindEth/nethermind/pull/16935) - 2026-12-13
+* [Pull Request] [perf(evm): fuse conditional branches in frequently executed contracts](https://github.com/NethermindEth/nethermind/pull/16972) - 2026-12-14
+* [Review] [Review on: fix(rpc): align eth_simulateV1 tx type with execution-apis#999](https://github.com/NethermindEth/nethermind/pull/16792#pullrequestreview-6326072847) - 2026-12-14
+* [Pull Request] [perf(trie): batch short and long encoded leaves by padded length](https://github.com/NethermindEth/nethermind/pull/16964) - 2026-12-14
+* [Pull Request] [perf(merge): compute withdrawals while the transaction trie is running](https://github.com/NethermindEth/nethermind/pull/16947) - 2026-12-13
+* [Pull Request] [perf(engine): prepare a served block access list for one import](https://github.com/NethermindEth/nethermind/pull/16953) - 2026-12-13
+* [Pull Request] [perf(state): cache repeated reads of alternating mapping slots](https://github.com/NethermindEth/nethermind/pull/16943) - 2026-12-13
+* [Pull Request] [perf(consensus): batch transaction hashing and sender recovery claims](https://github.com/NethermindEth/nethermind/pull/16952) - 2026-12-13
+* [Pull Request] [perf(core): allocate frame fields only for transactions that use them](https://github.com/NethermindEth/nethermind/pull/16946) - 2026-12-13
+* [Pull Request] [perf(rpc): reuse the eth_call output tracer on each thread](https://github.com/NethermindEth/nethermind/pull/16966) - 2026-12-14
+* [Commit] [perf(evm): reduce repeated account reads and eth_call setup costs (#16938)](https://github.com/NethermindEth/nethermind/commit/9c9ec3a26b581c756140488c2a8f69177fbfb464) - 2026-12-14
+* [Commit] [perf(receipts): read and rewrite receipts without copies in the tx-hash pass (#16831)](https://github.com/NethermindEth/nethermind/commit/ce6c22ea668dcc4d35bbdea4cb569ceb94d2567b) - 2026-12-14
+* [Commit] [fix(rpc): unhook the client Closed handler when its subscriptions are removed (#16838)](https://github.com/NethermindEth/nethermind/commit/55416552338188537f79d04c236781d6bf194930) - 2026-12-14
+* [Commit] [perf(rpc): keep pooled timeout sources off the timer queue on rent and return (#16855)](https://github.com/NethermindEth/nethermind/commit/a7d41d437a5751396a2f903765b8ff3fdfa0f3e8) - 2026-12-14
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

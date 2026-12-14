@@ -1755,6 +1755,27 @@ Team: Erigon
 * [Commit] [execution/vm: faster EXP for power-of-two and even bases (#27723)](https://github.com/erigontech/erigon/commit/bf4afbe442738dea9e7cad4c5bb373265a6bf189) - 2026-12-13
 * [Commit] [execution/vm: faster MODEXP inversion modulo common curve primes (#27724)](https://github.com/erigontech/erigon/commit/4ec2f847f93292856c11dc3ffe79e24ecb49cd13) - 2026-12-13
 * [Commit] [db/state, rpc/jsonrpc: eth_simulateV1 marks storage removal in memory (#27684)](https://github.com/erigontech/erigon/commit/e3cacb24ca780af5186880adde2a41c35152324f) - 2026-12-13
+* [Review] [Review on: cmd/bumper: do not overwrite an existing file on rename](https://github.com/erigontech/erigon/pull/27839#pullrequestreview-6329857363) - 2026-12-14
+* [Review] [Review on: execution/tracing: count slot count digits in erc7562Tracer size](https://github.com/erigontech/erigon/pull/27830#pullrequestreview-6328367080) - 2026-12-14
+* [Pull Request] [common/crypto, execution/types, cl/merkle_tree, rpc: use less RAM in race tests](https://github.com/erigontech/erigon/pull/27834) - 2026-12-14
+* [Review] [Review on: common/crypto, execution/types, cl/merkle_tree, rpc: use less RAM in race tests](https://github.com/erigontech/erigon/pull/27834#pullrequestreview-6329143647) - 2026-12-14
+* [Review] [Review on: common/log: preserve newline separation on JSON marshal errors](https://github.com/erigontech/erigon/pull/27772#pullrequestreview-6325543860) - 2026-12-14
+* [Pull Request] [[r3.9] rpc/jsonrpc: backport #27681, #27684](https://github.com/erigontech/erigon/pull/27835) - 2026-12-14
+* [Review] [Review on: [r3.9] rpc/jsonrpc: backport #27681, #27684](https://github.com/erigontech/erigon/pull/27835#pullrequestreview-6329117681) - 2026-12-14
+* [Review] [Review on: cl/merkle_tree: size layers to the leaf limit and track dirty leaves in a bitset](https://github.com/erigontech/erigon/pull/27818#pullrequestreview-6329031580) - 2026-12-14
+* [Review] [Review on: cl/phase1/network/gossip, cl/phase1/network/services, cl/p2p: give deferred sidecar relays their own queue and a deadline](https://github.com/erigontech/erigon/pull/27804#pullrequestreview-6327979013) - 2026-12-14
+* [Review] [Review on: cl/phase1/forkchoice, cl/beacon/handler: keep raw randao mixes in the API cache](https://github.com/erigontech/erigon/pull/27819#pullrequestreview-6328943641) - 2026-12-14
+* [Review] [Review on: [r3.9] rpc/jsonrpc: backport #27681, #27684, #27790](https://github.com/erigontech/erigon/pull/27791#pullrequestreview-6324477602) - 2026-12-14
+* [Review] [Review on: rpc/jsonrpc: hash a block's txns in one batch for ots_getBlockTransactions](https://github.com/erigontech/erigon/pull/27533#pullrequestreview-6328155153) - 2026-12-14
+* [Review] [Review on: cl/phase1/core/state, cl/transition, cl/beacon/handler: compact the pubkey index and memoize sync-committee indices](https://github.com/erigontech/erigon/pull/27820#pullrequestreview-6328841595) - 2026-12-14
+* [Review] [Review on: rpc/jsonrpc, rpc/ethapi, db/rawdb, db/snapshotsync/freezeblocks, execution/types: cache block txn hashes for eth_getBlockBy* without full txns](https://github.com/erigontech/erigon/pull/27554#pullrequestreview-6328397204) - 2026-12-14
+* [Review] [Review on: execution/tracing, execution/vm: speed up the struct logger per step](https://github.com/erigontech/erigon/pull/27743#pullrequestreview-6326727058) - 2026-12-14
+* [Review] [Review on: txpool: test that a head change discards an in-flight frame revalidation result](https://github.com/erigontech/erigon/pull/27816#pullrequestreview-6325712717) - 2026-12-14
+* [Review] [Review on: rpc, rpc/jsonrpc: write the transaction error of debug_traceBlock* as a string](https://github.com/erigontech/erigon/pull/27613#pullrequestreview-6328140436) - 2026-12-14
+* [Review] [Review on: node/eth, cmd/rpcdaemon/cli, execution/engineapi: open the Engine API port before the RPC port](https://github.com/erigontech/erigon/pull/27802#pullrequestreview-6325153784) - 2026-12-14
+* [Review] [Review on: execution/vm: allocation-free RIPEMD-160 for the precompile](https://github.com/erigontech/erigon/pull/27662#pullrequestreview-6327930943) - 2026-12-14
+* [Review] [Review on: execution/stagedsync: re-run a tx as soon as its writer is done](https://github.com/erigontech/erigon/pull/27738#pullrequestreview-6327929753) - 2026-12-14
+* [Review] [Review on: rpc/jsonrpc: bound the memory of one eth_simulateV1 request](https://github.com/erigontech/erigon/pull/27790#pullrequestreview-6327928480) - 2026-12-14
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

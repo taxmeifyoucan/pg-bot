@@ -180,6 +180,17 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Update discovery to 26.12.0 (#11952)](https://github.com/Consensys-Incorporated/teku/commit/3f6c335ff981145a8c285ff28508b5d83b8ddf38) - 2026-12-11
 * [Pull Request] [Announce waggle chunks to six peers per round (wap)](https://github.com/Consensys-Incorporated/teku/pull/11964) - 2026-12-11
 * [Pull Request] [Announce waggle chunks to six peers per round](https://github.com/Consensys-Incorporated/teku/pull/11963) - 2026-12-11
+* [Pull Request] [Update jvm-libp2p to 1.4.1](https://github.com/Consensys-Incorporated/teku/pull/11974) - 2026-12-14
+* [Review] [Review on: Reject slashing protection imports from another network](https://github.com/Consensys-Incorporated/teku/pull/11930#pullrequestreview-6325314081) - 2026-12-14
+* [Review] [Review on: Fix GetBlobs return when blobs aren't available](https://github.com/Consensys-Incorporated/teku/pull/11950#pullrequestreview-6323561480) - 2026-12-14
+* [Pull Request] [Derive the node id from the p2p key when p2p is disabled](https://github.com/Consensys-Incorporated/teku/pull/11970) - 2026-12-13
+* [Pull Request] [Give the Gloas-upgraded state its own validator caches](https://github.com/Consensys-Incorporated/teku/pull/11969) - 2026-12-13
+* [Review] [Review on: Give the Gloas-upgraded state its own validator caches](https://github.com/Consensys-Incorporated/teku/pull/11969#pullrequestreview-6322890583) - 2026-12-13
+* [Review] [Review on: Return failure index as a number in error list responses](https://github.com/Consensys-Incorporated/teku/pull/11933#pullrequestreview-6322683972) - 2026-12-13
+* [Issue] [ECDSA p2p private keys fail startup with an unhelpful error when a discovery node id is needed](https://github.com/Consensys-Incorporated/teku/issues/11972) - 2026-12-14
+* [Commit] [Update jvm-libp2p to 1.4.1 (#11974)](https://github.com/Consensys-Incorporated/teku/commit/8b55f25bfb50983ba949e70881c0f7eaae4d3ddc) - 2026-12-14
+* [Commit] [Derive the node id from the p2p key when p2p is disabled (#11970)](https://github.com/Consensys-Incorporated/teku/commit/da0cf27fa7aa2a64db69dd570214b5948f355f65) - 2026-12-14
+* [Commit] [Give the Gloas-upgraded state its own validator caches (#11969)](https://github.com/Consensys-Incorporated/teku/commit/6c99876a6e74927a9fb48b0382453300fe4f3d3e) - 2026-12-13
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -226,6 +237,14 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Add Waggle transport (libp2p/specs#732 draft) (#562)](https://github.com/libp2p/jvm-libp2p/commit/3457e8c7e91e7cb71fa8e2417cf6ccb2f1b7c504) - 2026-12-09
 * [Pull Request] [Use the host's stream multistream protocol for QUIC streams](https://github.com/libp2p/jvm-libp2p/pull/568) - 2026-12-12
 * [Pull Request] [Add an xray probe for per-protocol bandwidth profiling](https://github.com/libp2p/jvm-libp2p/pull/569) - 2026-12-12
+* [Pull Request] [Reopen the gossip stream after the router drops it, with a backoff](https://github.com/libp2p/jvm-libp2p/pull/572) - 2026-12-14
+* [Pull Request] [Resolve dependencies through a Maven Central mirror and fix the Gradle cache](https://github.com/libp2p/jvm-libp2p/pull/571) - 2026-12-14
+* [Issue] [Count IPv6 peers in the P6 colocation score and drop the old IP on every reconnect](https://github.com/libp2p/jvm-libp2p/issues/574) - 2026-12-14
+* [Issue] [Close the yamux connection when a peer exceeds the receive window or sends PING/GO_AWAY on a stream](https://github.com/libp2p/jvm-libp2p/issues/573) - 2026-12-14
+* [Issue] [IDONTWANT can't cancel an earlier IWANT, and expired IDONTWANTs apply until the next heartbeat](https://github.com/libp2p/jvm-libp2p/issues/570) - 2026-12-13
+* [Commit] [Resolve dependencies through a Maven Central mirror and fix the Gradle cache (#571)](https://github.com/libp2p/jvm-libp2p/commit/cbb6cf2a680b648463d4512e05fad74b511d76f5) - 2026-12-14
+* [Commit] [Add an xray probe for per-protocol bandwidth profiling (#569)](https://github.com/libp2p/jvm-libp2p/commit/a2b54d490a124e3c8c8d8f46922762f0da5b4ed6) - 2026-12-14
+* [Commit] [Use the host's stream multistream protocol for QUIC streams (#568)](https://github.com/libp2p/jvm-libp2p/commit/1b2b42650f593afe0e84d658f2860f1bb51371cf) - 2026-12-13
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

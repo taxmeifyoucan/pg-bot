@@ -27,6 +27,7 @@ Github: [@anacrolix](https://github.com/anacrolix)
 * [Pull Request] [db/downloader, common/dbg: build hybrid snapshot torrents by default](https://github.com/erigontech/erigon/pull/27775) - 2026-12-12
 * [Pull Request] [[r3.8] go.mod: bump anacrolix/torrent to v1.66.1](https://github.com/erigontech/erigon/pull/27765) - 2026-12-12
 * [Commit] [go.mod: bump anacrolix/torrent to v1.66.1 (#27768)](https://github.com/erigontech/erigon/commit/a4df68e1e7d9db801ae94facf2efd23dd84f6597) - 2026-12-12
+* [Commit] [db/downloader, common/dbg: build hybrid snapshot torrents by default (#27775)](https://github.com/erigontech/erigon/commit/99ece6838e21fdc6f2de08727b586cc90cf87a4f) - 2026-12-13
 ## Q3 2026
 
 

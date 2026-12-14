@@ -22,6 +22,7 @@ Github: [@misilva73](https://github.com/misilva73)
 * [Review] [Review on: Update EIP-8038: qualify the ACCOUNT_WRITE rule and the worst-case-client claim](https://github.com/ethereum/EIPs/pull/12626#pullrequestreview-6075902893) - 2026-11-26
 * [Review] [Review on: Update EIP-8037: correct statements contradicted by the specification](https://github.com/ethereum/EIPs/pull/12624#pullrequestreview-6071657210) - 2026-11-26
 
+* [Review] [Review on: Update EIP-8483: charge a constant registration fee](https://github.com/ethereum/EIPs/pull/12906#pullrequestreview-6328038096) - 2026-12-14
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4163#pullrequestreview-6300450928) - 2026-12-11
 ## Q3 2026

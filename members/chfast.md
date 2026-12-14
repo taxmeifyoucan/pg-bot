@@ -507,6 +507,7 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [feat(tests): add modexp cases with mostly all-ones words](https://github.com/ethereum/execution-specs/pull/4171) - 2026-12-11
 * [Pull Request] [feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction](https://github.com/ethereum/execution-specs/pull/4166) - 2026-12-10
 * [Pull Request] [fix(test-benchmark): merge KECCAK256 benchmarks and hash whole blocks](https://github.com/ethereum/execution-specs/pull/4174) - 2026-12-11
+* [Commit] [feat(tests): add modexp cases with mostly all-ones words (#4171)](https://github.com/ethereum/execution-specs/commit/404b3b9fe695a3d4c6d0cccdce379c00ec105e4f) - 2026-12-14
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

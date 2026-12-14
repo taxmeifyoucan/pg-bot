@@ -301,6 +301,10 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Pull Request] [fix(network): reject receipts replies without a payload and check the old bloom header](https://github.com/NethermindEth/nethermind/pull/16930) - 2026-12-12
 * [Pull Request] [fix(network): validate eth/68 NewPooledTransactionHashes at decode](https://github.com/NethermindEth/nethermind/pull/16931) - 2026-12-12
 * [Pull Request] [fix(network): decode the GetBlockHeaders start block canonically](https://github.com/NethermindEth/nethermind/pull/16928) - 2026-12-12
+* [Pull Request] [fix(xdc): complete snap sync gap states with flat storage](https://github.com/NethermindEth/nethermind/pull/16970) - 2026-12-14
+* [Pull Request] [fix(evm): read the pre-EIP-2565 MODEXP exponent head past int.MaxValue as zero](https://github.com/NethermindEth/nethermind/pull/16809) - 2026-12-14
+* [Commit] [fix(evm): read the pre-EIP-2565 MODEXP exponent head past int.MaxValue as zero (#16809)](https://github.com/NethermindEth/nethermind/commit/f2728afdd4616efcdb22151540e2f8ed1d3c5fc7) - 2026-12-14
+* [Commit] [fix(tracing): resolve frame-target delegations in prestate tracer (#16779)](https://github.com/NethermindEth/nethermind/commit/a6fa795fa810806e7899867976a1459ae8006643) - 2026-12-13
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05

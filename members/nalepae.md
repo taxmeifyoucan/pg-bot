@@ -189,6 +189,13 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 * [Review] [Review on: Request unknown attestation blocks as soon as an attestation is verified](https://github.com/OffchainLabs/prysm/pull/17858#pullrequestreview-6236521742) - 2026-12-08
 * [Review] [Review on: Skip proposer boost when dependent root lookup fails](https://github.com/OffchainLabs/prysm/pull/17953#pullrequestreview-6224781544) - 2026-12-07
 * [Review] [Review on:  Fix payload envelope dropped at the Fulu to Gloas fork slot if block was not processed yet ](https://github.com/OffchainLabs/prysm/pull/18037#pullrequestreview-6295692144) - 2026-12-11
+* [Review] [Review on: Reject payload attestations for a pre-Gloas slot](https://github.com/OffchainLabs/prysm/pull/18046#pullrequestreview-6328299355) - 2026-12-14
+* [Review] [Review on: Match the spec gossip results for aggregate bit length and partial group ID version](https://github.com/OffchainLabs/prysm/pull/18039#pullrequestreview-6327264214) - 2026-12-14
+* [Review] [Review on: Reject envelopes and payload attestations for a failed block](https://github.com/OffchainLabs/prysm/pull/18045#pullrequestreview-6328239362) - 2026-12-14
+* [Review] [Review on: Add payload consistency checks to envelope gossip validation](https://github.com/OffchainLabs/prysm/pull/18044#pullrequestreview-6327346791) - 2026-12-14
+* [Review] [Review on: Ignore execution payload bids a proposer cannot select](https://github.com/OffchainLabs/prysm/pull/18043#pullrequestreview-6327296207) - 2026-12-14
+* [Review] [Review on: Accept one gossip bid per staked ETH from each builder](https://github.com/OffchainLabs/prysm/pull/18042#pullrequestreview-6327272073) - 2026-12-14
+* [Review] [Review on: fix next sync committee duties](https://github.com/OffchainLabs/prysm/pull/18049#pullrequestreview-6326668616) - 2026-12-14
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 

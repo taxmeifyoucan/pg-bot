@@ -53,6 +53,9 @@ Github: [@chong-he](https://github.com/chong-he)
 * [Review] [Review on: Count each slashed validator once in block rewards](https://github.com/sigp/lighthouse/pull/10731#pullrequestreview-6255364651) - 2026-12-09
 * [Review] [Review on: Keep the error status of the per-key setting calls](https://github.com/sigp/lighthouse/pull/10741#pullrequestreview-6255988550) - 2026-12-09
 * [Review] [Review on: Only export slashing protection for deleted or inactive keys](https://github.com/sigp/lighthouse/pull/10739#pullrequestreview-6253970670) - 2026-12-09
+* [Pull Request] [Update ssz_types and fix ptc_window return type](https://github.com/sigp/lighthouse/pull/10804) - 2026-12-14
+* [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6323481902) - 2026-12-14
+* [Review] [Review on: Add CLI parameters for ePBS builder configuration (#10185)](https://github.com/sigp/lighthouse/pull/10374#pullrequestreview-6324073332) - 2026-12-14
 ## Q3 2026
 
 

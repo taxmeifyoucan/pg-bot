@@ -142,6 +142,12 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Review] [Review on: Use a 128-bit counter for keystore AES-128-CTR](https://github.com/grandinetech/grandine/pull/1100#pullrequestreview-6299901985) - 2026-12-11
 * [Commit] [Make list conversion to unlimited non-panicking](https://github.com/grandinetech/grandine/commit/eb27a3dbcdac5ed2d48ad3c5540ad8717795b5bd) - 2026-12-11
 * [Commit] [Fix nim installation script](https://github.com/grandinetech/grandine/commit/66fca3332165c7fa98bd2f09ac5a3951b99ec01a) - 2026-12-11
+* [Pull Request] [Make committee_index optional after Electra](https://github.com/grandinetech/grandine/pull/1145) - 2026-12-14
+* [Review] [Review on: Gate PQ signing on doppelganger protection](https://github.com/grandinetech/grandine/pull/1116#pullrequestreview-6328537885) - 2026-12-14
+* [Pull Request] [Implement syncing from Era files](https://github.com/grandinetech/grandine/pull/1130) - 2026-12-14
+* [Commit] [Add ERA-based archival sync](https://github.com/grandinetech/grandine/commit/c25893e7edbc35b475fea82e9d04c1a9cd244f2d) - 2026-12-14
+* [Commit] [Increase epoch participation bundle size](https://github.com/grandinetech/grandine/commit/231afcf476310edae9918b639808cb99b1f75eb4) - 2026-12-14
+* [Commit] [Add e2store reader and writer support](https://github.com/grandinetech/grandine/commit/7c369633129bef998582f342c902737be98b64d8) - 2026-12-14
 ## Q3 2026
 
 

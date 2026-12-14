@@ -114,6 +114,7 @@ Team: [STEEL](https://github.com/ethereum/execution-spec-tests)
 * [Commit] [feat(spec-specs,test-forks,test-types,tests): EIP-8141 - price every encoded frame byte at the floor (#4167)](https://github.com/ethereum/execution-specs/commit/8e378e1ca4ec01ce0fa6fb423bd2c6f843ca51d9) - 2026-12-11
 * [Review] [Review on: feat(specs,tests): EIP-8141 - update leanSPHINCS parameters](https://github.com/ethereum/execution-specs/pull/4175#pullrequestreview-6305635849) - 2026-12-11
 * [Review] [Review on: chore(ci): Add Reth to outside contributor gate bypass list](https://github.com/ethereum/execution-specs/pull/4182#pullrequestreview-6314022857) - 2026-12-12
+* [Commit] [feat(tests,test-types): test warmth discarded by failed EIP-8141 frames (#4169)](https://github.com/ethereum/execution-specs/commit/c71426f8e4d6d118aae2f250f0b1d8ebfda1ab50) - 2026-12-14
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [Fix system calls in block access lists and contract creation (#11397)](https://github.com/besu-eth/besu/commit/a95be45c9f872f72901a05b50dfeee330c6ffc7a) - 2026-10-02
 

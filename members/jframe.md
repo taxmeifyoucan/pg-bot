@@ -61,6 +61,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: Accept an EIP-1898 blockNumber object in eth_estimateGas, eth_createAccessList and debug_traceCall](https://github.com/besu-eth/besu/pull/12208#pullrequestreview-6275038925) - 2026-12-10
 * [Pull Request] [Keep archive capture when a sync restart interrupts block import](https://github.com/besu-eth/besu/pull/12257) - 2026-12-11
 * [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6293794708) - 2026-12-11
+* [Review] [Review on: Accept an EIP-1898 blockNumber object in eth_estimateGas, eth_createAccessList and debug_traceCall](https://github.com/besu-eth/besu/pull/12208#pullrequestreview-6325606387) - 2026-12-14
 ## Q3 2026
 
 

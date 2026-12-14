@@ -341,6 +341,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Merge master into release/pq-devnet-3](https://github.com/ethpandaops/xatu/pull/1155) - 2026-12-11
 * [Pull Request] [test(sentry): check WAP acceleration records against the reference checker's verdicts](https://github.com/ethpandaops/xatu/pull/1159) - 2026-12-13
 * [Pull Request] [fix(cannon): decode EIP-8298 code hash changes in block access lists](https://github.com/ethpandaops/xatu/pull/1157) - 2026-12-13
+* [Pull Request] [hegota-devnet-0: Heze and EIP-8141 frame transaction support](https://github.com/ethpandaops/xatu/pull/1160) - 2026-12-14
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -354,6 +355,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [xatu-sentry: drop dead group_vars/xatu.yaml sentry config](https://github.com/ethpandaops/template-devnets/pull/209) - 2026-11-26
 * [Commit] [feat: devnet repos own their public hosts and class secrets (#208)](https://github.com/ethpandaops/template-devnets/commit/66b4e99692bbc477f535c987ca65e21d3d340536) - 2026-11-27
 * [Commit] [xatu-sentry: drop dead group_vars/xatu.yaml sentry config (#209)](https://github.com/ethpandaops/template-devnets/commit/be5d6ef3462dfe1499158c5e3853c89b8e38a717) - 2026-11-26
+* [Pull Request] [encrypt ingress.sops.yaml to the devnet ingress key](https://github.com/ethpandaops/template-devnets/pull/210) - 2026-12-14
+* [Commit] [encrypt ingress.sops.yaml to the devnet ingress key (#210)](https://github.com/ethpandaops/template-devnets/commit/b03c19591b5b8b80fb8067ca1aea7cf16828108c) - 2026-12-14
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452308035) - 2026-10-08
 
@@ -668,6 +671,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(navigation): keep a ScrollAnchor's offset when the browser scrolls to it (#593)](https://github.com/ethpandaops/lab/commit/8012de95003c15d475b70641148c01fe65eeef1e) - 2026-12-11
 * [Pull Request] [feat(post-quantum): Bunker Mode idle exposed keys and who signs again; paginate every table that grew in place](https://github.com/ethpandaops/lab/pull/595) - 2026-12-13
 * [Commit] [feat(post-quantum): Bunker Mode idle exposed keys and who signs again; paginate every table that grew in place (#595)](https://github.com/ethpandaops/lab/commit/7fb55ae45b3c69bf77f5366a36c6d669559b68af) - 2026-12-13
+* [Pull Request] [feat(post-quantum): cut Bunker Mode down to the bunker question](https://github.com/ethpandaops/lab/pull/596) - 2026-12-14
+* [Commit] [feat(post-quantum): cut Bunker Mode down to the bunker question (#596)](https://github.com/ethpandaops/lab/commit/11311e8442b5edf62443794efe6f3884347deae3) - 2026-12-14
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

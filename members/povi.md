@@ -176,6 +176,9 @@ Team: Grandine
 * [Commit] [Compute payload timeliness thresholds with denominators](https://github.com/grandinetech/grandine/commit/060fd377b5b0e8245f31952f367089a14903a807) - 2026-12-11
 * [Commit] [Give Gloas progressive lists the limits declared in the spec](https://github.com/grandinetech/grandine/commit/d2d0552a4244adc4b1b0c3f740f12561b30f49aa) - 2026-12-11
 * [Commit] [Add a limit parameter to progressive lists](https://github.com/grandinetech/grandine/commit/c62b54ec3087c9dc4028330e6c9952de16dcb92a) - 2026-12-11
+* [Review] [Review on: Return 400 for payload bids that are unusable](https://github.com/grandinetech/grandine/pull/960#pullrequestreview-6328284648) - 2026-12-14
+* [Review] [Review on: End by-range requests at the last slot instead of failing on overflow](https://github.com/grandinetech/grandine/pull/1090#pullrequestreview-6326828153) - 2026-12-14
+* [Review] [Review on: Make the post-Gloas builder bid timeout configurable](https://github.com/grandinetech/grandine/pull/1144#pullrequestreview-6327115524) - 2026-12-14
 ## Q3 2026
 
 

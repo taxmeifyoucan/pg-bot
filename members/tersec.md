@@ -180,6 +180,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: fix(vc): publish batched attestations and record activity metrics](https://github.com/status-im/nimbus-eth2/pull/9611#pullrequestreview-6314862597) - 2026-12-12
 * [Pull Request] [mark some Heze TODOs as done](https://github.com/status-im/nimbus-eth2/pull/9612) - 2026-12-12
 * [Review] [Review on: Reject SingleAttestation from an unknown attester index regardless of shuffling cache](https://github.com/status-im/nimbus-eth2/pull/9514#pullrequestreview-6314144750) - 2026-12-12
+* [Review] [Review on:  envelope validation, fcu recovery fixes](https://github.com/status-im/nimbus-eth2/pull/9574#pullrequestreview-6321004432) - 2026-12-13
+* [Review] [Review on: Keep a maximum source epoch of 0 when importing slashing protection](https://github.com/status-im/nimbus-eth2/pull/9506#pullrequestreview-6324982620) - 2026-12-14
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

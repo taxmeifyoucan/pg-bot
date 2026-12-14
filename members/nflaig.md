@@ -750,6 +750,19 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [ci: page through PR reviews in project board reconciler](https://github.com/ChainSafe/lodestar/pull/11127) - 2026-12-11
 * [Issue] [Support Heze in the REST engine API](https://github.com/ChainSafe/lodestar/issues/11126) - 2026-12-11
 * [Commit] [ci: page through PR reviews in project board reconciler (#11127)](https://github.com/ChainSafe/lodestar/commit/15ef066ae221a60d77d3dbeff5a49d35276d1423) - 2026-12-11
+* [Review] [Review on: ci: cover native state transitions in nightly spec tests](https://github.com/ChainSafe/lodestar/pull/10854#pullrequestreview-6328032221) - 2026-12-14
+* [Pull Request] [refactor: move PQ registration positions to the cached state](https://github.com/ChainSafe/lodestar/pull/11148) - 2026-12-14
+* [Review] [Review on: refactor: move PQ registration positions to the cached state](https://github.com/ChainSafe/lodestar/pull/11148#pullrequestreview-6329392216) - 2026-12-14
+* [Review] [Review on: fix(fork-choice): reset stale best-child links and guard PENDING heads](https://github.com/ChainSafe/lodestar/pull/11021#pullrequestreview-6329149026) - 2026-12-14
+* [Pull Request] [fix: reject blob sidecars requests for gloas blocks](https://github.com/ChainSafe/lodestar/pull/11147) - 2026-12-14
+* [Review] [Review on: fix: report payload finality for gloas payload endpoints](https://github.com/ChainSafe/lodestar/pull/11144#pullrequestreview-6327918831) - 2026-12-14
+* [Review] [Review on: fix: skip the BLS change signature check when signatures are batch verified](https://github.com/ChainSafe/lodestar/pull/11145#pullrequestreview-6328006518) - 2026-12-14
+* [Pull Request] [fix: track forwarded light client updates in gossip validation](https://github.com/ChainSafe/lodestar/pull/11138) - 2026-12-13
+* [Pull Request] [fix(sync): enforce the blob schedule on blocks received by root](https://github.com/ChainSafe/lodestar/pull/11140) - 2026-12-13
+* [Pull Request] [fix: do not create seen cache entries on lookup](https://github.com/ChainSafe/lodestar/pull/11139) - 2026-12-13
+* [Pull Request] [fix: count pending validators in validator custody](https://github.com/ChainSafe/lodestar/pull/11135) - 2026-12-13
+* [Commit] [fix: track forwarded light client updates in gossip validation (#11138)](https://github.com/ChainSafe/lodestar/commit/cde1c17d44967e9288924fd31e51747c09bb9f41) - 2026-12-14
+* [Commit] [fix: return correct `canonical` flag for block header by id (#11132)](https://github.com/ChainSafe/lodestar/commit/8c42eaa35a2ec9ab0d5deab363cec3b79bdfbff5) - 2026-12-14
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -804,6 +817,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Move EIP-8148 to Heze](https://github.com/ethereum/consensus-specs/pull/5988) - 2026-12-11
 * [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6300325188) - 2026-12-11
 * [Pull Request] [Record the slot of the latest write in PQ registrations](https://github.com/ethereum/consensus-specs/pull/5990) - 2026-12-12
+* [Commit] [Record the slot of the latest write in PQ registrations (#5990)](https://github.com/ethereum/consensus-specs/commit/cc381baf14d838beb7323ac3a6858c2fcf61fef5) - 2026-12-13
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

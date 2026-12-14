@@ -163,6 +163,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Update EIP-8483 link to latest commit (#5983)](https://github.com/ethereum/consensus-specs/commit/f49c97621f8ec9b62132cdbce6d1ba1313239ee0) - 2026-12-10
 * [Commit] [Bump version to v1.7.0-beta.6 (#5981)](https://github.com/ethereum/consensus-specs/commit/325cdfc2cc5be2a7a15f95e0f548b362f15705f6) - 2026-12-10
 * [Review] [Review on: Pq orbit registration consolidations](https://github.com/ethereum/consensus-specs/pull/5989#pullrequestreview-6305791627) - 2026-12-11
+* [Review] [Review on: Record the slot of the latest write in PQ registrations](https://github.com/ethereum/consensus-specs/pull/5990#pullrequestreview-6322782319) - 2026-12-13
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

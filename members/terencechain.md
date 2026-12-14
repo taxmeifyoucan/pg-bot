@@ -88,6 +88,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Pack late core attestations before late orbit attestations](https://github.com/ethereum/consensus-specs/pull/5993) - 2026-12-13
 * [Pull Request] [Do not penalize orbit validators whose inclusion slot is empty](https://github.com/ethereum/consensus-specs/pull/5992) - 2026-12-13
 * [Pull Request] [Include only core attestations after the minimum inclusion delay](https://github.com/ethereum/consensus-specs/pull/5991) - 2026-12-13
+* [Pull Request] [Limit orbit attestation signatures per block](https://github.com/ethereum/consensus-specs/pull/5997) - 2026-12-13
+* [Pull Request] [Bind legacy deposit keys to their withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5996) - 2026-12-13
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
 * [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11

@@ -220,6 +220,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [EIP-8141: halt FRAMEDATALOAD, FRAMEDATACOPY and HASCLAIM outside frame txs](https://github.com/status-im/nimbus-eth1/pull/5309) - 2026-12-11
 * [Pull Request] [EIP-8141: reject frame exec. gas that wraps on intrinsic gas is add](https://github.com/status-im/nimbus-eth1/pull/5308) - 2026-12-11
 * [Commit] [snap: accept ByteCodes replies that skip unavailable codes (#5312)](https://github.com/status-im/nimbus-eth1/commit/6bd89437ac119eaf3ca1717e31a1afdf74721857) - 2026-12-11
+* [Pull Request] [EIP-8141: verify leanSPHINCS signatures](https://github.com/status-im/nimbus-eth1/pull/5318) - 2026-12-13
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22
