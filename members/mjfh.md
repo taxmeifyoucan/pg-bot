@@ -53,6 +53,8 @@ Team: Nimbus
 * [Commit] [Snap2 maint update (#5279)](https://github.com/status-im/nimbus-eth1/commit/180a5baf9cf19474bd6a262544895175be896e93) - 2026-12-09
 * [Pull Request] [Snap2 session resume and other updates](https://github.com/status-im/nimbus-eth1/pull/5285) - 2026-12-10
 * [Commit] [Snap2 session resume and other updates (#5285)](https://github.com/status-im/nimbus-eth1/commit/0f91b47e626e42e06915299786b35bb88df869c5) - 2026-12-10
+* [Pull Request] [Snap2 update state download commit failure handling](https://github.com/status-im/nimbus-eth1/pull/5330) - 2026-12-15
+* [Commit] [Snap2 update state download commit failure handling (#5330)](https://github.com/status-im/nimbus-eth1/commit/61241eb36f2e8ac2cc11ee93b7a5ec202207dbba) - 2026-12-15
 ## Q3 2026
 
 

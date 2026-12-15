@@ -1077,6 +1077,25 @@ Team: Erigon
 * [Review] [Review on: cl/phase1: use the shared shuffle cache only where its key fixes the shuffle](https://github.com/erigontech/erigon/pull/27713#pullrequestreview-6318549200) - 2026-12-13
 * [Pull Request] [commitment/v2: remove unused deferred update method](https://github.com/erigontech/erigon/pull/27794) - 2026-12-13
 * [Issue] [cl/crypto/pq: build the leanVM archive from source in CI](https://github.com/erigontech/erigon/issues/27793) - 2026-12-13
+* [Pull Request] [[r3.9] cl/phase1/network/services: claim attestation votes before accepting them](https://github.com/erigontech/erigon/pull/27886) - 2026-12-15
+* [Pull Request] [[r3.9] cmd/downloader: return errors from torrent_hashes for bad torrents](https://github.com/erigontech/erigon/pull/27896) - 2026-12-15
+* [Pull Request] [[r3.9] db/state/execctx: an in-memory storage wipe hides the v3 storage root](https://github.com/erigontech/erigon/pull/27915) - 2026-12-15
+* [Pull Request] [[r3.9] rpc/jsonrpc: make debug trace timeout and cancellation tests deterministic](https://github.com/erigontech/erigon/pull/27916) - 2026-12-15
+* [Pull Request] [execution: prefetch displaced leaf values in the HPH branch prefetch](https://github.com/erigontech/erigon/pull/27903) - 2026-12-15
+* [Pull Request] [cmd/downloader: return errors from torrent_hashes for bad torrents](https://github.com/erigontech/erigon/pull/27893) - 2026-12-15
+* [Pull Request] [[r3.8] db/downloader: follow symlinked snapshot dirs, refuse symlinked files](https://github.com/erigontech/erigon/pull/27898) - 2026-12-15
+* [Pull Request] [[r3.9] db/downloader: follow symlinked snapshot dirs, refuse symlinked files](https://github.com/erigontech/erigon/pull/27897) - 2026-12-15
+* [Pull Request] [cl: reject unknown slot versions and clear stale state leaves](https://github.com/erigontech/erigon/pull/27910) - 2026-12-15
+* [Pull Request] [cl: reject sync committee and light client calls before Altair](https://github.com/erigontech/erigon/pull/27911) - 2026-12-15
+* [Pull Request] [db/downloader: follow symlinked snapshot dirs, refuse symlinked files](https://github.com/erigontech/erigon/pull/27895) - 2026-12-15
+* [Pull Request] [db/state/execctx: an in-memory storage wipe hides the v3 storage root](https://github.com/erigontech/erigon/pull/27888) - 2026-12-15
+* [Pull Request] [cl: gate sync committee and light client networking by fork](https://github.com/erigontech/erigon/pull/27912) - 2026-12-15
+* [Pull Request] [cl/phase1/network/services: version proposer preference events by fork](https://github.com/erigontech/erigon/pull/27914) - 2026-12-15
+* [Pull Request] [db/snapshotsync/freezeblocks: read genesis from the db without snapshots](https://github.com/erigontech/erigon/pull/27913) - 2026-12-15
+* [Issue] [cl/phase1/network/services: three op-gossip IGNORE rules differ from the spec](https://github.com/erigontech/erigon/issues/27889) - 2026-12-15
+* [Commit] [cmd/downloader: return errors from torrent_hashes for bad torrents (#27893)](https://github.com/erigontech/erigon/commit/d64ff192e89a0a8b01e3f2bdecf7c716a786eca1) - 2026-12-15
+* [Commit] [cl/phase1/network/services: claim attestation votes before accepting them (#27883)](https://github.com/erigontech/erigon/commit/710d2f9738ac827c3e49cfe9f633179af095511b) - 2026-12-15
+* [Commit] [commitment/v2: remove unused deferred update method (#27794)](https://github.com/erigontech/erigon/commit/fdf06712968b2507f63bdd8965d22faec901c3fd) - 2026-12-15
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

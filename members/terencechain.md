@@ -77,6 +77,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Commit] [Schedule the Gloas fork on Hoodi (#17939)](https://github.com/OffchainLabs/prysm/commit/8164016d10fbf0525a999bbcae0050a16215cb11) - 2026-12-01
 * [Pull Request] [Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028) - 2026-12-08
 * [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6251931631) - 2026-12-09
+* [Pull Request] [Orb devnet 0](https://github.com/OffchainLabs/prysm/pull/18064) - 2026-12-15
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 
@@ -90,9 +91,11 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Include only core attestations after the minimum inclusion delay](https://github.com/ethereum/consensus-specs/pull/5991) - 2026-12-13
 * [Pull Request] [Limit orbit attestation signatures per block](https://github.com/ethereum/consensus-specs/pull/5997) - 2026-12-13
 * [Pull Request] [Bind legacy deposit keys to their withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5996) - 2026-12-13
+* [Pull Request] [Set CORE_SIZE to 7,168 and ORBIT_SIZE to 1,024](https://github.com/ethereum/consensus-specs/pull/6007) - 2026-12-15
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
 * [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11
+* [Commit] [Add EIP: Post-Quantum Orbit Consensus](https://github.com/ethereum/EIPs/commit/92808c5065daa5690cd46c1e6973bd30e8ae6be2) - 2026-12-15
 ## Q3 2026
 
 

@@ -193,6 +193,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: chore(deps): update Snappier to 1.3.3](https://github.com/NethermindEth/nethermind/pull/16782#pullrequestreview-6267464393) - 2026-12-09
 * [Commit] [chore(deps): update Snappier to 1.3.3 (#16782)](https://github.com/NethermindEth/nethermind/commit/71ac1ff162a9597db01033d301ca2c91209b4e0e) - 2026-12-10
 * [Review] [Review on: build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.11 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649#pullrequestreview-6312453097) - 2026-12-12
+* [Review] [Review on: build(deps): upgrade NLog to 6.2.2](https://github.com/NethermindEth/nethermind/pull/16801#pullrequestreview-6352509122) - 2026-12-15
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

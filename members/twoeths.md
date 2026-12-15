@@ -225,6 +225,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: return correct `canonical` flag for block header by id](https://github.com/ChainSafe/lodestar/pull/11132#pullrequestreview-6324617813) - 2026-12-14
 * [Review] [Review on: refactor: dedupe committee sampling and move it into state_transition](https://github.com/ChainSafe/lodestar/pull/11122#pullrequestreview-6324577528) - 2026-12-14
 * [Commit] [fix: report payload finality for gloas payload endpoints (#11144)](https://github.com/ChainSafe/lodestar/commit/fd1c07e3c820bba935124ab71d6c7ab22c220ba9) - 2026-12-14
+* [Pull Request] [refactor(quic): send path takes ConnectionHandle instead of slot index](https://github.com/ChainSafe/lodestar/pull/11165) - 2026-12-15
+* [Review] [Review on: refactor(quic): send path takes ConnectionHandle instead of slot index](https://github.com/ChainSafe/lodestar/pull/11165#pullrequestreview-6347882626) - 2026-12-15
+* [Pull Request] [refactor: store PQ registration positions in a fixed-size slice](https://github.com/ChainSafe/lodestar/pull/11166) - 2026-12-15
+* [Review] [Review on: perf: store PQ registrations as struct containers](https://github.com/ChainSafe/lodestar/pull/11129#pullrequestreview-6348222833) - 2026-12-15
+* [Pull Request] [fix: stop getBlobsV2 buffer-backed proofs](https://github.com/ChainSafe/lodestar/pull/11026) - 2026-12-15
+* [Pull Request] [refactor(api)!: remove non-standard light client committee_root endpoint](https://github.com/ChainSafe/lodestar/pull/11157) - 2026-12-15
+* [Review] [Review on: refactor(quic): move connection bookkeeping from Engine into Registry](https://github.com/ChainSafe/lodestar/pull/11143#pullrequestreview-6343491665) - 2026-12-15
+* [Pull Request] [refactor: deduplicate computeDomain and computeForkDataRoot](https://github.com/ChainSafe/lodestar/pull/11158) - 2026-12-15
+* [Commit] [fix: stop getBlobsV2 buffer-backed proofs (#11026)](https://github.com/ChainSafe/lodestar/commit/9a2149da85ef38f4ba30bef52413bf408405d063) - 2026-12-15
+* [Commit] [refactor(api)!: remove non-standard light client committee_root endpoint (#11157)](https://github.com/ChainSafe/lodestar/commit/67a3545d6cfabfd60cae4d5e67a6894524714f19) - 2026-12-15
+* [Commit] [refactor: deduplicate computeDomain and computeForkDataRoot (#11158)](https://github.com/ChainSafe/lodestar/commit/de76fecb9e8310e86918cfcc78a6378199eb1e72) - 2026-12-15
+* [Commit] [fix: resolve dependent roots below the finalized block (#11057)](https://github.com/ChainSafe/lodestar/commit/7342e3f55d1655c5fa6324df40682a885ed480a4) - 2026-12-14
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

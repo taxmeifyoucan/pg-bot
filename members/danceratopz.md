@@ -145,6 +145,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [feat(spec-specs,test-forks,test-types,tests): implement EIP-8151 account code restricted ecrecover](https://github.com/ethereum/execution-specs/pull/4164) - 2026-12-10
 * [Pull Request] [feat(tests): EIP-8141 - test caller and verifier warmth, a skipped sender frame and a designation without an account](https://github.com/ethereum/execution-specs/pull/4184) - 2026-12-14
 * [Review] [Review on: feat(tests,test-types): test warmth discarded by failed EIP-8141 frames](https://github.com/ethereum/execution-specs/pull/4169#pullrequestreview-6328650617) - 2026-12-14
+* [Review] [Review on: feat(tests): EIP-8141 - test tip products beyond 256 bits](https://github.com/ethereum/execution-specs/pull/4186#pullrequestreview-6355153569) - 2026-12-15
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/pull/12466) - 2026-10-09
 * [Commit] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/commit/fedcaf7ffbbcaa3e98326d3f9a3b2264e39e85f3) - 2026-10-09

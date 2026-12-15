@@ -40,6 +40,10 @@ Team: [NethermindEth contributions](https://github.com/cbermudez97?org=Nethermin
 * [Commit] [ci(rpc): restore rpc-comparison nodes from a snapshot when one applies (#16650)](https://github.com/NethermindEth/nethermind/commit/3f59e0c12f0cab46f8102f70dfb6812a942ae050) - 2026-12-08
 * [Commit] [ci(gcp-runner): retry apt-get on transient failures during runner startup (#16800)](https://github.com/NethermindEth/nethermind/commit/bee577e3536c88f74e9d2c43a24713a9023ab349) - 2026-12-09
 * [Commit] [ci(gcp-runner): create runners in the core VPC network (#16767)](https://github.com/NethermindEth/nethermind/commit/e510a9490adb5a2f6941a451fecb5b170a474305) - 2026-12-09
+* [Pull Request] [ci: remove the in-repo GCP runner spawner](https://github.com/NethermindEth/nethermind/pull/16998) - 2026-12-15
+* [Pull Request] [ci: run GCP runner jobs on broker-provisioned runners](https://github.com/NethermindEth/nethermind/pull/16803) - 2026-12-15
+* [Review] [Review on: test(beaconchain): fix the range sync tests not compiling on master](https://github.com/NethermindEth/nethermind/pull/16995#pullrequestreview-6354333324) - 2026-12-15
+* [Commit] [ci: run GCP runner jobs on broker-provisioned runners (#16803)](https://github.com/NethermindEth/nethermind/commit/944e55cd1cbf3f1a180a633ff692b5793f283aa3) - 2026-12-15
 ## Q3 2026
 
 

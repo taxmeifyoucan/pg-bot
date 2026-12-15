@@ -191,11 +191,13 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Update jvm-libp2p to 1.4.1 (#11974)](https://github.com/Consensys-Incorporated/teku/commit/8b55f25bfb50983ba949e70881c0f7eaae4d3ddc) - 2026-12-14
 * [Commit] [Derive the node id from the p2p key when p2p is disabled (#11970)](https://github.com/Consensys-Incorporated/teku/commit/da0cf27fa7aa2a64db69dd570214b5948f355f65) - 2026-12-14
 * [Commit] [Give the Gloas-upgraded state its own validator caches (#11969)](https://github.com/Consensys-Incorporated/teku/commit/6c99876a6e74927a9fb48b0382453300fe4f3d3e) - 2026-12-13
+* [Commit] [Reject slashing protection imports from another network (#11930)](https://github.com/Consensys-Incorporated/teku/commit/deed421da06d6d44d8818f9d8cd7c47ed8b441a8) - 2026-12-14
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
 
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5834546419) - 2026-11-09
+* [Commit] [Speed up ConcatenatedBytes random access and fix slice (#73)](https://github.com/Consensys-Incorporated/tuweni/commit/add032dbe6e70a476349f5b03ed6223cfc28b259) - 2026-12-15
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Commit] [Merge pull request #533 from lucassaldanha/gossip-metrics-hooks](https://github.com/libp2p/jvm-libp2p/commit/491163cb5917bff58b03b4c6a649caf508652898) - 2026-10-02
 
@@ -245,6 +247,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Resolve dependencies through a Maven Central mirror and fix the Gradle cache (#571)](https://github.com/libp2p/jvm-libp2p/commit/cbb6cf2a680b648463d4512e05fad74b511d76f5) - 2026-12-14
 * [Commit] [Add an xray probe for per-protocol bandwidth profiling (#569)](https://github.com/libp2p/jvm-libp2p/commit/a2b54d490a124e3c8c8d8f46922762f0da5b4ed6) - 2026-12-14
 * [Commit] [Use the host's stream multistream protocol for QUIC streams (#568)](https://github.com/libp2p/jvm-libp2p/commit/1b2b42650f593afe0e84d658f2860f1bb51371cf) - 2026-12-13
+* [Review] [Review on: Drop empty IP colocation entries from gossip scoring](https://github.com/libp2p/jvm-libp2p/pull/577#pullrequestreview-6339899724) - 2026-12-14
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

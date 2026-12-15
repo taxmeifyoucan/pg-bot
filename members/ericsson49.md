@@ -15,6 +15,8 @@ Relevant work: [hackMD](https://hackmd.io/@ericsson49), [ethresearch](https://et
 * [Pull Request] [Fix fork choice compliance test runner failure](https://github.com/ethereum/consensus-specs/pull/5747) - 2026-10-16
 * [Commit] [Fix fork choice compliance test runner failure (#5747)](https://github.com/ethereum/consensus-specs/commit/460fd37c3a58f6baf8a9a285d2adf71c4f818929) - 2026-10-16
 * [Review] [Review on: Fix attester slashing event scheduling](https://github.com/ethereum/consensus-specs/pull/5810#pullrequestreview-5870946068) - 2026-11-12
+* [Pull Request] [Require BLS for payload_attestation and process_deposit tests](https://github.com/ethereum/consensus-specs/pull/6003) - 2026-12-15
+* [Pull Request] [Add a comptests/reftests runner](https://github.com/ethereum/consensus-specs/pull/6004) - 2026-12-15
 ## Q3 2026
 
 

@@ -690,6 +690,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [ci: publish images through GHCR and the image mirror (#250)](https://github.com/ethpandaops/assertoor/commit/b035eef586ef2fc7de5ff8b23376e19f66d21313) - 2026-11-23
 * [Pull Request] [ci: tag PR builds with the branch name again](https://github.com/ethpandaops/assertoor/pull/251) - 2026-11-24
 * [Commit] [ci: tag PR builds with the branch name again (#251)](https://github.com/ethpandaops/assertoor/commit/6dd84652c33fec65ac12f7c885cb9d7d18f7cefe) - 2026-11-24
+* [Pull Request] [Add an OpenAPI 3 spec of the REST API with a route coverage test](https://github.com/ethpandaops/assertoor/pull/264) - 2026-12-15
 [ethpandaops/pandafuzz](https://github.com/ethpandaops/pandafuzz)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/pandafuzz/pull/9#pullrequestreview-5596810817) - 2026-10-21
 ## Q3 2026

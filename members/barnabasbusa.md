@@ -106,6 +106,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [fix: tell covered aggregators from missed ones in the epoch view](https://github.com/ethpandaops/dora/pull/965) - 2026-12-08
 * [Pull Request] [chore: use the vanity EIP-8483 PQ registration contract addresses](https://github.com/ethpandaops/dora/pull/968) - 2026-12-11
 * [Review] [Review on: hoodi: name Nethermind compounding validators by withdrawal address](https://github.com/ethpandaops/dora/pull/969#pullrequestreview-6304824483) - 2026-12-11
+* [Pull Request] [feat: list EIP-8483 PQ registration requests](https://github.com/ethpandaops/dora/pull/976) - 2026-12-15
+* [Pull Request] [feat: support the consensus-specs pq-orbit fork](https://github.com/ethpandaops/dora/pull/974) - 2026-12-15
+* [Issue] [feat: list pages for EIP-8483 PQ registrations](https://github.com/ethpandaops/dora/issues/975) - 2026-12-15
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392476841) - 2026-10-02
 
@@ -122,6 +125,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Update EIP-8282: correct top-up credential wording in Rationale](https://github.com/ethereum/EIPs/pull/12785) - 2026-12-01
 * [Pull Request] [Update EIP-7870: Specify required CPU instruction sets](https://github.com/ethereum/EIPs/pull/12886) - 2026-12-09
 * [Review] [Review on: Update EIP-7870: Specify required CPU instruction sets](https://github.com/ethereum/EIPs/pull/12886#pullrequestreview-6276773209) - 2026-12-10
+* [Pull Request] [Update EIP-8558: match the pq-orbit consensus spec](https://github.com/ethereum/EIPs/pull/12933) - 2026-12-15
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [fix: make the hcloud token optional when no hetzner nodes are defined](https://github.com/ethpandaops/template-devnets/pull/194) - 2026-10-02
 * [Commit] [fix: make the hcloud token optional when no hetzner nodes are defined (#194)](https://github.com/ethpandaops/template-devnets/commit/87dcea546c7381dd740132bd8b48152697816fbf) - 2026-10-02
@@ -178,6 +182,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Validate pre-fork parent execution requests in EIP-8148](https://github.com/ethereum/consensus-specs/pull/5921) - 2026-12-03
 * [Pull Request] [Update PQ data to be `Bytes72` and `Bytes36`](https://github.com/ethereum/consensus-specs/pull/5980) - 2026-12-10
 * [Commit] [Update PQ data to be `Bytes72` and `Bytes36` (#5980)](https://github.com/ethereum/consensus-specs/commit/eb29c6a9001bc76c5fad4ed4ee81b6f839bfcb01) - 2026-12-10
+* [Pull Request] [Use the leanVM 0.24 sizes for keys, roots and signatures](https://github.com/ethereum/consensus-specs/pull/6006) - 2026-12-15
+* [Pull Request] [Use the leanVM 0.24 sizes for keys, roots and signatures](https://github.com/ethereum/consensus-specs/pull/6005) - 2026-12-15
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [feat: add beacon API error check playbook](https://github.com/ethpandaops/assertoor/pull/241) - 2026-10-13
 * [Pull Request] [feat: aggregate and regex-match series in check_http_metrics](https://github.com/ethpandaops/assertoor/pull/240) - 2026-10-13

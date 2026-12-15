@@ -39,6 +39,30 @@ Team: EthereumJS
 * [Commit] [Lint: autofix and remove unused util test imports, prune ESLint suppressions (#4491)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/8650e42b530d4510db44109869331fff2197a97e) - 2026-12-10
 * [Commit] [Browser-safe beacon-light entry (lazy Node builtins in store) / beacon-light browser test config (#4489)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/a6ae41a7ed17071a7756a92c058a3262e2655756) - 2026-12-10
 * [Commit] [Dev tooling: real TS 7 tsc, working blocking ESLint, one reusable package-test workflow (#4490)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/3cac97ae7f82ca31929cad5e79c87f368f0c1df4) - 2026-12-10
+* [Review] [Review on: Tx: reject leading zeroes in typed tx chainId](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4433#pullrequestreview-6343296546) - 2026-12-15
+* [Pull Request] [beacon-light: skip file-backed weak-subjectivity test in browser runs](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4512) - 2026-12-15
+* [Review] [Review on: util: reject negative bigints in bigIntToHex and bigIntToBytes](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4473#pullrequestreview-6352747021) - 2026-12-15
+* [Review] [Review on: deps: bump micro-eth-signer to 0.20.1 to reject non-canonical KZG G1 encodings](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4483#pullrequestreview-6352662758) - 2026-12-15
+* [Review] [Review on: fix(util): compare bytes lexicographically](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4504#pullrequestreview-6343806750) - 2026-12-15
+* [Review] [Review on: fix(evm): give each BLS12-381 precompile its own address for its debug name](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4498#pullrequestreview-6343723909) - 2026-12-15
+* [Review] [Review on: util: size getBlobs by useful field-element capacity](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4479#pullrequestreview-6343667874) - 2026-12-15
+* [Review] [Review on: fix(rlp): reject NaN and non-integer numbers in encode](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4460#pullrequestreview-6343609142) - 2026-12-15
+* [Review] [Review on: fix(rlp): reject number/bigint inputs in decode](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4458#pullrequestreview-6343518594) - 2026-12-15
+* [Review] [Review on: statemanager: RPCStateManager.deleteAccount drops the cached code and storage too](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4449#pullrequestreview-6343436688) - 2026-12-15
+* [Review] [Review on: tx: reject access lists that are not RLP lists](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4445#pullrequestreview-6343392110) - 2026-12-15
+* [Review] [Review on: Signed fixed-point decimal formatting (util)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4434#pullrequestreview-6343349002) - 2026-12-15
+* [Review] [Review on: Decimal difficulty precision in createBlockHeaderFromRPC (block)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4424#pullrequestreview-6343242350) - 2026-12-15
+* [Review] [Review on: Blob tx versioned hash version check (tx)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4415#pullrequestreview-6343196266) - 2026-12-15
+* [Review] [Review on: chain ID mismatch error messages (tx, blockchain)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4413#pullrequestreview-6343152190) - 2026-12-15
+* [Review] [Review on: isValidSignature EIP-2 s bound (util)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4412#pullrequestreview-6343105002) - 2026-12-15
+* [Review] [Review on: ci: bump the github-actions group across 4 directories with 8 updates](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4511#pullrequestreview-6339341094) - 2026-12-14
+* [Pull Request] [Read-only workflow tokens and unpersisted checkout credentials / Stricter lockfile lint / Dependabot for GitHub Actions](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4509) - 2026-12-14
+* [Pull Request] [DNS zone export escaping (devp2p) / Release script dist cleanup without a shell](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4510) - 2026-12-14
+* [Pull Request] [Dev-dependency advisory overrides (cross-spawn, ws, minimatch)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4508) - 2026-12-14
+* [Commit] [beacon-light: skip file-backed weak-subjectivity test in browser runs (#4512)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/9044ab5ab1fee0a75a1d4b29019e166e846bd910) - 2026-12-15
+* [Commit] [Read-only workflow tokens and unpersisted checkout credentials / Stricter lockfile lint / Dependabot for GitHub Actions (#4509)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/7a74b01bc17dee0f362ba96a62f1adfc34dc2311) - 2026-12-14
+* [Commit] [DNS zone export escaping (devp2p) / Release script dist cleanup without a shell (#4510)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/a62432088eb8642bdb9698e9b224d03e393b8fe1) - 2026-12-14
+* [Commit] [Dev-dependency advisory overrides (cross-spawn, ws, minimatch) (#4508)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/16f8de985fbaf738d528b9103e4cc19e2bdf360e) - 2026-12-14
 ## Q3 2026
 
 

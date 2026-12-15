@@ -122,6 +122,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: persist metadata seq number across restarts (pq-devnet-2-waggle)](https://github.com/ChainSafe/lodestar/pull/11113#pullrequestreview-6287414690) - 2026-12-10
 * [Commit] [fix: send IDONTWANT for messages of 1 KiB or more (#11106)](https://github.com/ChainSafe/lodestar/commit/4ccea14c100161b5eed0dda40f2e2a765bdc37f9) - 2026-12-10
 * [Pull Request] [feat: announce WOOF aggregates to ANNOUNCE_PEERS peers per round](https://github.com/ChainSafe/lodestar/pull/11128) - 2026-12-11
+* [Review] [Review on: perf: store PQ registrations as struct containers](https://github.com/ChainSafe/lodestar/pull/11129#pullrequestreview-6342007450) - 2026-12-15
+* [Review] [Review on: fix(fork-choice): reset stale best-child links and guard PENDING heads](https://github.com/ChainSafe/lodestar/pull/11021#pullrequestreview-6342429644) - 2026-12-15
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 
@@ -131,12 +133,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Exclude pending withdrawals from the builder bid limit (#5843)](https://github.com/ethereum/consensus-specs/commit/6ea84333433a840fbd534f8ebbe9dd5e1b599115) - 2026-11-19
 * [Review] [Review on: Remove unreachable slot 0 check in `notify_ptc_messages`](https://github.com/ethereum/consensus-specs/pull/5860#pullrequestreview-6033453667) - 2026-11-24
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6123057089) - 2026-12-01
+* [Pull Request] [Drop unused eth1 and deposit types from the Heze build](https://github.com/ethereum/consensus-specs/pull/6001) - 2026-12-15
+* [Pull Request] [Add test for invalid signature deposit consuming churn](https://github.com/ethereum/consensus-specs/pull/6002) - 2026-12-15
+* [Commit] [Add test for invalid signature deposit consuming churn (#6002)](https://github.com/ethereum/consensus-specs/commit/6bff4db28e214ae7654943ea445ac1aeb5674e8c) - 2026-12-15
+* [Commit] [Drop unused eth1 and deposit types from the Heze build (#6001)](https://github.com/ethereum/consensus-specs/commit/48841585e4683e684d6279f39d787fcbf6bed14f) - 2026-12-15
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Add EIP: Retire 0x00 Validators](https://github.com/ethereum/EIPs/pull/12390#pullrequestreview-5510656753) - 2026-10-13
 * [Commit] [Add EIP: Retire 0x00 Validators](https://github.com/ethereum/EIPs/commit/a53ca05661e55cb4326a7ece19c444d324e3d420) - 2026-10-14
 * [Pull Request] [Update EIP-8365: guard deposit requests and grandfather pending deposits](https://github.com/ethereum/EIPs/pull/12533) - 2026-10-16
 
 * [Commit] [Add EIP: Balance sunset for retired BLS validators](https://github.com/ethereum/EIPs/commit/68db81b0a75edb0e16d8f181241f994875eba52d) - 2026-11-27
+* [Pull Request] [Update EIP-8365: clarify rationale, churn, and fork boundary](https://github.com/ethereum/EIPs/pull/12929) - 2026-12-15
+* [Commit] [Update EIP-8365: clarify rationale, churn, and fork boundary](https://github.com/ethereum/EIPs/commit/58c3b0f1afb53761ca4685f53217fa80a6b6745b) - 2026-12-15
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: add heze timing configuration](https://github.com/ChainSafe/lodestar-z/pull/794#pullrequestreview-5566079587) - 2026-10-19
 * [Pull Request] [fix: floor slot component duration](https://github.com/ChainSafe/lodestar-z/pull/801) - 2026-10-21

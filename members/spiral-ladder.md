@@ -195,6 +195,18 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: perf: scan pending partial withdrawals with a readonly iterator](https://github.com/ChainSafe/lodestar/pull/11141#pullrequestreview-6327189617) - 2026-12-14
 * [Pull Request] [refactor(discv5): use std for RLP integer helpers](https://github.com/ChainSafe/lodestar/pull/11146) - 2026-12-14
 * [Review] [Review on: fix(discv5): use array hash map for sessions](https://github.com/ChainSafe/lodestar/pull/11142#pullrequestreview-6325267112) - 2026-12-14
+* [Pull Request] [refactor(discv5): replace maintenance with simpler revalidation](https://github.com/ChainSafe/lodestar/pull/11163) - 2026-12-15
+* [Review] [Review on: refactor(discv5): replace maintenance with simpler revalidation](https://github.com/ChainSafe/lodestar/pull/11163#pullrequestreview-6347425661) - 2026-12-15
+* [Review] [Review on: refactor(discv5): group admission sources by AddressPrefix](https://github.com/ChainSafe/lodestar/pull/11162#pullrequestreview-6346376178) - 2026-12-15
+* [Review] [Review on: refactor(quic): move connection bookkeeping from Engine into Registry](https://github.com/ChainSafe/lodestar/pull/11143#pullrequestreview-6343869443) - 2026-12-15
+* [Pull Request] [refactor(discv5): store session timeouts in SessionStore](https://github.com/ChainSafe/lodestar/pull/11161) - 2026-12-15
+* [Review] [Review on: refactor: deduplicate computeDomain and computeForkDataRoot](https://github.com/ChainSafe/lodestar/pull/11158#pullrequestreview-6343483702) - 2026-12-15
+* [Review] [Review on: refactor(udp): move address classification from discv5 into udp](https://github.com/ChainSafe/lodestar/pull/11160#pullrequestreview-6346011098) - 2026-12-15
+* [Review] [Review on: refactor(udp): assert the provider precondition instead of returning an error](https://github.com/ChainSafe/lodestar/pull/11159#pullrequestreview-6346030046) - 2026-12-15
+* [Pull Request] [refactor(discv5): dedup handshake challenge and cleanup challenge logic](https://github.com/ChainSafe/lodestar/pull/11151) - 2026-12-15
+* [Review] [Review on: refactor(discv5): dedup handshake challenge and cleanup challenge logic](https://github.com/ChainSafe/lodestar/pull/11151#pullrequestreview-6343507879) - 2026-12-15
+* [Pull Request] [refactor(discv5): assert lookup seed invariants instead of errors](https://github.com/ChainSafe/lodestar/pull/11152) - 2026-12-15
+* [Review] [Review on: refactor(discv5): assert lookup seed invariants instead of errors](https://github.com/ChainSafe/lodestar/pull/11152#pullrequestreview-6343376938) - 2026-12-15
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

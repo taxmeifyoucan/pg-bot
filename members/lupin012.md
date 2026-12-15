@@ -307,6 +307,11 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [execution/tracing, execution/vm: speed up the struct logger per step (#27743)](https://github.com/erigontech/erigon/commit/502bb7cae9e648d7f4db623e093aa5937c26cdde) - 2026-12-14
 * [Commit] [execution/tracing, rpc/jsonrpc: keep slots of excluded addresses when seeding the access list (#27803)](https://github.com/erigontech/erigon/commit/d74c1b232aba99ae1caf80a050d170731e16269f) - 2026-12-14
 * [Commit] [QA: disable debug_traceBlockByNumber/test_24 in RPC Integration Tests Latest (#27809)](https://github.com/erigontech/erigon/commit/63513726810b155dfd5b31a2b7e357856da65081) - 2026-12-14
+* [Commit] [QA: disable eth_simulateV1/test_37 in RPC Integration Tests Latest (#27869)](https://github.com/erigontech/erigon/commit/ceccc7b09c2adc1240cd1285f52a9b713770c3cf) - 2026-12-15
+* [Commit] [rpc/jsonrpc: give the head cache fills their own read transaction (#27763)](https://github.com/erigontech/erigon/commit/f8f696f8a997c761db298b7609022d5d44304b76) - 2026-12-14
+* [Commit] [node/eth, cmd/rpcdaemon/cli, execution/engineapi: open the Engine API port before the RPC port (#27802)](https://github.com/erigontech/erigon/commit/d71bf48ddd836848fd886662b56e82125adef8e5) - 2026-12-14
+* [Commit] [rpc, rpc/jsonrpc: write the transaction error of debug_traceBlock* as a string (#27613)](https://github.com/erigontech/erigon/commit/dd3b7db478a7e5be5fe4232cc391601f89ad2778) - 2026-12-14
+* [Commit] [rpc/jsonrpc, rpc/ethapi, db/rawdb, db/snapshotsync/freezeblocks, execution/types: cache block txn hashes for eth_getBlockBy* without full txns (#27554)](https://github.com/erigontech/erigon/commit/8ebdbcb945b788f72ead8704a11c1eb56d957c5b) - 2026-12-14
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -424,6 +429,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc_perf: read each eth_subscribe connection from the end of its subscribes (#676)](https://github.com/erigontech/rpc-tests/commit/63eadf0ac2e01a83220c9d2e2f37ef943fe47f65) - 2026-12-11
 * [Commit] [integration: erigon_getLatestLogs expects the newest logs of a transaction and any topic with ignoreTopicsOrder (#678)](https://github.com/erigontech/rpc-tests/commit/759e2b7cc0cdecd1193c07ce1bcba75434ff01e1) - 2026-12-11
 * [Commit] [rpc_perf: describe the blocks of the eth_subscribe errors (#677)](https://github.com/erigontech/rpc-tests/commit/418a8d4c46c6aa876837646e418d0f80eb426a83) - 2026-12-11
+* [Pull Request] [rpc_perf: take the timestamp of receipts without logs from their head](https://github.com/erigontech/rpc-tests/pull/680) - 2026-12-15
 ## Q3 2026
 
 

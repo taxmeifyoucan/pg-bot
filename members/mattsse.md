@@ -986,6 +986,19 @@ Team: Reth
 * [Commit] [chore(deps): replace backon with a retry helper (#29157)](https://github.com/paradigmxyz/reth/commit/fdec0d045e4c8126e8b7de57227aab61bc1cfed6) - 2026-12-11
 * [Commit] [chore(deps): replace rpds with imbl (#29156)](https://github.com/paradigmxyz/reth/commit/25f4620bb478083a38aa5a3e3bb6be3e8dfdfdc4) - 2026-12-11
 * [Commit] [chore(deps): replace comfy-table in db stats (#29160)](https://github.com/paradigmxyz/reth/commit/0d6ab04760d2f282f9b262d06582f852705d2af0) - 2026-12-11
+* [Review] [Review on: refactor(rpc)!: remove TransportRpcModules::replace_*](https://github.com/paradigmxyz/reth/pull/29174#pullrequestreview-6355132428) - 2026-12-15
+* [Review] [Review on: fix(payload): don't let stale resolves overwrite reused ids](https://github.com/paradigmxyz/reth/pull/29198#pullrequestreview-6353133271) - 2026-12-15
+* [Review] [Review on: feat(net): add reth-net-kbucket routing table](https://github.com/paradigmxyz/reth/pull/29164#pullrequestreview-6347343950) - 2026-12-15
+* [Review] [Review on: chore(deps): bump alloy-core to 1.8.1](https://github.com/paradigmxyz/reth/pull/29224#pullrequestreview-6350764858) - 2026-12-15
+* [Review] [Review on: chore(nix): bump flake inputs for Rust 1.100 and LLVM 23](https://github.com/paradigmxyz/reth/pull/29199#pullrequestreview-6347864977) - 2026-12-15
+* [Review] [Review on: feat(storage): run RocksDB work under DST](https://github.com/paradigmxyz/reth/pull/29197#pullrequestreview-6346468373) - 2026-12-15
+* [Review] [Review on: fix(discv4): take a node's own TCP port from its ping](https://github.com/paradigmxyz/reth/pull/29184#pullrequestreview-6346775532) - 2026-12-15
+* [Review] [Review on: fix(net): skip canceled queued downloads](https://github.com/paradigmxyz/reth/pull/29219#pullrequestreview-6346643667) - 2026-12-15
+* [Review] [Review on: perf(rpc): share canonical state subscriptions](https://github.com/paradigmxyz/reth/pull/29206#pullrequestreview-6346469831) - 2026-12-15
+* [Review] [Review on: fix(net): avoid echoing known transactions](https://github.com/paradigmxyz/reth/pull/29218#pullrequestreview-6346362256) - 2026-12-15
+* [Commit] [feat(discv5): native discv5.1 implementation (#29165)](https://github.com/paradigmxyz/reth/commit/23f5587bbac45febb5365d10c120a4f1a6b13e3e) - 2026-12-15
+* [Commit] [feat(net): add reth-net-kbucket routing table (#29164)](https://github.com/paradigmxyz/reth/commit/5b0bc1d0d184c546d0ac5f43fea7bd61e3c991a1) - 2026-12-15
+* [Commit] [fix(rpc): bound the graceful shutdown drain (#28504)](https://github.com/paradigmxyz/reth/commit/a04cdaf61323b8dae1e8602e883cb35bf13021d1) - 2026-12-15
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

@@ -87,6 +87,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Pull Request] [align Heze with beta.6 and enable its reference tests](https://github.com/Consensys-Incorporated/teku/pull/11959) - 2026-12-11
 * [Review] [Review on: align Heze with beta.6 and enable its reference tests](https://github.com/Consensys-Incorporated/teku/pull/11959#pullrequestreview-6302114709) - 2026-12-11
 * [Review] [Review on: Upgrade to consensus-specs v1.7.0-beta.6](https://github.com/Consensys-Incorporated/teku/pull/11958#pullrequestreview-6299446411) - 2026-12-11
+* [Review] [Review on: Ignore out of slot standalone PTC votes in fork choice](https://github.com/Consensys-Incorporated/teku/pull/11870#pullrequestreview-6350058551) - 2026-12-15
+* [Review] [Review on: 11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868#pullrequestreview-6337441075) - 2026-12-14
+* [Commit] [11751 use clock timing (#11868)](https://github.com/Consensys-Incorporated/teku/commit/5631c44b89fff92b746d2f040a24dae45fc97d41) - 2026-12-14
 ## Q3 2026
 
 

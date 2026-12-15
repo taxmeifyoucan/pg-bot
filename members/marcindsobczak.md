@@ -586,6 +586,25 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: perf(keccak): keep the AVX2 4-way state in an aligned stack buffer](https://github.com/NethermindEth/nethermind/pull/16868#pullrequestreview-6327750728) - 2026-12-14
 * [Review] [Review on: perf(core): allocate frame fields only for transactions that use them](https://github.com/NethermindEth/nethermind/pull/16946#pullrequestreview-6327739771) - 2026-12-14
 * [Review] [Review on: perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869#pullrequestreview-6327257785) - 2026-12-14
+* [Review] [Review on: fix(txpool): refuse the sidecar wrapper on a frame transaction without blobs](https://github.com/NethermindEth/nethermind/pull/16997#pullrequestreview-6357019394) - 2026-12-15
+* [Review] [Review on: fix(tracing): limit collection sizes in JavaScript tracer built-ins](https://github.com/NethermindEth/nethermind/pull/16996#pullrequestreview-6357013990) - 2026-12-15
+* [Review] [Review on: EIP-8141: price every encoded frame byte at the calldata floor](https://github.com/NethermindEth/nethermind/pull/16983#pullrequestreview-6347720492) - 2026-12-15
+* [Review] [Review on: fix(rule-bot): exempt only .Test projects under tools/](https://github.com/NethermindEth/nethermind/pull/16986#pullrequestreview-6346683924) - 2026-12-15
+* [Review] [Review on: fix(debug): validate mux children before malformed timeout](https://github.com/NethermindEth/nethermind/pull/16484#pullrequestreview-6351841774) - 2026-12-15
+* [Review] [Review on: fix(bal): run blocks touching empty accounts with storage sequentially](https://github.com/NethermindEth/nethermind/pull/16981#pullrequestreview-6347590678) - 2026-12-15
+* [Review] [Review on: fix: preserve Amsterdam Engine API compatibility in Bogota](https://github.com/NethermindEth/nethermind/pull/16861#pullrequestreview-6348864837) - 2026-12-15
+* [Review] [Review on: test(beaconchain): fix the range sync tests not compiling on master](https://github.com/NethermindEth/nethermind/pull/16995#pullrequestreview-6354978505) - 2026-12-15
+* [Review] [Review on: fix(evm): remove accounts left empty by each block-building transaction](https://github.com/NethermindEth/nethermind/pull/16979#pullrequestreview-6350512833) - 2026-12-15
+* [Review] [Review on: fix(sync): fill a beacon header gap after an unclean shutdown](https://github.com/NethermindEth/nethermind/pull/16978#pullrequestreview-6349332122) - 2026-12-15
+* [Review] [Review on: fix(merge): do not write a chain level when forkchoice looks up the head parent](https://github.com/NethermindEth/nethermind/pull/16994#pullrequestreview-6354954884) - 2026-12-15
+* [Review] [Review on: fix(merge): reject an orphan payload numbered as genesis](https://github.com/NethermindEth/nethermind/pull/16872#pullrequestreview-6350404400) - 2026-12-15
+* [Review] [Review on: fix(blockchain): do not re-execute beacon blocks in the startup block tree fixer](https://github.com/NethermindEth/nethermind/pull/16871#pullrequestreview-6350062117) - 2026-12-15
+* [Review] [Review on: fix(tracing): distinguish rejected precompile input from out of gas in Parity traces](https://github.com/NethermindEth/nethermind/pull/16991#pullrequestreview-6353493628) - 2026-12-15
+* [Review] [Review on: perf(consensus): check footprint reads in first-touch order](https://github.com/NethermindEth/nethermind/pull/16910#pullrequestreview-6350404465) - 2026-12-15
+* [Review] [Review on: build(deps): upgrade NLog to 6.2.2](https://github.com/NethermindEth/nethermind/pull/16801#pullrequestreview-6351794138) - 2026-12-15
+* [Review] [Review on: perf(state): skip trie and cache work in read-only env scopes](https://github.com/NethermindEth/nethermind/pull/16847#pullrequestreview-6349054414) - 2026-12-15
+* [Review] [Review on: Check transaction rollback during block production and payload improvement](https://github.com/NethermindEth/nethermind/pull/16974#pullrequestreview-6351244915) - 2026-12-15
+* [Review] [Review on: fix: stabilize Concurrent_add_unsubscribe_and_client_close_do_not_corrupt_the_bag](https://github.com/NethermindEth/nethermind/pull/16989#pullrequestreview-6347529175) - 2026-12-15
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

@@ -164,11 +164,17 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Bump version to v1.7.0-beta.6 (#5981)](https://github.com/ethereum/consensus-specs/commit/325cdfc2cc5be2a7a15f95e0f548b362f15705f6) - 2026-12-10
 * [Review] [Review on: Pq orbit registration consolidations](https://github.com/ethereum/consensus-specs/pull/5989#pullrequestreview-6305791627) - 2026-12-11
 * [Review] [Review on: Record the slot of the latest write in PQ registrations](https://github.com/ethereum/consensus-specs/pull/5990#pullrequestreview-6322782319) - 2026-12-13
+* [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6355926654) - 2026-12-15
+* [Review] [Review on: Wire protocol spec move to network-specs repository](https://github.com/ethereum/consensus-specs/pull/6000#pullrequestreview-6355703176) - 2026-12-15
+* [Review] [Review on: Use the leanVM 0.24 sizes for keys, roots and signatures](https://github.com/ethereum/consensus-specs/pull/6006#pullrequestreview-6352169011) - 2026-12-15
+* [Review] [Review on: Drop unused eth1 and deposit types from the Heze build](https://github.com/ethereum/consensus-specs/pull/6001#pullrequestreview-6343649904) - 2026-12-15
+* [Review] [Review on: Add test for invalid signature deposit consuming churn](https://github.com/ethereum/consensus-specs/pull/6002#pullrequestreview-6343681445) - 2026-12-15
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
 * [Issue] [All Core Devs - Testing (ACDT) #102 October 26, 2026](https://github.com/ethereum/pm/issues/2281) - 2026-10-21
 * [Issue] [All Core Devs - Testing (ACDT) #106, December 7, 2026](https://github.com/ethereum/pm/issues/2328) - 2026-11-30
+* [Issue] [All Core Devs - Testing (ACDT) #108, December 21, 2026](https://github.com/ethereum/pm/issues/2348) - 2026-12-14
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Recurring periods of late block imports](https://github.com/Consensys-Incorporated/teku/issues/11465) - 2026-10-09
 
@@ -186,6 +192,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Update EIP-8483: require compounding credentials to register](https://github.com/ethereum/EIPs/pull/12849#pullrequestreview-6229963137) - 2026-12-07
 * [Review] [Review on: Update EIP-8483: align request types and names with consensus-specs](https://github.com/ethereum/EIPs/pull/12815#pullrequestreview-6229927069) - 2026-12-07
 * [Review] [Review on: Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/pull/12888#pullrequestreview-6273954350) - 2026-12-10
+* [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6337943873) - 2026-12-14
 ## Q3 2026
 
 

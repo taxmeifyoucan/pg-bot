@@ -139,6 +139,8 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction](https://github.com/ethereum/execution-specs/pull/4166#pullrequestreview-6325609631) - 2026-12-14
 * [Review] [Review on: feat(tests): cover invalid fee caps, block numbers and BAL edge cases](https://github.com/ethereum/execution-specs/pull/3875#pullrequestreview-6325089181) - 2026-12-14
 * [Review] [Review on: fix(test-client-clis): map Erigon frame nonce key list errors](https://github.com/ethereum/execution-specs/pull/4178#pullrequestreview-6323556799) - 2026-12-14
+* [Pull Request] [feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4188) - 2026-12-15
+* [Review] [Review on: fix(test-execute): start at slot 1 on a pre-fork genesis head](https://github.com/ethereum/execution-specs/pull/4177#pullrequestreview-6344640608) - 2026-12-15
 ## Q3 2026
 
 

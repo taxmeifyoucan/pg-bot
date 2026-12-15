@@ -148,6 +148,8 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Add ERA-based archival sync](https://github.com/grandinetech/grandine/commit/c25893e7edbc35b475fea82e9d04c1a9cd244f2d) - 2026-12-14
 * [Commit] [Increase epoch participation bundle size](https://github.com/grandinetech/grandine/commit/231afcf476310edae9918b639808cb99b1f75eb4) - 2026-12-14
 * [Commit] [Add e2store reader and writer support](https://github.com/grandinetech/grandine/commit/7c369633129bef998582f342c902737be98b64d8) - 2026-12-14
+* [Pull Request] [Make era sync worker count configurable](https://github.com/grandinetech/grandine/pull/1149) - 2026-12-15
+* [Pull Request] [Handle Gloas fork-epoch PTC duties](https://github.com/grandinetech/grandine/pull/1148) - 2026-12-15
 ## Q3 2026
 
 

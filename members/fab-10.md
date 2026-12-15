@@ -178,6 +178,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Review] [Review on: EIP-8070: Keep a blob transaction out of block building until its blobs are held](https://github.com/besu-eth/besu/pull/12106#pullrequestreview-6284349959) - 2026-12-10
 * [Review] [Review on: EIP-8151: Add account-code restricted ecrecover to Bogota](https://github.com/besu-eth/besu/pull/12223#pullrequestreview-6301069313) - 2026-12-11
 * [Pull Request] [Close the pre-execution system calls with a transaction boundary](https://github.com/besu-eth/besu/pull/12281) - 2026-12-13
+* [Pull Request] [Run evmtool fixture blocks in parallel and move the head at forkchoiceUpdated](https://github.com/besu-eth/besu/pull/12294) - 2026-12-15
+* [Review] [Review on: Run evmtool fixture blocks in parallel and move the head at forkchoiceUpdated](https://github.com/besu-eth/besu/pull/12294#pullrequestreview-6355321665) - 2026-12-15
+* [Pull Request] [Update hegota-devnet-0 fixtures](https://github.com/besu-eth/besu/pull/12293) - 2026-12-15
+* [Review] [Review on: Merge release-26.12.0 into hegota-devnet-0](https://github.com/besu-eth/besu/pull/12295#pullrequestreview-6354207914) - 2026-12-15
+* [Review] [Review on: EIP-8141: Treat a frame transaction without blobs as carrying no cells on eth/72](https://github.com/besu-eth/besu/pull/12291#pullrequestreview-6351973776) - 2026-12-15
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

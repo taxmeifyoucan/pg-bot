@@ -914,6 +914,13 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(evm): report blob fee overflow only when the fee exceeds 256 bits](https://github.com/NethermindEth/nethermind/pull/16853#pullrequestreview-6323971004) - 2026-12-14
 * [Review] [Review on: fix(network): read a Disconnect sent before the peer’s Hello uncompressed](https://github.com/NethermindEth/nethermind/pull/16854#pullrequestreview-6323965750) - 2026-12-14
 * [Review] [Review on: fix(evm): read the pre-EIP-2565 MODEXP exponent head past int.MaxValue as zero](https://github.com/NethermindEth/nethermind/pull/16809#pullrequestreview-6323963363) - 2026-12-14
+* [Review] [Review on: fix(tracing): limit collection sizes in JavaScript tracer built-ins](https://github.com/NethermindEth/nethermind/pull/16996#pullrequestreview-6355847951) - 2026-12-15
+* [Review] [Review on: ci: remove the in-repo GCP runner spawner](https://github.com/NethermindEth/nethermind/pull/16998#pullrequestreview-6356788801) - 2026-12-15
+* [Review] [Review on: ci: run GCP runner jobs on broker-provisioned runners](https://github.com/NethermindEth/nethermind/pull/16803#pullrequestreview-6353911846) - 2026-12-15
+* [Review] [Review on: fix(rule-bot): exempt only .Test projects under tools/](https://github.com/NethermindEth/nethermind/pull/16986#pullrequestreview-6355801152) - 2026-12-15
+* [Review] [Review on: fix(xdc): align sign transaction simulation, fee owner and call tracing with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/16992#pullrequestreview-6355879974) - 2026-12-15
+* [Review] [Review on: fix(xdc): accept low-gas sign transactions and reject blob transactions](https://github.com/NethermindEth/nethermind/pull/16988#pullrequestreview-6355823169) - 2026-12-15
+* [Commit] [fix(beacon-api): abort a state response cut off at the deadline even when the handler returns (#16961)](https://github.com/NethermindEth/nethermind/commit/66b8196298ed07c0ef45ba5150d2107ef6c40b9b) - 2026-12-15
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

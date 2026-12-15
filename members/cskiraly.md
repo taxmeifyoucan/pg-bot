@@ -71,6 +71,10 @@ Team: Codex DAS
 * [Pull Request] [triedb/pathdb: test reverts of accounts with unchanged storage](https://github.com/ethereum/go-ethereum/pull/36388) - 2026-12-12
 * [Pull Request] [triedb/pathdb: sync the persistent state id before truncating history](https://github.com/ethereum/go-ethereum/pull/36387) - 2026-12-12
 * [Commit] [triedb/pathdb: test reverts of accounts with unchanged storage (#36388)](https://github.com/ethereum/go-ethereum/commit/9faf70a4ae5a47c570572d2cb38a75b38b0470a3) - 2026-12-12
+* [Pull Request] [miner, eth, cmd: optionally build the pending block on each head to warm the caches](https://github.com/ethereum/go-ethereum/pull/36425) - 2026-12-15
+* [Pull Request] [core/txpool, miner: add new transactions to a payload between its rebuilds](https://github.com/ethereum/go-ethereum/pull/36424) - 2026-12-15
+* [Pull Request] [miner, core, cmd: optionally execute transactions in parallel when building blocks](https://github.com/ethereum/go-ethereum/pull/36423) - 2026-12-15
+* [Review] [Review on: eth: add request-latency peer-drop protection](https://github.com/ethereum/go-ethereum/pull/34771#pullrequestreview-6346226286) - 2026-12-15
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08

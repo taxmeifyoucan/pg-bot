@@ -58,6 +58,7 @@ Team: Reth
 * [Pull Request] [perf(trie): wake only selected proof workers](https://github.com/paradigmxyz/reth/pull/29188) - 2026-12-12
 * [Pull Request] [perf(trie): skip identical storage node writes](https://github.com/paradigmxyz/reth/pull/29187) - 2026-12-12
 * [Pull Request] [perf(engine): prefetch reads within large calls](https://github.com/paradigmxyz/reth/pull/29186) - 2026-12-12
+* [Review] [Review on: feat(storage): run RocksDB work under DST](https://github.com/paradigmxyz/reth/pull/29197#pullrequestreview-6349677133) - 2026-12-15
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [docs: remove Alexey Shekhirin](https://github.com/protocolguild/documentation/pull/562) - 2026-10-06
 * [Review] [Review on: docs: remove Matthias Seitz](https://github.com/protocolguild/documentation/pull/561#pullrequestreview-5432547831) - 2026-10-06

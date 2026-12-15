@@ -629,6 +629,16 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Issue] [engineapi: return INVALID for stored headers with incorrect extra data length, gas usage or base fee](https://github.com/erigontech/erigon/issues/27831) - 2026-12-14
 * [Issue] [execmodule, cl: forkchoice reports a missing segment for a stored child of a rejected head](https://github.com/erigontech/erigon/issues/27829) - 2026-12-14
 * [Commit] [cl, execution: preserve forkchoice header rejections across cleanup (#27753)](https://github.com/erigontech/erigon/commit/4e73e6f9e56013c9cb9ebf95cd054ad047c97cb3) - 2026-12-14
+* [Review] [Review on: execution/state: formally-backed consolidation of the parallel-executor cell store](https://github.com/erigontech/erigon/pull/27618#pullrequestreview-6340092796) - 2026-12-14
+* [Review] [Review on: execution: prefetch displaced leaf values in the HPH branch prefetch](https://github.com/erigontech/erigon/pull/27903#pullrequestreview-6354275968) - 2026-12-15
+* [Review] [Review on: rpc/jsonrpc: isolate the AuRa engine in eth_simulateV1](https://github.com/erigontech/erigon/pull/27817#pullrequestreview-6347781226) - 2026-12-15
+* [Pull Request] [execution, txpool, rpc: update EIP-8141 for Hegota devnet 0 and remove EIP-7906 and EIP-8250](https://github.com/erigontech/erigon/pull/27329) - 2026-12-15
+* [Review] [Review on: cl, cmd/caplin: fill Heze gaps in genesis upgrade and Beacon API](https://github.com/erigontech/erigon/pull/27894#pullrequestreview-6349514474) - 2026-12-15
+* [Review] [Review on: execution/state: a code read filled after a lower tx removed the code keeps its record without bytes](https://github.com/erigontech/erigon/pull/27881#pullrequestreview-6349805363) - 2026-12-15
+* [Issue] [cmd/caplin, cl/phase1/stages: genesis block is not stored when its body root cannot be rebuilt](https://github.com/erigontech/erigon/issues/27905) - 2026-12-15
+* [Issue] [execution/state: preallocate storage reads per account in the BAL builder](https://github.com/erigontech/erigon/issues/27872) - 2026-12-14
+* [Commit] [execution, txpool, rpc: update EIP-8141 for Hegota devnet 0 and remove EIP-7906 and EIP-8250 (#27329)](https://github.com/erigontech/erigon/commit/4cbbc4a938f989bf42dcd60a0916f3030b8eb4fd) - 2026-12-15
+* [Commit] [cl/beacon/handler: limit items per JSON batch and set a 32 MiB default body limit (#27693)](https://github.com/erigontech/erigon/commit/12546dd51f083958477b25e7d56963ca134634d9) - 2026-12-14
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

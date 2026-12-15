@@ -88,6 +88,16 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Remove FOCIL](https://github.com/sigp/lighthouse/pull/10751#pullrequestreview-6277418069) - 2026-12-10
 * [Pull Request] [Release v8.4.0-rc.2](https://github.com/sigp/lighthouse/pull/10793) - 2026-12-11
 * [Review] [Review on: Add `--builder-bid-timeout` and a slot deadline for Gloas bid requests](https://github.com/sigp/lighthouse/pull/10789#pullrequestreview-6295018550) - 2026-12-11
+* [Review] [Review on: Add return header to light client bootstrap endpoint](https://github.com/sigp/lighthouse/pull/10819#pullrequestreview-6354825030) - 2026-12-15
+* [Review] [Review on: Reorder data column validation to make `PriorKnownUnpublished` safe](https://github.com/sigp/lighthouse/pull/10712#pullrequestreview-6338730845) - 2026-12-14
+* [Pull Request] [Envelope queue checks](https://github.com/sigp/lighthouse/pull/10824) - 2026-12-15
+* [Pull Request] [Fetch missing envelope on payload-present PTC votes](https://github.com/sigp/lighthouse/pull/10823) - 2026-12-15
+* [Review] [Review on: libp2p: log INFO level by default](https://github.com/sigp/lighthouse/pull/10787#pullrequestreview-6341741195) - 2026-12-14
+* [Pull Request] [Verify payload block hash for all envelope sources](https://github.com/sigp/lighthouse/pull/10810) - 2026-12-14
+* [Review] [Review on: Filter unrevealed payload `block_hash` from invalidation ](https://github.com/sigp/lighthouse/pull/10729#pullrequestreview-6337245152) - 2026-12-14
+* [Review] [Review on: Ignore gossip envelopes for payloads already in fork choice](https://github.com/sigp/lighthouse/pull/10722#pullrequestreview-6338882444) - 2026-12-14
+* [Pull Request] [Prefer syncing head chains on a peer count tie](https://github.com/sigp/lighthouse/pull/10812) - 2026-12-14
+* [Pull Request] [Bump ecdsa for cargo audit failure](https://github.com/sigp/lighthouse/pull/10813) - 2026-12-14
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

@@ -758,6 +758,25 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(xdc): align vote, timeout and seal signature checks with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/16858#pullrequestreview-6317974715) - 2026-12-13
 * [Review] [Review on: fix(xdc): anchor previous penalties on the validated block and read candidates from storage](https://github.com/NethermindEth/nethermind/pull/16939#pullrequestreview-6320079179) - 2026-12-13
 * [Review] [Review on: perf(zkevm): native state and storage tries and the handler cache on ZisK](https://github.com/NethermindEth/nethermind/pull/16772#pullrequestreview-6320079153) - 2026-12-13
+* [Review] [Review on: EIP-8141: price every encoded frame byte at the calldata floor](https://github.com/NethermindEth/nethermind/pull/16983#pullrequestreview-6342909357) - 2026-12-15
+* [Review] [Review on: ci: run GCP runner jobs on broker-provisioned runners](https://github.com/NethermindEth/nethermind/pull/16803#pullrequestreview-6342863339) - 2026-12-15
+* [Review] [Review on: fix(rule-bot): exempt only .Test projects under tools/](https://github.com/NethermindEth/nethermind/pull/16986#pullrequestreview-6342911014) - 2026-12-15
+* [Review] [Review on: fix(xdc): accept low-gas sign transactions and reject blob transactions](https://github.com/NethermindEth/nethermind/pull/16988#pullrequestreview-6342923727) - 2026-12-15
+* [Review] [Review on: Enforce reached deadlines for every named native tracer graph](https://github.com/NethermindEth/nethermind/pull/15627#pullrequestreview-6342895105) - 2026-12-15
+* [Review] [Review on: fix(debug): validate mux children before malformed timeout](https://github.com/NethermindEth/nethermind/pull/16484#pullrequestreview-6342861033) - 2026-12-15
+* [Review] [Review on: fix(xdc): build subnet snapshots from the gap+1 header during state sync](https://github.com/NethermindEth/nethermind/pull/16985#pullrequestreview-6342922868) - 2026-12-15
+* [Review] [Review on: fix(network): disconnect a removed peer's sessions outside its session lock](https://github.com/NethermindEth/nethermind/pull/16975#pullrequestreview-6342934192) - 2026-12-15
+* [Review] [Review on: fix(bal): run blocks touching empty accounts with storage sequentially](https://github.com/NethermindEth/nethermind/pull/16981#pullrequestreview-6342887986) - 2026-12-15
+* [Review] [Review on: fix(evm): remove accounts left empty by each block-building transaction](https://github.com/NethermindEth/nethermind/pull/16979#pullrequestreview-6342886004) - 2026-12-15
+* [Review] [Review on: fix(sync): fill a beacon header gap after an unclean shutdown](https://github.com/NethermindEth/nethermind/pull/16978#pullrequestreview-6342884760) - 2026-12-15
+* [Review] [Review on: perf(state): skip trie and cache work in read-only env scopes](https://github.com/NethermindEth/nethermind/pull/16847#pullrequestreview-6342864680) - 2026-12-15
+* [Review] [Review on: fix(network): size eth/70 receipt limits of frame transactions from their full gas budget](https://github.com/NethermindEth/nethermind/pull/16977#pullrequestreview-6342935421) - 2026-12-15
+* [Review] [Review on: fix(network): reject receipts replies without a payload and check the old bloom header](https://github.com/NethermindEth/nethermind/pull/16930#pullrequestreview-6342905299) - 2026-12-15
+* [Review] [Review on: Check transaction rollback during block production and payload improvement](https://github.com/NethermindEth/nethermind/pull/16974#pullrequestreview-6342908344) - 2026-12-15
+* [Review] [Review on: perf(engine): prepare a served block access list for one import](https://github.com/NethermindEth/nethermind/pull/16953#pullrequestreview-6342919373) - 2026-12-15
+* [Review] [Review on: perf(state): index journaled storage cells by address on demand](https://github.com/NethermindEth/nethermind/pull/16908#pullrequestreview-6342896393) - 2026-12-15
+* [Review] [Review on: fix(engine-api-proxy): record request data only after the execution client accepts it](https://github.com/NethermindEth/nethermind/pull/16879#pullrequestreview-6342872154) - 2026-12-15
+* [Review] [Review on: perf(state): index captured originals for reversible storage clears](https://github.com/NethermindEth/nethermind/pull/16909#pullrequestreview-6342897829) - 2026-12-15
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

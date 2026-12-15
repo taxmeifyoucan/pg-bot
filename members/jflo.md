@@ -149,6 +149,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: EIP-8151: Add account-code restricted ecrecover to Bogota](https://github.com/besu-eth/besu/pull/12223#pullrequestreview-6300581397) - 2026-12-11
 * [Pull Request] [EIP-8483: Move the validator predeploy to the tests-hegota-devnet address](https://github.com/besu-eth/besu/pull/12267) - 2026-12-11
 * [Review] [Review on: Close the pre-execution system calls with a transaction boundary](https://github.com/besu-eth/besu/pull/12281#pullrequestreview-6322225981) - 2026-12-13
+* [Review] [Review on: Run evmtool fixture blocks in parallel and move the head at forkchoiceUpdated](https://github.com/besu-eth/besu/pull/12294#pullrequestreview-6353375720) - 2026-12-15
+* [Review] [Review on: Update hegota-devnet-0 fixtures](https://github.com/besu-eth/besu/pull/12293#pullrequestreview-6352693309) - 2026-12-15
+* [Pull Request] [Merge release-26.12.0 into hegota-devnet-0](https://github.com/besu-eth/besu/pull/12295) - 2026-12-15
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 
@@ -165,6 +168,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: raise MAX_VERIFY_GAS to 300_000](https://github.com/ethereum/EIPs/pull/12644#pullrequestreview-6191510121) - 2026-12-04
 * [Review] [Review on: Update EIP-8141: price frame and signature entries at the floor](https://github.com/ethereum/EIPs/pull/12559#pullrequestreview-6265359879) - 2026-12-09
+
+[Consensys/teku](https://github.com/Consensys/teku)
+* [Pull Request] [Prototype a configurable SSZ Merkle hash with Keccak-384](https://github.com/Consensys-Incorporated/teku/pull/11982) - 2026-12-15
 ## Q3 2026
 
 

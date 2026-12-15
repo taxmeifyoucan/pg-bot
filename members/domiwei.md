@@ -595,6 +595,20 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/phase1/network/gossip, cl/phase1/network/services, cl/p2p: give deferred sidecar relays their own queue and a deadline (#27804)](https://github.com/erigontech/erigon/commit/16db69095c1ee5ae9f57b2ee9d87dadcbc644efd) - 2026-12-14
 * [Commit] [cl/cltypes/solid: make TestUint64ListCopyToSharesValues robust to runtime allocations (#27808)](https://github.com/erigontech/erigon/commit/228f497c66f52ddbdea0c501441f62b58335da17) - 2026-12-14
 * [Commit] [cl/clparams, cl/das, cl/persistence/blob_storage, cl/phase1/stages, cmd/caplin: advertise stored columns as earliest_available_slot from startup (#27685)](https://github.com/erigontech/erigon/commit/f998f87f7495788f30a3226bf60576e7ccea9120) - 2026-12-13
+* [Review] [Review on: cl/utils/bls: key the public-key cache by the full key](https://github.com/erigontech/erigon/pull/27805#pullrequestreview-6347299727) - 2026-12-15
+* [Review] [Review on: cl/phase1/core/state, cl/transition, cl/beacon/handler: compact the pubkey index and memoize sync-committee indices](https://github.com/erigontech/erigon/pull/27820#pullrequestreview-6347305041) - 2026-12-15
+* [Review] [Review on: cl/merkle_tree: size layers to the leaf limit, fix marking before the first root](https://github.com/erigontech/erigon/pull/27818#pullrequestreview-6347301792) - 2026-12-15
+* [Review] [Review on: cl/phase1/forkchoice, cl/beacon/handler: keep raw randao mixes in the API cache](https://github.com/erigontech/erigon/pull/27819#pullrequestreview-6347309160) - 2026-12-15
+* [Review] [Review on: cl/persistence/beacon_indicies: reuse one zstd encoder for block writes](https://github.com/erigontech/erigon/pull/27806#pullrequestreview-6347296724) - 2026-12-15
+* [Review] [Review on: cl/phase1/stages: wait for the engine verdict before storing the Gloas checkpoint anchor envelope](https://github.com/erigontech/erigon/pull/27851#pullrequestreview-6346045124) - 2026-12-15
+* [Pull Request] [cl/p2p, go.mod: keep gossip to a peer that restarts with the same identity](https://github.com/erigontech/erigon/pull/27907) - 2026-12-15
+* [Review] [Review on: cl/p2p, go.mod: keep gossip to a peer that restarts with the same identity](https://github.com/erigontech/erigon/pull/27907#pullrequestreview-6350881485) - 2026-12-15
+* [Pull Request] [db/snapshotsync/freezeblocks: fix genesis block reads from the db with no snapshots](https://github.com/erigontech/erigon/pull/27909) - 2026-12-15
+* [Pull Request] [cl/phase1/forkchoice: mark every retained block with an INVALID inline payload as invalid](https://github.com/erigontech/erigon/pull/27908) - 2026-12-15
+* [Pull Request] [cl, cmd/caplin: fill Heze gaps in genesis upgrade and Beacon API](https://github.com/erigontech/erigon/pull/27894) - 2026-12-15
+* [Commit] [cl, cmd/caplin: fill Heze gaps in genesis upgrade and Beacon API (#27894)](https://github.com/erigontech/erigon/commit/c83cdfe9e5633db45c58d83a4152dbb336084263) - 2026-12-15
+* [Commit] [cl/persistence/blob_storage, cl/das, cl/sentinel/communication/ssz_snappy: advertise the exact earliest stored column slot (#27799)](https://github.com/erigontech/erigon/commit/7c0c301e31920046a7fc3d2ca80cfd7b94d457e4) - 2026-12-15
+* [Commit] [cl/persistence: bound the decoded size of stored zstd values (#27842)](https://github.com/erigontech/erigon/commit/18d566adc8dfe78756132d736be3f0d09e9b7c9a) - 2026-12-15
 ## Q3 2026
 
 

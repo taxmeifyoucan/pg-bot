@@ -82,6 +82,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Review] [Review on: Validate Gloas EMPTY nodes when their BASE is validated](https://github.com/Consensys-Incorporated/teku/pull/11948#pullrequestreview-6283823400) - 2026-12-10
 * [Commit] [Upgrade to consensus-specs v1.7.0-beta.6 (#11958)](https://github.com/Consensys-Incorporated/teku/commit/57a2d22844c47ea2ea33d6db3d38a5c0ff70fcec) - 2026-12-11
 * [Pull Request] [Prune hot blocks dropped after an invalid payload and rebuild orphans without a parent](https://github.com/Consensys-Incorporated/teku/pull/11976) - 2026-12-14
+* [Review] [Review on: Add finalization, retention and the offline drain of the state diff DAG](https://github.com/Consensys-Incorporated/teku/pull/11985#pullrequestreview-6353556050) - 2026-12-15
+* [Review] [Review on: Add the transactional state diff DAG](https://github.com/Consensys-Incorporated/teku/pull/11983#pullrequestreview-6350538871) - 2026-12-15
+* [Pull Request] [Verify custody before advancing the backfill cursor](https://github.com/Consensys-Incorporated/teku/pull/11984) - 2026-12-15
+* [Commit] [Prune hot blocks dropped after an invalid payload and rebuild orphans without a parent (#11976)](https://github.com/Consensys-Incorporated/teku/commit/0d6814d0b74f528437a8b74c8dde9ea6d2fd7158) - 2026-12-15
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

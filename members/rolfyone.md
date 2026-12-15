@@ -376,6 +376,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Pull Request] [Skip state regeneration for payload attributes when not our proposer](https://github.com/Consensys-Incorporated/teku/pull/11971) - 2026-12-14
 * [Review] [Review on: Give the Gloas-upgraded state its own validator caches](https://github.com/Consensys-Incorporated/teku/pull/11969#pullrequestreview-6322865874) - 2026-12-13
 * [Review] [Review on: Reserve database identifiers for the split state diff layout](https://github.com/Consensys-Incorporated/teku/pull/11965#pullrequestreview-6322009493) - 2026-12-13
+* [Review] [Review on: Add the beacon state adapter for the state diff engine](https://github.com/Consensys-Incorporated/teku/pull/11975#pullrequestreview-6348136777) - 2026-12-15
+* [Pull Request] [Recompute the head at slot start](https://github.com/Consensys-Incorporated/teku/pull/11980) - 2026-12-15
+* [Pull Request] [Run fork choice at attestation due with fast confirmation on](https://github.com/Consensys-Incorporated/teku/pull/11981) - 2026-12-15
+* [Review] [Review on: Skip state regeneration for payload attributes when not our proposer](https://github.com/Consensys-Incorporated/teku/pull/11971#pullrequestreview-6344540356) - 2026-12-15
+* [Review] [Review on: Reject slashing protection imports from another network](https://github.com/Consensys-Incorporated/teku/pull/11930#pullrequestreview-6339976304) - 2026-12-14
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

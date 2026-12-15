@@ -305,6 +305,21 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Pull Request] [fix(evm): read the pre-EIP-2565 MODEXP exponent head past int.MaxValue as zero](https://github.com/NethermindEth/nethermind/pull/16809) - 2026-12-14
 * [Commit] [fix(evm): read the pre-EIP-2565 MODEXP exponent head past int.MaxValue as zero (#16809)](https://github.com/NethermindEth/nethermind/commit/f2728afdd4616efcdb22151540e2f8ed1d3c5fc7) - 2026-12-14
 * [Commit] [fix(tracing): resolve frame-target delegations in prestate tracer (#16779)](https://github.com/NethermindEth/nethermind/commit/a6fa795fa810806e7899867976a1459ae8006643) - 2026-12-13
+* [Review] [Review on: test(beaconchain): fix the range sync tests not compiling on master](https://github.com/NethermindEth/nethermind/pull/16995#pullrequestreview-6353759365) - 2026-12-15
+* [Review] [Review on: build(deps): upgrade NLog to 6.2.2](https://github.com/NethermindEth/nethermind/pull/16801#pullrequestreview-6350038129) - 2026-12-15
+* [Review] [Review on: fix(network): reject receipts replies without a payload and check the old bloom header](https://github.com/NethermindEth/nethermind/pull/16930#pullrequestreview-6338076086) - 2026-12-14
+* [Commit] [fix(network): reject receipts replies without a payload and check the old bloom header (#16930)](https://github.com/NethermindEth/nethermind/commit/1089c668ed7d3f0776ef7e1b6fa2dfae7493e552) - 2026-12-15
+* [Commit] [perf(zkevm): fold unscheduled Hegotá EIPs out of the Airbender guest (#16980)](https://github.com/NethermindEth/nethermind/commit/a2500370b20ee7f73bebc49a77016d9d187e8a23) - 2026-12-15
+* [Commit] [fix(evm): report blob fee overflow only when the fee exceeds 256 bits (#16853)](https://github.com/NethermindEth/nethermind/commit/38048549a105e21cf5b50fdc5c9f39b2efffc3fe) - 2026-12-15
+* [Commit] [fix(xdc): complete snap sync gap states with flat storage (#16970)](https://github.com/NethermindEth/nethermind/commit/be4333df67e473a2a8a7f1305e3bac52e97322df) - 2026-12-15
+* [Commit] [fix(txpool): hold a frame tx whose max_fee misses required_max_fee (#16536)](https://github.com/NethermindEth/nethermind/commit/626a180036bf535887895e6c08f9af8087595383) - 2026-12-15
+* [Commit] [fix(discovery): reject discv4 signature recovery ids above 1 (#16888)](https://github.com/NethermindEth/nethermind/commit/360108ea701b7ee820ec65d44b97dbc2efb73d31) - 2026-12-15
+* [Commit] [fix(enr): reject a record that repeats the empty key (#16889)](https://github.com/NethermindEth/nethermind/commit/28ad44c4835b2db0ca21e6ae4b0124babcfeb2b1) - 2026-12-15
+* [Commit] [fix(sync): reject snap storage ranges with an empty slot value (#16924)](https://github.com/NethermindEth/nethermind/commit/58b1257f65fcad946539556d356a6b5940cd37af) - 2026-12-15
+* [Commit] [fix(network): dispose snap requests whose decoding fails (#16929)](https://github.com/NethermindEth/nethermind/commit/a91626139283b88ea08f793b44ede17cc113733c) - 2026-12-15
+* [Commit] [fix(network): read a Disconnect sent before the peer’s Hello uncompressed (#16854)](https://github.com/NethermindEth/nethermind/commit/51bb6f430c325dc25cb4165a437d06b7d022996d) - 2026-12-15
+* [Commit] [fix(network): decode the GetBlockHeaders start block canonically (#16928)](https://github.com/NethermindEth/nethermind/commit/741ced90ac69cbfde5adadc673ee78f6e83e1bab) - 2026-12-14
+* [Commit] [fix(network): validate eth/68 NewPooledTransactionHashes at decode (#16931)](https://github.com/NethermindEth/nethermind/commit/ad79334c3dea8766799bb90a7c8540f1878137d2) - 2026-12-14
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05

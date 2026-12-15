@@ -62,6 +62,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Apawa
 * [Review] [Review on: update libp2p](https://github.com/sigp/lighthouse/pull/10605#pullrequestreview-6123598165) - 2026-12-01
 * [Review] [Review on: Schedule Gloas on Hoodi](https://github.com/sigp/lighthouse/pull/10684#pullrequestreview-6122269378) - 2026-11-30
 * [Review] [Review on: Use the Gloas min epochs for block requests as the backfill range](https://github.com/sigp/lighthouse/pull/10270#pullrequestreview-6155844380) - 2026-12-02
+* [Review] [Review on: Reorder data column validation to make `PriorKnownUnpublished` safe](https://github.com/sigp/lighthouse/pull/10712#pullrequestreview-6341311676) - 2026-12-14
+* [Review] [Review on: libp2p: log INFO level by default](https://github.com/sigp/lighthouse/pull/10787#pullrequestreview-6341421627) - 2026-12-14
+* [Review] [Review on: Always verify block production ops, only re-check signatures in paranoid mode](https://github.com/sigp/lighthouse/pull/10516#pullrequestreview-6341880050) - 2026-12-15
+* [Review] [Review on: Verify payload block hash for all envelope sources](https://github.com/sigp/lighthouse/pull/10810#pullrequestreview-6341267453) - 2026-12-14
+* [Review] [Review on: Bump ecdsa for cargo audit failure](https://github.com/sigp/lighthouse/pull/10813#pullrequestreview-6338036703) - 2026-12-14
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5424113559) - 2026-10-06
 

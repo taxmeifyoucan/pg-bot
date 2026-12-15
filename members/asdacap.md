@@ -202,6 +202,14 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [refactor(sync): remove unused FixedTotalDifficultyStrategy](https://github.com/NethermindEth/nethermind/pull/16963) - 2026-12-14
 * [Commit] [refactor(sync): remove unused FixedTotalDifficultyStrategy (#16963)](https://github.com/NethermindEth/nethermind/commit/8a239b9a4cb892629d8e9f12a1ab925275d41fa0) - 2026-12-14
 * [Commit] [fix(state): withdraw stale cached levels after a delete or update lands (#16848)](https://github.com/NethermindEth/nethermind/commit/c79194a5744dcc57f8a2e74a549c4796d809fd39) - 2026-12-13
+* [Pull Request] [test(beaconchain): fix the range sync tests not compiling on master](https://github.com/NethermindEth/nethermind/pull/16995) - 2026-12-15
+* [Pull Request] [fix(beaconchain): back off static peer redials and pace requests to peers' rate limits](https://github.com/NethermindEth/nethermind/pull/16580) - 2026-12-15
+* [Commit] [test(beaconchain): fix the range sync tests not compiling on master (#16995)](https://github.com/NethermindEth/nethermind/commit/a7e718a0727383fb9605129da2d43cd9267ca2ec) - 2026-12-15
+* [Commit] [fix(beaconchain): back off static peer redials and pace requests to peers' rate limits (#16580)](https://github.com/NethermindEth/nethermind/commit/f6fd47cf7592ffc622f3a20c93fd46caffa74638) - 2026-12-15
+* [Commit] [refactor(beaconchain): split the pools' memory-only mode behind interfaces (#16843)](https://github.com/NethermindEth/nethermind/commit/7fc7bd84e2f0f503a568b1826b3aaa3f61772789) - 2026-12-15
+* [Commit] [refactor(txpool)!: move Timestamp from Transaction to MempoolTransaction (#16962)](https://github.com/NethermindEth/nethermind/commit/972dbf48d128217e1de10bb8ef193a4f2e8926fd) - 2026-12-15
+* [Commit] [refactor(merge): remove dead terminal total difficulty check (#16846)](https://github.com/NethermindEth/nethermind/commit/aa5bc3c2002cd3a2a6ed061ecee684b0f20bcee7) - 2026-12-15
+* [Commit] [feat(beaconchain): aggregate with the embedded validator client (#16305)](https://github.com/NethermindEth/nethermind/commit/60054e39c22ac9f405ca149ce628b14544641e5c) - 2026-12-15
 ## Q3 2026
 
 

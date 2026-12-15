@@ -56,6 +56,9 @@ Github: [@chong-he](https://github.com/chong-he)
 * [Pull Request] [Update ssz_types and fix ptc_window return type](https://github.com/sigp/lighthouse/pull/10804) - 2026-12-14
 * [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6323481902) - 2026-12-14
 * [Review] [Review on: Add CLI parameters for ePBS builder configuration (#10185)](https://github.com/sigp/lighthouse/pull/10374#pullrequestreview-6324073332) - 2026-12-14
+* [Pull Request] [Add return header to light client bootstrap endpoint](https://github.com/sigp/lighthouse/pull/10819) - 2026-12-15
+* [Review] [Review on: Add CLI parameters for ePBS builder configuration (#10185)](https://github.com/sigp/lighthouse/pull/10374#pullrequestreview-6349514200) - 2026-12-15
+* [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6342227774) - 2026-12-15
 ## Q3 2026
 
 

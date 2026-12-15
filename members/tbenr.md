@@ -228,6 +228,18 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Pull Request] [Add the beacon state adapter for the state diff engine](https://github.com/Consensys-Incorporated/teku/pull/11975) - 2026-12-14
 * [Review] [Review on: Reserve database identifiers for the split state diff layout](https://github.com/Consensys-Incorporated/teku/pull/11965#pullrequestreview-6321390320) - 2026-12-13
 * [Commit] [Reserve database identifiers for the split state diff layout (#11965)](https://github.com/Consensys-Incorporated/teku/commit/fb9cadf662a8f8a65363c45127bf27375ba8fe45) - 2026-12-13
+* [Pull Request] [Add finalization, retention and the offline drain of the state diff DAG](https://github.com/Consensys-Incorporated/teku/pull/11985) - 2026-12-15
+* [Review] [Review on: Add finalization, retention and the offline drain of the state diff DAG](https://github.com/Consensys-Incorporated/teku/pull/11985#pullrequestreview-6354950828) - 2026-12-15
+* [Pull Request] [Add the transactional state diff DAG](https://github.com/Consensys-Incorporated/teku/pull/11983) - 2026-12-15
+* [Review] [Review on: Add the transactional state diff DAG](https://github.com/Consensys-Incorporated/teku/pull/11983#pullrequestreview-6351520948) - 2026-12-15
+* [Review] [Review on: Verify custody before advancing the backfill cursor](https://github.com/Consensys-Incorporated/teku/pull/11984#pullrequestreview-6352129624) - 2026-12-15
+* [Review] [Review on: Prune hot blocks dropped after an invalid payload and rebuild orphans without a parent](https://github.com/Consensys-Incorporated/teku/pull/11976#pullrequestreview-6339381039) - 2026-12-14
+* [Review] [Review on: Add the beacon state adapter for the state diff engine](https://github.com/Consensys-Incorporated/teku/pull/11975#pullrequestreview-6348285712) - 2026-12-15
+* [Review] [Review on: Recompute the head at slot start](https://github.com/Consensys-Incorporated/teku/pull/11980#pullrequestreview-6347995292) - 2026-12-15
+* [Review] [Review on: 11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868#pullrequestreview-6338123925) - 2026-12-14
+* [Issue] [Evaluate startup verification of state diff reference counts in prune and minimal modes](https://github.com/Consensys-Incorporated/teku/issues/11986) - 2026-12-15
+* [Commit] [Add the transactional state diff DAG (#11983)](https://github.com/Consensys-Incorporated/teku/commit/98473e2b4bca981fea6e94ca3210a59b388b4742) - 2026-12-15
+* [Commit] [Add the beacon state adapter for the state diff engine (#11975)](https://github.com/Consensys-Incorporated/teku/commit/2e9ff22110a6f3e333f6a6c27cb3c71b1ec9724e) - 2026-12-15
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 
@@ -257,6 +269,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Commit] [Gossip score: keep topic params and caches when equal params are set (#560)](https://github.com/libp2p/jvm-libp2p/commit/0048b3f55b4f9db64bb5d8ad6c8146f880695f6a) - 2026-12-10
 * [Commit] [Log remote-triggered QUIC failures at debug instead of error (#550)](https://github.com/libp2p/jvm-libp2p/commit/cfe43ecc442cf34277148ff54a7dc1bc093ebfef) - 2026-12-10
 * [Review] [Review on: Release 1.4.1](https://github.com/libp2p/jvm-libp2p/pull/575#pullrequestreview-6328983070) - 2026-12-14
+* [Pull Request] [Drop empty IP colocation entries from gossip scoring](https://github.com/libp2p/jvm-libp2p/pull/577) - 2026-12-14
+* [Issue] [GossipScore: PeerColocations never removes empty IP entries (unbounded leak)](https://github.com/libp2p/jvm-libp2p/issues/576) - 2026-12-14
+* [Commit] [Drop empty IP colocation entries from gossip scoring (#577)](https://github.com/libp2p/jvm-libp2p/commit/0a82f5aad23008d162e111b1c20da99affd90071) - 2026-12-14
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Read longs and ints in ArrayWrappingBytes through VarHandles](https://github.com/Consensys-Incorporated/tuweni/pull/78) - 2026-11-05
 

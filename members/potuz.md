@@ -81,6 +81,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Add EIP: Post-Quantum Material Registration](https://github.com/ethereum/EIPs/pull/12609#pullrequestreview-5845895831) - 2026-11-10
 * [Review] [Review on: Update EIP-8483: split constants by role and name validator constants](https://github.com/ethereum/EIPs/pull/12802#pullrequestreview-6174265373) - 2026-12-03
 * [Commit] [Add EIP: Post-Quantum Material Registration](https://github.com/ethereum/EIPs/commit/e8e0f37581d4e38def47171092b5c09a29e124e0) - 2026-12-03
+* [Pull Request] [Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927) - 2026-12-14
+* [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6340253343) - 2026-12-14
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Separate builder and validator deposits at the Gloas fork](https://github.com/ethereum/consensus-specs/pull/5736#pullrequestreview-5631371289) - 2026-10-23
 * [Review] [Review on: Add optimistic sync spec for Gloas](https://github.com/ethereum/consensus-specs/pull/5781#pullrequestreview-5841222246) - 2026-11-10
@@ -91,6 +93,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Pq orbit registration consolidations](https://github.com/ethereum/consensus-specs/pull/5989#pullrequestreview-6308371168) - 2026-12-11
 * [Pull Request] [Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987) - 2026-12-11
 * [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6301578566) - 2026-12-11
+* [Pull Request] [Replace withdrawal credentials in the PQ `Validator`](https://github.com/ethereum/consensus-specs/pull/6008) - 2026-12-15
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12

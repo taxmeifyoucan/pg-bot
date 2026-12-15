@@ -147,6 +147,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Issue] [Native vs TS fork choice behavioral differences (tracking)](https://github.com/ChainSafe/lodestar/issues/11041) - 2026-12-07
 * [Commit] [docs(fork-choice): rewrite native fork choice comments for readability (#11037)](https://github.com/ChainSafe/lodestar/commit/fef99864eeec222c34b79257b75f7ee2618080b7) - 2026-12-07
 * [Review] [Review on: fix: validate `parent_root` filter of block headers](https://github.com/ChainSafe/lodestar/pull/10982#pullrequestreview-6278631355) - 2026-12-10
+* [Pull Request] [fix(forkchoice): list the finalized block losing Gloas payload variant in NFC](https://github.com/ChainSafe/lodestar/pull/11174) - 2026-12-15
+* [Pull Request] [fix(forkchoice): keep native FCR balances for evicted checkpoint states](https://github.com/ChainSafe/lodestar/pull/11177) - 2026-12-15
+* [Pull Request] [fix(forkchoice): reset native FCR confirmed root on pause and failed head update](https://github.com/ChainSafe/lodestar/pull/11178) - 2026-12-15
+* [Pull Request] [fix(forkchoice): pass attester slashing data to native fork choice as bigint](https://github.com/ChainSafe/lodestar/pull/11171) - 2026-12-15
+* [Review] [Review on: fix(forkchoice): pass attester slashing data to native fork choice as bigint](https://github.com/ChainSafe/lodestar/pull/11171#pullrequestreview-6352310417) - 2026-12-15
+* [Pull Request] [fix(forkchoice): verdicts on the payload a Gloas root builds on](https://github.com/ChainSafe/lodestar/pull/11172) - 2026-12-15
+* [Pull Request] [fix(discv5): bound replacement admission, vote quorum and local send faults](https://github.com/ChainSafe/lodestar/pull/11170) - 2026-12-15
+* [Review] [Review on: fix: check overflow in computeStartSlotAtEpoch and computeEndSlotAtEpoch](https://github.com/ChainSafe/lodestar/pull/10932#pullrequestreview-6349035679) - 2026-12-15
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

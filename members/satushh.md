@@ -120,6 +120,12 @@ Github: [@satushh](https://github.com/satushh)
 * [Pull Request] [Log blob pruning failures instead of panicking](https://github.com/OffchainLabs/prysm/pull/18032) - 2026-12-08
 * [Commit] [Implement EIP-8365: disallow new 0x00 validators (#17679)](https://github.com/OffchainLabs/prysm/commit/0ef0618d6f19286d832d2997c5ce173bb8d96ec8) - 2026-12-08
 * [Commit] [Reject out-of-range sync committee indices in subscriptions (#17960)](https://github.com/OffchainLabs/prysm/commit/59b5dfbdf5746ba09e59bf4a94f03a3869847c37) - 2026-12-08
+* [Pull Request] [Verify the weak subjectivity checkpoint when a block finalizes](https://github.com/OffchainLabs/prysm/pull/17949) - 2026-12-15
+* [Commit] [Accept a weak subjectivity checkpoint whose epoch starts with an empty slot (#18020)](https://github.com/OffchainLabs/prysm/commit/c1fa3677de35803c8a7eb22f02a010e30d76aa5c) - 2026-12-15
+* [Commit] [Verify the weak subjectivity checkpoint when a block finalizes (#17949)](https://github.com/OffchainLabs/prysm/commit/683add2176e8009ed2575cd610d383018c0d27b6) - 2026-12-15
+* [Commit] [Log blob pruning failures instead of panicking (#18032)](https://github.com/OffchainLabs/prysm/commit/3cba0a605144e4984df61f816977b3e74a0a6d38) - 2026-12-15
+* [Commit] [Check the keystore pubkey against its secret key on import (#17961)](https://github.com/OffchainLabs/prysm/commit/38ebec2d537f2a859eac500601dd264f9634bb37) - 2026-12-15
+* [Commit] [Skip epoch-mismatched blob files during the cache warm-up (#18021)](https://github.com/OffchainLabs/prysm/commit/9e73cb89088b773eb69343ce20ea5210efc911f4) - 2026-12-15
 ## Q3 2026
 
 

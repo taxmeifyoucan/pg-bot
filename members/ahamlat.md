@@ -67,6 +67,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aah
 * [Review] [Review on: Give the Engine API its own Vert.x instance and worker pool](https://github.com/besu-eth/besu/pull/11764#pullrequestreview-6301871029) - 2026-12-11
 * [Review] [Review on: Skip executing blocks built by this node in engine_newPayload](https://github.com/besu-eth/besu/pull/11767#pullrequestreview-6299540188) - 2026-12-11
 * [Review] [Review on: Raise the cross-block trie node cache to 3M entries](https://github.com/besu-eth/besu/pull/12260#pullrequestreview-6328327803) - 2026-12-14
+* [Review] [Review on: Decode hashed trie branches directly and key the node cache by longs](https://github.com/besu-eth/besu/pull/12265#pullrequestreview-6355912041) - 2026-12-15
+* [Review] [Review on: Persist Bonsai world state through a RocksDB write batch](https://github.com/besu-eth/besu/pull/12264#pullrequestreview-6355193804) - 2026-12-15
+* [Commit] [Persist Bonsai world state through a RocksDB write batch (#12264)](https://github.com/besu-eth/besu/commit/b67a22f3badb94a320f2275a4ba6ad7ac702467d) - 2026-12-15
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558) - 2026-10-05
 * [Review] [Review on: Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557#pullrequestreview-5410980411) - 2026-10-05

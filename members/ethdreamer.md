@@ -52,6 +52,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [feat(otlp): ingest sampled PTC and attestation timing profiles](https://github.com/ethpandaops/xatu/pull/1130) - 2026-12-08
 * [Pull Request] [feat(otlp): ingest WAP covering-proof acceleration telemetry](https://github.com/ethpandaops/xatu/pull/1158) - 2026-12-13
 * [Pull Request] [feat(otlp): ingest WAP request and suppression measurements](https://github.com/ethpandaops/xatu/pull/1156) - 2026-12-13
+* [Pull Request] [feat(otlp): ingest Orbit measurement events](https://github.com/ethpandaops/xatu/pull/1161) - 2026-12-15
 ## Q3 2026
 
 

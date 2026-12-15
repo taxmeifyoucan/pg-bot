@@ -26,6 +26,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: feat(spec-specs, tests): implement EIP-8253, bump nonce of zero-nonce storage accounts](https://github.com/ethereum/execution-specs/pull/3535#pullrequestreview-5607980197) - 2026-10-22
 * [Review] [Review on: feat(test-benchmark): support invalid-block benchmarks](https://github.com/ethereum/execution-specs/pull/3823#pullrequestreview-5635511147) - 2026-10-23
 * [Review] [Review on: refactor(test-benchmark): remove fixed opcode count mode](https://github.com/ethereum/execution-specs/pull/4085#pullrequestreview-6088445577) - 2026-11-27
+* [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4188#pullrequestreview-6352879805) - 2026-12-15
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7928: Clarify storage key ordering](https://github.com/ethereum/EIPs/pull/12415#pullrequestreview-5390798586) - 2026-10-02
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392368932) - 2026-10-02
@@ -99,6 +100,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Commit] [Config: add execution-apis as allowed URLs](https://github.com/ethereum/EIPs/commit/cfa9f96ab268700f12a6ebf29006b27205072bf7) - 2026-12-08
 * [Review] [Review on: Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/pull/12854#pullrequestreview-6271322327) - 2026-12-09
 * [Review] [Review on: Add EIP: Post-quantum-ready deposit contract](https://github.com/ethereum/EIPs/pull/12235#pullrequestreview-6296086508) - 2026-12-11
+* [Commit] [Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/commit/aa898f9d7fb96663cb153d90f97319749a0bffa0) - 2026-12-15
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

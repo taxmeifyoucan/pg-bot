@@ -763,6 +763,22 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix: count pending validators in validator custody](https://github.com/ChainSafe/lodestar/pull/11135) - 2026-12-13
 * [Commit] [fix: track forwarded light client updates in gossip validation (#11138)](https://github.com/ChainSafe/lodestar/commit/cde1c17d44967e9288924fd31e51747c09bb9f41) - 2026-12-14
 * [Commit] [fix: return correct `canonical` flag for block header by id (#11132)](https://github.com/ChainSafe/lodestar/commit/8c42eaa35a2ec9ab0d5deab363cec3b79bdfbff5) - 2026-12-14
+* [Pull Request] [fix: recover payloads dropped by a flood of unknown-root gossip](https://github.com/ChainSafe/lodestar/pull/11179) - 2026-12-15
+* [Review] [Review on: fix: recover payloads dropped by a flood of unknown-root gossip](https://github.com/ChainSafe/lodestar/pull/11179#pullrequestreview-6354659382) - 2026-12-15
+* [Pull Request] [feat: implement pq-orbit for orb-devnet-0](https://github.com/ChainSafe/lodestar/pull/11176) - 2026-12-15
+* [Pull Request] [feat: use leanVM 0.24 sizes for PQ registration data](https://github.com/ChainSafe/lodestar/pull/11173) - 2026-12-15
+* [Pull Request] [feat: consume PQ registrations at the izar upgrade](https://github.com/ChainSafe/lodestar/pull/11169) - 2026-12-15
+* [Review] [Review on: perf: store PQ registrations as struct containers](https://github.com/ChainSafe/lodestar/pull/11129#pullrequestreview-6347599038) - 2026-12-15
+* [Review] [Review on: fix: stop getBlobsV2 buffer-backed proofs](https://github.com/ChainSafe/lodestar/pull/11026#pullrequestreview-6347935669) - 2026-12-15
+* [Review] [Review on: fix(sync): ban the root of a block over the blob limit](https://github.com/ChainSafe/lodestar/pull/11156#pullrequestreview-6348006886) - 2026-12-15
+* [Review] [Review on: refactor(api)!: remove non-standard light client committee_root endpoint](https://github.com/ChainSafe/lodestar/pull/11157#pullrequestreview-6347913948) - 2026-12-15
+* [Review] [Review on: fix: abort req/resp streams that open after the dial timeout](https://github.com/ChainSafe/lodestar/pull/11111#pullrequestreview-6347140950) - 2026-12-15
+* [Commit] [perf: store PQ registrations as struct containers (#11129)](https://github.com/ChainSafe/lodestar/commit/7ac829ef8f8aab9f5159e2019efe32d47926ceb7) - 2026-12-15
+* [Commit] [fix: serve each data column once per by-root request (#11116)](https://github.com/ChainSafe/lodestar/commit/00c62763fb212814c1973b55d05f2234c297b320) - 2026-12-14
+* [Commit] [fix: do not create seen cache entries on lookup (#11139)](https://github.com/ChainSafe/lodestar/commit/2a04e683b28711f9cf399c3458dd00704f357f2d) - 2026-12-14
+* [Commit] [fix(sync): enforce the blob schedule on blocks received by root (#11140)](https://github.com/ChainSafe/lodestar/commit/5aee7cb31b37055c0e29a8197fc3da94622c5937) - 2026-12-14
+* [Commit] [fix: reject blob sidecars requests for gloas blocks (#11147)](https://github.com/ChainSafe/lodestar/commit/f0ba785114fde3a60005e87da3b9da5fec469eaa) - 2026-12-14
+* [Commit] [fix: give up on never-revealed payloads after the next slot (#11150)](https://github.com/ChainSafe/lodestar/commit/d4ff9e78a3e0e64eb077b32eea83524b847705f3) - 2026-12-14
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -818,6 +834,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6300325188) - 2026-12-11
 * [Pull Request] [Record the slot of the latest write in PQ registrations](https://github.com/ethereum/consensus-specs/pull/5990) - 2026-12-12
 * [Commit] [Record the slot of the latest write in PQ registrations (#5990)](https://github.com/ethereum/consensus-specs/commit/cc381baf14d838beb7323ac3a6858c2fcf61fef5) - 2026-12-13
+* [Review] [Review on: Drop unused eth1 and deposit types from the Heze build](https://github.com/ethereum/consensus-specs/pull/6001#pullrequestreview-6347021926) - 2026-12-15
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

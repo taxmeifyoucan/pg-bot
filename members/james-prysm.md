@@ -127,6 +127,11 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Review] [Review on: Skip aggregates whose signature is the point at infinity](https://github.com/OffchainLabs/prysm/pull/18040#pullrequestreview-6307381897) - 2026-12-11
 * [Pull Request] [fix next sync committee duties](https://github.com/OffchainLabs/prysm/pull/18049) - 2026-12-11
 * [Commit] [ Fix payload envelope dropped at the Fulu to Gloas fork slot if block was not processed yet  (#18037)](https://github.com/OffchainLabs/prysm/commit/d9cb24087ccb58619f185f05aca4d87ddfca1173) - 2026-12-11
+* [Review] [Review on: Logging: Harmonize roots display](https://github.com/OffchainLabs/prysm/pull/18066#pullrequestreview-6354143978) - 2026-12-15
+* [Review] [Review on: Improve the "No responsive beacon node found" log](https://github.com/OffchainLabs/prysm/pull/17669#pullrequestreview-6352834755) - 2026-12-15
+* [Pull Request] [updating blst](https://github.com/OffchainLabs/prysm/pull/18072) - 2026-12-15
+* [Review] [Review on: Clamp zero-root checkpoints for the engine payload hashes](https://github.com/OffchainLabs/prysm/pull/17688#pullrequestreview-6352679614) - 2026-12-15
+* [Pull Request] [lowering disconnect threshold](https://github.com/OffchainLabs/prysm/pull/18062) - 2026-12-15
 ## Q3 2026
 
 

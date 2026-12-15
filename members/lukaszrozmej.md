@@ -1495,6 +1495,33 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(receipts): read and rewrite receipts without copies in the tx-hash pass (#16831)](https://github.com/NethermindEth/nethermind/commit/ce6c22ea668dcc4d35bbdea4cb569ceb94d2567b) - 2026-12-14
 * [Commit] [fix(rpc): unhook the client Closed handler when its subscriptions are removed (#16838)](https://github.com/NethermindEth/nethermind/commit/55416552338188537f79d04c236781d6bf194930) - 2026-12-14
 * [Commit] [perf(rpc): keep pooled timeout sources off the timer queue on rent and return (#16855)](https://github.com/NethermindEth/nethermind/commit/a7d41d437a5751396a2f903765b8ff3fdfa0f3e8) - 2026-12-14
+* [Pull Request] [fix(txpool): refuse the sidecar wrapper on a frame transaction without blobs](https://github.com/NethermindEth/nethermind/pull/16997) - 2026-12-15
+* [Pull Request] [fix(tracing): limit collection sizes in JavaScript tracer built-ins](https://github.com/NethermindEth/nethermind/pull/16996) - 2026-12-15
+* [Review] [Review on: ci: run GCP runner jobs on broker-provisioned runners](https://github.com/NethermindEth/nethermind/pull/16803#pullrequestreview-6351575741) - 2026-12-15
+* [Review] [Review on: fix(rule-bot): exempt only .Test projects under tools/](https://github.com/NethermindEth/nethermind/pull/16986#pullrequestreview-6351576272) - 2026-12-15
+* [Review] [Review on: fix(xdc): align sign transaction simulation, fee owner and call tracing with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/16992#pullrequestreview-6351645829) - 2026-12-15
+* [Review] [Review on: fix(xdc): accept low-gas sign transactions and reject blob transactions](https://github.com/NethermindEth/nethermind/pull/16988#pullrequestreview-6351645756) - 2026-12-15
+* [Review] [Review on: fix(debug): validate mux children before malformed timeout](https://github.com/NethermindEth/nethermind/pull/16484#pullrequestreview-6351575581) - 2026-12-15
+* [Review] [Review on: fix(xdc): build subnet snapshots from the gap+1 header during state sync](https://github.com/NethermindEth/nethermind/pull/16985#pullrequestreview-6351606952) - 2026-12-15
+* [Review] [Review on: fix(network): disconnect a removed peer's sessions outside its session lock](https://github.com/NethermindEth/nethermind/pull/16975#pullrequestreview-6351585808) - 2026-12-15
+* [Review] [Review on: fix(bal): run blocks touching empty accounts with storage sequentially](https://github.com/NethermindEth/nethermind/pull/16981#pullrequestreview-6351606859) - 2026-12-15
+* [Review] [Review on: fix: preserve Amsterdam Engine API compatibility in Bogota](https://github.com/NethermindEth/nethermind/pull/16861#pullrequestreview-6351606348) - 2026-12-15
+* [Review] [Review on: fix(evm): remove accounts left empty by each block-building transaction](https://github.com/NethermindEth/nethermind/pull/16979#pullrequestreview-6351576177) - 2026-12-15
+* [Review] [Review on: fix(sync): fill a beacon header gap after an unclean shutdown](https://github.com/NethermindEth/nethermind/pull/16978#pullrequestreview-6351606765) - 2026-12-15
+* [Pull Request] [fix(merge): do not write a chain level when forkchoice looks up the head parent](https://github.com/NethermindEth/nethermind/pull/16994) - 2026-12-15
+* [Review] [Review on: fix(merge): do not write a chain level when forkchoice looks up the head parent](https://github.com/NethermindEth/nethermind/pull/16994#pullrequestreview-6351576489) - 2026-12-15
+* [Review] [Review on: fix(merge): reject an orphan payload numbered as genesis](https://github.com/NethermindEth/nethermind/pull/16872#pullrequestreview-6348262821) - 2026-12-15
+* [Review] [Review on: fix(tracing): distinguish rejected precompile input from out of gas in Parity traces](https://github.com/NethermindEth/nethermind/pull/16991#pullrequestreview-6351607088) - 2026-12-15
+* [Review] [Review on: perf(consensus): check footprint reads in first-touch order](https://github.com/NethermindEth/nethermind/pull/16910#pullrequestreview-6348274367) - 2026-12-15
+* [Review] [Review on: build(deps): upgrade NLog to 6.2.2](https://github.com/NethermindEth/nethermind/pull/16801#pullrequestreview-6351379398) - 2026-12-15
+* [Review] [Review on: fix(network): size eth/70 receipt limits of frame transactions from their full gas budget](https://github.com/NethermindEth/nethermind/pull/16977#pullrequestreview-6351606677) - 2026-12-15
+* [Review] [Review on: fix(network): reject receipts replies without a payload and check the old bloom header](https://github.com/NethermindEth/nethermind/pull/16930#pullrequestreview-6351358733) - 2026-12-15
+* [Review] [Review on: perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869#pullrequestreview-6352338526) - 2026-12-15
+* [Review] [Review on: perf(merge): compute withdrawals while the transaction trie is running](https://github.com/NethermindEth/nethermind/pull/16947#pullrequestreview-6352127269) - 2026-12-15
+* [Review] [Review on: perf(trie): batch short and long encoded leaves by padded length](https://github.com/NethermindEth/nethermind/pull/16964#pullrequestreview-6352087533) - 2026-12-15
+* [Review] [Review on: perf(engine): prepare a served block access list for one import](https://github.com/NethermindEth/nethermind/pull/16953#pullrequestreview-6352030278) - 2026-12-15
+* [Review] [Review on: fix(engine-api-proxy): record request data only after the execution client accepts it](https://github.com/NethermindEth/nethermind/pull/16879#pullrequestreview-6351585300) - 2026-12-15
+* [Review] [Review on: fix: stabilize Concurrent_add_unsubscribe_and_client_close_do_not_corrupt_the_bag](https://github.com/NethermindEth/nethermind/pull/16989#pullrequestreview-6351585890) - 2026-12-15
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

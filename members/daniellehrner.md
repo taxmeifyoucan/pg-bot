@@ -360,6 +360,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Commit] [SNAP2: Write the back-filled blocks past the write-ahead log (#12107)](https://github.com/besu-eth/besu/commit/3d66db76ba70aac978b0e73e799de7071ab9a21f) - 2026-12-10
 * [Review] [Review on: SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240#pullrequestreview-6299887596) - 2026-12-11
 * [Commit] [Make deep chain reorgs linear, bounded in memory and committed in chunks (#11586)](https://github.com/besu-eth/besu/commit/49b3d0069bec2b70a41fdd8e4779a80ffc16224e) - 2026-12-11
+* [Review] [Review on: Treat GetBlockHeaders and eth/70 GetReceipts scalars as unsigned](https://github.com/besu-eth/besu/pull/12125#pullrequestreview-6356381179) - 2026-12-15
+* [Pull Request] [Compute only the low 256 bits of a MUL product](https://github.com/besu-eth/besu/pull/12296) - 2026-12-15
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

@@ -179,6 +179,13 @@ Team: Grandine
 * [Review] [Review on: Return 400 for payload bids that are unusable](https://github.com/grandinetech/grandine/pull/960#pullrequestreview-6328284648) - 2026-12-14
 * [Review] [Review on: End by-range requests at the last slot instead of failing on overflow](https://github.com/grandinetech/grandine/pull/1090#pullrequestreview-6326828153) - 2026-12-14
 * [Review] [Review on: Make the post-Gloas builder bid timeout configurable](https://github.com/grandinetech/grandine/pull/1144#pullrequestreview-6327115524) - 2026-12-14
+* [Pull Request] [Limit gossip blocks waiting for validation, per peer and in total](https://github.com/grandinetech/grandine/pull/1150) - 2026-12-15
+* [Review] [Review on: Make era sync worker count configurable](https://github.com/grandinetech/grandine/pull/1149#pullrequestreview-6353511498) - 2026-12-15
+* [Review] [Review on: Handle Gloas fork-epoch PTC duties](https://github.com/grandinetech/grandine/pull/1148#pullrequestreview-6353675036) - 2026-12-15
+* [Review] [Review on: Report the whole slashing reward of the proposer in block rewards](https://github.com/grandinetech/grandine/pull/1096#pullrequestreview-6352141350) - 2026-12-15
+* [Review] [Review on: Version Gloas gossip events by the fork of their slot](https://github.com/grandinetech/grandine/pull/1123#pullrequestreview-6351612492) - 2026-12-15
+* [Review] [Review on: Do not export slashing protection of keys that failed to delete](https://github.com/grandinetech/grandine/pull/1105#pullrequestreview-6351285485) - 2026-12-15
+* [Review] [Review on: Credit the sync aggregate proposer reward per participating seat](https://github.com/grandinetech/grandine/pull/1094#pullrequestreview-6348193941) - 2026-12-15
 ## Q3 2026
 
 

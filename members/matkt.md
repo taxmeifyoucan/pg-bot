@@ -184,6 +184,11 @@ Github: [@matkt](https://github.com/matkt)
 * [Review] [Review on: EIP-7851: Add SETSELFDELEGATE and ECDSA-disabled delegations](https://github.com/besu-eth/besu/pull/12220#pullrequestreview-6280763977) - 2026-12-10
 * [Review] [Review on: EIP-8483: Collect PQ registration requests in Bogota](https://github.com/besu-eth/besu/pull/12211#pullrequestreview-6280761725) - 2026-12-10
 * [Review] [Review on: SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240#pullrequestreview-6299374169) - 2026-12-11
+* [Review] [Review on: Decode hashed trie branches directly and key the node cache by longs](https://github.com/besu-eth/besu/pull/12265#pullrequestreview-6346653462) - 2026-12-15
+* [Review] [Review on: Persist Bonsai world state through a RocksDB write batch](https://github.com/besu-eth/besu/pull/12264#pullrequestreview-6345496389) - 2026-12-15
+* [Pull Request] [EIP-8141: Disconnect on a false proof claim and bound proof verification per peer](https://github.com/besu-eth/besu/pull/12288) - 2026-12-15
+* [Pull Request] [EIP-8141: Treat a frame transaction without blobs as carrying no cells on eth/72](https://github.com/besu-eth/besu/pull/12291) - 2026-12-15
+* [Review] [Review on: Load trie children in parallel and stop re-storing committed subtrees](https://github.com/besu-eth/besu/pull/12263#pullrequestreview-6345495552) - 2026-12-15
 ## Q3 2026
 
 

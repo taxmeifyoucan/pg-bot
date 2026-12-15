@@ -331,6 +331,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: refactor(fork-types): remove dead and superseded dynamic-dispatch APIs](https://github.com/ChainSafe/lodestar/pull/11092#pullrequestreview-6289053418) - 2026-12-10
 * [Review] [Review on: fix: send IDONTWANT for messages of 1 KiB or more](https://github.com/ChainSafe/lodestar/pull/11106#pullrequestreview-6289195876) - 2026-12-10
 * [Review] [Review on: chore: run beacon api spec tests against v5.0.0-beta.1](https://github.com/ChainSafe/lodestar/pull/11115#pullrequestreview-6288151104) - 2026-12-10
+* [Review] [Review on: fix: abort req/resp streams that open after the dial timeout](https://github.com/ChainSafe/lodestar/pull/11111#pullrequestreview-6340120039) - 2026-12-14
+* [Review] [Review on: refactor: deduplicate computeDomain and computeForkDataRoot](https://github.com/ChainSafe/lodestar/pull/11158#pullrequestreview-6343514320) - 2026-12-15
+* [Review] [Review on: fix: serve each data column once per by-root request](https://github.com/ChainSafe/lodestar/pull/11116#pullrequestreview-6340155506) - 2026-12-14
+* [Review] [Review on: fix: do not create seen cache entries on lookup](https://github.com/ChainSafe/lodestar/pull/11139#pullrequestreview-6340168898) - 2026-12-14
+* [Review] [Review on: fix: resolve dependent roots below the finalized block](https://github.com/ChainSafe/lodestar/pull/11057#pullrequestreview-6340065305) - 2026-12-14
+* [Review] [Review on: fix(sync): enforce the blob schedule on blocks received by root](https://github.com/ChainSafe/lodestar/pull/11140#pullrequestreview-6340014952) - 2026-12-14
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

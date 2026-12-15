@@ -196,6 +196,16 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 * [Review] [Review on: Ignore execution payload bids a proposer cannot select](https://github.com/OffchainLabs/prysm/pull/18043#pullrequestreview-6327296207) - 2026-12-14
 * [Review] [Review on: Accept one gossip bid per staked ETH from each builder](https://github.com/OffchainLabs/prysm/pull/18042#pullrequestreview-6327272073) - 2026-12-14
 * [Review] [Review on: fix next sync committee duties](https://github.com/OffchainLabs/prysm/pull/18049#pullrequestreview-6326668616) - 2026-12-14
+* [Pull Request] [Logging: Harmonize roots display](https://github.com/OffchainLabs/prysm/pull/18066) - 2026-12-15
+* [Review] [Review on: Improve the "No responsive beacon node found" log](https://github.com/OffchainLabs/prysm/pull/17669#pullrequestreview-6349196632) - 2026-12-15
+* [Review] [Review on: Dedup electra consolidation helpers](https://github.com/OffchainLabs/prysm/pull/16975#pullrequestreview-6352850239) - 2026-12-15
+* [Review] [Review on: Read epoch directories in parallel during the data column cache warm-up](https://github.com/OffchainLabs/prysm/pull/18056#pullrequestreview-6352129897) - 2026-12-15
+* [Pull Request] [Remove the "Skipping non-active status key" debug log](https://github.com/OffchainLabs/prysm/pull/18063) - 2026-12-15
+* [Review] [Review on: Add payload consistency checks to envelope gossip validation](https://github.com/OffchainLabs/prysm/pull/18044#pullrequestreview-6348302706) - 2026-12-15
+* [Commit] [Logging: Harmonize roots display (#18066)](https://github.com/OffchainLabs/prysm/commit/47c14e419f251bf62f5d075b2d0d334f9845a7f2) - 2026-12-15
+* [Commit] [Improve the "No responsive beacon node found" log (#17669)](https://github.com/OffchainLabs/prysm/commit/50e519d37922ef55c517fc055df8261b4c70d82b) - 2026-12-15
+* [Commit] [Remove the "Skipping non-active status key" debug log (#18063)](https://github.com/OffchainLabs/prysm/commit/1f971d1be1c35601cf8ad6da48ebca54ccb9e47a) - 2026-12-15
+* [Commit] [Speed up beacon node boot time be introducing a data columns sidecars cache dump (#17762)](https://github.com/OffchainLabs/prysm/commit/334d348015efd39f69526e33d98fdf9d639d96f7) - 2026-12-15
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 

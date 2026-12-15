@@ -97,6 +97,18 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(glamsterdam): pick hourly or daily from the range, like the other lab pages](https://github.com/ethpandaops/lab/pull/594) - 2026-12-12
 * [Commit] [feat(glamsterdam): pick hourly or daily from the range, like the other lab pages (#594)](https://github.com/ethpandaops/lab/commit/9e281bebac64da2ef0f11ddc6fb15e7b1177c5c1) - 2026-12-12
 * [Commit] [feat(glamsterdam): hourly views of the four Glamsterdam pages for watching a fork (#592)](https://github.com/ethpandaops/lab/commit/5282297f2f08ca89e8ee1703939e021fa6cf4ce7) - 2026-12-11
+* [Pull Request] [feat(forks): seven-day smoothed trend, and desktop columns on the old-client table](https://github.com/ethpandaops/lab/pull/600) - 2026-12-15
+* [Review] [Review on: feat(forks): seven-day smoothed trend, and desktop columns on the old-client table](https://github.com/ethpandaops/lab/pull/600#pullrequestreview-6353547573) - 2026-12-15
+* [Pull Request] [feat(forks): stake share per entity, a finality forecast and chart, and the share everyone under 1% holds on old clients](https://github.com/ethpandaops/lab/pull/599) - 2026-12-15
+* [Review] [Review on: feat(forks): stake share per entity, a finality forecast and chart, and the share everyone under 1% holds on old clients](https://github.com/ethpandaops/lab/pull/599#pullrequestreview-6352698301) - 2026-12-15
+* [Pull Request] [feat(forks): cut the proposer table down to who to chase and for what](https://github.com/ethpandaops/lab/pull/598) - 2026-12-15
+* [Review] [Review on: feat(forks): cut the proposer table down to who to chase and for what](https://github.com/ethpandaops/lab/pull/598#pullrequestreview-6351658436) - 2026-12-15
+* [Pull Request] [feat(forks): list proposers below the fork's minimum versions, on both layers](https://github.com/ethpandaops/lab/pull/597) - 2026-12-15
+* [Review] [Review on: feat(forks): list proposers below the fork's minimum versions, on both layers](https://github.com/ethpandaops/lab/pull/597#pullrequestreview-6350102463) - 2026-12-15
+* [Commit] [feat(forks): seven-day smoothed trend, and desktop columns on the old-client table (#600)](https://github.com/ethpandaops/lab/commit/a51e9f6d6501a025d71db67a3156774f302821a9) - 2026-12-15
+* [Commit] [feat(forks): stake share per entity, a finality forecast and chart, and the share everyone under 1% holds on old clients (#599)](https://github.com/ethpandaops/lab/commit/5fa68a8f2f8eb2d936f742564e3c8b486f15e1fb) - 2026-12-15
+* [Commit] [feat(forks): cut the proposer table down to who to chase and for what (#598)](https://github.com/ethpandaops/lab/commit/ed03fbbcd5b8e2df4d0140faa607516e29b2ddae) - 2026-12-15
+* [Commit] [feat(forks): list proposers below the fork's minimum versions, on both layers (#597)](https://github.com/ethpandaops/lab/commit/4df9251d8ff6d00c1c8496ffbf868cdb6588fd69) - 2026-12-15
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25
@@ -107,6 +119,15 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(hoodi): schedule Gloas at epoch 143616](https://github.com/ethpandaops/cartographoor/pull/125) - 2026-12-09
 * [Commit] [Merge pull request #125 from ethpandaops/hoodi-gloas](https://github.com/ethpandaops/cartographoor/commit/e3de85435e6502d7426384d435b45d611de8c327) - 2026-12-10
 * [Commit] [feat(hoodi): schedule Gloas at epoch 143616](https://github.com/ethpandaops/cartographoor/commit/e1e5fdf80e58b9b66ef7f8d300b4d7a9f84892c3) - 2026-12-09
+
+* [Pull Request] [feat: minimum execution client versions for Hoodi's and Sepolia's Amsterdam](https://github.com/ethpandaops/cartographoor/pull/127) - 2026-12-15
+* [Commit] [Merge pull request #127 from ethpandaops/hoodi-amsterdam-el-minimums](https://github.com/ethpandaops/cartographoor/commit/36a8d8cf86ce6658c5fceca31c25071c7df7c4b8) - 2026-12-15
+* [Commit] [fix: Sepolia's geth minimum is 1.17.6, and Hoodi lists Ethlambda and Silver](https://github.com/ethpandaops/cartographoor/commit/8b298b310fb79ac24e65d9a0219817eac14cf845) - 2026-12-15
+* [Commit] [feat(sepolia): minimum execution client versions for Amsterdam](https://github.com/ethpandaops/cartographoor/commit/cd69cf4fe1588153c574af6e6917f3d15918e5af) - 2026-12-15
+* [Commit] [feat(hoodi): minimum execution client versions for Amsterdam](https://github.com/ethpandaops/cartographoor/commit/56c1bae5c080292377f90ede0de5f8386a07d20b) - 2026-12-15
+[ethpandaops/dora](https://github.com/ethpandaops/dora)
+* [Pull Request] [hoodi: name Lodestar's and SSV Labs' deposits like their index ranges](https://github.com/ethpandaops/dora/pull/973) - 2026-12-15
+* [Commit] [hoodi: name Lodestar's and SSV Labs' deposits like their index ranges](https://github.com/ethpandaops/dora/commit/8f182300dc9ab89b0c2c435f01762e0d2fc81ad3) - 2026-12-15
 ## Q3 2026
 
 

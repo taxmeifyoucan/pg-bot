@@ -59,6 +59,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [eth: use allocation-free `Header.extraData` (#5230)](https://github.com/status-im/nimbus-eth1/commit/78517c0eebc4cd4f26cb6a11f2d120b734922296) - 2026-12-05
 * [Commit] [blocks: move validation out of `processBlock` (#5229)](https://github.com/status-im/nimbus-eth1/commit/e5e473d4b7f41b476053de2470e68385da40ffff) - 2026-12-05
 * [Pull Request] [eth: rlpbuf bump](https://github.com/status-im/nimbus-eth1/pull/5313) - 2026-12-11
+* [Commit] [eth: rlpbuf bump (#5313)](https://github.com/status-im/nimbus-eth1/commit/ac99b4e6a280655350fb0cd200f6a66ef2307a84) - 2026-12-14
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [fix regular payloads not being sent](https://github.com/status-im/nimbus-eth2/pull/9330) - 2026-10-20
 * [Pull Request] [unified client docs](https://github.com/status-im/nimbus-eth2/pull/9339) - 2026-10-22
@@ -66,6 +67,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Fix copy and directory helpers for paths containing spaces](https://github.com/status-im/nimbus-eth2/pull/9430#pullrequestreview-5821361820) - 2026-11-09
 * [Pull Request] [docs: refresh architectural docs](https://github.com/status-im/nimbus-eth2/pull/9441) - 2026-11-13
 * [Pull Request] [eth: use allocation-free `Header.extraData`](https://github.com/status-im/nimbus-eth2/pull/9493) - 2026-12-05
+* [Review] [Review on: Construct the upgraded state in place in upgrade_to_next](https://github.com/status-im/nimbus-eth2/pull/9608#pullrequestreview-6355644591) - 2026-12-15
 ## Q3 2026
 
 

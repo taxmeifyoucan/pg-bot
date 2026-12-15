@@ -427,6 +427,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Update EIP-8483: require compounding credentials to register](https://github.com/ethereum/EIPs/commit/430e1563bfa9825a9b0d724d15a557196815e255) - 2026-12-07
 * [Commit] [Update EIP-8483: align request types and names with consensus-specs](https://github.com/ethereum/EIPs/commit/097e4a9c8648aab13c15b417dbddb2c68a1155f7) - 2026-12-07
 * [Commit] [Update EIP-8141: specify leanSPHINCS by its leanVM crate](https://github.com/ethereum/EIPs/commit/1f9cc15999082b64570502da504f914532d673de) - 2026-12-09
+* [Review] [Review on: Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/pull/12823#pullrequestreview-6355648573) - 2026-12-15
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5461324537) - 2026-10-08
 
@@ -582,6 +583,13 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [eth: reject getStorageValues requests without storage keys](https://github.com/ethereum/execution-apis/pull/1056) - 2026-12-04
 * [Commit] [schemas: require the address, data and topics of a log (#1044)](https://github.com/ethereum/execution-apis/commit/cac0df188c0165e50311c0e2c43fd36508564384) - 2026-12-05
 * [Commit] [schemas: swap the to and from defaults of an eth_simulateV1 call (#1043)](https://github.com/ethereum/execution-apis/commit/766a7945dd92e60a2d96cca0a13070893cf8a1a6) - 2026-12-05
+* [Commit] [eth: return the next block's blob base fee from eth_blobBaseFee (#1004)](https://github.com/ethereum/execution-apis/commit/4fb731382ac31e9eddd4c37e2ed0251166355052) - 2026-12-15
+* [Commit] [Define the eth_feeHistory reward percentile exactly (#1054)](https://github.com/ethereum/execution-apis/commit/cbd05ff02eed0d719c5371bbcf7236cadacbb486) - 2026-12-15
+* [Commit] [Bound computed block numbers and times of eth_simulateV1 to uint64 (#1055)](https://github.com/ethereum/execution-apis/commit/a71f07d77cb100328a3d1aa90e45b8bff9d96797) - 2026-12-15
+* [Commit] [debug: fix the callTracer examples of trace.yaml (#1058)](https://github.com/ethereum/execution-apis/commit/b3654b869a59d5ef8f9f3461a73190f2d9a6b67f) - 2026-12-15
+* [Commit] [debug: drop the logs of every failed callTracer frame (#1057)](https://github.com/ethereum/execution-apis/commit/1dae557f47b8689fb7d433a8d857c1ac2d051afc) - 2026-12-15
+* [Commit] [eth: reject getStorageValues requests without storage keys (#1056)](https://github.com/ethereum/execution-apis/commit/aef8a1523f0386797f912700ba692fe34abcbe83) - 2026-12-15
+* [Commit] [schemas: say that failed covers every exceptional halt (#1051)](https://github.com/ethereum/execution-apis/commit/93448b750295b71bd8055c680ea6da8fcff2052c) - 2026-12-15
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [fix(tests): allow ACCEPTED for the resent payload in out_of_order_payload_delivery](https://github.com/ethereum/execution-specs/pull/4045) - 2026-11-21
 * [Issue] [BLOBBASEFEE is unspecified when the blob base fee is 2**256 or more](https://github.com/ethereum/execution-specs/issues/4044) - 2026-11-20
@@ -761,6 +769,12 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Keep the 32-bit counter for internal files and check the keystore pubkey](https://github.com/grandinetech/grandine/commit/9c7e6745b12d7db8034fc6a2ec7977bf87df3b9a) - 2026-12-14
 * [Commit] [Use a 128-bit counter for keystore AES-128-CTR](https://github.com/grandinetech/grandine/commit/ae4f71244507f5459028df8bc37565786f16befe) - 2026-12-14
 * [Commit] [End by-range requests at the last slot instead of failing on overflow](https://github.com/grandinetech/grandine/commit/c14d3c35748a6da24b96a0d02a1bec81d71d479f) - 2026-12-14
+* [Pull Request] [Report the whole slashing reward of the proposer in block rewards](https://github.com/grandinetech/grandine/pull/1096) - 2026-12-15
+* [Pull Request] [Credit the sync aggregate proposer reward per participating seat](https://github.com/grandinetech/grandine/pull/1094) - 2026-12-15
+* [Commit] [Report the whole slashing reward of the proposer in block rewards](https://github.com/grandinetech/grandine/commit/eb2667ca3c45dc53ca2b9e7b7eba3d4af6b80c83) - 2026-12-15
+* [Commit] [Version Gloas gossip events by the fork of their slot](https://github.com/grandinetech/grandine/commit/5c8b37c86dbd37c73127fe9927b027e46c59dc05) - 2026-12-15
+* [Commit] [Do not export slashing protection of keys that failed to delete](https://github.com/grandinetech/grandine/commit/a25481309b5325f78a731f260e84641683a354cf) - 2026-12-15
+* [Commit] [Credit the sync aggregate proposer reward per participating seat](https://github.com/grandinetech/grandine/commit/f8c14a0501b637983d5bf037a7ca956bfacf77ae) - 2026-12-15
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 
@@ -973,6 +987,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Compute block rewards on the parent's post-state (#17967)](https://github.com/OffchainLabs/prysm/commit/500a96304fb65f5e6e9be32502d50d35311cc6bd) - 2026-12-08
 * [Commit] [Update keystorev4 so keystore passwords keep combining marks (#17969)](https://github.com/OffchainLabs/prysm/commit/867bef4dd1acac35ee6ca8b8add66af4ee4b58e4) - 2026-12-08
 * [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6329483536) - 2026-12-14
+* [Commit] [Register next-period sync subnets relative to the current epoch (#17995)](https://github.com/OffchainLabs/prysm/commit/7fc7f060ed190262cccc6b05a897f1fbd6f5cc08) - 2026-12-14
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28

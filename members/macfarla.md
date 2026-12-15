@@ -458,6 +458,12 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Raise the default rpc-gas-cap to 200M](https://github.com/besu-eth/besu/pull/12251#pullrequestreview-6309292702) - 2026-12-12
 * [Review] [Review on: EIP-8141: Map PROOF frame rejections in the engine-test exception map](https://github.com/besu-eth/besu/pull/12268#pullrequestreview-6318563758) - 2026-12-13
 * [Issue] [Engine API config inherits --rpc-http-authentication-* and CORS settings from the main JSON-RPC HTTP port](https://github.com/besu-eth/besu/issues/12282) - 2026-12-14
+* [Review] [Review on: Return -32001 for an unknown block from the EIP-1898 methods](https://github.com/besu-eth/besu/pull/12207#pullrequestreview-6347077045) - 2026-12-15
+* [Review] [Review on: Map debug_traceCall invalid transaction errors like eth_call](https://github.com/besu-eth/besu/pull/12189#pullrequestreview-6347007811) - 2026-12-15
+* [Review] [Review on: Notify the JSON-RPC pending transaction listeners outside the pool lock](https://github.com/besu-eth/besu/pull/11689#pullrequestreview-6346389743) - 2026-12-15
+* [Review] [Review on: Enable NullAway for the reference tests module](https://github.com/besu-eth/besu/pull/12219#pullrequestreview-6346295654) - 2026-12-15
+* [Review] [Review on: fix(cli): include the chain head segment when generating log bloom cache](https://github.com/besu-eth/besu/pull/12274#pullrequestreview-6345318867) - 2026-12-15
+* [Review] [Review on: EIP-8141: Do not warm the sender of a child call frame](https://github.com/besu-eth/besu/pull/12283#pullrequestreview-6342144699) - 2026-12-15
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

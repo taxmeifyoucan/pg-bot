@@ -42,6 +42,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [bump nimbus-eth2 to v26.12.0](https://github.com/status-im/nimbus-eth1/pull/5316) - 2026-12-13
 * [Commit] [target Nim 2.4.x as next Nim version (#5317)](https://github.com/status-im/nimbus-eth1/commit/ad4a794e3a666d737627e088f0b47336aafc9b68) - 2026-12-13
 * [Commit] [bump nimbus-eth2 to v26.12.0 (#5316)](https://github.com/status-im/nimbus-eth1/commit/f29239f828172b993f6dea2a2cbe3bf57a778b30) - 2026-12-13
+* [Pull Request] [update to Nim 2.4.4](https://github.com/status-im/nimbus-eth1/pull/5328) - 2026-12-14
+* [Commit] [update to Nim 2.4.4 (#5328)](https://github.com/status-im/nimbus-eth1/commit/7b914be168147bde085669b1e404b9356a72418b) - 2026-12-14
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -182,6 +184,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Reject SingleAttestation from an unknown attester index regardless of shuffling cache](https://github.com/status-im/nimbus-eth2/pull/9514#pullrequestreview-6314144750) - 2026-12-12
 * [Review] [Review on:  envelope validation, fcu recovery fixes](https://github.com/status-im/nimbus-eth2/pull/9574#pullrequestreview-6321004432) - 2026-12-13
 * [Review] [Review on: Keep a maximum source epoch of 0 when importing slashing protection](https://github.com/status-im/nimbus-eth2/pull/9506#pullrequestreview-6324982620) - 2026-12-14
+* [Review] [Review on: Fix wakeup sleeping peers on missing root event.](https://github.com/status-im/nimbus-eth2/pull/9588#pullrequestreview-6345805226) - 2026-12-15
+* [Review] [Review on: fix(vc): publish batched attestations and record activity metrics](https://github.com/status-im/nimbus-eth2/pull/9611#pullrequestreview-6354863585) - 2026-12-15
+* [Pull Request] [switch Jenkins to version-2-4](https://github.com/status-im/nimbus-eth2/pull/9625) - 2026-12-14
+* [Pull Request] [update to Nim 2.4.4](https://github.com/status-im/nimbus-eth2/pull/9623) - 2026-12-14
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 
