@@ -452,6 +452,9 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [evm: Use the Revision type in the VM (#1908)](https://github.com/ipsilon/evmone/commit/856d656bc2a9bcefe8953f40203cfafddd3ef93b) - 2026-12-09
 * [Pull Request] [crypto: Unroll the modexp multiplication of 1 to 4 words](https://github.com/ipsilon/evmone/pull/1922) - 2026-12-11
 * [Pull Request] [state: Add the Address type to the public API](https://github.com/ipsilon/evmone/pull/1923) - 2026-12-11
+* [Pull Request] [state: Use the Address type in the state code](https://github.com/ipsilon/evmone/pull/1924) - 2026-12-16
+* [Review] [Review on: state: Add the Address type to the public API](https://github.com/ipsilon/evmone/pull/1923#pullrequestreview-6367539837) - 2026-12-16
+* [Commit] [state: Add the Address type to the public API (#1923)](https://github.com/ipsilon/evmone/commit/e5eb0df89182f4bc86fcae9723e15f0c6bab21c4) - 2026-12-16
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

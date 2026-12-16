@@ -44,6 +44,7 @@ Team: [NethermindEth contributions](https://github.com/cbermudez97?org=Nethermin
 * [Pull Request] [ci: run GCP runner jobs on broker-provisioned runners](https://github.com/NethermindEth/nethermind/pull/16803) - 2026-12-15
 * [Review] [Review on: test(beaconchain): fix the range sync tests not compiling on master](https://github.com/NethermindEth/nethermind/pull/16995#pullrequestreview-6354333324) - 2026-12-15
 * [Commit] [ci: run GCP runner jobs on broker-provisioned runners (#16803)](https://github.com/NethermindEth/nethermind/commit/944e55cd1cbf3f1a180a633ff692b5793f283aa3) - 2026-12-15
+* [Pull Request] [ci: JSON-escape free-text inputs in broker runs-on labels](https://github.com/NethermindEth/nethermind/pull/16999) - 2026-12-15
 ## Q3 2026
 
 

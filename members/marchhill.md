@@ -320,6 +320,9 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Commit] [fix(network): read a Disconnect sent before the peer’s Hello uncompressed (#16854)](https://github.com/NethermindEth/nethermind/commit/51bb6f430c325dc25cb4165a437d06b7d022996d) - 2026-12-15
 * [Commit] [fix(network): decode the GetBlockHeaders start block canonically (#16928)](https://github.com/NethermindEth/nethermind/commit/741ced90ac69cbfde5adadc673ee78f6e83e1bab) - 2026-12-14
 * [Commit] [fix(network): validate eth/68 NewPooledTransactionHashes at decode (#16931)](https://github.com/NethermindEth/nethermind/commit/ad79334c3dea8766799bb90a7c8540f1878137d2) - 2026-12-14
+* [Pull Request] [fix(simulate): compute the blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/17001) - 2026-12-15
+* [Review] [Review on: fix(simulate): compute the blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/17001#pullrequestreview-6360397058) - 2026-12-15
+* [Commit] [fix(simulate): compute the blob base fee without validation (#17001)](https://github.com/NethermindEth/nethermind/commit/c1709869773f4face8865aa5446788e69a40ce4b) - 2026-12-16
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05

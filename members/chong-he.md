@@ -59,6 +59,7 @@ Github: [@chong-he](https://github.com/chong-he)
 * [Pull Request] [Add return header to light client bootstrap endpoint](https://github.com/sigp/lighthouse/pull/10819) - 2026-12-15
 * [Review] [Review on: Add CLI parameters for ePBS builder configuration (#10185)](https://github.com/sigp/lighthouse/pull/10374#pullrequestreview-6349514200) - 2026-12-15
 * [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6342227774) - 2026-12-15
+* [Pull Request] [Update serde yanked dependencies](https://github.com/sigp/lighthouse/pull/10831) - 2026-12-16
 ## Q3 2026
 
 

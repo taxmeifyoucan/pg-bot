@@ -237,6 +237,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [refactor(api)!: remove non-standard light client committee_root endpoint (#11157)](https://github.com/ChainSafe/lodestar/commit/67a3545d6cfabfd60cae4d5e67a6894524714f19) - 2026-12-15
 * [Commit] [refactor: deduplicate computeDomain and computeForkDataRoot (#11158)](https://github.com/ChainSafe/lodestar/commit/de76fecb9e8310e86918cfcc78a6378199eb1e72) - 2026-12-15
 * [Commit] [fix: resolve dependent roots below the finalized block (#11057)](https://github.com/ChainSafe/lodestar/commit/7342e3f55d1655c5fa6324df40682a885ed480a4) - 2026-12-14
+* [Review] [Review on: fix(discv5): credit liveness only to the endpoint that answered](https://github.com/ChainSafe/lodestar/pull/11195#pullrequestreview-6368240491) - 2026-12-16
+* [Pull Request] [fix: resolve dependent roots after starting from an unfinalized state](https://github.com/ChainSafe/lodestar/pull/11196) - 2026-12-16
+* [Review] [Review on: refactor(quic): send path takes ConnectionHandle instead of slot index](https://github.com/ChainSafe/lodestar/pull/11165#pullrequestreview-6365836178) - 2026-12-16
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

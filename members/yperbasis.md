@@ -639,6 +639,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Issue] [execution/state: preallocate storage reads per account in the BAL builder](https://github.com/erigontech/erigon/issues/27872) - 2026-12-14
 * [Commit] [execution, txpool, rpc: update EIP-8141 for Hegota devnet 0 and remove EIP-7906 and EIP-8250 (#27329)](https://github.com/erigontech/erigon/commit/4cbbc4a938f989bf42dcd60a0916f3030b8eb4fd) - 2026-12-15
 * [Commit] [cl/beacon/handler: limit items per JSON batch and set a 32 MiB default body limit (#27693)](https://github.com/erigontech/erigon/commit/12546dd51f083958477b25e7d56963ca134634d9) - 2026-12-14
+* [Pull Request] [execution: support EIP-8151 signature vouching for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27616) - 2026-12-16
+* [Commit] [execution: support EIP-8151 signature vouching for Hegotá devnet-0 (#27616)](https://github.com/erigontech/erigon/commit/8181ba217991d1456d59f84e57f1df73da636321) - 2026-12-16
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

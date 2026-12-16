@@ -342,6 +342,16 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [test(sentry): check WAP acceleration records against the reference checker's verdicts](https://github.com/ethpandaops/xatu/pull/1159) - 2026-12-13
 * [Pull Request] [fix(cannon): decode EIP-8298 code hash changes in block access lists](https://github.com/ethpandaops/xatu/pull/1157) - 2026-12-13
 * [Pull Request] [hegota-devnet-0: Heze and EIP-8141 frame transaction support](https://github.com/ethpandaops/xatu/pull/1160) - 2026-12-14
+* [Pull Request] [orb-devnet-0: record PQ validator keys, VRF roots and the block VRF proof](https://github.com/ethpandaops/xatu/pull/1171) - 2026-12-16
+* [Pull Request] [orb-devnet-0: skip the sync committee and BLS change derivers on PQ](https://github.com/ethpandaops/xatu/pull/1170) - 2026-12-16
+* [Pull Request] [orb-devnet-0: derive the PQ voluntary exit and preregistration requests](https://github.com/ethpandaops/xatu/pull/1169) - 2026-12-16
+* [Pull Request] [orb-devnet-0: derive changes to the PQ preregistrations](https://github.com/ethpandaops/xatu/pull/1168) - 2026-12-16
+* [Pull Request] [orb-devnet-0: attesting set roles and XMSS signature counts of attestations](https://github.com/ethpandaops/xatu/pull/1167) - 2026-12-16
+* [Pull Request] [orb-devnet-0: derive the Orbit attesting sets](https://github.com/ethpandaops/xatu/pull/1166) - 2026-12-16
+* [Pull Request] [orb-devnet-0: decode the Orbit PQ containers](https://github.com/ethpandaops/xatu/pull/1165) - 2026-12-16
+* [Pull Request] [orb-devnet-0: bring in pq-devnet-2 PQ types and client telemetry ingest](https://github.com/ethpandaops/xatu/pull/1164) - 2026-12-16
+* [Pull Request] [test(sentry): check Orbit records against the reference checker's verdict per rule](https://github.com/ethpandaops/xatu/pull/1163) - 2026-12-15
+* [Pull Request] [chore(proto): regenerate event_ingester vtproto with the default buf strategy](https://github.com/ethpandaops/xatu/pull/1162) - 2026-12-15
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

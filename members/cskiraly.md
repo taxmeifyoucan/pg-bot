@@ -75,6 +75,11 @@ Team: Codex DAS
 * [Pull Request] [core/txpool, miner: add new transactions to a payload between its rebuilds](https://github.com/ethereum/go-ethereum/pull/36424) - 2026-12-15
 * [Pull Request] [miner, core, cmd: optionally execute transactions in parallel when building blocks](https://github.com/ethereum/go-ethereum/pull/36423) - 2026-12-15
 * [Review] [Review on: eth: add request-latency peer-drop protection](https://github.com/ethereum/go-ethereum/pull/34771#pullrequestreview-6346226286) - 2026-12-15
+* [Pull Request] [core/txpool/legacypool: check a replacement's price bump before making room](https://github.com/ethereum/go-ethereum/pull/36435) - 2026-12-16
+* [Pull Request] [miner, eth/catalyst: seal in-flight payloads on getPayload](https://github.com/ethereum/go-ethereum/pull/36434) - 2026-12-16
+* [Pull Request] [core/txpool/framepool: reject reserved senders before simulation](https://github.com/ethereum/go-ethereum/pull/36430) - 2026-12-16
+* [Pull Request] [miner, cmd/utils: apply the build ahead's executions in payload builds](https://github.com/ethereum/go-ethereum/pull/36428) - 2026-12-15
+* [Pull Request] [core/txpool, eth, internal/ethapi: add txpool_transactionStatus](https://github.com/ethereum/go-ethereum/pull/36429) - 2026-12-15
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08

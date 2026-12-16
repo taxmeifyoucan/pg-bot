@@ -362,6 +362,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Commit] [Make deep chain reorgs linear, bounded in memory and committed in chunks (#11586)](https://github.com/besu-eth/besu/commit/49b3d0069bec2b70a41fdd8e4779a80ffc16224e) - 2026-12-11
 * [Review] [Review on: Treat GetBlockHeaders and eth/70 GetReceipts scalars as unsigned](https://github.com/besu-eth/besu/pull/12125#pullrequestreview-6356381179) - 2026-12-15
 * [Pull Request] [Compute only the low 256 bits of a MUL product](https://github.com/besu-eth/besu/pull/12296) - 2026-12-15
+* [Review] [Review on: Merge main into hegota-devnet-0](https://github.com/besu-eth/besu/pull/12300#pullrequestreview-6368328280) - 2026-12-16
+* [Commit] [Reset the world state on any exception while processing a block (s299)](https://github.com/besu-eth/besu/commit/bf6fac45e153f36bf36ef4f0a2defb5bab7a219d) - 2026-12-15
+* [Commit] [Use lossy direct-mapped caches for address and storage slot hashes (#12259)](https://github.com/besu-eth/besu/commit/bf31a27be2ccc5f7388eb8e9f07f505d0f2c8581) - 2026-12-15
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

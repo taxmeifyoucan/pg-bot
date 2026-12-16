@@ -169,6 +169,10 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Use the leanVM 0.24 sizes for keys, roots and signatures](https://github.com/ethereum/consensus-specs/pull/6006#pullrequestreview-6352169011) - 2026-12-15
 * [Review] [Review on: Drop unused eth1 and deposit types from the Heze build](https://github.com/ethereum/consensus-specs/pull/6001#pullrequestreview-6343649904) - 2026-12-15
 * [Review] [Review on: Add test for invalid signature deposit consuming churn](https://github.com/ethereum/consensus-specs/pull/6002#pullrequestreview-6343681445) - 2026-12-15
+* [Review] [Review on: Clarify `eth1_data` and `deposits` for Fulu proposers](https://github.com/ethereum/consensus-specs/pull/6011#pullrequestreview-6364724001) - 2026-12-16
+* [Pull Request] [Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010) - 2026-12-15
+* [Pull Request] [Bump version to v1.7.0](https://github.com/ethereum/consensus-specs/pull/6009) - 2026-12-15
+* [Commit] [Bump version to v1.7.0 (#6009)](https://github.com/ethereum/consensus-specs/commit/ca97b3d0a31d40af10f3ea8278f596d368e294df) - 2026-12-15
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

@@ -40,6 +40,10 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Pull Request] [Fix finalized checkpoint slots per epoch and time, output server address, ParseAddress](https://github.com/ethpandaops/contributoor/pull/266) - 2026-12-07
 * [Pull Request] [Fix beacon restart, health, subnet and shutdown bugs from scanner review](https://github.com/ethpandaops/contributoor/pull/267) - 2026-12-08
+
+[ethpandaops/dora](https://github.com/ethpandaops/dora)
+* [Review] [Review on: hoodi: add ethrex and ethrex + ethlambda validator names](https://github.com/ethpandaops/dora/pull/977#pullrequestreview-6358794023) - 2026-12-15
+* [Commit] [Merge pull request #977 from lambdaclass/hoodi-ethrex-ethlambda-names](https://github.com/ethpandaops/dora/commit/7e32356a22497b00fef52505ecbfb7b400454acb) - 2026-12-15
 ## Q3 2026
 
 

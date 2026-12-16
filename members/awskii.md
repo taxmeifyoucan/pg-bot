@@ -1096,6 +1096,30 @@ Team: Erigon
 * [Commit] [cmd/downloader: return errors from torrent_hashes for bad torrents (#27893)](https://github.com/erigontech/erigon/commit/d64ff192e89a0a8b01e3f2bdecf7c716a786eca1) - 2026-12-15
 * [Commit] [cl/phase1/network/services: claim attestation votes before accepting them (#27883)](https://github.com/erigontech/erigon/commit/710d2f9738ac827c3e49cfe9f633179af095511b) - 2026-12-15
 * [Commit] [commitment/v2: remove unused deferred update method (#27794)](https://github.com/erigontech/erigon/commit/fdf06712968b2507f63bdd8965d22faec901c3fd) - 2026-12-15
+* [Review] [Review on: cl/phase1/forkchoice, cl/transition: warm the target-balance cache for epoch-first blocks](https://github.com/erigontech/erigon/pull/27807#pullrequestreview-6369460243) - 2026-12-16
+* [Review] [Review on: cl/utils/bls: key the public-key cache by the full key](https://github.com/erigontech/erigon/pull/27805#pullrequestreview-6369371572) - 2026-12-16
+* [Review] [Review on: cl/p2p, cl/sentinel, cl/beacon/handler: refuse validator duties while most peers are an epoch ahead](https://github.com/erigontech/erigon/pull/27797#pullrequestreview-6369049765) - 2026-12-16
+* [Review] [Review on: cl/phase1/network/services, cl/phase1/forkchoice: accept Gloas gossip bids only on payloads seen through gossip validation](https://github.com/erigontech/erigon/pull/27854#pullrequestreview-6369199764) - 2026-12-16
+* [Review] [Review on: execution: prefetch displaced leaf values in the HPH branch prefetch](https://github.com/erigontech/erigon/pull/27903#pullrequestreview-6365537653) - 2026-12-16
+* [Review] [Review on: cl: gate sync committee and light client networking by fork](https://github.com/erigontech/erigon/pull/27912#pullrequestreview-6368930613) - 2026-12-16
+* [Pull Request] [[r3.9] db/downloader: refused snapshot paths at load and in manual verify](https://github.com/erigontech/erigon/pull/27942) - 2026-12-16
+* [Review] [Review on: [r3.9] txpool: announce at most 4096 executable txns to a new peer and lower the default queued limit](https://github.com/erigontech/erigon/pull/27836#pullrequestreview-6367756491) - 2026-12-16
+* [Pull Request] [execution: prefetch displaced leaf values during HPH branch walks](https://github.com/erigontech/erigon/pull/27936) - 2026-12-16
+* [Review] [Review on: [r3.9] backport #27933](https://github.com/erigontech/erigon/pull/27941#pullrequestreview-6368115405) - 2026-12-16
+* [Review] [Review on: [r3.8] backport #27933](https://github.com/erigontech/erigon/pull/27940#pullrequestreview-6368131336) - 2026-12-16
+* [Review] [Review on: [r3.8] cl/phase1/stages: forward sync collects only accepted blocks](https://github.com/erigontech/erigon/pull/27878#pullrequestreview-6367761149) - 2026-12-16
+* [Review] [Review on: go.mod: bump uint256 to 0bd188c](https://github.com/erigontech/erigon/pull/27931#pullrequestreview-6367636413) - 2026-12-16
+* [Review] [Review on: execution/state: check a partial code read against a removed account](https://github.com/erigontech/erigon/pull/27881#pullrequestreview-6367626288) - 2026-12-16
+* [Issue] [Caplin PQ M3: devnet-5: Caplin image and the ethpandaops join procedure](https://github.com/erigontech/erigon/issues/27954) - 2026-12-16
+* [Issue] [Caplin PQ M2: pq-devnet-5: merge main](https://github.com/erigontech/erigon/issues/27953) - 2026-12-16
+* [Issue] [Caplin PQ M1: devnet-5: record the protocol pins, wire sizes and schedule](https://github.com/erigontech/erigon/issues/27952) - 2026-12-16
+* [Issue] [Caplin PQ J1.0: fixtures: record a reproducible devnet-5 observer replay](https://github.com/erigontech/erigon/issues/27951) - 2026-12-16
+* [Issue] [Caplin PQ I2.5: cl/phase1/network: carry PQ aggregates only over WOOF](https://github.com/erigontech/erigon/issues/27950) - 2026-12-16
+* [Issue] [Caplin PQ I2.4: cl/p2p: integrate waggle v1 for devnet-5](https://github.com/erigontech/erigon/issues/27949) - 2026-12-16
+* [Issue] [Caplin PQ G1.0: cl: bind PQ signing roots and verifier inputs to the selected consensus pin](https://github.com/erigontech/erigon/issues/27948) - 2026-12-16
+* [Issue] [Caplin PQ B3: cl/sentinel, cl/p2p: MetaData v4 without syncnets at PQ](https://github.com/erigontech/erigon/issues/27946) - 2026-12-16
+* [Issue] [Epic: Caplin PQ validator on pq-devnet-5 (duties, proving, telemetry)](https://github.com/erigontech/erigon/issues/27944) - 2026-12-16
+* [Commit] [cl, db, execution, rpc: correct stale doc comments (#27860)](https://github.com/erigontech/erigon/commit/152b3a2b0f14de3e8744ca78b70ee978f26c61fa) - 2026-12-16
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

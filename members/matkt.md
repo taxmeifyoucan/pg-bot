@@ -189,6 +189,13 @@ Github: [@matkt](https://github.com/matkt)
 * [Pull Request] [EIP-8141: Disconnect on a false proof claim and bound proof verification per peer](https://github.com/besu-eth/besu/pull/12288) - 2026-12-15
 * [Pull Request] [EIP-8141: Treat a frame transaction without blobs as carrying no cells on eth/72](https://github.com/besu-eth/besu/pull/12291) - 2026-12-15
 * [Review] [Review on: Load trie children in parallel and stop re-storing committed subtrees](https://github.com/besu-eth/besu/pull/12263#pullrequestreview-6345495552) - 2026-12-15
+* [Pull Request] [Cache precompile results by default](https://github.com/besu-eth/besu/pull/12298) - 2026-12-16
+* [Review] [Review on: Decode hashed trie branches directly and key the node cache by longs](https://github.com/besu-eth/besu/pull/12265#pullrequestreview-6367612210) - 2026-12-16
+* [Review] [Review on: Build the BAL account lookup once per block](https://github.com/besu-eth/besu/pull/11923#pullrequestreview-6365741752) - 2026-12-16
+* [Commit] [Reject RLP items that end outside their enclosing list (s342)](https://github.com/besu-eth/besu/commit/852dee2169691e4ffffda234185378b0da9029f0) - 2026-12-15
+* [Commit] [Share the eth/70 continuation state of a cut block between the receipt downloads (s320)](https://github.com/besu-eth/besu/commit/6948c2712b8ffa2ec24599d188b4b12d67b4fc41) - 2026-12-15
+* [Commit] [Cancel the BAL state root future before setting the cancelled flag (s323)](https://github.com/besu-eth/besu/commit/67ae66d7f42be7c2dfb5a472db07858ce20534c8) - 2026-12-15
+* [Commit] [Retry an account range request whose snap response fails to process (s321)](https://github.com/besu-eth/besu/commit/edc793eb5524890720256b3667c242bdc3d4224f) - 2026-12-15
 ## Q3 2026
 
 

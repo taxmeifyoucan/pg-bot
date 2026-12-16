@@ -104,6 +104,7 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Store Aristo vertex keys in sibling order](https://github.com/status-im/nimbus-eth1/pull/5311) - 2026-12-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/5332) - 2026-12-15
 * [Review] [Review on: Parallel storage root computation](https://github.com/status-im/nimbus-eth1/pull/5224#pullrequestreview-6344190673) - 2026-12-15
+* [Commit] [Bump nim-eth (#5332)](https://github.com/status-im/nimbus-eth1/commit/2b547367e18aa24dbde8eeec3b1e08bb59fc445b) - 2026-12-16
 ## Q3 2026
 
 

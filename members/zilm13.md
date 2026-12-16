@@ -138,6 +138,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Commit] [Fix getBlobs: return blobs in correct order, all the blobs for duplicate blobs w/o filter (#11717)](https://github.com/Consensys-Incorporated/teku/commit/fb923bfab50ef82a325d5bb8a7100c412a083533) - 2026-12-09
 * [Review] [Review on: Add --Xblock-root-denylist option](https://github.com/Consensys-Incorporated/teku/pull/11946#pullrequestreview-6288430313) - 2026-12-10
 * [Pull Request] [Allow starting from an initial state that is too recent to be finalized](https://github.com/Consensys-Incorporated/teku/pull/11949) - 2026-12-10
+* [Review] [Review on: Run fork choice at attestation due with fast confirmation on](https://github.com/Consensys-Incorporated/teku/pull/11981#pullrequestreview-6359881073) - 2026-12-15
+* [Review] [Review on: Reduce Gloas epoch transition overhead](https://github.com/Consensys-Incorporated/teku/pull/11978#pullrequestreview-6360100777) - 2026-12-15
 ## Q3 2026
 
 

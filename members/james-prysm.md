@@ -132,6 +132,13 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Pull Request] [updating blst](https://github.com/OffchainLabs/prysm/pull/18072) - 2026-12-15
 * [Review] [Review on: Clamp zero-root checkpoints for the engine payload hashes](https://github.com/OffchainLabs/prysm/pull/17688#pullrequestreview-6352679614) - 2026-12-15
 * [Pull Request] [lowering disconnect threshold](https://github.com/OffchainLabs/prysm/pull/18062) - 2026-12-15
+* [Pull Request] [loosening validation restrictions to match other clients](https://github.com/OffchainLabs/prysm/pull/18078) - 2026-12-16
+* [Pull Request] [add source epoch check for attestations](https://github.com/OffchainLabs/prysm/pull/18076) - 2026-12-15
+* [Pull Request] [Build the DataColumnSidecarsByRoot response validators once per request](https://github.com/OffchainLabs/prysm/pull/18073) - 2026-12-15
+* [Pull Request] [Stop serving by-range requests once the request context is done](https://github.com/OffchainLabs/prysm/pull/18074) - 2026-12-15
+* [Pull Request] [remove column duplicates for same slot](https://github.com/OffchainLabs/prysm/pull/18077) - 2026-12-15
+* [Commit] [add source epoch check for attestations (#18076)](https://github.com/OffchainLabs/prysm/commit/23083a55382c4a9c3a1ac03309259c32e5e77066) - 2026-12-16
+* [Commit] [updating blst (#18072)](https://github.com/OffchainLabs/prysm/commit/cdc1600d4002aa575ded05a5f2f4a0c192eb97c8) - 2026-12-15
 ## Q3 2026
 
 

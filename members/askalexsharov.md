@@ -1783,6 +1783,20 @@ Team: Erigon
 * [Commit] [cl/beacon/handler: use less memory for large JSON request bodies (#27822)](https://github.com/erigontech/erigon/commit/11a5bf6e9b2bb20d69970097ad2670a206a177f0) - 2026-12-14
 * [Commit] [cl/sentinel: read the custody group count from the PeerDAS state in Identity (#27823)](https://github.com/erigontech/erigon/commit/389857803b94a2f39c0b04460e084a64de3fb526) - 2026-12-14
 * [Commit] [ci: run recorded RPC tests with the gas cap they were recorded with (#27792)](https://github.com/erigontech/erigon/commit/d52d247a80ab279a6830b13550975103f930a45f) - 2026-12-14
+* [Pull Request] [execution/exec, execution/execmodule, execution/engineapi: take payload tx senders the mempool warmup already has](https://github.com/erigontech/erigon/pull/27943) - 2026-12-16
+* [Pull Request] [[r3.9] backport #27933](https://github.com/erigontech/erigon/pull/27941) - 2026-12-16
+* [Pull Request] [[r3.8] backport #27933](https://github.com/erigontech/erigon/pull/27940) - 2026-12-16
+* [Review] [Review on: [r3.8] backport #27933](https://github.com/erigontech/erigon/pull/27940#pullrequestreview-6368148425) - 2026-12-16
+* [Pull Request] [db/state, execution: flush and commit a startup batch while the next one executes](https://github.com/erigontech/erigon/pull/27935) - 2026-12-16
+* [Review] [Review on: db/state, execution: flush and commit a startup batch while the next one executes](https://github.com/erigontech/erigon/pull/27935#pullrequestreview-6367607220) - 2026-12-16
+* [Pull Request] [execution/execmodule: prune while a startup batch executes](https://github.com/erigontech/erigon/pull/27934) - 2026-12-16
+* [Review] [Review on: execution/execmodule: prune while a startup batch executes](https://github.com/erigontech/erigon/pull/27934#pullrequestreview-6367606552) - 2026-12-16
+* [Pull Request] [[r3.8] cl/phase1/stages: forward sync collects only accepted blocks](https://github.com/erigontech/erigon/pull/27878) - 2026-12-16
+* [Pull Request] [go.mod: bump uint256 to 0bd188c](https://github.com/erigontech/erigon/pull/27931) - 2026-12-16
+* [Pull Request] [cl/phase1/network/services: fix a flaky payload attestation batch test](https://github.com/erigontech/erigon/pull/27933) - 2026-12-16
+* [Review] [Review on: cl/phase1/network/services: fix a flaky payload attestation batch test](https://github.com/erigontech/erigon/pull/27933#pullrequestreview-6365978442) - 2026-12-16
+* [Review] [Review on: docs: remove ChangeLog.md](https://github.com/erigontech/erigon/pull/27826#pullrequestreview-6363562040) - 2026-12-16
+* [Commit] [cl/phase1/network/services: fix a flaky payload attestation batch test (#27933)](https://github.com/erigontech/erigon/commit/6a2a17ef185fb9df4b6509bacf42639f348c6657) - 2026-12-16
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

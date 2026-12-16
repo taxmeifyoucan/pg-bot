@@ -192,6 +192,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Derive the node id from the p2p key when p2p is disabled (#11970)](https://github.com/Consensys-Incorporated/teku/commit/da0cf27fa7aa2a64db69dd570214b5948f355f65) - 2026-12-14
 * [Commit] [Give the Gloas-upgraded state its own validator caches (#11969)](https://github.com/Consensys-Incorporated/teku/commit/6c99876a6e74927a9fb48b0382453300fe4f3d3e) - 2026-12-13
 * [Commit] [Reject slashing protection imports from another network (#11930)](https://github.com/Consensys-Incorporated/teku/commit/deed421da06d6d44d8818f9d8cd7c47ed8b441a8) - 2026-12-14
+* [Review] [Review on: Run fork choice at attestation due with fast confirmation on](https://github.com/Consensys-Incorporated/teku/pull/11981#pullrequestreview-6363160801) - 2026-12-16
+* [Review] [Review on: Reject non-secp256k1 p2p keys when a discovery node id is needed](https://github.com/Consensys-Incorporated/teku/pull/11990#pullrequestreview-6362716756) - 2026-12-16
+* [Pull Request] [Trim changelog after the 26.12.0 release](https://github.com/Consensys-Incorporated/teku/pull/11989) - 2026-12-16
+* [Commit] [Trim changelog after the 26.12.0 release (#11989)](https://github.com/Consensys-Incorporated/teku/commit/e590d9e45f3c62a57d2b200d0f999bd940283742) - 2026-12-16
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01

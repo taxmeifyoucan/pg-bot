@@ -207,6 +207,8 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: refactor(discv5): dedup handshake challenge and cleanup challenge logic](https://github.com/ChainSafe/lodestar/pull/11151#pullrequestreview-6343507879) - 2026-12-15
 * [Pull Request] [refactor(discv5): assert lookup seed invariants instead of errors](https://github.com/ChainSafe/lodestar/pull/11152) - 2026-12-15
 * [Review] [Review on: refactor(discv5): assert lookup seed invariants instead of errors](https://github.com/ChainSafe/lodestar/pull/11152#pullrequestreview-6343376938) - 2026-12-15
+* [Review] [Review on: fix(discv5): bound replacement admission, vote quorum and local send faults](https://github.com/ChainSafe/lodestar/pull/11170#pullrequestreview-6350168149) - 2026-12-15
+* [Review] [Review on: fix(discv5): credit liveness only to the endpoint that answered](https://github.com/ChainSafe/lodestar/pull/11195#pullrequestreview-6368508809) - 2026-12-16
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

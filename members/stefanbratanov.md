@@ -86,6 +86,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Review] [Review on: Add the transactional state diff DAG](https://github.com/Consensys-Incorporated/teku/pull/11983#pullrequestreview-6350538871) - 2026-12-15
 * [Pull Request] [Verify custody before advancing the backfill cursor](https://github.com/Consensys-Incorporated/teku/pull/11984) - 2026-12-15
 * [Commit] [Prune hot blocks dropped after an invalid payload and rebuild orphans without a parent (#11976)](https://github.com/Consensys-Incorporated/teku/commit/0d6814d0b74f528437a8b74c8dde9ea6d2fd7158) - 2026-12-15
+* [Pull Request] [Count validators subscribed to beacon committees towards custody](https://github.com/Consensys-Incorporated/teku/pull/11997) - 2026-12-16
+* [Review] [Review on: Remove stale Gloas builder list limits from presets](https://github.com/Consensys-Incorporated/teku/pull/11994#pullrequestreview-6368571555) - 2026-12-16
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

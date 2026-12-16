@@ -150,6 +150,10 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Add e2store reader and writer support](https://github.com/grandinetech/grandine/commit/7c369633129bef998582f342c902737be98b64d8) - 2026-12-14
 * [Pull Request] [Make era sync worker count configurable](https://github.com/grandinetech/grandine/pull/1149) - 2026-12-15
 * [Pull Request] [Handle Gloas fork-epoch PTC duties](https://github.com/grandinetech/grandine/pull/1148) - 2026-12-15
+* [Pull Request] [Honor Gloas proposer preferences](https://github.com/grandinetech/grandine/pull/1146) - 2026-12-16
+* [Commit] [Honor Gloas proposer preferences](https://github.com/grandinetech/grandine/commit/6cb3c798320dbbf016fe1274dc94ccef6de4b9da) - 2026-12-16
+* [Commit] [Handle Gloas fork-epoch PTC duties](https://github.com/grandinetech/grandine/commit/459aa9c0a722325b1408958b98ebd29c077ec4fb) - 2026-12-16
+* [Commit] [Make era sync worker count configurable](https://github.com/grandinetech/grandine/commit/01a51592f05efec486025a96fe9ea6ab0badc908) - 2026-12-16
 ## Q3 2026
 
 

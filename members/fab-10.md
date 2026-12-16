@@ -183,12 +183,23 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Pull Request] [Update hegota-devnet-0 fixtures](https://github.com/besu-eth/besu/pull/12293) - 2026-12-15
 * [Review] [Review on: Merge release-26.12.0 into hegota-devnet-0](https://github.com/besu-eth/besu/pull/12295#pullrequestreview-6354207914) - 2026-12-15
 * [Review] [Review on: EIP-8141: Treat a frame transaction without blobs as carrying no cells on eth/72](https://github.com/besu-eth/besu/pull/12291#pullrequestreview-6351973776) - 2026-12-15
+* [Review] [Review on: EIP-8141: Disconnect on a false proof claim and bound proof verification per peer](https://github.com/besu-eth/besu/pull/12288#pullrequestreview-6368980575) - 2026-12-16
+* [Pull Request] [Merge main into hegota-devnet-0](https://github.com/besu-eth/besu/pull/12300) - 2026-12-16
+* [Commit] [Cap per-peer in-flight tx worker tasks to stop gossip starvation (s322)](https://github.com/besu-eth/besu/commit/3ca6124c20824c81e529d749d984c6e712885dd4) - 2026-12-15
+* [Commit] [Bound in-flight engine API requests, rejecting the excess before buffering (s318)](https://github.com/besu-eth/besu/commit/b1edeec0e1bf67aad19949a459ce3fe63a202ed0) - 2026-12-15
+* [Commit] [Enforce the JSON-RPC max batch size on the WebSocket and IPC transports (s240)](https://github.com/besu-eth/besu/commit/3d41480379b497028b2e67a744379841037004e5) - 2026-12-15
+* [Commit] [Use the configured client-auth truststore on the Engine API listener (s319)](https://github.com/besu-eth/besu/commit/856e2279f77e3c2659235e707d027dc1b2b79c18) - 2026-12-15
+* [Commit] [Bound storage-range and receipt responses by the request size at decode (s294)](https://github.com/besu-eth/besu/commit/2d8b8a8fdba450037dad54cd29bdeb3fa626d836) - 2026-12-15
+* [Commit] [Bound block-bodies responses by the request size at decode (s309)](https://github.com/besu-eth/besu/commit/b5475cc9327044a738b29b673600928d183847b4) - 2026-12-15
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 
 * [Review] [Review on: changelog and version bump for release 2.2.0](https://github.com/besu-eth/besu-native/pull/328#pullrequestreview-5890823322) - 2026-11-13
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8198: derive base fee responsiveness from slot timing](https://github.com/ethereum/EIPs/pull/12552#pullrequestreview-5589116627) - 2026-10-20
+
+[ethereum/execution-specs](https://github.com/ethereum/execution-specs)
+* [Issue] [consume wirex: frame transaction overflow tests have no wire representation](https://github.com/ethereum/execution-specs/issues/4195) - 2026-12-16
 ## Q3 2026
 
 

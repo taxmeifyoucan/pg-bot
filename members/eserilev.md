@@ -98,6 +98,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Ignore gossip envelopes for payloads already in fork choice](https://github.com/sigp/lighthouse/pull/10722#pullrequestreview-6338882444) - 2026-12-14
 * [Pull Request] [Prefer syncing head chains on a peer count tie](https://github.com/sigp/lighthouse/pull/10812) - 2026-12-14
 * [Pull Request] [Bump ecdsa for cargo audit failure](https://github.com/sigp/lighthouse/pull/10813) - 2026-12-14
+* [Review] [Review on: Reorder data column validation to make `PriorKnownUnpublished` safe](https://github.com/sigp/lighthouse/pull/10712#pullrequestreview-6354987152) - 2026-12-15
+* [Pull Request] [Ignore Gloas aggregates before the Gloas fork](https://github.com/sigp/lighthouse/pull/10811) - 2026-12-16
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

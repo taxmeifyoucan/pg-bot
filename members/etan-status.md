@@ -128,6 +128,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Update EIP-8526: Add test vectors that pad, Union selector in proofs](https://github.com/ethereum/EIPs/commit/7dbd3287cdcdc8b44a556348006ea7b078fe12aa) - 2026-12-10
 * [Review] [Review on: Update EIP-8141: Use SSZ with tree hashes](https://github.com/ethereum/EIPs/pull/12845#pullrequestreview-6284892245) - 2026-12-10
 * [Commit] [Update EIP-7773: Add Hoodi timestamp](https://github.com/ethereum/EIPs/commit/b8ced4e56e10f5c335991cde51bbcaf1c264f9ad) - 2026-12-11
+* [Pull Request] [Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12937) - 2026-12-15
+* [Review] [Review on: Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12937#pullrequestreview-6367405745) - 2026-12-16
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

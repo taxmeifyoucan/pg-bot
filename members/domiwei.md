@@ -609,6 +609,15 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl, cmd/caplin: fill Heze gaps in genesis upgrade and Beacon API (#27894)](https://github.com/erigontech/erigon/commit/c83cdfe9e5633db45c58d83a4152dbb336084263) - 2026-12-15
 * [Commit] [cl/persistence/blob_storage, cl/das, cl/sentinel/communication/ssz_snappy: advertise the exact earliest stored column slot (#27799)](https://github.com/erigontech/erigon/commit/7c0c301e31920046a7fc3d2ca80cfd7b94d457e4) - 2026-12-15
 * [Commit] [cl/persistence: bound the decoded size of stored zstd values (#27842)](https://github.com/erigontech/erigon/commit/18d566adc8dfe78756132d736be3f0d09e9b7c9a) - 2026-12-15
+* [Review] [Review on: cl/phase1/network/services: never forget a validator's seen operation](https://github.com/erigontech/erigon/pull/27900#pullrequestreview-6365939575) - 2026-12-16
+* [Review] [Review on: cl: gate sync committee and light client networking by fork](https://github.com/erigontech/erigon/pull/27912#pullrequestreview-6365862117) - 2026-12-16
+* [Review] [Review on: cl/phase1/network/services: ignore covered aggregates](https://github.com/erigontech/erigon/pull/27901#pullrequestreview-6365845189) - 2026-12-16
+* [Review] [Review on: cl/phase1/forkchoice: mark every retained block with an INVALID inline payload as invalid](https://github.com/erigontech/erigon/pull/27908#pullrequestreview-6360857155) - 2026-12-15
+* [Review] [Review on: cl/phase1/network/services: check a seen aggregator before epoch checks](https://github.com/erigontech/erigon/pull/27899#pullrequestreview-6366108285) - 2026-12-16
+* [Review] [Review on: [r3.8] cl/phase1/stages: forward sync collects only accepted blocks](https://github.com/erigontech/erigon/pull/27878#pullrequestreview-6365951329) - 2026-12-16
+* [Review] [Review on: cl: reject unknown slot versions and clear stale state leaves](https://github.com/erigontech/erigon/pull/27910#pullrequestreview-6366016874) - 2026-12-16
+* [Review] [Review on: cl/phase1/network/services: claim aggregates, exits and BLS changes](https://github.com/erigontech/erigon/pull/27887#pullrequestreview-6366053870) - 2026-12-16
+* [Review] [Review on: cl/phase1/network/services: fix a flaky payload attestation batch test](https://github.com/erigontech/erigon/pull/27933#pullrequestreview-6365921430) - 2026-12-16
 ## Q3 2026
 
 

@@ -779,6 +779,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix(sync): enforce the blob schedule on blocks received by root (#11140)](https://github.com/ChainSafe/lodestar/commit/5aee7cb31b37055c0e29a8197fc3da94622c5937) - 2026-12-14
 * [Commit] [fix: reject blob sidecars requests for gloas blocks (#11147)](https://github.com/ChainSafe/lodestar/commit/f0ba785114fde3a60005e87da3b9da5fec469eaa) - 2026-12-14
 * [Commit] [fix: give up on never-revealed payloads after the next slot (#11150)](https://github.com/ChainSafe/lodestar/commit/d4ff9e78a3e0e64eb077b32eea83524b847705f3) - 2026-12-14
+* [Review] [Review on: feat: schedule Gloas fork and 200M gas limit on mainnet](https://github.com/ChainSafe/lodestar/pull/11188#pullrequestreview-6362694588) - 2026-12-16
+* [Review] [Review on: feat: add cl, cl-attestation and orbit measurement profiles to orb-devnet-0](https://github.com/ChainSafe/lodestar/pull/11191#pullrequestreview-6363667737) - 2026-12-16
+* [Pull Request] [fix: repair orb-devnet-0 build and tests](https://github.com/ChainSafe/lodestar/pull/11193) - 2026-12-16
+* [Review] [Review on: fix: track builder preferences acceptance per builder](https://github.com/ChainSafe/lodestar/pull/11185#pullrequestreview-6362249123) - 2026-12-15
+* [Pull Request] [feat: raise max effective balance to 8192 ETH in Heze](https://github.com/ChainSafe/lodestar/pull/11180) - 2026-12-15
+* [Review] [Review on: feat: time ptc window and builder pending payments epoch steps](https://github.com/ChainSafe/lodestar/pull/11181#pullrequestreview-6358810974) - 2026-12-15
+* [Issue] [By-root sync requests sent to peers that don't support the protocol](https://github.com/ChainSafe/lodestar/issues/11187) - 2026-12-15
+* [Issue] [Zero-peer data column warning still logged for duplicate publishes](https://github.com/ChainSafe/lodestar/issues/11186) - 2026-12-15
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -835,6 +843,10 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Record the slot of the latest write in PQ registrations](https://github.com/ethereum/consensus-specs/pull/5990) - 2026-12-12
 * [Commit] [Record the slot of the latest write in PQ registrations (#5990)](https://github.com/ethereum/consensus-specs/commit/cc381baf14d838beb7323ac3a6858c2fcf61fef5) - 2026-12-13
 * [Review] [Review on: Drop unused eth1 and deposit types from the Heze build](https://github.com/ethereum/consensus-specs/pull/6001#pullrequestreview-6347021926) - 2026-12-15
+* [Pull Request] [Clarify `eth1_data` and `deposits` for Fulu proposers](https://github.com/ethereum/consensus-specs/pull/6011) - 2026-12-16
+* [Review] [Review on: Drop unused eth1 and deposit types from the Heze build](https://github.com/ethereum/consensus-specs/pull/6001#pullrequestreview-6363936579) - 2026-12-16
+* [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6361072052) - 2026-12-15
+* [Commit] [Clarify `eth1_data` and `deposits` for Fulu proposers (#6011)](https://github.com/ethereum/consensus-specs/commit/b0d3280ffed1a98bb87d17cbb37c9b2ca8400c8f) - 2026-12-16
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

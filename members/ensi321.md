@@ -124,6 +124,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [feat: announce WOOF aggregates to ANNOUNCE_PEERS peers per round](https://github.com/ChainSafe/lodestar/pull/11128) - 2026-12-11
 * [Review] [Review on: perf: store PQ registrations as struct containers](https://github.com/ChainSafe/lodestar/pull/11129#pullrequestreview-6342007450) - 2026-12-15
 * [Review] [Review on: fix(fork-choice): reset stale best-child links and guard PENDING heads](https://github.com/ChainSafe/lodestar/pull/11021#pullrequestreview-6342429644) - 2026-12-15
+* [Review] [Review on: feat: add cl, cl-attestation and orbit measurement profiles to orb-devnet-0](https://github.com/ChainSafe/lodestar/pull/11191#pullrequestreview-6364351388) - 2026-12-16
+* [Review] [Review on: feat: implement pq-orbit for orb-devnet-0](https://github.com/ChainSafe/lodestar/pull/11176#pullrequestreview-6362052610) - 2026-12-15
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

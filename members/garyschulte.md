@@ -37,6 +37,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Commit] [fix: Return partial block proposal before finalization timeout deadline (#12222)](https://github.com/besu-eth/besu/commit/c28251e6053f2ac8dc7dda5df2e83120e119c731) - 2026-12-10
 * [Review] [Review on: EIP-8141: Follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/besu-eth/besu/pull/12271#pullrequestreview-6306285631) - 2026-12-11
 * [Review] [Review on: Use lossy direct-mapped caches for address and storage slot hashes](https://github.com/besu-eth/besu/pull/12259#pullrequestreview-6356846968) - 2026-12-15
+* [Review] [Review on: Compute only the low 256 bits of a MUL product](https://github.com/besu-eth/besu/pull/12296#pullrequestreview-6357451090) - 2026-12-15
+* [Commit] [fix-in-besu the case missed in besu-native-ec that allows invalid recovery (s334)](https://github.com/besu-eth/besu/commit/9eeab0f68b3741eb4c289adf5f515962bcbdfe07) - 2026-12-15
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558#pullrequestreview-5432630857) - 2026-10-06
 

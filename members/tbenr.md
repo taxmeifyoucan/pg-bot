@@ -240,6 +240,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Issue] [Evaluate startup verification of state diff reference counts in prune and minimal modes](https://github.com/Consensys-Incorporated/teku/issues/11986) - 2026-12-15
 * [Commit] [Add the transactional state diff DAG (#11983)](https://github.com/Consensys-Incorporated/teku/commit/98473e2b4bca981fea6e94ca3210a59b388b4742) - 2026-12-15
 * [Commit] [Add the beacon state adapter for the state diff engine (#11975)](https://github.com/Consensys-Incorporated/teku/commit/2e9ff22110a6f3e333f6a6c27cb3c71b1ec9724e) - 2026-12-15
+* [Review] [Review on: Count validators subscribed to beacon committees towards custody](https://github.com/Consensys-Incorporated/teku/pull/11997#pullrequestreview-6369387552) - 2026-12-16
+* [Review] [Review on: Skip state regeneration for payload attributes when not our proposer](https://github.com/Consensys-Incorporated/teku/pull/11971#pullrequestreview-6368482967) - 2026-12-16
+* [Pull Request] [Reduce Gloas epoch transition overhead](https://github.com/Consensys-Incorporated/teku/pull/11978) - 2026-12-15
+* [Issue] [Gloas: prepared proposer cache only holds upcoming proposers, undercounting validator custody](https://github.com/Consensys-Incorporated/teku/issues/11987) - 2026-12-15
+* [Commit] [Add finalization, retention and the offline drain of the state diff DAG (#11985)](https://github.com/Consensys-Incorporated/teku/commit/66d2cc854595a6d18b107b8c3a7f0b4d9542208b) - 2026-12-16
+* [Commit] [Reduce Gloas epoch transition overhead (#11978)](https://github.com/Consensys-Incorporated/teku/commit/803647220314fce73151e454bbfc95ffa0822e7d) - 2026-12-15
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

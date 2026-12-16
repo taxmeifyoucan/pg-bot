@@ -32,6 +32,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Asi
 * [Pull Request] [EIP-8141: Tell frame transactions apart by hash in equals and hashCode](https://github.com/besu-eth/besu/pull/12212) - 2026-12-07
 * [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6229387504) - 2026-12-07
 * [Pull Request] [Keep QBFT and IBFT 2.0 proposals within the devp2p message size](https://github.com/besu-eth/besu/pull/12214) - 2026-12-08
+* [Review] [Review on: Improve QBFT sustained single-transfer throughput (txpool, block selection, and gossip)](https://github.com/besu-eth/besu/pull/12049#pullrequestreview-6365893063) - 2026-12-16
+* [Review] [Review on: include account-only accesses in eth_createAccessList](https://github.com/besu-eth/besu/pull/11175#pullrequestreview-6366974111) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557) - 2026-10-04
 ## Q3 2026

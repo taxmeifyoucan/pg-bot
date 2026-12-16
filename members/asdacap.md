@@ -210,6 +210,17 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [refactor(txpool)!: move Timestamp from Transaction to MempoolTransaction (#16962)](https://github.com/NethermindEth/nethermind/commit/972dbf48d128217e1de10bb8ef193a4f2e8926fd) - 2026-12-15
 * [Commit] [refactor(merge): remove dead terminal total difficulty check (#16846)](https://github.com/NethermindEth/nethermind/commit/aa5bc3c2002cd3a2a6ed061ecee684b0f20bcee7) - 2026-12-15
 * [Commit] [feat(beaconchain): aggregate with the embedded validator client (#16305)](https://github.com/NethermindEth/nethermind/commit/60054e39c22ac9f405ca149ce628b14544641e5c) - 2026-12-15
+* [Pull Request] [refactor(beaconchain): make GossipRouter's dependencies and surface explicit](https://github.com/NethermindEth/nethermind/pull/17013) - 2026-12-16
+* [Review] [Review on: refactor(beaconchain): make GossipRouter's dependencies and surface explicit](https://github.com/NethermindEth/nethermind/pull/17013#pullrequestreview-6365920548) - 2026-12-16
+* [Pull Request] [perf(sync): let the snap and state request limit follow processing](https://github.com/NethermindEth/nethermind/pull/17012) - 2026-12-16
+* [Review] [Review on: perf(sync): let the snap and state request limit follow processing](https://github.com/NethermindEth/nethermind/pull/17012#pullrequestreview-6367331306) - 2026-12-16
+* [Review] [Review on: fix(simulate): compute the blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/17001#pullrequestreview-6366890554) - 2026-12-16
+* [Pull Request] [refactor(beaconchain): require BeaconSyncOrchestrator's dependencies](https://github.com/NethermindEth/nethermind/pull/17014) - 2026-12-16
+* [Review] [Review on: refactor(beaconchain): require BeaconSyncOrchestrator's dependencies](https://github.com/NethermindEth/nethermind/pull/17014#pullrequestreview-6367853998) - 2026-12-16
+* [Review] [Review on: ci: JSON-escape free-text inputs in broker runs-on labels](https://github.com/NethermindEth/nethermind/pull/16999#pullrequestreview-6366920991) - 2026-12-16
+* [Review] [Review on: fix(sync): mark a downloaded block invalid when its committed body does not decode](https://github.com/NethermindEth/nethermind/pull/16984#pullrequestreview-6367017982) - 2026-12-16
+* [Review] [Review on: refactor(sync): move headers sync to the simple dispatcher](https://github.com/NethermindEth/nethermind/pull/16990#pullrequestreview-6350142267) - 2026-12-15
+* [Pull Request] [refactor(beaconchain): join on-demand gossip topics by name](https://github.com/NethermindEth/nethermind/pull/17015) - 2026-12-16
 ## Q3 2026
 
 

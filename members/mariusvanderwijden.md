@@ -79,6 +79,7 @@ Team: Geth
 * [Review] [Review on: cmd, core: modify OnExitV2 API interface](https://github.com/ethereum/go-ethereum/pull/36310#pullrequestreview-6280758460) - 2026-12-10
 * [Review] [Review on: hegota-devnet-0 tracker](https://github.com/ethereum/go-ethereum/pull/36378#pullrequestreview-6302193467) - 2026-12-11
 * [Review] [Review on: core/vm: store to precompile to cache only if it's expensive to compute](https://github.com/ethereum/go-ethereum/pull/36380#pullrequestreview-6302428765) - 2026-12-11
+* [Review] [Review on: eth/downloader, eth/protocols: reject the pivot block before fork](https://github.com/ethereum/go-ethereum/pull/36433#pullrequestreview-6368430521) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5376973346) - 2026-10-01
 ## Q3 2026

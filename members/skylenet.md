@@ -22,6 +22,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [fix(test-execute): start at slot 1 on a pre-fork genesis head](https://github.com/ethereum/execution-specs/pull/4177) - 2026-12-11
 * [Review] [Review on: fix(test-execute): start at slot 1 on a pre-fork genesis head](https://github.com/ethereum/execution-specs/pull/4177#pullrequestreview-6301838755) - 2026-12-11
 * [Commit] [fix(test-execute): start at slot 1 on a pre-fork genesis head (#4177)](https://github.com/ethereum/execution-specs/commit/75e06a7d4f0978ac09ae403ef5f9decc2a782d73) - 2026-12-15
+
+[ethpandaops/cartographoor](https://github.com/ethpandaops/cartographoor)
+* [Pull Request] [feat: discover networks in ethpandaops/ethereum-devnets](https://github.com/ethpandaops/cartographoor/pull/128) - 2026-12-16
 ## Q3 2026
 
 

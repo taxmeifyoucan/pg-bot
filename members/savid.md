@@ -109,6 +109,16 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(forks): stake share per entity, a finality forecast and chart, and the share everyone under 1% holds on old clients (#599)](https://github.com/ethpandaops/lab/commit/5fa68a8f2f8eb2d936f742564e3c8b486f15e1fb) - 2026-12-15
 * [Commit] [feat(forks): cut the proposer table down to who to chase and for what (#598)](https://github.com/ethpandaops/lab/commit/ed03fbbcd5b8e2df4d0140faa607516e29b2ddae) - 2026-12-15
 * [Commit] [feat(forks): list proposers below the fork's minimum versions, on both layers (#597)](https://github.com/ethpandaops/lab/commit/4df9251d8ff6d00c1c8496ffbf868cdb6588fd69) - 2026-12-15
+* [Pull Request] [fix(slots): fit the Gloas phase labels, readable small MEV values, and votes cast against expected](https://github.com/ethpandaops/lab/pull/604) - 2026-12-16
+* [Pull Request] [fix(slots): mark each slot's deadlines for its own fork, with the Gloas payload due at 6s](https://github.com/ethpandaops/lab/pull/602) - 2026-12-16
+* [Pull Request] [fix(gloas): mark only the canonical root, and show failed outcome reads as unavailable](https://github.com/ethpandaops/lab/pull/603) - 2026-12-16
+* [Review] [Review on: fix(gloas): mark only the canonical root, and show failed outcome reads as unavailable](https://github.com/ethpandaops/lab/pull/603#pullrequestreview-6364548373) - 2026-12-16
+* [Pull Request] [feat(gloas): compare slot outcomes, arrival times and GossipSub traffic](https://github.com/ethpandaops/lab/pull/601) - 2026-12-15
+* [Review] [Review on: feat(gloas): compare slot outcomes, arrival times and GossipSub traffic](https://github.com/ethpandaops/lab/pull/601#pullrequestreview-6363836299) - 2026-12-16
+* [Commit] [fix(slots): fit the Gloas phase labels, readable small MEV values, and votes cast against expected (#604)](https://github.com/ethpandaops/lab/commit/f4d3e9c2147ad29f78aa7d71bd74afb76c3acc58) - 2026-12-16
+* [Commit] [fix(slots): mark each slot's deadlines for its own fork, with the Gloas payload due at 6s (#602)](https://github.com/ethpandaops/lab/commit/0f06ef12f111754b4ca433b28f9eedd9791540a3) - 2026-12-16
+* [Commit] [fix(gloas): mark only the canonical root, and show failed outcome reads as unavailable (#603)](https://github.com/ethpandaops/lab/commit/792137884854eb762fef2ac97223209033b604fe) - 2026-12-16
+* [Commit] [feat(gloas): compare slot outcomes, arrival times and GossipSub traffic (#601)](https://github.com/ethpandaops/lab/commit/3f478dd5536fda52e1962f509db352f0a43a9630) - 2026-12-16
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

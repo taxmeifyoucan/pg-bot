@@ -312,6 +312,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [node/eth, cmd/rpcdaemon/cli, execution/engineapi: open the Engine API port before the RPC port (#27802)](https://github.com/erigontech/erigon/commit/d71bf48ddd836848fd886662b56e82125adef8e5) - 2026-12-14
 * [Commit] [rpc, rpc/jsonrpc: write the transaction error of debug_traceBlock* as a string (#27613)](https://github.com/erigontech/erigon/commit/dd3b7db478a7e5be5fe4232cc391601f89ad2778) - 2026-12-14
 * [Commit] [rpc/jsonrpc, rpc/ethapi, db/rawdb, db/snapshotsync/freezeblocks, execution/types: cache block txn hashes for eth_getBlockBy* without full txns (#27554)](https://github.com/erigontech/erigon/commit/8ebdbcb945b788f72ead8704a11c1eb56d957c5b) - 2026-12-14
+* [Commit] [QA: disable debug_traceCall/test_41-43 and eth_simulateV1 in RPC Integration Tests Latest (#27920)](https://github.com/erigontech/erigon/commit/ac0e21d4c058bd56ad0d2820b1b4742503b4a1ee) - 2026-12-16
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -430,6 +431,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [integration: erigon_getLatestLogs expects the newest logs of a transaction and any topic with ignoreTopicsOrder (#678)](https://github.com/erigontech/rpc-tests/commit/759e2b7cc0cdecd1193c07ce1bcba75434ff01e1) - 2026-12-11
 * [Commit] [rpc_perf: describe the blocks of the eth_subscribe errors (#677)](https://github.com/erigontech/rpc-tests/commit/418a8d4c46c6aa876837646e418d0f80eb426a83) - 2026-12-11
 * [Pull Request] [rpc_perf: take the timestamp of receipts without logs from their head](https://github.com/erigontech/rpc-tests/pull/680) - 2026-12-15
+* [Commit] [rpc_perf: take the timestamp of receipts without logs from their head (#680)](https://github.com/erigontech/rpc-tests/commit/ae2cb706ec47fc6d11e241f1170f9e2efc397218) - 2026-12-15
 ## Q3 2026
 
 

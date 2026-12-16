@@ -63,6 +63,10 @@ Team: EthereumJS
 * [Commit] [Read-only workflow tokens and unpersisted checkout credentials / Stricter lockfile lint / Dependabot for GitHub Actions (#4509)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/7a74b01bc17dee0f362ba96a62f1adfc34dc2311) - 2026-12-14
 * [Commit] [DNS zone export escaping (devp2p) / Release script dist cleanup without a shell (#4510)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/a62432088eb8642bdb9698e9b224d03e393b8fe1) - 2026-12-14
 * [Commit] [Dev-dependency advisory overrides (cross-spawn, ws, minimatch) (#4508)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/16f8de985fbaf738d528b9103e4cc19e2bdf360e) - 2026-12-14
+* [Review] [Review on: vm, util: fix BAL generation for rolled-back 7702 auths and reverted no-op writes](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4455#pullrequestreview-6358520578) - 2026-12-15
+* [Review] [Review on: Preserve branch values on sibling and root empty-key deletes (mpt)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4448#pullrequestreview-6358404951) - 2026-12-15
+* [Review] [Review on: statemanager: RPCStateManager.commit commits the storage and code caches too](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4439#pullrequestreview-6358301271) - 2026-12-15
+* [Review] [Review on: Tx: reject leading zeroes in typed tx chainId](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4433#pullrequestreview-6356370466) - 2026-12-15
 ## Q3 2026
 
 

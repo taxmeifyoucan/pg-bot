@@ -605,6 +605,14 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: perf(state): skip trie and cache work in read-only env scopes](https://github.com/NethermindEth/nethermind/pull/16847#pullrequestreview-6349054414) - 2026-12-15
 * [Review] [Review on: Check transaction rollback during block production and payload improvement](https://github.com/NethermindEth/nethermind/pull/16974#pullrequestreview-6351244915) - 2026-12-15
 * [Review] [Review on: fix: stabilize Concurrent_add_unsubscribe_and_client_close_do_not_corrupt_the_bag](https://github.com/NethermindEth/nethermind/pull/16989#pullrequestreview-6347529175) - 2026-12-15
+* [Review] [Review on: perf(runner): raise the thread-pool worker minimum at startup](https://github.com/NethermindEth/nethermind/pull/17005#pullrequestreview-6367496611) - 2026-12-16
+* [Review] [Review on: refactor(beaconchain): make GossipRouter's dependencies and surface explicit](https://github.com/NethermindEth/nethermind/pull/17013#pullrequestreview-6369561531) - 2026-12-16
+* [Review] [Review on: perf(evm): fuse MUL with adjacent ADD, POP and PUSH32 sequences](https://github.com/NethermindEth/nethermind/pull/16956#pullrequestreview-6351782942) - 2026-12-15
+* [Review] [Review on: perf(sync): let the snap and state request limit follow processing](https://github.com/NethermindEth/nethermind/pull/17012#pullrequestreview-6367529510) - 2026-12-16
+* [Review] [Review on: EIP-8151: lower the ecRecover base cost to 2800](https://github.com/NethermindEth/nethermind/pull/17009#pullrequestreview-6368300696) - 2026-12-16
+* [Review] [Review on: fix(simulate): compute the blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/17001#pullrequestreview-6368122173) - 2026-12-16
+* [Review] [Review on: fix(sync): fill a beacon header gap after an unclean shutdown](https://github.com/NethermindEth/nethermind/pull/16978#pullrequestreview-6354962562) - 2026-12-15
+* [Review] [Review on: refactor(sync): move headers sync to the simple dispatcher](https://github.com/NethermindEth/nethermind/pull/16990#pullrequestreview-6352254342) - 2026-12-15
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

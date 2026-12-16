@@ -141,6 +141,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [ci(benchmarks): disable receipt transaction-hash backfill by default (#16734)](https://github.com/NethermindEth/nethermind/commit/3dc47b8da32c160a282f914690c4a6b6c598caf6) - 2026-12-09
 * [Commit] [fix(sync): verify synced state before publication and finalization (#16515)](https://github.com/NethermindEth/nethermind/commit/b8d17d45675b506c1c193bdceea6c581593ae145) - 2026-12-11
 * [Commit] [perf(rpc): serve the engine URLs from a server of their own (#16769)](https://github.com/NethermindEth/nethermind/commit/a7a74b8ccf24278e67b401329db3bfa19a331502) - 2026-12-11
+* [Commit] [perf(txpool): warm the best blob transactions after each head (#16770)](https://github.com/NethermindEth/nethermind/commit/fb487b571612eefafab335466a7f7caddf14c56d) - 2026-12-16
+* [Commit] [perf(txpool): re-request transactions a pooled response left out at once (#16771)](https://github.com/NethermindEth/nethermind/commit/b92c3e9f9e3c9193be644c2edba6306a6063dd8a) - 2026-12-16
+* [Commit] [perf(evm): fuse fixed-gas and stack-bounds checks (#16617)](https://github.com/NethermindEth/nethermind/commit/fc1483876c1aed37b6c16b4aa4563e89e45c9a55) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

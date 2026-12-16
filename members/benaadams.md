@@ -777,6 +777,16 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: perf(state): index journaled storage cells by address on demand](https://github.com/NethermindEth/nethermind/pull/16908#pullrequestreview-6342896393) - 2026-12-15
 * [Review] [Review on: fix(engine-api-proxy): record request data only after the execution client accepts it](https://github.com/NethermindEth/nethermind/pull/16879#pullrequestreview-6342872154) - 2026-12-15
 * [Review] [Review on: perf(state): index captured originals for reversible storage clears](https://github.com/NethermindEth/nethermind/pull/16909#pullrequestreview-6342897829) - 2026-12-15
+* [Review] [Review on: fix(jsonrpc): grow the request body buffer with the bytes received](https://github.com/NethermindEth/nethermind/pull/16880#pullrequestreview-6367540889) - 2026-12-16
+* [Review] [Review on: fix(eez): add extension children to sequencer witnesses](https://github.com/NethermindEth/nethermind/pull/17016#pullrequestreview-6367550193) - 2026-12-16
+* [Review] [Review on: EIP-8151: lower the ecRecover base cost to 2800](https://github.com/NethermindEth/nethermind/pull/17009#pullrequestreview-6367557290) - 2026-12-16
+* [Review] [Review on: refactor(beaconchain): require BeaconSyncOrchestrator's dependencies](https://github.com/NethermindEth/nethermind/pull/17014#pullrequestreview-6367557560) - 2026-12-16
+* [Review] [Review on: ci: JSON-escape free-text inputs in broker runs-on labels](https://github.com/NethermindEth/nethermind/pull/16999#pullrequestreview-6367554644) - 2026-12-16
+* [Review] [Review on: fix(merge): do not write a chain level when forkchoice looks up the head parent](https://github.com/NethermindEth/nethermind/pull/16994#pullrequestreview-6367554380) - 2026-12-16
+* [Review] [Review on: fix(sync): fill a beacon header gap after an unclean shutdown](https://github.com/NethermindEth/nethermind/pull/16978#pullrequestreview-6367552126) - 2026-12-16
+* [Review] [Review on: fix(network): size eth/70 receipt limits of frame transactions from their full gas budget](https://github.com/NethermindEth/nethermind/pull/16977#pullrequestreview-6367551903) - 2026-12-16
+* [Review] [Review on: perf(trie): batch short and long encoded leaves by padded length](https://github.com/NethermindEth/nethermind/pull/16964#pullrequestreview-6367549483) - 2026-12-16
+* [Review] [Review on: perf(state): cache repeated reads of alternating mapping slots](https://github.com/NethermindEth/nethermind/pull/16943#pullrequestreview-6367546397) - 2026-12-16
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

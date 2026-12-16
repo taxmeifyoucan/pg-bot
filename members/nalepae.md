@@ -206,6 +206,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 * [Commit] [Improve the "No responsive beacon node found" log (#17669)](https://github.com/OffchainLabs/prysm/commit/50e519d37922ef55c517fc055df8261b4c70d82b) - 2026-12-15
 * [Commit] [Remove the "Skipping non-active status key" debug log (#18063)](https://github.com/OffchainLabs/prysm/commit/1f971d1be1c35601cf8ad6da48ebca54ccb9e47a) - 2026-12-15
 * [Commit] [Speed up beacon node boot time be introducing a data columns sidecars cache dump (#17762)](https://github.com/OffchainLabs/prysm/commit/334d348015efd39f69526e33d98fdf9d639d96f7) - 2026-12-15
+* [Review] [Review on: Add gossip spectest](https://github.com/OffchainLabs/prysm/pull/18058#pullrequestreview-6367977516) - 2026-12-16
+* [Pull Request] [Aggregate gossip (un)subscription logs](https://github.com/OffchainLabs/prysm/pull/18080) - 2026-12-16
+* [Review] [Review on: Fix discovery listener reboot](https://github.com/OffchainLabs/prysm/pull/18068#pullrequestreview-6368406985) - 2026-12-16
+* [Review] [Review on: loosening validation restrictions to match other clients](https://github.com/OffchainLabs/prysm/pull/18078#pullrequestreview-6367511524) - 2026-12-16
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 

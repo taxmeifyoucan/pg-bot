@@ -90,6 +90,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Review] [Review on: Ignore out of slot standalone PTC votes in fork choice](https://github.com/Consensys-Incorporated/teku/pull/11870#pullrequestreview-6350058551) - 2026-12-15
 * [Review] [Review on: 11751 use clock timing](https://github.com/Consensys-Incorporated/teku/pull/11868#pullrequestreview-6337441075) - 2026-12-14
 * [Commit] [11751 use clock timing (#11868)](https://github.com/Consensys-Incorporated/teku/commit/5631c44b89fff92b746d2f040a24dae45fc97d41) - 2026-12-14
+* [Issue] [Hegota devnet 1](https://github.com/Consensys-Incorporated/teku/issues/11998) - 2026-12-16
 ## Q3 2026
 
 

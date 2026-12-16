@@ -26,6 +26,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Pull Request] [Update EIP-8483: accept proofs of possession at any leaf](https://github.com/ethereum/EIPs/pull/12923) - 2026-12-13
 * [Commit] [Update EIP-8483: accept proofs of possession at any leaf](https://github.com/ethereum/EIPs/commit/c0a4ab4c1b25230ed5325e41b2d664dbd8296d38) - 2026-12-13
 * [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6340002219) - 2026-12-14
+* [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6352252020) - 2026-12-15
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03

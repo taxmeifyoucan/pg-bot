@@ -464,6 +464,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Enable NullAway for the reference tests module](https://github.com/besu-eth/besu/pull/12219#pullrequestreview-6346295654) - 2026-12-15
 * [Review] [Review on: fix(cli): include the chain head segment when generating log bloom cache](https://github.com/besu-eth/besu/pull/12274#pullrequestreview-6345318867) - 2026-12-15
 * [Review] [Review on: EIP-8141: Do not warm the sender of a child call frame](https://github.com/besu-eth/besu/pull/12283#pullrequestreview-6342144699) - 2026-12-15
+* [Commit] [Reject link-local and loopback addresses for discovered peers (GHSA-x2vq-8vfg-4gr4) (s339)](https://github.com/besu-eth/besu/commit/1d31b0d05d20b8938b9f4245334385c685c85009) - 2026-12-15
+* [Commit] [Copy the payload in Transaction.detachedCopy so pooled txs don't retain peer messages (GHSA-g5mf-3x5j-7q9j) (s369)](https://github.com/besu-eth/besu/commit/0db2e4c4a01d61032ee749a8864185ddd2ac196b) - 2026-12-15
+* [Commit] [Limit how fast new discv5 senders reach the discovery library (s370)](https://github.com/besu-eth/besu/commit/de05f1f2b188168ffb719a47e257118d080bc929) - 2026-12-15
+* [Commit] [Skip DiscV5 node records that cannot be converted to a peer (GHSA-vg43-8555-c5xh) (s335)](https://github.com/besu-eth/besu/commit/81e975def9cdfcace6e6d2b9b1d2fc9226bede11) - 2026-12-15
+* [Commit] [Bound eth_simulateV1 block numbers without overflow before filling gaps](https://github.com/besu-eth/besu/commit/0f77344ff6f02b63274d32141a3198e1e33df85b) - 2026-12-15
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

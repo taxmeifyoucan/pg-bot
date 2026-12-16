@@ -186,6 +186,7 @@ Team: Grandine
 * [Review] [Review on: Version Gloas gossip events by the fork of their slot](https://github.com/grandinetech/grandine/pull/1123#pullrequestreview-6351612492) - 2026-12-15
 * [Review] [Review on: Do not export slashing protection of keys that failed to delete](https://github.com/grandinetech/grandine/pull/1105#pullrequestreview-6351285485) - 2026-12-15
 * [Review] [Review on: Credit the sync aggregate proposer reward per participating seat](https://github.com/grandinetech/grandine/pull/1094#pullrequestreview-6348193941) - 2026-12-15
+* [Pull Request] [Match the remote signing API for Gloas messages and report Web3Signer rejections](https://github.com/grandinetech/grandine/pull/1151) - 2026-12-16
 ## Q3 2026
 
 

@@ -999,6 +999,11 @@ Team: Reth
 * [Commit] [feat(discv5): native discv5.1 implementation (#29165)](https://github.com/paradigmxyz/reth/commit/23f5587bbac45febb5365d10c120a4f1a6b13e3e) - 2026-12-15
 * [Commit] [feat(net): add reth-net-kbucket routing table (#29164)](https://github.com/paradigmxyz/reth/commit/5b0bc1d0d184c546d0ac5f43fea7bd61e3c991a1) - 2026-12-15
 * [Commit] [fix(rpc): bound the graceful shutdown drain (#28504)](https://github.com/paradigmxyz/reth/commit/a04cdaf61323b8dae1e8602e883cb35bf13021d1) - 2026-12-15
+* [Review] [Review on: perf(storage): reuse rewound trie reverts for snap roots](https://github.com/paradigmxyz/reth/pull/29227#pullrequestreview-6367648199) - 2026-12-16
+* [Pull Request] [fix(discv5): review follow-ups and hardening](https://github.com/paradigmxyz/reth/pull/29233) - 2026-12-15
+* [Review] [Review on: fix(storage): bound snap ranges by canonical head](https://github.com/paradigmxyz/reth/pull/29239#pullrequestreview-6367259841) - 2026-12-16
+* [Review] [Review on: feat(concurrency): enable fixed Alloy maps for fuzz](https://github.com/paradigmxyz/reth/pull/29238#pullrequestreview-6366423816) - 2026-12-16
+* [Review] [Review on: feat(concurrency): schedule DST crashes by step](https://github.com/paradigmxyz/reth/pull/29237#pullrequestreview-6366204269) - 2026-12-16
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

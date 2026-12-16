@@ -1522,6 +1522,23 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Review] [Review on: perf(engine): prepare a served block access list for one import](https://github.com/NethermindEth/nethermind/pull/16953#pullrequestreview-6352030278) - 2026-12-15
 * [Review] [Review on: fix(engine-api-proxy): record request data only after the execution client accepts it](https://github.com/NethermindEth/nethermind/pull/16879#pullrequestreview-6351585300) - 2026-12-15
 * [Review] [Review on: fix: stabilize Concurrent_add_unsubscribe_and_client_close_do_not_corrupt_the_bag](https://github.com/NethermindEth/nethermind/pull/16989#pullrequestreview-6351585890) - 2026-12-15
+* [Pull Request] [perf(runner): raise the thread-pool worker minimum at startup](https://github.com/NethermindEth/nethermind/pull/17005) - 2026-12-15
+* [Review] [Review on: perf(runner): raise the thread-pool worker minimum at startup](https://github.com/NethermindEth/nethermind/pull/17005#pullrequestreview-6362192888) - 2026-12-15
+* [Review] [Review on: refactor(beaconchain): make GossipRouter's dependencies and surface explicit](https://github.com/NethermindEth/nethermind/pull/17013#pullrequestreview-6366826888) - 2026-12-16
+* [Review] [Review on: fix(jsonrpc): grow the request body buffer with the bytes received](https://github.com/NethermindEth/nethermind/pull/16880#pullrequestreview-6351585364) - 2026-12-15
+* [Review] [Review on: fix(merge): reject an orphan payload numbered as genesis](https://github.com/NethermindEth/nethermind/pull/16872#pullrequestreview-6351637103) - 2026-12-15
+* [Review] [Review on: perf(sync): let the snap and state request limit follow processing](https://github.com/NethermindEth/nethermind/pull/17012#pullrequestreview-6366826827) - 2026-12-16
+* [Pull Request] [perf(bal): take over valid mempool pre-warm runs in parallel BAL execution](https://github.com/NethermindEth/nethermind/pull/17004) - 2026-12-15
+* [Review] [Review on: perf(bal): take over valid mempool pre-warm runs in parallel BAL execution](https://github.com/NethermindEth/nethermind/pull/17004#pullrequestreview-6362191472) - 2026-12-15
+* [Review] [Review on: EIP-8151: lower the ecRecover base cost to 2800](https://github.com/NethermindEth/nethermind/pull/17009#pullrequestreview-6366837104) - 2026-12-16
+* [Review] [Review on: fix(simulate): compute the blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/17001#pullrequestreview-6365748148) - 2026-12-16
+* [Review] [Review on: ci: JSON-escape free-text inputs in broker runs-on labels](https://github.com/NethermindEth/nethermind/pull/16999#pullrequestreview-6366812925) - 2026-12-16
+* [Review] [Review on: perf(consensus): batch transaction hashing and sender recovery claims](https://github.com/NethermindEth/nethermind/pull/16952#pullrequestreview-6351958886) - 2026-12-15
+* [Review] [Review on: fix(tracing): limit collection sizes in JavaScript tracer built-ins](https://github.com/NethermindEth/nethermind/pull/16996#pullrequestreview-6366451624) - 2026-12-16
+* [Review] [Review on: perf(state): cache repeated reads of alternating mapping slots](https://github.com/NethermindEth/nethermind/pull/16943#pullrequestreview-6351934798) - 2026-12-15
+* [Review] [Review on: fix(sync): mark a downloaded block invalid when its committed body does not decode](https://github.com/NethermindEth/nethermind/pull/16984#pullrequestreview-6366826587) - 2026-12-16
+* [Review] [Review on: refactor(sync): move headers sync to the simple dispatcher](https://github.com/NethermindEth/nethermind/pull/16990#pullrequestreview-6351576423) - 2026-12-15
+* [Review] [Review on: refactor(beaconchain): join on-demand gossip topics by name](https://github.com/NethermindEth/nethermind/pull/17015#pullrequestreview-6366826954) - 2026-12-16
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

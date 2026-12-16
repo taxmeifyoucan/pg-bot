@@ -67,6 +67,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Apawa
 * [Review] [Review on: Always verify block production ops, only re-check signatures in paranoid mode](https://github.com/sigp/lighthouse/pull/10516#pullrequestreview-6341880050) - 2026-12-15
 * [Review] [Review on: Verify payload block hash for all envelope sources](https://github.com/sigp/lighthouse/pull/10810#pullrequestreview-6341267453) - 2026-12-14
 * [Review] [Review on: Bump ecdsa for cargo audit failure](https://github.com/sigp/lighthouse/pull/10813#pullrequestreview-6338036703) - 2026-12-14
+* [Review] [Review on: Always verify block production ops, only re-check signatures in paranoid mode](https://github.com/sigp/lighthouse/pull/10516#pullrequestreview-6363084977) - 2026-12-16
+* [Review] [Review on: Ignore Gloas aggregates before the Gloas fork](https://github.com/sigp/lighthouse/pull/10811#pullrequestreview-6363192525) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5424113559) - 2026-10-06
 

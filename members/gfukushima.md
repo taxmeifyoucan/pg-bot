@@ -69,6 +69,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Review] [Review on: Retrieve blobs from archive when archive is enabled](https://github.com/Consensys-Incorporated/teku/pull/11973#pullrequestreview-6325009498) - 2026-12-14
 * [Review] [Review on: Derive the node id from the p2p key when p2p is disabled](https://github.com/Consensys-Incorporated/teku/pull/11970#pullrequestreview-6322942992) - 2026-12-13
 * [Commit] [Fix GetBlobs return when blobs aren't available (#11950)](https://github.com/Consensys-Incorporated/teku/commit/b33d4e6bed46497d7a41ae20f6c252a2933d1278) - 2026-12-14
+* [Pull Request] [Compute the Gloas execution block hash over the whole uint64 range](https://github.com/Consensys-Incorporated/teku/pull/11996) - 2026-12-16
+* [Review] [Review on: Run fork choice at attestation due with fast confirmation on](https://github.com/Consensys-Incorporated/teku/pull/11981#pullrequestreview-6362860121) - 2026-12-16
+* [Review] [Review on: Recompute the head at slot start](https://github.com/Consensys-Incorporated/teku/pull/11980#pullrequestreview-6362895757) - 2026-12-16
+* [Pull Request] [Reject non-secp256k1 p2p keys when a discovery node id is needed](https://github.com/Consensys-Incorporated/teku/pull/11990) - 2026-12-16
+* [Commit] [Reject non-secp256k1 p2p keys when a discovery node id is needed (#11990)](https://github.com/Consensys-Incorporated/teku/commit/7fa4a5749ccb5d3b357220e0ed7e20ae86332c7f) - 2026-12-16
 ## Q3 2026
 
 

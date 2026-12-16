@@ -152,6 +152,13 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: Run evmtool fixture blocks in parallel and move the head at forkchoiceUpdated](https://github.com/besu-eth/besu/pull/12294#pullrequestreview-6353375720) - 2026-12-15
 * [Review] [Review on: Update hegota-devnet-0 fixtures](https://github.com/besu-eth/besu/pull/12293#pullrequestreview-6352693309) - 2026-12-15
 * [Pull Request] [Merge release-26.12.0 into hegota-devnet-0](https://github.com/besu-eth/besu/pull/12295) - 2026-12-15
+* [Review] [Review on: EIP-8141: Encode frame transactions and receipts in SSZ](https://github.com/besu-eth/besu/pull/12256#pullrequestreview-6369077009) - 2026-12-16
+* [Commit] [Validate re-resolved enode addresses under DNS update (s248)](https://github.com/besu-eth/besu/commit/b16a7f610175216020ae5a805edeeb3576e2021b) - 2026-12-15
+* [Commit] [Cap pending DiscV4-triggered outbound RLPx connections (s243)](https://github.com/besu-eth/besu/commit/1e09cf0f1fd8e63968329262567a93f0fc4b294c) - 2026-12-15
+* [Commit] [Key the peer transaction tracker by a seeded hash (s249)](https://github.com/besu-eth/besu/commit/ffbd1f68af9d273ec7f297c59f3465e84fcbb6c7) - 2026-12-15
+* [Commit] [Stop BAL state root work when block processing cancels it (s251)](https://github.com/besu-eth/besu/commit/c2431790ef765926042f48a273e098faab5c6cc7) - 2026-12-15
+* [Commit] [Stop eth/70 partial receipts from stalling receipt download (GHSA-gmwp-g7ff-9rq3) (s239)](https://github.com/besu-eth/besu/commit/b3dad90e7b135a67933a98b0e9e2300c950bebdc) - 2026-12-15
+* [Commit] [Bound newPayload transaction count before the hash check (s244)](https://github.com/besu-eth/besu/commit/dfa13db50e9e020403bd5d9c61b184224dd159ff) - 2026-12-15
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

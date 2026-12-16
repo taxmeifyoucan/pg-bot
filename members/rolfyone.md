@@ -381,6 +381,16 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Pull Request] [Run fork choice at attestation due with fast confirmation on](https://github.com/Consensys-Incorporated/teku/pull/11981) - 2026-12-15
 * [Review] [Review on: Skip state regeneration for payload attributes when not our proposer](https://github.com/Consensys-Incorporated/teku/pull/11971#pullrequestreview-6344540356) - 2026-12-15
 * [Review] [Review on: Reject slashing protection imports from another network](https://github.com/Consensys-Incorporated/teku/pull/11930#pullrequestreview-6339976304) - 2026-12-14
+* [Pull Request] [Remove stale Gloas builder list limits from presets](https://github.com/Consensys-Incorporated/teku/pull/11994) - 2026-12-16
+* [Review] [Review on: Penalise peer for block with invalid signature](https://github.com/Consensys-Incorporated/teku/pull/11995#pullrequestreview-6365790942) - 2026-12-16
+* [Review] [Review on: Run fork choice at attestation due with fast confirmation on](https://github.com/Consensys-Incorporated/teku/pull/11981#pullrequestreview-6359936435) - 2026-12-15
+* [Pull Request] [Schedule Gloas fork on mainnet at epoch 505600](https://github.com/Consensys-Incorporated/teku/pull/11993) - 2026-12-16
+* [Review] [Review on: Recompute the head at slot start](https://github.com/Consensys-Incorporated/teku/pull/11980#pullrequestreview-6362647537) - 2026-12-16
+* [Review] [Review on: Trim changelog after the 26.12.0 release](https://github.com/Consensys-Incorporated/teku/pull/11989#pullrequestreview-6362611324) - 2026-12-16
+* [Issue] [Remove stale Gloas builder list limits from presets](https://github.com/Consensys-Incorporated/teku/issues/11992) - 2026-12-16
+* [Issue] [schedule mainnet gloas](https://github.com/Consensys-Incorporated/teku/issues/11991) - 2026-12-16
+* [Commit] [Run fork choice at attestation due with fast confirmation on (#11981)](https://github.com/Consensys-Incorporated/teku/commit/ff6098afd5212064752a84429a7d27ac8de5b0fe) - 2026-12-16
+* [Commit] [Recompute the head at slot start (#11980)](https://github.com/Consensys-Incorporated/teku/commit/6cac51204518a9ccfbcb60cb64300ec6effe074a) - 2026-12-16
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 
@@ -389,6 +399,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Add PQ registration requests (EIP-8483)](https://github.com/ethereum/consensus-specs/pull/5809#pullrequestreview-5865568359) - 2026-11-11
+* [Review] [Review on: Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010#pullrequestreview-6361706008) - 2026-12-15
 ## Q3 2026
 
 

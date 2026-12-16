@@ -609,6 +609,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: fix(spec-specs,test-exceptions,test-client-clis,tests): reject EIP-8250 keyed transactions without the nonce manager code](https://github.com/ethereum/execution-specs/pull/4130#pullrequestreview-6205873950) - 2026-12-05
 * [Pull Request] [fix(ci): rename evmone references to `main`](https://github.com/ethereum/execution-specs/pull/4131) - 2026-12-05
 * [Issue] [devnets/bogota/3: halt STATICCALL to ECRECOVER in the pure context](https://github.com/ethereum/execution-specs/issues/4134) - 2026-12-06
+* [Pull Request] [feat(tests): EIP-8141 - test tip products beyond 256 bits](https://github.com/ethereum/execution-specs/pull/4186) - 2026-12-15
+* [Review] [Review on: feat(tests): EIP-8141 - test tip products beyond 256 bits](https://github.com/ethereum/execution-specs/pull/4186#pullrequestreview-6357268489) - 2026-12-15
+* [Commit] [feat(tests): EIP-8141 - test tip products beyond 256 bits (#4186)](https://github.com/ethereum/execution-specs/commit/0e5e8db25af8371453444d6c8778966a47d219b0) - 2026-12-15
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 
