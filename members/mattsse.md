@@ -1004,6 +1004,16 @@ Team: Reth
 * [Review] [Review on: fix(storage): bound snap ranges by canonical head](https://github.com/paradigmxyz/reth/pull/29239#pullrequestreview-6367259841) - 2026-12-16
 * [Review] [Review on: feat(concurrency): enable fixed Alloy maps for fuzz](https://github.com/paradigmxyz/reth/pull/29238#pullrequestreview-6366423816) - 2026-12-16
 * [Review] [Review on: feat(concurrency): schedule DST crashes by step](https://github.com/paradigmxyz/reth/pull/29237#pullrequestreview-6366204269) - 2026-12-16
+* [Pull Request] [perf(discv5): skip NODES records of full requests](https://github.com/paradigmxyz/reth/pull/29259) - 2026-12-17
+* [Pull Request] [fix(discv5): move members to newer records](https://github.com/paradigmxyz/reth/pull/29247) - 2026-12-16
+* [Review] [Review on: perf(engine): let transaction iterators report their conversion cost](https://github.com/paradigmxyz/reth/pull/29082#pullrequestreview-6376918614) - 2026-12-16
+* [Pull Request] [fix(discv5): decode NODES records only on match](https://github.com/paradigmxyz/reth/pull/29254) - 2026-12-16
+* [Pull Request] [fix(net): cap Transactions broadcast item count](https://github.com/paradigmxyz/reth/pull/29242) - 2026-12-16
+* [Review] [Review on: fix(net): cap Transactions broadcast item count](https://github.com/paradigmxyz/reth/pull/29242#pullrequestreview-6370318393) - 2026-12-16
+* [Commit] [fix(discv5): move members to newer records (#29247)](https://github.com/paradigmxyz/reth/commit/1c96cc670aabfb4c747594e9ce1fe71cf5623a57) - 2026-12-17
+* [Commit] [fix(discv5): decode NODES records only on match (#29254)](https://github.com/paradigmxyz/reth/commit/95c7edb4029e0db0ece4d0585b631b48b04b14ec) - 2026-12-16
+* [Commit] [fix(discv5): review follow-ups and hardening (#29233)](https://github.com/paradigmxyz/reth/commit/07f0ff240551730b6ab212e25a3ce96b33ca0c68) - 2026-12-16
+* [Commit] [fix(net): cap Transactions broadcast item count (#29242)](https://github.com/paradigmxyz/reth/commit/6ab550699055d1112e01463726b609569817434f) - 2026-12-16
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

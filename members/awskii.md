@@ -1120,6 +1120,17 @@ Team: Erigon
 * [Issue] [Caplin PQ B3: cl/sentinel, cl/p2p: MetaData v4 without syncnets at PQ](https://github.com/erigontech/erigon/issues/27946) - 2026-12-16
 * [Issue] [Epic: Caplin PQ validator on pq-devnet-5 (duties, proving, telemetry)](https://github.com/erigontech/erigon/issues/27944) - 2026-12-16
 * [Commit] [cl, db, execution, rpc: correct stale doc comments (#27860)](https://github.com/erigontech/erigon/commit/152b3a2b0f14de3e8744ca78b70ee978f26c61fa) - 2026-12-16
+* [Review] [Review on: cl/phase1/forkchoice: mark every retained block with an INVALID inline payload as invalid](https://github.com/erigontech/erigon/pull/27908#pullrequestreview-6369733021) - 2026-12-16
+* [Review] [Review on: cl/p2p, go.mod: keep gossip to a peer that restarts with the same identity](https://github.com/erigontech/erigon/pull/27907#pullrequestreview-6369688543) - 2026-12-16
+* [Review] [Review on: db/state/execctx: an in-memory storage wipe hides the v3 storage root](https://github.com/erigontech/erigon/pull/27888#pullrequestreview-6365728479) - 2026-12-16
+* [Pull Request] [db/downloader: walk into linked snapshot dirs in AddTorrentsFromDisk](https://github.com/erigontech/erigon/pull/27957) - 2026-12-16
+* [Pull Request] [db/state, db/integrity: seg integrity check AccessorSalt](https://github.com/erigontech/erigon/pull/27962) - 2026-12-16
+* [Pull Request] [[r3.8] go.mod: bump anacrolix/torrent to v1.66.2](https://github.com/erigontech/erigon/pull/27966) - 2026-12-16
+* [Pull Request] [[r3.9] go.mod: bump anacrolix/torrent to v1.66.2](https://github.com/erigontech/erigon/pull/27965) - 2026-12-16
+* [Issue] [db/downloader: a backup .torrent with the live content takes the live infohash at startup](https://github.com/erigontech/erigon/issues/27959) - 2026-12-16
+* [Issue] [cmd/downloader: --verify.files alone does not start manual verification](https://github.com/erigontech/erigon/issues/27958) - 2026-12-16
+* [Commit] [go.mod: bump anacrolix/torrent to v1.66.2 (#27964)](https://github.com/erigontech/erigon/commit/4fdb288e562aa4f34ca352363f87d2f614066318) - 2026-12-16
+* [Commit] [cl: reject unknown slot versions and clear stale state leaves (#27910)](https://github.com/erigontech/erigon/commit/46ac74a840d7382de2ba4889e349d31d2d6c2d9d) - 2026-12-16
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

@@ -156,6 +156,17 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [refactor(test-fill, test-fixtures): remove optimistic pre-alloc group packing (#4089)](https://github.com/ethereum/execution-specs/commit/b4520550591e1fdac0d18424f10c7d34e9cb3887) - 2026-11-30
 * [Review] [Review on: feat(test-benchmark): benchmark blocks rejected for a false BAL](https://github.com/ethereum/execution-specs/pull/4019#pullrequestreview-6153333954) - 2026-12-02
 * [Commit] [perf(test-fill, ci): speed up the end of release fills (#3808)](https://github.com/ethereum/execution-specs/commit/4220d10ca79747401470d18870f75cf3c315f4d0) - 2026-12-02
+* [Pull Request] [feat(spec-specs,tests): ban SELFDESTRUCT in EIP-8141 frame transactions](https://github.com/ethereum/execution-specs/pull/4199) - 2026-12-16
+* [Review] [Review on: fix(test-consume,test-exceptions,test-client-clis,spec-tools,tests): label frame transactions with overwide integer fields so wirex skips them](https://github.com/ethereum/execution-specs/pull/4196#pullrequestreview-6376771932) - 2026-12-16
+* [Review] [Review on: fix(tests): make EIP-7976 and EIP-7981 mainnet tests executable on live networks](https://github.com/ethereum/execution-specs/pull/4197#pullrequestreview-6376240302) - 2026-12-16
+* [Pull Request] [feat(test-types): add Account.EMPTY to expect an account with nothing in it](https://github.com/ethereum/execution-specs/pull/4198) - 2026-12-16
+* [Review] [Review on: feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction](https://github.com/ethereum/execution-specs/pull/4166#pullrequestreview-6375688736) - 2026-12-16
+* [Review] [Review on: fix(test-types,test-client-clis): fail NONEXISTENT on an empty account](https://github.com/ethereum/execution-specs/pull/4193#pullrequestreview-6374930204) - 2026-12-16
+* [Review] [Review on: fix(tests): EIP-7778 transaction admission check](https://github.com/ethereum/execution-specs/pull/4142#pullrequestreview-6375210430) - 2026-12-16
+* [Review] [Review on: feat(tests): delete and insert under one branch without resolving the sibling](https://github.com/ethereum/execution-specs/pull/4030#pullrequestreview-6375103284) - 2026-12-16
+* [Review] [Review on: feat(test-benchmark): add EIP-8141 frame transaction benchmarks](https://github.com/ethereum/execution-specs/pull/4056#pullrequestreview-6374996940) - 2026-12-16
+* [Review] [Review on: feat(tests): EIP-8141 - System address as sender tests](https://github.com/ethereum/execution-specs/pull/4176#pullrequestreview-6372363007) - 2026-12-16
+* [Review] [Review on: feat(tests): delegation to a precompile or verifier holding code](https://github.com/ethereum/execution-specs/pull/4194#pullrequestreview-6372590875) - 2026-12-16
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06
@@ -182,6 +193,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: Update EIP-8298: Add adoption guidance to Security Considerations](https://github.com/ethereum/EIPs/pull/12564#pullrequestreview-5618801855) - 2026-10-22
 * [Commit] [Update EIP-8141: specify GASPRICE under the max_fee budget](https://github.com/ethereum/EIPs/commit/f1bcca1b56ee91fe115d2a8d8fd731fd6ca38bb3) - 2026-10-22
 * [Review] [Review on: Update EIP-7723: Allow SFI decisions on ACDT](https://github.com/ethereum/EIPs/pull/12570#pullrequestreview-5628326435) - 2026-10-23
+* [Pull Request] [Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/pull/12946) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5462620440) - 2026-10-08
 

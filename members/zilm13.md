@@ -140,6 +140,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Pull Request] [Allow starting from an initial state that is too recent to be finalized](https://github.com/Consensys-Incorporated/teku/pull/11949) - 2026-12-10
 * [Review] [Review on: Run fork choice at attestation due with fast confirmation on](https://github.com/Consensys-Incorporated/teku/pull/11981#pullrequestreview-6359881073) - 2026-12-15
 * [Review] [Review on: Reduce Gloas epoch transition overhead](https://github.com/Consensys-Incorporated/teku/pull/11978#pullrequestreview-6360100777) - 2026-12-15
+* [Review] [Review on: Limit attester slashing size from Gloas](https://github.com/Consensys-Incorporated/teku/pull/12001#pullrequestreview-6378312335) - 2026-12-16
+* [Review] [Review on: Fix Fulu sidecar verification when the proposer key is unavailable](https://github.com/Consensys-Incorporated/teku/pull/12000#pullrequestreview-6376280482) - 2026-12-16
 ## Q3 2026
 
 

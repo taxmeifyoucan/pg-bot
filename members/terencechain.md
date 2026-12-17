@@ -78,6 +78,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028) - 2026-12-08
 * [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6251931631) - 2026-12-09
 * [Pull Request] [Orb devnet 0](https://github.com/OffchainLabs/prysm/pull/18064) - 2026-12-15
+* [Pull Request] [Schedule the Gloas fork on mainnet](https://github.com/OffchainLabs/prysm/pull/18084) - 2026-12-16
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 
@@ -96,6 +97,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
 * [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11
 * [Commit] [Add EIP: Post-Quantum Orbit Consensus](https://github.com/ethereum/EIPs/commit/92808c5065daa5690cd46c1e6973bd30e8ae6be2) - 2026-12-15
+* [Pull Request] [Update EIP-8558: Add Barnabé and Potuz as authors](https://github.com/ethereum/EIPs/pull/12942) - 2026-12-16
 ## Q3 2026
 
 

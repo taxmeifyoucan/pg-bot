@@ -126,6 +126,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: fix(test-client-clis): map Reth frame validation errors](https://github.com/ethereum/execution-specs/pull/4180#pullrequestreview-6314190585) - 2026-12-12
 * [Pull Request] [chore(ci): Add Reth to outside contributor gate bypass list](https://github.com/ethereum/execution-specs/pull/4182) - 2026-12-12
 * [Commit] [chore(ci): extend outside contributor gate bypass list (#4182)](https://github.com/ethereum/execution-specs/commit/94b194e04b2913cc18bff8ad9ce2837a82c9d762) - 2026-12-12
+* [Pull Request] [feat(specs): EIP-8151 - implement VOUCH precompile](https://github.com/ethereum/execution-specs/pull/4203) - 2026-12-16
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building](https://github.com/ethereum/hive/pull/1610#pullrequestreview-5435808997) - 2026-10-06
 
@@ -134,6 +135,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 
 * [Review] [Review on: Update EIP-8141: raise MAX_VERIFY_GAS to 300_000](https://github.com/ethereum/EIPs/pull/12644#pullrequestreview-5858462023) - 2026-11-11
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6120082615) - 2026-11-30
+* [Pull Request] [Update EIP-8151: Use a `VOUCH` precompile instead of TSTORE](https://github.com/ethereum/EIPs/pull/12949) - 2026-12-16
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #101, October 19, 2026](https://github.com/ethereum/pm/issues/2271) - 2026-10-12
 * [Issue] [All Core Devs - Testing (ACDT) #104, November 23, 2026](https://github.com/ethereum/pm/issues/2306) - 2026-11-16

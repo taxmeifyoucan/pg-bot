@@ -196,6 +196,7 @@ Github: [@matkt](https://github.com/matkt)
 * [Commit] [Share the eth/70 continuation state of a cut block between the receipt downloads (s320)](https://github.com/besu-eth/besu/commit/6948c2712b8ffa2ec24599d188b4b12d67b4fc41) - 2026-12-15
 * [Commit] [Cancel the BAL state root future before setting the cancelled flag (s323)](https://github.com/besu-eth/besu/commit/67ae66d7f42be7c2dfb5a472db07858ce20534c8) - 2026-12-15
 * [Commit] [Retry an account range request whose snap response fails to process (s321)](https://github.com/besu-eth/besu/commit/edc793eb5524890720256b3667c242bdc3d4224f) - 2026-12-15
+* [Review] [Review on: EIP-8141: Disconnect on a false proof claim and bound proof verification per peer](https://github.com/besu-eth/besu/pull/12288#pullrequestreview-6373864105) - 2026-12-16
 ## Q3 2026
 
 

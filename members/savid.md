@@ -74,12 +74,18 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [deploy: skip execution_engine_new_payload granules by event_date_time](https://github.com/ethpandaops/xatu/commit/6faed248d39d14ad24d7ecd987bdf31e0bde842c) - 2026-12-11
 * [Commit] [Merge pull request #1151 from ethpandaops/bump-go-vulns](https://github.com/ethpandaops/xatu/commit/c1b992710f05f189cd6282c31a33c17b1f0e9722) - 2026-12-11
 * [Commit] [Bump Go to 1.26.12 and golang.org/x/net to v0.64.0 for GO-2026-7049, 7051 and 7052](https://github.com/ethpandaops/xatu/commit/3a2663b25f41be12c287a2e37daa8a187434f6ab) - 2026-12-11
+* [Pull Request] [cannon: pick up finality within 3 s instead of once per epoch](https://github.com/ethpandaops/xatu/pull/1173) - 2026-12-17
+* [Pull Request] [clickhouse: one fork choice summary row per dump, live and backfilled from Forky](https://github.com/ethpandaops/xatu/pull/1176) - 2026-12-17
+* [Pull Request] [output/xatu: add an optional per-attempt timeout and jitter retry backoff](https://github.com/ethpandaops/xatu/pull/1178) - 2026-12-17
+* [Pull Request] [sentry: send a head event when the node returns to an earlier head](https://github.com/ethpandaops/xatu/pull/1175) - 2026-12-17
+* [Pull Request] [clickhouse: keep head observation history](https://github.com/ethpandaops/xatu/pull/1174) - 2026-12-17
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08
 * [Commit] [ci(release): build releases with Go 1.26.8](https://github.com/ethpandaops/contributoor/commit/1d5eef2d9e65c428b39e030c1972d11965a915da) - 2026-10-08
 * [Commit] [chore(deps): bump xatu to v1.25.0 and go-eth2-client to v0.1.10](https://github.com/ethpandaops/contributoor/commit/751c9bb048409e0d65fcebac7defa1951f896c5b) - 2026-10-08
 
+* [Pull Request] [events: send a head event when the node returns to an earlier head](https://github.com/ethpandaops/contributoor/pull/268) - 2026-12-17
 [ethpandaops/lab](https://github.com/ethpandaops/lab)
 * [Pull Request] [chore: adopt skeleton's lint, typecheck, test, token and CI setup](https://github.com/ethpandaops/lab/pull/570) - 2026-11-11
 * [Review] [Review on: chore: adopt skeleton's lint, typecheck, test, token and CI setup](https://github.com/ethpandaops/lab/pull/570#pullrequestreview-5868221400) - 2026-11-12
@@ -125,6 +131,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [perf(server): give the blob collector's candidate scan a partial index (#76)](https://github.com/ethpandaops/tracoor/commit/22b62f53d8871a343bbffe9c880b223226fa9ba7) - 2026-11-25
 * [Commit] [perf(server): stop filters, sorts and counts from scanning whole tables (#75)](https://github.com/ethpandaops/tracoor/commit/4cf4af4e74fd364b0e38774bba104c071b10369c) - 2026-11-24
 
+* [Pull Request] [feat: keep one beacon state per sync committee period for longer](https://github.com/ethpandaops/tracoor/pull/81) - 2026-12-17
 [ethpandaops/cartographoor](https://github.com/ethpandaops/cartographoor)
 * [Pull Request] [feat(hoodi): schedule Gloas at epoch 143616](https://github.com/ethpandaops/cartographoor/pull/125) - 2026-12-09
 * [Commit] [Merge pull request #125 from ethpandaops/hoodi-gloas](https://github.com/ethpandaops/cartographoor/commit/e3de85435e6502d7426384d435b45d611de8c327) - 2026-12-10
@@ -138,6 +145,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Pull Request] [hoodi: name Lodestar's and SSV Labs' deposits like their index ranges](https://github.com/ethpandaops/dora/pull/973) - 2026-12-15
 * [Commit] [hoodi: name Lodestar's and SSV Labs' deposits like their index ranges](https://github.com/ethpandaops/dora/commit/8f182300dc9ab89b0c2c435f01762e0d2fc81ad3) - 2026-12-15
+
+[sigp/lighthouse](https://github.com/sigp/lighthouse)
+* [Pull Request] [Don't wait for block import when reading an unpersisted block by root](https://github.com/sigp/lighthouse/pull/10843) - 2026-12-17
 ## Q3 2026
 
 

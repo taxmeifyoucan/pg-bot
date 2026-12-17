@@ -641,6 +641,10 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/beacon/handler: limit items per JSON batch and set a 32 MiB default body limit (#27693)](https://github.com/erigontech/erigon/commit/12546dd51f083958477b25e7d56963ca134634d9) - 2026-12-14
 * [Pull Request] [execution: support EIP-8151 signature vouching for Hegotá devnet-0](https://github.com/erigontech/erigon/pull/27616) - 2026-12-16
 * [Commit] [execution: support EIP-8151 signature vouching for Hegotá devnet-0 (#27616)](https://github.com/erigontech/erigon/commit/8181ba217991d1456d59f84e57f1df73da636321) - 2026-12-16
+* [Review] [Review on: rpc/jsonrpc: isolate the AuRa engine in eth_simulateV1](https://github.com/erigontech/erigon/pull/27817#pullrequestreview-6370653350) - 2026-12-16
+* [Pull Request] [cl/phase1/network: use virtual time in blob downloader timeout tests](https://github.com/erigontech/erigon/pull/27961) - 2026-12-16
+* [Review] [Review on: execution: prefetch displaced leaf values in the HPH branch prefetch](https://github.com/erigontech/erigon/pull/27903#pullrequestreview-6369854567) - 2026-12-16
+* [Commit] [cl/phase1/network: use virtual time in blob downloader timeout tests (#27961)](https://github.com/erigontech/erigon/commit/ae2bf1b3d84b51a6ddc748dc0781a43cd2d1fa0b) - 2026-12-16
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

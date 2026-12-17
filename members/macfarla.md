@@ -469,6 +469,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Commit] [Limit how fast new discv5 senders reach the discovery library (s370)](https://github.com/besu-eth/besu/commit/de05f1f2b188168ffb719a47e257118d080bc929) - 2026-12-15
 * [Commit] [Skip DiscV5 node records that cannot be converted to a peer (GHSA-vg43-8555-c5xh) (s335)](https://github.com/besu-eth/besu/commit/81e975def9cdfcace6e6d2b9b1d2fc9226bede11) - 2026-12-15
 * [Commit] [Bound eth_simulateV1 block numbers without overflow before filling gaps](https://github.com/besu-eth/besu/commit/0f77344ff6f02b63274d32141a3198e1e33df85b) - 2026-12-15
+* [Pull Request] [Rotate CHANGELOG after 26.12.0 release](https://github.com/besu-eth/besu/pull/12307) - 2026-12-16
+* [Review] [Review on: Keep a replacement that fails the promotion filter out of the prioritized layer](https://github.com/besu-eth/besu/pull/12253#pullrequestreview-6382006634) - 2026-12-16
+* [Commit] [Rotate CHANGELOG after 26.12.0 release (#12307)](https://github.com/besu-eth/besu/commit/7e0291b9b4caa75f67a978c0306f62dec6a2ff36) - 2026-12-17
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

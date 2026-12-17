@@ -105,6 +105,11 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/5332) - 2026-12-15
 * [Review] [Review on: Parallel storage root computation](https://github.com/status-im/nimbus-eth1/pull/5224#pullrequestreview-6344190673) - 2026-12-15
 * [Commit] [Bump nim-eth (#5332)](https://github.com/status-im/nimbus-eth1/commit/2b547367e18aa24dbde8eeec3b1e08bb59fc445b) - 2026-12-16
+* [Pull Request] [EEST benchmark slow tests report](https://github.com/status-im/nimbus-eth1/pull/5344) - 2026-12-16
+* [Pull Request] [Build the EEST benchmark tests in CI](https://github.com/status-im/nimbus-eth1/pull/5345) - 2026-12-16
+* [Pull Request] [Use EEST benchmark tests v0.0.11 for Amsterdam](https://github.com/status-im/nimbus-eth1/pull/5336) - 2026-12-16
+* [Commit] [Build the EEST benchmark tests in CI (#5345)](https://github.com/status-im/nimbus-eth1/commit/d9a7e77eaa4b547770fc39d30fcc77f5b09d074f) - 2026-12-17
+* [Commit] [Use EEST benchmark tests v0.0.11 for Amsterdam (#5336)](https://github.com/status-im/nimbus-eth1/commit/1b19bb3a3d25aa84627da47eddd4c7480c54b8be) - 2026-12-16
 ## Q3 2026
 
 

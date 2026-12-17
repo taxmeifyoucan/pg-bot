@@ -130,6 +130,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Update EIP-7773: Add Hoodi timestamp](https://github.com/ethereum/EIPs/commit/b8ced4e56e10f5c335991cde51bbcaf1c264f9ad) - 2026-12-11
 * [Pull Request] [Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12937) - 2026-12-15
 * [Review] [Review on: Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12937#pullrequestreview-6367405745) - 2026-12-16
+* [Pull Request] [Update EIP-7495: Define Merkle proof paths](https://github.com/ethereum/EIPs/pull/12950) - 2026-12-17
+* [Pull Request] [Update EIP-7495: Define hashing in terms of BYTES_PER_CHUNK](https://github.com/ethereum/EIPs/pull/12944) - 2026-12-16
+* [Review] [Review on: Update EIP-7495: Define hashing in terms of BYTES_PER_CHUNK](https://github.com/ethereum/EIPs/pull/12944#pullrequestreview-6381503071) - 2026-12-16
+* [Commit] [Update EIP-7495: Define hashing in terms of BYTES_PER_CHUNK](https://github.com/ethereum/EIPs/commit/03339b653f312e688e106058f2fbffacfde95839) - 2026-12-16
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

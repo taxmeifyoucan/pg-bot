@@ -100,6 +100,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Pull Request] [Bump ecdsa for cargo audit failure](https://github.com/sigp/lighthouse/pull/10813) - 2026-12-14
 * [Review] [Review on: Reorder data column validation to make `PriorKnownUnpublished` safe](https://github.com/sigp/lighthouse/pull/10712#pullrequestreview-6354987152) - 2026-12-15
 * [Pull Request] [Ignore Gloas aggregates before the Gloas fork](https://github.com/sigp/lighthouse/pull/10811) - 2026-12-16
+* [Pull Request] [Prevent PTC duty requests at the fork from triggering separate fork upgrades](https://github.com/sigp/lighthouse/pull/10836) - 2026-12-16
+* [Review] [Review on: Prevent PTC duty requests at the fork from triggering separate fork upgrades](https://github.com/sigp/lighthouse/pull/10836#pullrequestreview-6382067430) - 2026-12-16
+* [Pull Request] [Speed up PTC selection in Gloas epoch processing](https://github.com/sigp/lighthouse/pull/10835) - 2026-12-16
+* [Review] [Review on: Always verify block production ops, only re-check signatures in paranoid mode](https://github.com/sigp/lighthouse/pull/10516#pullrequestreview-6376011971) - 2026-12-16
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

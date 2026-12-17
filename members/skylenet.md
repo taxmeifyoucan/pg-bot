@@ -25,6 +25,11 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 [ethpandaops/cartographoor](https://github.com/ethpandaops/cartographoor)
 * [Pull Request] [feat: discover networks in ethpandaops/ethereum-devnets](https://github.com/ethpandaops/cartographoor/pull/128) - 2026-12-16
+
+[ethpandaops/xatu](https://github.com/ethpandaops/xatu)
+* [Pull Request] [ci: cut release branches for ethereum-devnets' networks](https://github.com/ethpandaops/xatu/pull/1172) - 2026-12-16
+* [Commit] [Merge pull request #1172 from ethpandaops/devnet-release-branches-ethereum-devnets](https://github.com/ethpandaops/xatu/commit/aff45cbb13b2d278ab510cde7b5a1bac9f5e7e43) - 2026-12-16
+* [Commit] [ci: cut release branches for ethereum-devnets' networks](https://github.com/ethpandaops/xatu/commit/666805e8d9b24e76c581f6910b3568a8c189d5a0) - 2026-12-16
 ## Q3 2026
 
 

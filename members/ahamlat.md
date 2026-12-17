@@ -72,6 +72,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aah
 * [Commit] [Persist Bonsai world state through a RocksDB write batch (#12264)](https://github.com/besu-eth/besu/commit/b67a22f3badb94a320f2275a4ba6ad7ac702467d) - 2026-12-15
 * [Review] [Review on: Improve QBFT sustained single-transfer throughput (txpool, block selection, and gossip)](https://github.com/besu-eth/besu/pull/12049#pullrequestreview-6369164131) - 2026-12-16
 * [Commit] [Decode hashed trie branches directly and key the node cache by longs (#12265)](https://github.com/besu-eth/besu/commit/eef4a2b452194b8cbe2780a8a409a63a2f9dd693) - 2026-12-16
+* [Pull Request] [Revert sequenced txpool lock from ReentrantLock(true) back to synchronized](https://github.com/besu-eth/besu/pull/12303) - 2026-12-16
+* [Commit] [Improve QBFT sustained single-transfer throughput (txpool, block selection, and gossip) (#12049)](https://github.com/besu-eth/besu/commit/7606dd781c86d566abd9a382c2d98573d0b1dd85) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558) - 2026-10-05
 * [Review] [Review on: Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557#pullrequestreview-5410980411) - 2026-10-05

@@ -455,6 +455,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [state: Use the Address type in the state code](https://github.com/ipsilon/evmone/pull/1924) - 2026-12-16
 * [Review] [Review on: state: Add the Address type to the public API](https://github.com/ipsilon/evmone/pull/1923#pullrequestreview-6367539837) - 2026-12-16
 * [Commit] [state: Add the Address type to the public API (#1923)](https://github.com/ipsilon/evmone/commit/e5eb0df89182f4bc86fcae9723e15f0c6bab21c4) - 2026-12-16
+* [Pull Request] [state: Compare addresses by words, as EVMC does](https://github.com/ipsilon/evmone/pull/1925) - 2026-12-16
+* [Commit] [state: Compare addresses by words, as EVMC does (#1925)](https://github.com/ipsilon/evmone/commit/d48a42a6985eb6d185a4c474fa9c2ad17dc716be) - 2026-12-16
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -513,6 +515,7 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [feat(tests): add modexp cases with mostly all-ones words (#4171)](https://github.com/ethereum/execution-specs/commit/404b3b9fe695a3d4c6d0cccdce379c00ec105e4f) - 2026-12-14
 * [Review] [Review on: feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction](https://github.com/ethereum/execution-specs/pull/4166#pullrequestreview-6349943660) - 2026-12-15
 * [Commit] [fix(test-benchmark): merge KECCAK256 benchmarks and hash whole blocks (#4174)](https://github.com/ethereum/execution-specs/commit/7577049e27dc1fb9bd1ea645e5df1cb584c72a50) - 2026-12-15
+* [Commit] [feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction (#4166)](https://github.com/ethereum/execution-specs/commit/0d08aba26f67e851c38615cc081c637dee8cca71) - 2026-12-16
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

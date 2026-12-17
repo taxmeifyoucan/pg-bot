@@ -210,6 +210,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 * [Pull Request] [Aggregate gossip (un)subscription logs](https://github.com/OffchainLabs/prysm/pull/18080) - 2026-12-16
 * [Review] [Review on: Fix discovery listener reboot](https://github.com/OffchainLabs/prysm/pull/18068#pullrequestreview-6368406985) - 2026-12-16
 * [Review] [Review on: loosening validation restrictions to match other clients](https://github.com/OffchainLabs/prysm/pull/18078#pullrequestreview-6367511524) - 2026-12-16
+* [Review] [Review on: remove column duplicates for same slot](https://github.com/OffchainLabs/prysm/pull/18077#pullrequestreview-6375530259) - 2026-12-16
+* [Commit] [Aggregate gossip (un)subscription logs (#18080)](https://github.com/OffchainLabs/prysm/commit/f71bcc63f758437cd85fdc8697460fd0f5fbaa5f) - 2026-12-16
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 
@@ -219,6 +221,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 
 [sigp/lighthouse](https://github.com/sigp/lighthouse)
 * [Issue] [`LH0000` appended in a lot of graffitis](https://github.com/sigp/lighthouse/issues/10539) - 2026-11-07
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Pull Request] [Add EIP: leanXMSS Signing Protection Interchange](https://github.com/ethereum/EIPs/pull/12926) - 2026-12-16
+* [Commit] [Add EIP: leanXMSS Signing Protection Interchange](https://github.com/ethereum/EIPs/commit/a38a2ca2e7cd25b32281c1c55eeccc290a2e77f8) - 2026-12-16
 ## Q3 2026
 
 

@@ -122,6 +122,10 @@ Team: [STEEL](https://github.com/ethereum/execution-spec-tests)
 * [Pull Request] [feat(tests): delegation to a precompile or verifier holding code](https://github.com/ethereum/execution-specs/pull/4194) - 2026-12-16
 * [Review] [Review on: feat(spec-specs,test-forks,tests): lower EIP-8151's ecrecover base gas to 2800](https://github.com/ethereum/execution-specs/pull/4154#pullrequestreview-6361369005) - 2026-12-15
 * [Pull Request] [feat(test-benchmark): add EIP-8141 frame benchmarks from client code paths](https://github.com/ethereum/execution-specs/pull/4192) - 2026-12-16
+* [Pull Request] [feat(test-benchmark): value transfers from proved senders](https://github.com/ethereum/execution-specs/pull/4202) - 2026-12-16
+* [Pull Request] [feat(test-benchmark): value transfers from proved senders](https://github.com/ethereum/execution-specs/pull/4201) - 2026-12-16
+* [Pull Request] [feat(tests): EIP-8141 - replay a self-paid sender that self-destructs](https://github.com/ethereum/execution-specs/pull/4200) - 2026-12-16
+* [Commit] [fix(test-types,test-client-clis): fail NONEXISTENT on an empty account (#4193)](https://github.com/ethereum/execution-specs/commit/d269ee835e9f1745405d4048770cf8691ace35f6) - 2026-12-16
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [Fix system calls in block access lists and contract creation (#11397)](https://github.com/besu-eth/besu/commit/a95be45c9f872f72901a05b50dfeee330c6ffc7a) - 2026-10-02
 
@@ -148,6 +152,7 @@ Team: [STEEL](https://github.com/ethereum/execution-spec-tests)
 * [Pull Request] [feat(ef-tests): add blocktest and enginetest runners](https://github.com/paradigmxyz/reth/pull/28459) - 2026-11-11
 * [Commit] [feat(ef-tests): add blocktest and enginetest runners (#28459)](https://github.com/paradigmxyz/reth/commit/a6e4164c862376b6dc5f083b07e14fa0ad3fbc0e) - 2026-11-23
 * [Pull Request] [fix(ef-tests): run blocktest blocks without the delivered BAL](https://github.com/paradigmxyz/reth/pull/29236) - 2026-12-16
+* [Commit] [fix(ef-tests): run blocktest blocks without the delivered BAL (#29236)](https://github.com/paradigmxyz/reth/commit/e69b3afcb2d1d9f81f38f28c2ca9bfb93cca1147) - 2026-12-16
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: clients: map and dump the genesis in one jq pass](https://github.com/ethereum/hive/pull/1652#pullrequestreview-5779243451) - 2026-11-05
 

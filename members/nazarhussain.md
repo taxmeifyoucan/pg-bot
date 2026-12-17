@@ -155,6 +155,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix(forkchoice): verdicts on the payload a Gloas root builds on](https://github.com/ChainSafe/lodestar/pull/11172) - 2026-12-15
 * [Pull Request] [fix(discv5): bound replacement admission, vote quorum and local send faults](https://github.com/ChainSafe/lodestar/pull/11170) - 2026-12-15
 * [Review] [Review on: fix: check overflow in computeStartSlotAtEpoch and computeEndSlotAtEpoch](https://github.com/ChainSafe/lodestar/pull/10932#pullrequestreview-6349035679) - 2026-12-15
+* [Review] [Review on: fix: count an old full parent's payment in the bid cover check](https://github.com/ChainSafe/lodestar/pull/11114#pullrequestreview-6373696685) - 2026-12-16
+* [Pull Request] [fix(forkchoice): reject an invalid `CONFIRMATION_BYZANTINE_THRESHOLD` in native fork choice](https://github.com/ChainSafe/lodestar/pull/11203) - 2026-12-16
+* [Review] [Review on: fix(forkchoice): reject an invalid `CONFIRMATION_BYZANTINE_THRESHOLD` in native fork choice](https://github.com/ChainSafe/lodestar/pull/11203#pullrequestreview-6376484651) - 2026-12-16
+* [Pull Request] [fix(forkchoice): take `importedTimely` from the store clock of native forkchoice](https://github.com/ChainSafe/lodestar/pull/11202) - 2026-12-16
+* [Review] [Review on: fix(forkchoice): take `importedTimely` from the store clock of native forkchoice](https://github.com/ChainSafe/lodestar/pull/11202#pullrequestreview-6376018073) - 2026-12-16
+* [Pull Request] [fix(forkchoice): withhold proposer boost on a missing dependent root for native fork choice](https://github.com/ChainSafe/lodestar/pull/11201) - 2026-12-16
+* [Review] [Review on: fix: validate `parent_root` filter of block headers](https://github.com/ChainSafe/lodestar/pull/10982#pullrequestreview-6372721998) - 2026-12-16
+* [Commit] [fix(forkchoice): pass attester slashing data to native fork choice as bigint (#11171)](https://github.com/ChainSafe/lodestar/commit/11e742a50b8357cd98aaac2d8e88cf19d2ee3a35) - 2026-12-16
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

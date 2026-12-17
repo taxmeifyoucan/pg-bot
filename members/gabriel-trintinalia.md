@@ -56,6 +56,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AGa
 * [Review] [Review on: Run a precompile moved onto another precompile at its destination](https://github.com/besu-eth/besu/pull/12173#pullrequestreview-6368395650) - 2026-12-16
 * [Review] [Review on: Map more invalid transaction reasons to eth_simulateV1 error codes](https://github.com/besu-eth/besu/pull/12193#pullrequestreview-6367893454) - 2026-12-16
 * [Issue] [State overrides: `movePrecompileToAddress` accepts conflicting moves without an error](https://github.com/besu-eth/besu/issues/12301) - 2026-12-16
+* [Review] [Review on: Apply the EIP-7825 gas cap in eth_simulateV1 with validation](https://github.com/besu-eth/besu/pull/12194#pullrequestreview-6381782957) - 2026-12-16
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(tests): EIP-8025 - witness codes for a shared 7702 delegation marker](https://github.com/ethereum/execution-specs/pull/3737) - 2026-10-07
 * [Pull Request] [feat(tests): EIP-8025 - witness codes for a same-tx CREATE of a pre-state code hash](https://github.com/ethereum/execution-specs/pull/3741) - 2026-10-08
@@ -65,6 +66,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AGa
 * [Pull Request] [feat(tests): EIP-8025 - require the SYSTEM_ADDRESS proof when a block reads it](https://github.com/ethereum/execution-specs/pull/3770) - 2026-10-12
 * [Pull Request] [feat(zkevm): require a delegation marker whose write was rolled back](https://github.com/ethereum/execution-specs/pull/3820) - 2026-10-13
 * [Pull Request] [feat(zkevm): delete and insert under one branch without resolving the sibling](https://github.com/ethereum/execution-specs/pull/4030) - 2026-11-19
+* [Commit] [feat(tests): delete and insert under one branch without resolving the sibling (#4030)](https://github.com/ethereum/execution-specs/commit/8dd00edbe32e7d01cdd78afcfa37db905799a0eb) - 2026-12-16
 ## Q3 2026
 
 

@@ -69,6 +69,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Apawa
 * [Review] [Review on: Bump ecdsa for cargo audit failure](https://github.com/sigp/lighthouse/pull/10813#pullrequestreview-6338036703) - 2026-12-14
 * [Review] [Review on: Always verify block production ops, only re-check signatures in paranoid mode](https://github.com/sigp/lighthouse/pull/10516#pullrequestreview-6363084977) - 2026-12-16
 * [Review] [Review on: Ignore Gloas aggregates before the Gloas fork](https://github.com/sigp/lighthouse/pull/10811#pullrequestreview-6363192525) - 2026-12-16
+* [Review] [Review on: Prevent PTC duty requests at the fork from triggering separate fork upgrades](https://github.com/sigp/lighthouse/pull/10836#pullrequestreview-6379401070) - 2026-12-16
+* [Review] [Review on: Speed up PTC selection in Gloas epoch processing](https://github.com/sigp/lighthouse/pull/10835#pullrequestreview-6378932190) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5424113559) - 2026-10-06
 

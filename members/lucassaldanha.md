@@ -252,6 +252,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Add an xray probe for per-protocol bandwidth profiling (#569)](https://github.com/libp2p/jvm-libp2p/commit/a2b54d490a124e3c8c8d8f46922762f0da5b4ed6) - 2026-12-14
 * [Commit] [Use the host's stream multistream protocol for QUIC streams (#568)](https://github.com/libp2p/jvm-libp2p/commit/1b2b42650f593afe0e84d658f2860f1bb51371cf) - 2026-12-13
 * [Review] [Review on: Drop empty IP colocation entries from gossip scoring](https://github.com/libp2p/jvm-libp2p/pull/577#pullrequestreview-6339899724) - 2026-12-14
+* [Issue] [Gossip stops sending to a QUIC peer that closes our outbound stream with STOP_SENDING and FIN](https://github.com/libp2p/jvm-libp2p/issues/578) - 2026-12-17
+* [Issue] [Gossip silently drops messages to a QUIC peer that sent STOP_SENDING on our outbound stream](https://github.com/libp2p/jvm-libp2p/issues/579) - 2026-12-17
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

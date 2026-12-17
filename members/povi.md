@@ -187,6 +187,9 @@ Team: Grandine
 * [Review] [Review on: Do not export slashing protection of keys that failed to delete](https://github.com/grandinetech/grandine/pull/1105#pullrequestreview-6351285485) - 2026-12-15
 * [Review] [Review on: Credit the sync aggregate proposer reward per participating seat](https://github.com/grandinetech/grandine/pull/1094#pullrequestreview-6348193941) - 2026-12-15
 * [Pull Request] [Match the remote signing API for Gloas messages and report Web3Signer rejections](https://github.com/grandinetech/grandine/pull/1151) - 2026-12-16
+* [Review] [Review on: Disable MDBX reclaimable page limit](https://github.com/grandinetech/grandine/pull/1153#pullrequestreview-6374633101) - 2026-12-16
+* [Pull Request] [Ignore full votes for pre-Gloas blocks](https://github.com/grandinetech/grandine/pull/1154) - 2026-12-16
+* [Commit] [Match the remote signing API for Gloas messages and report Web3Signer rejections](https://github.com/grandinetech/grandine/commit/9f3a7332faa7ce46bff3cc0f06b1677135e332b5) - 2026-12-16
 ## Q3 2026
 
 

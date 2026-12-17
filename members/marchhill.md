@@ -323,6 +323,15 @@ Team: [NethermindEth contributions](https://github.com/Marchhill?org=NethermindE
 * [Pull Request] [fix(simulate): compute the blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/17001) - 2026-12-15
 * [Review] [Review on: fix(simulate): compute the blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/17001#pullrequestreview-6360397058) - 2026-12-15
 * [Commit] [fix(simulate): compute the blob base fee without validation (#17001)](https://github.com/NethermindEth/nethermind/commit/c1709869773f4face8865aa5446788e69a40ce4b) - 2026-12-16
+* [Pull Request] [fix(zkevm): trim unused guest formatting methods](https://github.com/NethermindEth/nethermind/pull/17030) - 2026-12-16
+* [Review] [Review on: fix(eip8141): correct PROOF execution, gas estimates and pending transaction restore](https://github.com/NethermindEth/nethermind/pull/17028#pullrequestreview-6373928364) - 2026-12-16
+* [Pull Request] [fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020) - 2026-12-16
+* [Review] [Review on: fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020#pullrequestreview-6371287902) - 2026-12-16
+* [Pull Request] [fix(eip8141): validate frame transactions from the system address](https://github.com/NethermindEth/nethermind/pull/17031) - 2026-12-16
+* [Review] [Review on: fix(xdc): ignore trailing partial address in header penalties](https://github.com/NethermindEth/nethermind/pull/17022#pullrequestreview-6371152989) - 2026-12-16
+* [Pull Request] [feat(eip8483): follow the devnet-1 registration contracts](https://github.com/NethermindEth/nethermind/pull/17032) - 2026-12-16
+* [Review] [Review on: feat: add EIP-8483 post-quantum registration requests](https://github.com/NethermindEth/nethermind/pull/16667#pullrequestreview-6374455873) - 2026-12-16
+* [Commit] [EIP-8141: replace the signature list with PROOF frames (#16461)](https://github.com/NethermindEth/nethermind/commit/2cf590ac354f9c68f0ef35fdff36be7f391f7dc3) - 2026-12-16
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Proof Object Transport over devp2p](https://github.com/ethereum/EIPs/pull/12423) - 2026-10-05
 * [Pull Request] [Update EIP-8298: Add public mempool rules](https://github.com/ethereum/EIPs/pull/12427) - 2026-10-05

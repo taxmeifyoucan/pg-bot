@@ -154,6 +154,9 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Honor Gloas proposer preferences](https://github.com/grandinetech/grandine/commit/6cb3c798320dbbf016fe1274dc94ccef6de4b9da) - 2026-12-16
 * [Commit] [Handle Gloas fork-epoch PTC duties](https://github.com/grandinetech/grandine/commit/459aa9c0a722325b1408958b98ebd29c077ec4fb) - 2026-12-16
 * [Commit] [Make era sync worker count configurable](https://github.com/grandinetech/grandine/commit/01a51592f05efec486025a96fe9ea6ab0badc908) - 2026-12-16
+* [Pull Request] [Disable MDBX reclaimable page limit](https://github.com/grandinetech/grandine/pull/1153) - 2026-12-16
+* [Pull Request] [Reject checkpoint sync over ERA sync databases](https://github.com/grandinetech/grandine/pull/1152) - 2026-12-16
+* [Review] [Review on: Match the remote signing API for Gloas messages and report Web3Signer rejections](https://github.com/grandinetech/grandine/pull/1151#pullrequestreview-6371328814) - 2026-12-16
 ## Q3 2026
 
 

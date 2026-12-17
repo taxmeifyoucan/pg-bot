@@ -36,6 +36,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [chore: v1.51.0 release (#10472)](https://github.com/ChainSafe/lodestar/commit/7923280c2e664e2fb81344921aaf41cb751957c7) - 2026-11-17
 * [Issue] [Analysis and Review of Nazar's Peer Management Design in lodestar-z](https://github.com/ChainSafe/lodestar/issues/11123) - 2026-12-11
 * [Review] [Review on: ci: page through PR reviews in project board reconciler](https://github.com/ChainSafe/lodestar/pull/11127#pullrequestreview-6304549521) - 2026-12-11
+* [Pull Request] [fix(cli): reject conflicting persisted validator signers](https://github.com/ChainSafe/lodestar/pull/11209) - 2026-12-16
+* [Pull Request] [fix(cli): reject conflicting validator key sources](https://github.com/ChainSafe/lodestar/pull/11208) - 2026-12-16
 ## Q3 2026
 
 

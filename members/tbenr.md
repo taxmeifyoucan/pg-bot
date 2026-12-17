@@ -246,6 +246,13 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Issue] [Gloas: prepared proposer cache only holds upcoming proposers, undercounting validator custody](https://github.com/Consensys-Incorporated/teku/issues/11987) - 2026-12-15
 * [Commit] [Add finalization, retention and the offline drain of the state diff DAG (#11985)](https://github.com/Consensys-Incorporated/teku/commit/66d2cc854595a6d18b107b8c3a7f0b4d9542208b) - 2026-12-16
 * [Commit] [Reduce Gloas epoch transition overhead (#11978)](https://github.com/Consensys-Incorporated/teku/commit/803647220314fce73151e454bbfc95ffa0822e7d) - 2026-12-15
+* [Review] [Review on: Compute the Gloas execution block hash over the whole uint64 range](https://github.com/Consensys-Incorporated/teku/pull/11996#pullrequestreview-6374116953) - 2026-12-16
+* [Pull Request] [Integrate checkpoint state diff persistence behind disabled configuration](https://github.com/Consensys-Incorporated/teku/pull/12005) - 2026-12-16
+* [Pull Request] [Extract full hot state storage and persistence policy](https://github.com/Consensys-Incorporated/teku/pull/12002) - 2026-12-16
+* [Review] [Review on: Extract full hot state storage and persistence policy](https://github.com/Consensys-Incorporated/teku/pull/12002#pullrequestreview-6376826521) - 2026-12-16
+* [Pull Request] [Limit attester slashing size from Gloas](https://github.com/Consensys-Incorporated/teku/pull/12001) - 2026-12-16
+* [Review] [Review on: Bound PeerDAS sampler block retention](https://github.com/Consensys-Incorporated/teku/pull/11928#pullrequestreview-6376775238) - 2026-12-16
+* [Commit] [Extract full hot state storage and persistence policy (#12002)](https://github.com/Consensys-Incorporated/teku/commit/fe1aed9c913fa701680d5b7d0a2397992bb71a2a) - 2026-12-16
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

@@ -144,6 +144,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Fix restart of a Gloas-at-genesis node before finalization](https://github.com/Consensys-Incorporated/teku/pull/11556) - 2026-10-21
 * [Issue] [Teku fails to start after restart on Gloas-at-genesis chain before finalization](https://github.com/Consensys-Incorporated/teku/issues/11555) - 2026-10-21
 * [Issue] [Heap leak on the pq-devnet-1 telemetry build: every imported block stays reachable](https://github.com/Consensys-Incorporated/teku/issues/11832) - 2026-12-02
+* [Issue] [Make the XMSS leaf range of PQ validators configurable on orb-devnet-0](https://github.com/Consensys-Incorporated/teku/issues/12004) - 2026-12-16
 [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
 * [Pull Request] [fix: verify inclusion list signatures without batching](https://github.com/ChainSafe/lodestar/pull/10282) - 2026-10-06
 

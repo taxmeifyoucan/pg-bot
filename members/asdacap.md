@@ -221,6 +221,19 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(sync): mark a downloaded block invalid when its committed body does not decode](https://github.com/NethermindEth/nethermind/pull/16984#pullrequestreview-6367017982) - 2026-12-16
 * [Review] [Review on: refactor(sync): move headers sync to the simple dispatcher](https://github.com/NethermindEth/nethermind/pull/16990#pullrequestreview-6350142267) - 2026-12-15
 * [Pull Request] [refactor(beaconchain): join on-demand gossip topics by name](https://github.com/NethermindEth/nethermind/pull/17015) - 2026-12-16
+* [Pull Request] [perf(flat): avoid an array per trie node log read](https://github.com/NethermindEth/nethermind/pull/17040) - 2026-12-17
+* [Pull Request] [refactor(sync): merge the full and fast forward sync feeds and modes](https://github.com/NethermindEth/nethermind/pull/17039) - 2026-12-17
+* [Review] [Review on: refactor(sync): merge the full and fast forward sync feeds and modes](https://github.com/NethermindEth/nethermind/pull/17039#pullrequestreview-6384007645) - 2026-12-17
+* [Pull Request] [refactor(blockchain): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17026) - 2026-12-16
+* [Review] [Review on: refactor(blockchain): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17026#pullrequestreview-6379201621) - 2026-12-16
+* [Review] [Review on: feat(beaconchain): accept SSZ request bodies on the beacon API](https://github.com/NethermindEth/nethermind/pull/16816#pullrequestreview-6382330981) - 2026-12-16
+* [Pull Request] [refactor: enable nullable checks in KeyStore, Network.Core and Wallet](https://github.com/NethermindEth/nethermind/pull/17027) - 2026-12-16
+* [Pull Request] [fix(blockchain): keep canonical transaction index when removing in-memory receipts of a fork](https://github.com/NethermindEth/nethermind/pull/17038) - 2026-12-16
+* [Commit] [refactor: enable nullable checks in KeyStore, Network.Core and Wallet (#17027)](https://github.com/NethermindEth/nethermind/commit/ac7babba167b55b3cd68c9a4c1665c9a39b1d935) - 2026-12-16
+* [Commit] [refactor(beaconchain): require GossipRouter's and BeaconSyncOrchestrator's dependencies (#17013)](https://github.com/NethermindEth/nethermind/commit/810557c5c3204d9675d89f7db4c1b54b73eaf0f1) - 2026-12-16
+* [Commit] [perf(sync): let the snap and state request limit follow processing (#17012)](https://github.com/NethermindEth/nethermind/commit/87b20560c8e45742eee6e4f78ed9af58b362aeda) - 2026-12-16
+* [Commit] [refactor(blockchain): enable nullable checks in BlockTree and its interfaces (#17018)](https://github.com/NethermindEth/nethermind/commit/cc2b11c7569edb56d67bc1fde663355b1d1c5bae) - 2026-12-16
+* [Commit] [refactor(beaconchain): join on-demand gossip topics by name (#17015)](https://github.com/NethermindEth/nethermind/commit/c754da315520dfd768aa2d498086d6a9684a3a36) - 2026-12-16
 ## Q3 2026
 
 

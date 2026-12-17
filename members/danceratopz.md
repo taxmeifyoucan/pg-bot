@@ -149,6 +149,9 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Issue] [Test Release Tracker: `hegota-devnet@v0.1.1`](https://github.com/ethereum/execution-specs/issues/4190) - 2026-12-15
 * [Issue] [Test Release Tracker: `hegota-devnet@v1.0.0`](https://github.com/ethereum/execution-specs/issues/4191) - 2026-12-15
 * [Issue] [Test Release Tracker: `hegota-devnet@v0.1.0`](https://github.com/ethereum/execution-specs/issues/4189) - 2026-12-15
+* [Pull Request] [fix(test-consume,test-exceptions,test-client-clis,spec-tools,tests): label frame transactions with overwide integer fields so wirex skips them](https://github.com/ethereum/execution-specs/pull/4196) - 2026-12-16
+* [Review] [Review on: fix(test-consume,test-exceptions,test-client-clis,spec-tools,tests): label frame transactions with overwide integer fields so wirex skips them](https://github.com/ethereum/execution-specs/pull/4196#pullrequestreview-6374833285) - 2026-12-16
+* [Commit] [fix(test-consume,test-exceptions,test-client-clis,tests): label frame transactions with overwide integer fields so wirex skips them (#4196)](https://github.com/ethereum/execution-specs/commit/b7b0485cc853401645a61dc2331419fb201d7602) - 2026-12-16
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/pull/12466) - 2026-10-09
 * [Commit] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/commit/fedcaf7ffbbcaa3e98326d3f9a3b2264e39e85f3) - 2026-10-09

@@ -101,6 +101,11 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/pull/12854#pullrequestreview-6271322327) - 2026-12-09
 * [Review] [Review on: Add EIP: Post-quantum-ready deposit contract](https://github.com/ethereum/EIPs/pull/12235#pullrequestreview-6296086508) - 2026-12-11
 * [Commit] [Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/commit/aa898f9d7fb96663cb153d90f97319749a0bffa0) - 2026-12-15
+* [Review] [Review on: Add EIP: SLH-DSA protocol verifiers for proof frames](https://github.com/ethereum/EIPs/pull/12945#pullrequestreview-6377100033) - 2026-12-16
+* [Review] [Review on: Add EIP: leanXMSS Signing Protection Interchange](https://github.com/ethereum/EIPs/pull/12926#pullrequestreview-6377125449) - 2026-12-16
+* [Review] [Review on: Add EIP: Precompiles for SLH-DSA Verification](https://github.com/ethereum/EIPs/pull/12812#pullrequestreview-6377062747) - 2026-12-16
+* [Review] [Review on: Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/pull/12943#pullrequestreview-6374542035) - 2026-12-16
+* [Review] [Review on: Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/pull/12941#pullrequestreview-6374025550) - 2026-12-16
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

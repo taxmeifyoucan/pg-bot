@@ -391,6 +391,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Add EIP: SSZ Compact Multiproofs](https://github.com/ethereum/EIPs/commit/9d27a4f2facf3b4536e61c4bb81ea996175aa07e) - 2026-10-14
 * [Review] [Review on: Update EIP-8282: Sync specification with sys-asm@83f9801](https://github.com/ethereum/EIPs/pull/12120#pullrequestreview-5865314846) - 2026-11-11
 * [Review] [Review on: Update EIP-8016: Mix in the selector as one 32-byte chunk](https://github.com/ethereum/EIPs/pull/12700#pullrequestreview-6138981916) - 2026-12-01
+* [Review] [Review on: Update EIP-7495: Define hashing in terms of BYTES_PER_CHUNK](https://github.com/ethereum/EIPs/pull/12944#pullrequestreview-6377974166) - 2026-12-16
 ## Q3 2026
 
 

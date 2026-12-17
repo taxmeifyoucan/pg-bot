@@ -173,6 +173,13 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010) - 2026-12-15
 * [Pull Request] [Bump version to v1.7.0](https://github.com/ethereum/consensus-specs/pull/6009) - 2026-12-15
 * [Commit] [Bump version to v1.7.0 (#6009)](https://github.com/ethereum/consensus-specs/commit/ca97b3d0a31d40af10f3ea8278f596d368e294df) - 2026-12-15
+* [Pull Request] [Remove the EIP-8148 feature](https://github.com/ethereum/consensus-specs/pull/6018) - 2026-12-17
+* [Pull Request] [Ignore upgrade consolidations from unactivated sources](https://github.com/ethereum/consensus-specs/pull/6017) - 2026-12-16
+* [Pull Request] [Fix sweep thresholds before upgrade consolidations](https://github.com/ethereum/consensus-specs/pull/6016) - 2026-12-16
+* [Pull Request] [Introduce specs for Izar](https://github.com/ethereum/consensus-specs/pull/6014) - 2026-12-16
+* [Review] [Review on: Introduce specs for Izar](https://github.com/ethereum/consensus-specs/pull/6014#pullrequestreview-6381079805) - 2026-12-16
+* [Review] [Review on: Remove PQ registration test with an invalid validator pubkey](https://github.com/ethereum/consensus-specs/pull/6015#pullrequestreview-6378345288) - 2026-12-16
+* [Commit] [Introduce specs for Izar (#6014)](https://github.com/ethereum/consensus-specs/commit/16d41698f890079bacc7e7f8e3b37661b4c55e67) - 2026-12-16
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -197,6 +204,8 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Update EIP-8483: align request types and names with consensus-specs](https://github.com/ethereum/EIPs/pull/12815#pullrequestreview-6229927069) - 2026-12-07
 * [Review] [Review on: Update EIP-8483: update to 144-bit single-tree leanXMSS and clarify system call order](https://github.com/ethereum/EIPs/pull/12888#pullrequestreview-6273954350) - 2026-12-10
 * [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6337943873) - 2026-12-14
+* [Pull Request] [Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/pull/12943) - 2026-12-16
+* [Commit] [Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/commit/7dcb5d6f9035d9b0316f1c62680096a52b712fac) - 2026-12-16
 ## Q3 2026
 
 

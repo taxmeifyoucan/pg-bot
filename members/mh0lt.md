@@ -62,6 +62,7 @@ Team: Erigon
 * [Commit] [p2p: keep the connection the lower node ID dialled (#27330)](https://github.com/erigontech/erigon/commit/e0371855c1d719a4f097e0076f2231cd27ad5f47) - 2026-12-10
 * [Commit] [p2p: pool the rlpx ReadMsg copy buffer (#27378)](https://github.com/erigontech/erigon/commit/7e4e8195c45c3849ea1420d17071b111be0d0f1f) - 2026-12-09
 
+* [Issue] [execution/state: unify kindSelfdestruct revert to a single contentless-aware restore (remove the committed==!prev invariant)](https://github.com/erigontech/erigon/issues/27967) - 2026-12-16
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names)](https://github.com/erigontech/rpc-tests/pull/675) - 2026-12-09
 * [Commit] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names) (#675)](https://github.com/erigontech/rpc-tests/commit/d134748112b2300231974173b8da78586c0dd6d8) - 2026-12-09

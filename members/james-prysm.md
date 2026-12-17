@@ -139,6 +139,18 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Pull Request] [remove column duplicates for same slot](https://github.com/OffchainLabs/prysm/pull/18077) - 2026-12-15
 * [Commit] [add source epoch check for attestations (#18076)](https://github.com/OffchainLabs/prysm/commit/23083a55382c4a9c3a1ac03309259c32e5e77066) - 2026-12-16
 * [Commit] [updating blst (#18072)](https://github.com/OffchainLabs/prysm/commit/cdc1600d4002aa575ded05a5f2f4a0c192eb97c8) - 2026-12-15
+* [Review] [Review on: gloas: attempting to fix restart stall](https://github.com/OffchainLabs/prysm/pull/17735#pullrequestreview-6376742184) - 2026-12-16
+* [Pull Request] [Remove two beacon gRPC methods used by the validator Web UI](https://github.com/OffchainLabs/prysm/pull/18091) - 2026-12-16
+* [Pull Request] [Prepare the version upgrade script for v8](https://github.com/OffchainLabs/prysm/pull/18089) - 2026-12-16
+* [Pull Request] [Remove obsolete generated Go types from proto/eth/v1](https://github.com/OffchainLabs/prysm/pull/18090) - 2026-12-16
+* [Review] [Review on: Serve next-epoch gRPC duties from the current epoch state](https://github.com/OffchainLabs/prysm/pull/18085#pullrequestreview-6375401577) - 2026-12-16
+* [Pull Request] [Reject unknown keys in --config-file](https://github.com/OffchainLabs/prysm/pull/18088) - 2026-12-16
+* [Review] [Review on: REST VC: return from PostSSZWithFallback on the first node that accepts](https://github.com/OffchainLabs/prysm/pull/17629#pullrequestreview-6378456716) - 2026-12-16
+* [Pull Request] [v8 removing deprecated flags ](https://github.com/OffchainLabs/prysm/pull/18087) - 2026-12-16
+* [Commit] [remove column duplicates for same slot (#18077)](https://github.com/OffchainLabs/prysm/commit/f7bcdf2f953aa7e74bd385b6c3755215c7a56e7c) - 2026-12-16
+* [Commit] [Stop serving by-range requests once the request context is done (#18074)](https://github.com/OffchainLabs/prysm/commit/475cb06e736cc1eb343a95f63a5cb85ad7d9a8ad) - 2026-12-16
+* [Commit] [Build the DataColumnSidecarsByRoot response validators once per request (#18073)](https://github.com/OffchainLabs/prysm/commit/17574501f85aa0295ca0183b48d7223999f591c6) - 2026-12-16
+* [Commit] [loosening validation restrictions to match other clients (#18078)](https://github.com/OffchainLabs/prysm/commit/3f28586bb2b3dc01175880d728e6b191487fd17d) - 2026-12-16
 ## Q3 2026
 
 

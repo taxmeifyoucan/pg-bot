@@ -787,6 +787,25 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: feat: time ptc window and builder pending payments epoch steps](https://github.com/ChainSafe/lodestar/pull/11181#pullrequestreview-6358810974) - 2026-12-15
 * [Issue] [By-root sync requests sent to peers that don't support the protocol](https://github.com/ChainSafe/lodestar/issues/11187) - 2026-12-15
 * [Issue] [Zero-peer data column warning still logged for duplicate publishes](https://github.com/ChainSafe/lodestar/issues/11186) - 2026-12-15
+* [Pull Request] [feat: upgrade the state to izar with registered pq keys](https://github.com/ChainSafe/lodestar/pull/11210) - 2026-12-16
+* [Review] [Review on: fix: accept percent-encoded commas in REST query arrays](https://github.com/ChainSafe/lodestar/pull/11207#pullrequestreview-6378637700) - 2026-12-16
+* [Review] [Review on: feat: add slot and consolidations to PQ registrations](https://github.com/ChainSafe/lodestar/pull/11131#pullrequestreview-6378809988) - 2026-12-16
+* [Review] [Review on: refactor: alias fork choice epoch helpers to state_transition](https://github.com/ChainSafe/lodestar/pull/11198#pullrequestreview-6379375839) - 2026-12-16
+* [Review] [Review on: fix: recover payloads dropped by a flood of unknown-root gossip](https://github.com/ChainSafe/lodestar/pull/11179#pullrequestreview-6379115035) - 2026-12-16
+* [Review] [Review on: refactor: store PQ registration positions in a fixed-size slice](https://github.com/ChainSafe/lodestar/pull/11166#pullrequestreview-6370557038) - 2026-12-16
+* [Pull Request] [feat: add support for PQ registration consolidations](https://github.com/ChainSafe/lodestar/pull/11155) - 2026-12-16
+* [Review] [Review on: feat: add support for PQ registration consolidations](https://github.com/ChainSafe/lodestar/pull/11155#pullrequestreview-6378810362) - 2026-12-16
+* [Pull Request] [feat: load PQ validator keys from the key files of the genesis tool](https://github.com/ChainSafe/lodestar/pull/11206) - 2026-12-16
+* [Review] [Review on: feat: load PQ validator keys from the key files of the genesis tool](https://github.com/ChainSafe/lodestar/pull/11206#pullrequestreview-6378309096) - 2026-12-16
+* [Review] [Review on: fix: track builder preferences acceptance per builder](https://github.com/ChainSafe/lodestar/pull/11185#pullrequestreview-6378607418) - 2026-12-16
+* [Review] [Review on: perf: compute payload timeliness committees per slot in parallel](https://github.com/ChainSafe/lodestar/pull/11194#pullrequestreview-6369823134) - 2026-12-16
+* [Review] [Review on: fix: count an old full parent's payment in the bid cover check](https://github.com/ChainSafe/lodestar/pull/11114#pullrequestreview-6376745731) - 2026-12-16
+* [Review] [Review on: fix: record single-thread BLS time in single-thread metrics](https://github.com/ChainSafe/lodestar/pull/11199#pullrequestreview-6373539513) - 2026-12-16
+* [Review] [Review on: perf: read the Gloas withdrawal sweep with readonly iterators](https://github.com/ChainSafe/lodestar/pull/11197#pullrequestreview-6369659647) - 2026-12-16
+* [Review] [Review on: fix(forkchoice): pass attester slashing data to native fork choice as bigint](https://github.com/ChainSafe/lodestar/pull/11171#pullrequestreview-6369786292) - 2026-12-16
+* [Issue] [Junk unknown-root lookups exhaust the by-root request budget](https://github.com/ChainSafe/lodestar/issues/11204) - 2026-12-16
+* [Issue] [Archived Gloas envelopes cannot be served by range with the mock execution engine](https://github.com/ChainSafe/lodestar/issues/11200) - 2026-12-16
+* [Commit] [fix: validate `parent_root` filter of block headers (#10982)](https://github.com/ChainSafe/lodestar/commit/47a2ff10a9c163cd0fdc027eb2ffee0a5a2a351d) - 2026-12-16
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -847,6 +866,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Drop unused eth1 and deposit types from the Heze build](https://github.com/ethereum/consensus-specs/pull/6001#pullrequestreview-6363936579) - 2026-12-16
 * [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6361072052) - 2026-12-15
 * [Commit] [Clarify `eth1_data` and `deposits` for Fulu proposers (#6011)](https://github.com/ethereum/consensus-specs/commit/b0d3280ffed1a98bb87d17cbb37c9b2ca8400c8f) - 2026-12-16
+* [Pull Request] [Remove PQ registration test with an invalid validator pubkey](https://github.com/ethereum/consensus-specs/pull/6015) - 2026-12-16
+* [Commit] [Remove PQ registration test with an invalid validator pubkey (#6015)](https://github.com/ethereum/consensus-specs/commit/a59b16b37a9b7c2355a6a4d6629b73456580c355) - 2026-12-16
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
@@ -854,6 +875,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Update EIP-7732: fix fork-choice tiebreak summary and describe the fork transition](https://github.com/ethereum/EIPs/pull/12574#pullrequestreview-5629573678) - 2026-10-23
 * [Review] [Review on: Update EIP-8282: require the builder credential prefix and document locked funds](https://github.com/ethereum/EIPs/pull/12572#pullrequestreview-5630699799) - 2026-10-23
 * [Pull Request] [Update EIP-8148: Move request type to 0x07](https://github.com/ethereum/EIPs/pull/12915) - 2026-12-11
+* [Pull Request] [Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/pull/12941) - 2026-12-16
+* [Review] [Review on: Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/pull/12941#pullrequestreview-6374303258) - 2026-12-16
+* [Commit] [Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/commit/50771581cadde81b95d89440f5a08b980e441f5e) - 2026-12-16
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Review] [Review on: core: better caching for jumpdest analysis](https://github.com/ethereum/go-ethereum/pull/35881#pullrequestreview-5418545030) - 2026-10-05
 
@@ -869,6 +893,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 
 * [Issue] [GET /eth/v1/validator/duties/proposer/{epoch} returns the current epoch's dependent root for the next epoch](https://github.com/OffchainLabs/prysm/issues/17681) - 2026-10-12
 * [Issue] [REST validator client re-requests attestation data at aggregation time instead of aggregating the data it signed](https://github.com/OffchainLabs/prysm/issues/17687) - 2026-10-13
+* [Issue] [Gloas: syncing from genesis fails to import block 2 when Gloas is at genesis](https://github.com/OffchainLabs/prysm/issues/18086) - 2026-12-16
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [Blob transactions rarely reach the peer before inclusion on a two-node devnet](https://github.com/NethermindEth/nethermind/issues/14483) - 2026-10-09
 * [Issue] [engine_getBlobsV2 stops serving a transaction's blobs as soon as it is included](https://github.com/NethermindEth/nethermind/issues/14482) - 2026-10-09

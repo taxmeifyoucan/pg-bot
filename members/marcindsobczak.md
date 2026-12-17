@@ -613,6 +613,15 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: fix(simulate): compute the blob base fee without validation](https://github.com/NethermindEth/nethermind/pull/17001#pullrequestreview-6368122173) - 2026-12-16
 * [Review] [Review on: fix(sync): fill a beacon header gap after an unclean shutdown](https://github.com/NethermindEth/nethermind/pull/16978#pullrequestreview-6354962562) - 2026-12-15
 * [Review] [Review on: refactor(sync): move headers sync to the simple dispatcher](https://github.com/NethermindEth/nethermind/pull/16990#pullrequestreview-6352254342) - 2026-12-15
+* [Review] [Review on: fix(bal): keep blocks parallel when they remove pre-block storage](https://github.com/NethermindEth/nethermind/pull/17019#pullrequestreview-6376552085) - 2026-12-16
+* [Review] [Review on: fix(discovery): refresh the remote ENR after a bond off the lookup path](https://github.com/NethermindEth/nethermind/pull/17021#pullrequestreview-6379345031) - 2026-12-16
+* [Review] [Review on: fix(memory): keep collecting while a decommit waits for an idle gap](https://github.com/NethermindEth/nethermind/pull/16881#pullrequestreview-6374562223) - 2026-12-16
+* [Review] [Review on: fix(txpool): forget a blob tx hash as soon as a copy fails its sidecar checks](https://github.com/NethermindEth/nethermind/pull/17023#pullrequestreview-6374529246) - 2026-12-16
+* [Review] [Review on: refactor: enable nullable checks in KeyStore, Network.Core and Wallet](https://github.com/NethermindEth/nethermind/pull/17027#pullrequestreview-6376504367) - 2026-12-16
+* [Review] [Review on: fix(eip8141): correct PROOF execution, gas estimates and pending transaction restore](https://github.com/NethermindEth/nethermind/pull/17028#pullrequestreview-6376189759) - 2026-12-16
+* [Review] [Review on: fix(xdc): ignore trailing partial address in header penalties](https://github.com/NethermindEth/nethermind/pull/17022#pullrequestreview-6378777232) - 2026-12-16
+* [Review] [Review on: fix(history): attach the inline changeset capture only to blocks its policy captures](https://github.com/NethermindEth/nethermind/pull/17029#pullrequestreview-6378767774) - 2026-12-16
+* [Review] [Review on: feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828#pullrequestreview-6374611342) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

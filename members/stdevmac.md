@@ -923,6 +923,13 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(beacon-api): abort a state response cut off at the deadline even when the handler returns (#16961)](https://github.com/NethermindEth/nethermind/commit/66b8196298ed07c0ef45ba5150d2107ef6c40b9b) - 2026-12-15
 * [Review] [Review on: perf(runner): raise the thread-pool worker minimum at startup](https://github.com/NethermindEth/nethermind/pull/17005#pullrequestreview-6365022793) - 2026-12-16
 * [Review] [Review on: refactor(beaconchain): make GossipRouter's dependencies and surface explicit](https://github.com/NethermindEth/nethermind/pull/17013#pullrequestreview-6365049562) - 2026-12-16
+* [Review] [Review on: fix(bal): keep blocks parallel when they remove pre-block storage](https://github.com/NethermindEth/nethermind/pull/17019#pullrequestreview-6371685717) - 2026-12-16
+* [Review] [Review on: refactor(blockchain): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17026#pullrequestreview-6383443698) - 2026-12-17
+* [Review] [Review on: fix(discovery): refresh the remote ENR after a bond off the lookup path](https://github.com/NethermindEth/nethermind/pull/17021#pullrequestreview-6371685671) - 2026-12-16
+* [Review] [Review on: fix(txpool): forget a blob tx hash as soon as a copy fails its sidecar checks](https://github.com/NethermindEth/nethermind/pull/17023#pullrequestreview-6371686496) - 2026-12-16
+* [Review] [Review on: fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020#pullrequestreview-6371694326) - 2026-12-16
+* [Review] [Review on: fix(xdc): ignore trailing partial address in header penalties](https://github.com/NethermindEth/nethermind/pull/17022#pullrequestreview-6371442572) - 2026-12-16
+* [Review] [Review on: fix(network): size eth/70 receipt limits of frame transactions from their full gas budget](https://github.com/NethermindEth/nethermind/pull/16977#pullrequestreview-6371716988) - 2026-12-16
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

@@ -1539,6 +1539,40 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Review] [Review on: fix(sync): mark a downloaded block invalid when its committed body does not decode](https://github.com/NethermindEth/nethermind/pull/16984#pullrequestreview-6366826587) - 2026-12-16
 * [Review] [Review on: refactor(sync): move headers sync to the simple dispatcher](https://github.com/NethermindEth/nethermind/pull/16990#pullrequestreview-6351576423) - 2026-12-15
 * [Review] [Review on: refactor(beaconchain): join on-demand gossip topics by name](https://github.com/NethermindEth/nethermind/pull/17015#pullrequestreview-6366826954) - 2026-12-16
+* [Pull Request] [fix(bal): keep blocks parallel when they remove pre-block storage](https://github.com/NethermindEth/nethermind/pull/17019) - 2026-12-16
+* [Review] [Review on: fix(bal): keep blocks parallel when they remove pre-block storage](https://github.com/NethermindEth/nethermind/pull/17019#pullrequestreview-6378028212) - 2026-12-16
+* [Review] [Review on: fix(sync): fill a beacon header gap after an unclean shutdown](https://github.com/NethermindEth/nethermind/pull/16978#pullrequestreview-6366836787) - 2026-12-16
+* [Pull Request] [fix(discovery): refresh the remote ENR after a bond off the lookup path](https://github.com/NethermindEth/nethermind/pull/17021) - 2026-12-16
+* [Review] [Review on: fix(discovery): refresh the remote ENR after a bond off the lookup path](https://github.com/NethermindEth/nethermind/pull/17021#pullrequestreview-6372256504) - 2026-12-16
+* [Pull Request] [fix(txpool): forget a blob tx hash as soon as a copy fails its sidecar checks](https://github.com/NethermindEth/nethermind/pull/17023) - 2026-12-16
+* [Review] [Review on: fix(txpool): forget a blob tx hash as soon as a copy fails its sidecar checks](https://github.com/NethermindEth/nethermind/pull/17023#pullrequestreview-6377442770) - 2026-12-16
+* [Pull Request] [fix(merge): answer early newPayload limit rejections with a null latest valid hash](https://github.com/NethermindEth/nethermind/pull/16799) - 2026-12-16
+* [Review] [Review on: ci: run CI change guard through workflow_run instead of pull_request_target](https://github.com/NethermindEth/nethermind/pull/17000#pullrequestreview-6366812980) - 2026-12-16
+* [Pull Request] [fix(history): attach the inline changeset capture only to blocks its policy captures](https://github.com/NethermindEth/nethermind/pull/17029) - 2026-12-16
+* [Pull Request] [fix(network): disconnect a removed peer's sessions outside its session lock](https://github.com/NethermindEth/nethermind/pull/16975) - 2026-12-16
+* [Pull Request] [fix(network): size eth/70 receipt limits of frame transactions from their full gas budget](https://github.com/NethermindEth/nethermind/pull/16977) - 2026-12-16
+* [Review] [Review on: fix(network): size eth/70 receipt limits of frame transactions from their full gas budget](https://github.com/NethermindEth/nethermind/pull/16977#pullrequestreview-6366836750) - 2026-12-16
+* [Review] [Review on: perf(trie): batch short and long encoded leaves by padded length](https://github.com/NethermindEth/nethermind/pull/16964#pullrequestreview-6366836703) - 2026-12-16
+* [Review] [Review on: perf(engine): prepare a served block access list for one import](https://github.com/NethermindEth/nethermind/pull/16953#pullrequestreview-6366836592) - 2026-12-16
+* [Review] [Review on: perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands](https://github.com/NethermindEth/nethermind/pull/16869#pullrequestreview-6366836305) - 2026-12-16
+* [Commit] [fix(txpool): forget a blob tx hash as soon as a copy fails its sidecar checks (#17023)](https://github.com/NethermindEth/nethermind/commit/bf66b9b01745a29bf5f24f618e1d3d50408a4483) - 2026-12-16
+* [Commit] [perf(consensus): batch transaction hashing and sender recovery claims (#16952)](https://github.com/NethermindEth/nethermind/commit/9456cf035a2b6587acb5bfd91267a59cd629ab8e) - 2026-12-16
+* [Commit] [fix(merge): answer early newPayload limit rejections with a null latest valid hash (#16799)](https://github.com/NethermindEth/nethermind/commit/a787cacdd3363c5cbba29c9dd48b25e3b31ddf05) - 2026-12-16
+* [Commit] [fix(history): attach the inline changeset capture only to blocks its policy captures (#17029)](https://github.com/NethermindEth/nethermind/commit/93f6f1b5490cadf1d9389d3abe3828c564389849) - 2026-12-16
+* [Commit] [fix(network): disconnect a removed peer's sessions outside its session lock (#16975)](https://github.com/NethermindEth/nethermind/commit/92e3e64f74d7d53609cb0a74f20df9231758b2fb) - 2026-12-16
+* [Commit] [fix(network): size eth/70 receipt limits of frame transactions from their full gas budget (#16977)](https://github.com/NethermindEth/nethermind/commit/a499c6271d48f54a230b7347133afcc1026b4085) - 2026-12-16
+* [Commit] [perf(trie): batch short and long encoded leaves by padded length (#16964)](https://github.com/NethermindEth/nethermind/commit/46aa3bdf7b6dc505ad495592ef962ba4197ad746) - 2026-12-16
+* [Commit] [perf(engine): prepare a served block access list for one import (#16953)](https://github.com/NethermindEth/nethermind/commit/fa71c7423f7fb2481419962824b55c7724a79974) - 2026-12-16
+* [Commit] [perf(precompiles): reuse per-thread GMP integers in MODEXP for small operands (#16869)](https://github.com/NethermindEth/nethermind/commit/4e0e1589d353fb6cbc5a13d5164cd3bf541c1f27) - 2026-12-16
+* [Commit] [fix(discovery): keep live routing entries when a refresh ping is lost or not sent (#16762)](https://github.com/NethermindEth/nethermind/commit/93de18e2f8db84db8af05eabcd02e50194624469) - 2026-12-16
+* [Commit] [fix(history): persist the delete pointer found on the first load (#16840)](https://github.com/NethermindEth/nethermind/commit/e085755e54d7a5c8c4027ad6743e9aad5876a535) - 2026-12-16
+* [Commit] [perf(keccak): keep the AVX2 4-way state in an aligned stack buffer (#16868)](https://github.com/NethermindEth/nethermind/commit/747ab792b4201263d8cc8ee51bf3f587763e0436) - 2026-12-16
+* [Commit] [fix(txpool): refuse the sidecar wrapper on a frame transaction without blobs (#16997)](https://github.com/NethermindEth/nethermind/commit/fe1394734bce8dde127e3c4444896c72d2b50aba) - 2026-12-16
+* [Commit] [fix(merge): do not write a chain level when forkchoice looks up the head parent (#16994)](https://github.com/NethermindEth/nethermind/commit/e2fb0ed78b9f59ee148b9517f79423a8852985ff) - 2026-12-16
+* [Commit] [fix(evm): remove accounts left empty by each block-building transaction (#16979)](https://github.com/NethermindEth/nethermind/commit/71ce957fa0493f1b8b4dd70337f408d163799132) - 2026-12-16
+* [Commit] [perf(merge): compute withdrawals while the transaction trie is running (#16947)](https://github.com/NethermindEth/nethermind/commit/33298fa30f678ff921fcbccfb98951c9552d9bb4) - 2026-12-16
+* [Commit] [perf(state): skip trie and cache work in read-only env scopes (#16847)](https://github.com/NethermindEth/nethermind/commit/8dca0293bb0927136f08945c460e184fb11c93ff) - 2026-12-16
+* [Commit] [perf(runner): raise the thread-pool worker minimum at startup (#17005)](https://github.com/NethermindEth/nethermind/commit/f054541e80b58d06bc14b71e08a5ddd7d1a09f73) - 2026-12-16
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

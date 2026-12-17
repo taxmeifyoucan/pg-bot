@@ -92,6 +92,7 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(specs,tests): EIP-8141 - update leanSPHINCS parameters](https://github.com/ethereum/execution-specs/pull/4175) - 2026-12-11
 * [Review] [Review on: feat(tests): test ecrecover of accounts that run SETSELFDELEGATE](https://github.com/ethereum/execution-specs/pull/4172#pullrequestreview-6300268373) - 2026-12-11
 * [Commit] [feat(specs,tests): EIP-8141 - update leanSPHINCS parameters (#4175)](https://github.com/ethereum/execution-specs/commit/841c1a023554f06d2856c6d921da235b54539c67) - 2026-12-14
+* [Review] [Review on: feat(test-types,tests): add EIP-8141 frame caller and environment tests](https://github.com/ethereum/execution-specs/pull/4082#pullrequestreview-6369231760) - 2026-12-16
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: set code from the default code in SENDER mode](https://github.com/ethereum/EIPs/pull/12506#pullrequestreview-6020064054) - 2026-11-23
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6147892881) - 2026-12-02

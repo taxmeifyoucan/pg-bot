@@ -28,6 +28,10 @@ Team: [protocolguild/documentation](https://github.com/protocolguild/documentati
 * [Commit] [Q4 repo update fix](https://github.com/protocolguild/protocol-guild-site/commit/0325ad7ef258b1acc0301d4f70f9c1b9ac229a08) - 2026-11-23
 * [Commit] [Q4 member update](https://github.com/protocolguild/protocol-guild-site/commit/b949704bd4a2c1d39ccec7f761a48c23dd957144) - 2026-11-23
 * [Commit] [Q4 member repo update](https://github.com/protocolguild/protocol-guild-site/commit/d29b38d4d98b316db77182222c68a7e835048620) - 2026-11-23
+* [Commit] [Delete public/20261216-raidollar-pledge/temp](https://github.com/protocolguild/protocol-guild-site/commit/06bee50d3b8e52b5058449ac2ee8458cf1cdd674) - 2026-12-16
+* [Commit] [Add RAI Dollar pledge header](https://github.com/protocolguild/protocol-guild-site/commit/8ad7af6a77f9272e85f61a9c510e6a0a18c5fb35) - 2026-12-16
+* [Commit] [Create temp](https://github.com/protocolguild/protocol-guild-site/commit/347517ee912a0cd7f812c5802ca84fc7adfe6fed) - 2026-12-16
+* [Commit] [Add RAI Dollar pledge](https://github.com/protocolguild/protocol-guild-site/commit/8a7ea1cb2373b0808614dc9fe896a8b92b830485) - 2026-12-16
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Commit] [Merge pull request #577 from pgbot0101/fix-team-totals](https://github.com/protocolguild/documentation/commit/66458c7f972050b38375d54c6860be6d8b15f8e5) - 2026-10-13
 * [Commit] [Merge pull request #576 from luca-zanolini/update-luca-weight](https://github.com/protocolguild/documentation/commit/011de021bd6a9a4892830395b208120109239ba5) - 2026-10-13

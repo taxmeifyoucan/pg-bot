@@ -352,6 +352,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [orb-devnet-0: bring in pq-devnet-2 PQ types and client telemetry ingest](https://github.com/ethpandaops/xatu/pull/1164) - 2026-12-16
 * [Pull Request] [test(sentry): check Orbit records against the reference checker's verdict per rule](https://github.com/ethpandaops/xatu/pull/1163) - 2026-12-15
 * [Pull Request] [chore(proto): regenerate event_ingester vtproto with the default buf strategy](https://github.com/ethpandaops/xatu/pull/1162) - 2026-12-15
+* [Review] [Review on: cannon: pick up finality within 3 s instead of once per epoch](https://github.com/ethpandaops/xatu/pull/1173#pullrequestreview-6384108335) - 2026-12-17
+* [Pull Request] [libp2p: record the gossip validation outcome of operation events](https://github.com/ethpandaops/xatu/pull/1177) - 2026-12-17
+* [Commit] [Merge pull request #1177 from ethpandaops/gossipsub-operation-validation-result](https://github.com/ethpandaops/xatu/commit/9ff399479d1a40f714a6ce2e690f5a9997c955eb) - 2026-12-17
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -397,6 +400,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [ci: stop publishing EIP-7870 reference nodes; jobs use the workflow token](https://github.com/ethpandaops/cartographoor/pull/124) - 2026-11-25
 * [Commit] [Merge pull request #124 from ethpandaops/drop-7870-private-reads](https://github.com/ethpandaops/cartographoor/commit/9130ae7c0fbb3e58da411839582a2baf1a47a0ae) - 2026-11-25
 * [Review] [Review on: feat(hoodi): schedule Gloas at epoch 143616](https://github.com/ethpandaops/cartographoor/pull/125#pullrequestreview-6271630105) - 2026-12-10
+* [Pull Request] [feat: discover networks in ethereum-devnets layout repositories](https://github.com/ethpandaops/cartographoor/pull/129) - 2026-12-17
+* [Commit] [Discover networks in the ethereum-devnets monorepo layout (#129)](https://github.com/ethpandaops/cartographoor/commit/333fbd3192e5d4c7c98563ebf569854eac3e6371) - 2026-12-17
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [fix(agent): record blocks at their own slot, never at an empty slot after them](https://github.com/ethpandaops/tracoor/pull/70) - 2026-10-19
 * [Pull Request] [fix(agent): retry late gloas envelopes and outages instead of dropping them](https://github.com/ethpandaops/tracoor/pull/69) - 2026-10-19

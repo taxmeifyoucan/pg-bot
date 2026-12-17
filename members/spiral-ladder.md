@@ -209,6 +209,13 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: refactor(discv5): assert lookup seed invariants instead of errors](https://github.com/ChainSafe/lodestar/pull/11152#pullrequestreview-6343376938) - 2026-12-15
 * [Review] [Review on: fix(discv5): bound replacement admission, vote quorum and local send faults](https://github.com/ChainSafe/lodestar/pull/11170#pullrequestreview-6350168149) - 2026-12-15
 * [Review] [Review on: fix(discv5): credit liveness only to the endpoint that answered](https://github.com/ChainSafe/lodestar/pull/11195#pullrequestreview-6368508809) - 2026-12-16
+* [Review] [Review on: refactor: return null at the end of every readonly list iterator](https://github.com/ChainSafe/lodestar/pull/11212#pullrequestreview-6384988535) - 2026-12-17
+* [Pull Request] [refactor: alias fork choice epoch helpers to state_transition](https://github.com/ChainSafe/lodestar/pull/11198) - 2026-12-16
+* [Review] [Review on: refactor: alias fork choice epoch helpers to state_transition](https://github.com/ChainSafe/lodestar/pull/11198#pullrequestreview-6371113692) - 2026-12-16
+* [Review] [Review on: fix: recover payloads dropped by a flood of unknown-root gossip](https://github.com/ChainSafe/lodestar/pull/11179#pullrequestreview-6371757289) - 2026-12-16
+* [Pull Request] [fix: record single-thread BLS time in single-thread metrics](https://github.com/ChainSafe/lodestar/pull/11199) - 2026-12-16
+* [Review] [Review on: fix(forkchoice): verdicts on the payload a Gloas root builds on](https://github.com/ChainSafe/lodestar/pull/11172#pullrequestreview-6372683938) - 2026-12-16
+* [Commit] [fix: record single-thread BLS time in single-thread metrics (#11199)](https://github.com/ChainSafe/lodestar/commit/1000fef4754878353d445ac5763421a797bc4862) - 2026-12-16
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

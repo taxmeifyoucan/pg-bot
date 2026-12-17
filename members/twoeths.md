@@ -240,6 +240,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(discv5): credit liveness only to the endpoint that answered](https://github.com/ChainSafe/lodestar/pull/11195#pullrequestreview-6368240491) - 2026-12-16
 * [Pull Request] [fix: resolve dependent roots after starting from an unfinalized state](https://github.com/ChainSafe/lodestar/pull/11196) - 2026-12-16
 * [Review] [Review on: refactor(quic): send path takes ConnectionHandle instead of slot index](https://github.com/ChainSafe/lodestar/pull/11165#pullrequestreview-6365836178) - 2026-12-16
+* [Pull Request] [refactor(ssz): split composite getValue into getValue and getValueAlloc](https://github.com/ChainSafe/lodestar/pull/11213) - 2026-12-17
+* [Pull Request] [chore: remove redundant quic Engine sendOwner](https://github.com/ChainSafe/lodestar/pull/11211) - 2026-12-17
+* [Commit] [refactor: store PQ registration positions in a fixed-size slice (#11166)](https://github.com/ChainSafe/lodestar/commit/2b4cfce711a2e62333089b3cfa8ab9a2e87cf21a) - 2026-12-16
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

@@ -45,6 +45,9 @@ Team: [Reth](https://github.com/paradigmxyz/reth/pulls?q=is%3Apr+author%3Aklkvr)
 * [Commit] [perf(engine): return Arc from convert_payload_to_block (#28789)](https://github.com/paradigmxyz/reth/commit/59570fc8fb0d4d0e1de9ab442bb7119c7802fe59) - 2026-11-26
 * [Commit] [refactor(rpc): pass the recovered block to convert_receipts_with_block (#28792)](https://github.com/paradigmxyz/reth/commit/e9fc4b55fbdeca9ad38bbb1aceb3caa213f6dbe8) - 2026-11-27
 * [Review] [Review on: perf(evm): replace moka in the precompile cache](https://github.com/paradigmxyz/reth/pull/28339#pullrequestreview-6278360184) - 2026-12-10
+* [Pull Request] [feat(node): drain RPC servers on graceful shutdown](https://github.com/paradigmxyz/reth/pull/29252) - 2026-12-16
+* [Pull Request] [perf(engine): let transaction iterators report their conversion cost](https://github.com/paradigmxyz/reth/pull/29082) - 2026-12-16
+* [Commit] [perf(engine): let transaction iterators report their conversion cost (#29082)](https://github.com/paradigmxyz/reth/commit/a702a502ee237c342a828ba349a2224e8d8e2219) - 2026-12-16
 ## Q3 2026
 
 

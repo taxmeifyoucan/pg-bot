@@ -787,6 +787,21 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(network): size eth/70 receipt limits of frame transactions from their full gas budget](https://github.com/NethermindEth/nethermind/pull/16977#pullrequestreview-6367551903) - 2026-12-16
 * [Review] [Review on: perf(trie): batch short and long encoded leaves by padded length](https://github.com/NethermindEth/nethermind/pull/16964#pullrequestreview-6367549483) - 2026-12-16
 * [Review] [Review on: perf(state): cache repeated reads of alternating mapping slots](https://github.com/NethermindEth/nethermind/pull/16943#pullrequestreview-6367546397) - 2026-12-16
+* [Review] [Review on: fix(bal): keep blocks parallel when they remove pre-block storage](https://github.com/NethermindEth/nethermind/pull/17019#pullrequestreview-6377370445) - 2026-12-16
+* [Review] [Review on: refactor(blockchain): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17026#pullrequestreview-6377393051) - 2026-12-16
+* [Review] [Review on: fix(discovery): refresh the remote ENR after a bond off the lookup path](https://github.com/NethermindEth/nethermind/pull/17021#pullrequestreview-6377379696) - 2026-12-16
+* [Review] [Review on: fix(txpool): forget a blob tx hash as soon as a copy fails its sidecar checks](https://github.com/NethermindEth/nethermind/pull/17023#pullrequestreview-6377387104) - 2026-12-16
+* [Review] [Review on: refactor: enable nullable checks in KeyStore, Network.Core and Wallet](https://github.com/NethermindEth/nethermind/pull/17027#pullrequestreview-6377373894) - 2026-12-16
+* [Review] [Review on: fix(zkevm): trim unused guest formatting methods](https://github.com/NethermindEth/nethermind/pull/17030#pullrequestreview-6381581967) - 2026-12-16
+* [Review] [Review on: fix(eip8141): correct PROOF execution, gas estimates and pending transaction restore](https://github.com/NethermindEth/nethermind/pull/17028#pullrequestreview-6377377781) - 2026-12-16
+* [Review] [Review on: fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020#pullrequestreview-6381566201) - 2026-12-16
+* [Review] [Review on: ci: run CI change guard through workflow_run instead of pull_request_target](https://github.com/NethermindEth/nethermind/pull/17000#pullrequestreview-6377366434) - 2026-12-16
+* [Review] [Review on: fix(eip8141): validate frame transactions from the system address](https://github.com/NethermindEth/nethermind/pull/17031#pullrequestreview-6381560796) - 2026-12-16
+* [Review] [Review on: fix(xdc): ignore trailing partial address in header penalties](https://github.com/NethermindEth/nethermind/pull/17022#pullrequestreview-6377382801) - 2026-12-16
+* [Review] [Review on: ci: remove the in-repo GCP runner spawner](https://github.com/NethermindEth/nethermind/pull/16998#pullrequestreview-6377367197) - 2026-12-16
+* [Review] [Review on: fix(history): attach the inline changeset capture only to blocks its policy captures](https://github.com/NethermindEth/nethermind/pull/17029#pullrequestreview-6377395962) - 2026-12-16
+* [Review] [Review on: fix(xdc): unblock reward-body hold under history pruning and refresh mainnet pivot](https://github.com/NethermindEth/nethermind/pull/17024#pullrequestreview-6377390274) - 2026-12-16
+* [Review] [Review on: ci: use the public Chiado checkpoint endpoint for sync tests](https://github.com/NethermindEth/nethermind/pull/17002#pullrequestreview-6377371814) - 2026-12-16
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

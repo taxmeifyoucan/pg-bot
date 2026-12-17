@@ -618,6 +618,17 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl: reject unknown slot versions and clear stale state leaves](https://github.com/erigontech/erigon/pull/27910#pullrequestreview-6366016874) - 2026-12-16
 * [Review] [Review on: cl/phase1/network/services: claim aggregates, exits and BLS changes](https://github.com/erigontech/erigon/pull/27887#pullrequestreview-6366053870) - 2026-12-16
 * [Review] [Review on: cl/phase1/network/services: fix a flaky payload attestation batch test](https://github.com/erigontech/erigon/pull/27933#pullrequestreview-6365921430) - 2026-12-16
+* [Review] [Review on: [r3.9] cl/phase1/network/services: backport #27933](https://github.com/erigontech/erigon/pull/27941#pullrequestreview-6378740487) - 2026-12-16
+* [Review] [Review on: [r3.8] cl/phase1/network/services: backport #27933](https://github.com/erigontech/erigon/pull/27940#pullrequestreview-6378732284) - 2026-12-16
+* [Review] [Review on: cl/phase1/forkchoice, cl/phase1/network/services: apply block attester slashings in OnBlock](https://github.com/erigontech/erigon/pull/27902#pullrequestreview-6365865185) - 2026-12-16
+* [Review] [Review on: cl/persistence/state, cl/beacon/handler: answer 503 while a startup validator table gap waits for repair](https://github.com/erigontech/erigon/pull/27928#pullrequestreview-6365867826) - 2026-12-16
+* [Review] [Review on: cl/p2p, cl/sentinel, cl/beacon/handler: refuse validator duties while most peers are an epoch ahead](https://github.com/erigontech/erigon/pull/27797#pullrequestreview-6374914153) - 2026-12-16
+* [Review] [Review on: cl/phase1/forkchoice: mark every retained block with an INVALID inline payload as invalid](https://github.com/erigontech/erigon/pull/27908#pullrequestreview-6374620967) - 2026-12-16
+* [Review] [Review on: cl/p2p, go.mod: keep gossip to a peer that restarts with the same identity](https://github.com/erigontech/erigon/pull/27907#pullrequestreview-6377390987) - 2026-12-16
+* [Review] [Review on: cl/phase1/network: use virtual time in blob downloader timeout tests](https://github.com/erigontech/erigon/pull/27961#pullrequestreview-6378462611) - 2026-12-16
+* [Review] [Review on: cl/phase1/forkchoice, cl/transition: warm the target-balance cache for epoch-first blocks](https://github.com/erigontech/erigon/pull/27807#pullrequestreview-6374112829) - 2026-12-16
+* [Review] [Review on: node/eth, cmd/utils/app: resolve one chain identity at start and reset](https://github.com/erigontech/erigon/pull/27921#pullrequestreview-6366219714) - 2026-12-16
+* [Commit] [cl/p2p, go.mod: keep gossip to a peer that restarts with the same identity (#27907)](https://github.com/erigontech/erigon/commit/f54e2513f358092980c0caf774936f8e65a9cce0) - 2026-12-16
 ## Q3 2026
 
 

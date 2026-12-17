@@ -391,6 +391,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Issue] [schedule mainnet gloas](https://github.com/Consensys-Incorporated/teku/issues/11991) - 2026-12-16
 * [Commit] [Run fork choice at attestation due with fast confirmation on (#11981)](https://github.com/Consensys-Incorporated/teku/commit/ff6098afd5212064752a84429a7d27ac8de5b0fe) - 2026-12-16
 * [Commit] [Recompute the head at slot start (#11980)](https://github.com/Consensys-Incorporated/teku/commit/6cac51204518a9ccfbcb60cb64300ec6effe074a) - 2026-12-16
+* [Pull Request] [Cache each validator's VRF tree locally](https://github.com/Consensys-Incorporated/teku/pull/12007) - 2026-12-17
+* [Pull Request] [Load PQ keys from the network's published caches](https://github.com/Consensys-Incorporated/teku/pull/12006) - 2026-12-17
+* [Review] [Review on: Integrate checkpoint state diff persistence behind disabled configuration](https://github.com/Consensys-Incorporated/teku/pull/12005#pullrequestreview-6382667165) - 2026-12-17
+* [Review] [Review on: Extract full hot state storage and persistence policy](https://github.com/Consensys-Incorporated/teku/pull/12002#pullrequestreview-6379488200) - 2026-12-16
+* [Commit] [Remove stale Gloas builder list limits from presets (#11994)](https://github.com/Consensys-Incorporated/teku/commit/a7c3511bdd2994dab65b79cc2ca6fefae9cd2b0d) - 2026-12-16
+* [Commit] [Skip state regeneration for payload attributes when not our proposer (#11971)](https://github.com/Consensys-Incorporated/teku/commit/c42a55c774d19cc113ba515e82b84cac7364b015) - 2026-12-16
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 
@@ -400,6 +406,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Add PQ registration requests (EIP-8483)](https://github.com/ethereum/consensus-specs/pull/5809#pullrequestreview-5865568359) - 2026-11-11
 * [Review] [Review on: Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010#pullrequestreview-6361706008) - 2026-12-15
+* [Review] [Review on: Introduce specs for Izar](https://github.com/ethereum/consensus-specs/pull/6014#pullrequestreview-6381073126) - 2026-12-16
 ## Q3 2026
 
 

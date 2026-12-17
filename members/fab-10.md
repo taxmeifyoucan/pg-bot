@@ -191,6 +191,10 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Commit] [Use the configured client-auth truststore on the Engine API listener (s319)](https://github.com/besu-eth/besu/commit/856e2279f77e3c2659235e707d027dc1b2b79c18) - 2026-12-15
 * [Commit] [Bound storage-range and receipt responses by the request size at decode (s294)](https://github.com/besu-eth/besu/commit/2d8b8a8fdba450037dad54cd29bdeb3fa626d836) - 2026-12-15
 * [Commit] [Bound block-bodies responses by the request size at decode (s309)](https://github.com/besu-eth/besu/commit/b5475cc9327044a738b29b673600928d183847b4) - 2026-12-15
+* [Review] [Review on: Keep a replacement that fails the promotion filter out of the prioritized layer](https://github.com/besu-eth/besu/pull/12253#pullrequestreview-6374694698) - 2026-12-16
+* [Issue] [Layered txpool: same-nonce replacement can exceed the per-type prioritized limit](https://github.com/besu-eth/besu/issues/12306) - 2026-12-16
+* [Issue] [Layered txpool: give back the sender balance charged for transactions that end up not prioritized](https://github.com/besu-eth/besu/issues/12305) - 2026-12-16
+* [Issue] [Layered txpool: give back the sender balance charged for transactions that end up not prioritized](https://github.com/besu-eth/besu/issues/12304) - 2026-12-16
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 
