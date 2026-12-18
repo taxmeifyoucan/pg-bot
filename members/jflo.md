@@ -159,6 +159,22 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Commit] [Stop BAL state root work when block processing cancels it (s251)](https://github.com/besu-eth/besu/commit/c2431790ef765926042f48a273e098faab5c6cc7) - 2026-12-15
 * [Commit] [Stop eth/70 partial receipts from stalling receipt download (GHSA-gmwp-g7ff-9rq3) (s239)](https://github.com/besu-eth/besu/commit/b3dad90e7b135a67933a98b0e9e2300c950bebdc) - 2026-12-15
 * [Commit] [Bound newPayload transaction count before the hash check (s244)](https://github.com/besu-eth/besu/commit/dfa13db50e9e020403bd5d9c61b184224dd159ff) - 2026-12-15
+* [Review] [Review on: Publish development Docker images from named branches to GHCR](https://github.com/besu-eth/besu/pull/12116#pullrequestreview-6392602058) - 2026-12-17
+* [Issue] [hegota-devnet-1: Cut the branch and triage hegota-devnet-0 PRs](https://github.com/besu-eth/besu/issues/12314) - 2026-12-17
+* [Issue] [EIP-8141: Codeless default account with delegation to default code](https://github.com/besu-eth/besu/issues/12323) - 2026-12-17
+* [Issue] [EIP-8563: Add the KECCAKF1600 opcode (0x21)](https://github.com/besu-eth/besu/issues/12328) - 2026-12-17
+* [Issue] [EIP-8141: Minimal mempool rules for hegota-devnet-1](https://github.com/besu-eth/besu/issues/12324) - 2026-12-17
+* [Issue] [hegota-devnet-1: Besu EL tracking](https://github.com/besu-eth/besu/issues/12327) - 2026-12-17
+* [Issue] [hegota-devnet-1: Fixtures, Hive and Kurtosis interop](https://github.com/besu-eth/besu/issues/12326) - 2026-12-17
+* [Issue] [EIP-8141: Signing hash as the user-facing transaction identifier in JSON-RPC](https://github.com/besu-eth/besu/issues/12325) - 2026-12-17
+* [Issue] [EIP-8141: Signature-data VERIFY exclusion and 48/50 gas/byte floor](https://github.com/besu-eth/besu/issues/12322) - 2026-12-17
+* [Issue] [EIP-8141: SELFDESTRUCT in frame transactions](https://github.com/besu-eth/besu/issues/12321) - 2026-12-17
+* [Issue] [EIP-8483: Move to the devnet-1 predeploys and leanXMSS verifier](https://github.com/besu-eth/besu/issues/12320) - 2026-12-17
+* [Issue] [EIP-8151: Lower ecrecover to 2,800 gas](https://github.com/besu-eth/besu/issues/12319) - 2026-12-17
+* [Issue] [EIP-7851: Allow SETSELFDELEGATE in initcode](https://github.com/besu-eth/besu/issues/12318) - 2026-12-17
+* [Issue] [EIP-8141: Drop the signature hash from TXPARAM](https://github.com/besu-eth/besu/issues/12317) - 2026-12-17
+* [Issue] [EIP-8141: 40-byte SHAKE256/320 signing hash and variable-length PROOF claims](https://github.com/besu-eth/besu/issues/12316) - 2026-12-17
+* [Issue] [EIP-8141: Move leanSPHINCS to 160-bit parameters (lean-pq 0.24.0)](https://github.com/besu-eth/besu/issues/12315) - 2026-12-17
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 
@@ -172,6 +188,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: changelog and version bump post release 2.2.0](https://github.com/besu-eth/besu-native/pull/329#pullrequestreview-5891886446) - 2026-11-13
 * [Issue] [Remove the unused constantine module](https://github.com/besu-eth/besu-native/issues/330) - 2026-12-02
 
+* [Issue] [Export Keccak-f[1600] from the statically linked OpenSSL in besu-native-ec](https://github.com/besu-eth/besu-native/issues/334) - 2026-12-17
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: raise MAX_VERIFY_GAS to 300_000](https://github.com/ethereum/EIPs/pull/12644#pullrequestreview-6191510121) - 2026-12-04
 * [Review] [Review on: Update EIP-8141: price frame and signature entries at the floor](https://github.com/ethereum/EIPs/pull/12559#pullrequestreview-6265359879) - 2026-12-09

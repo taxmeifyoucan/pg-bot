@@ -63,6 +63,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Review] [Review on: eez: rollup0 parity with eez-rollup0 d15778bf](https://github.com/erigontech/erigon/pull/27927#pullrequestreview-6366097505) - 2026-12-16
 * [Pull Request] [eez/deriver: close refusal windows as the head advances](https://github.com/erigontech/erigon/pull/27968) - 2026-12-16
 * [Review] [Review on: eez: gossip pure-L2 transactions between block-building nodes](https://github.com/erigontech/erigon/pull/27939#pullrequestreview-6373701729) - 2026-12-16
+* [Pull Request] [eez: follow rollupX operations version 0x01, check live tip in CI](https://github.com/erigontech/erigon/pull/27992) - 2026-12-17
+* [Review] [Review on: eez: follow rollupX operations version 0x01, check live tip in CI](https://github.com/erigontech/erigon/pull/27992#pullrequestreview-6392962505) - 2026-12-17
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: rpc_pattern_gen: eth_getLogs filter families and or-lists, profiles drawn from the window](https://github.com/erigontech/rpc-tests/pull/624#pullrequestreview-5556942658) - 2026-10-17
 * [Review] [Review on: rpc_pattern_gen: gzip the output tar when --out ends in .tar.gz or .tgz](https://github.com/erigontech/rpc-tests/pull/625#pullrequestreview-5556945322) - 2026-10-17

@@ -219,6 +219,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 * [Pull Request] [fix: complete PQ VRF trees from precomputed states](https://github.com/status-im/nimbus-eth2/pull/9463) - 2026-11-20
 * [Pull Request] [feat: move the PQ fork to leanVM bindings v0.15.0 and add --xmss-cache-url](https://github.com/status-im/nimbus-eth2/pull/9469) - 2026-11-23
+* [Pull Request] [feat: add --pq-first-unused-leaf for validators moved from another client](https://github.com/status-im/nimbus-eth2/pull/9646) - 2026-12-17
+* [Pull Request] [fix: remove the unused algorithm import from validator_pool](https://github.com/status-im/nimbus-eth2/pull/9641) - 2026-12-17
+* [Issue] [PQ: validators moved from another client reuse XMSS leaves](https://github.com/status-im/nimbus-eth2/issues/9645) - 2026-12-17
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [docs: keep unmerged EIPs off calls and default unsupported PFIs to DFI](https://github.com/ethereum/pm/pull/2275) - 2026-10-16
 

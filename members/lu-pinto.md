@@ -66,6 +66,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Alu
 * [Review] [Review on: Register each fork's EVM v2 operations in MainnetEVMs](https://github.com/besu-eth/besu/pull/11879#pullrequestreview-6269825086) - 2026-12-09
 * [Review] [Review on: Run evmtool fixture blocks in parallel and move the head at forkchoiceUpdated](https://github.com/besu-eth/besu/pull/12294#pullrequestreview-6355516877) - 2026-12-15
 * [Pull Request] [Pass EvmConfiguration to TxContext](https://github.com/besu-eth/besu/pull/12290) - 2026-12-15
+* [Review] [Review on: Compute only the low 256 bits of a MUL product](https://github.com/besu-eth/besu/pull/12296#pullrequestreview-6391796370) - 2026-12-17
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8037: Move to Review](https://github.com/ethereum/EIPs/pull/12717) - 2026-11-25
 ## Q3 2026

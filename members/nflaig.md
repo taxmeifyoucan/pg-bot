@@ -806,6 +806,33 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Issue] [Junk unknown-root lookups exhaust the by-root request budget](https://github.com/ChainSafe/lodestar/issues/11204) - 2026-12-16
 * [Issue] [Archived Gloas envelopes cannot be served by range with the mock execution engine](https://github.com/ChainSafe/lodestar/issues/11200) - 2026-12-16
 * [Commit] [fix: validate `parent_root` filter of block headers (#10982)](https://github.com/ChainSafe/lodestar/commit/47a2ff10a9c163cd0fdc027eb2ffee0a5a2a351d) - 2026-12-16
+* [Pull Request] [fix: raise the by-range response timeout to 60s](https://github.com/ChainSafe/lodestar/pull/11234) - 2026-12-17
+* [Review] [Review on: fix: penalize by-range response timeouts leniently (orb-devnet-0)](https://github.com/ChainSafe/lodestar/pull/11227#pullrequestreview-6392485954) - 2026-12-17
+* [Review] [Review on: fix(api): treat a 204 response as empty regardless of its Content-Type](https://github.com/ChainSafe/lodestar/pull/11231#pullrequestreview-6400757793) - 2026-12-17
+* [Review] [Review on: perf: stop tagging gossipsub mesh peers in the peer store](https://github.com/ChainSafe/lodestar/pull/11233#pullrequestreview-6400737120) - 2026-12-17
+* [Review] [Review on: chore: pin pre-Gloas payload status handling at the Gloas fork](https://github.com/ChainSafe/lodestar/pull/11167#pullrequestreview-6395204325) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): reset native FCR confirmed root on pause and failed head update](https://github.com/ChainSafe/lodestar/pull/11178#pullrequestreview-6395435176) - 2026-12-17
+* [Review] [Review on: test(fork-choice): cover native fork choice test gaps](https://github.com/ChainSafe/lodestar/pull/11033#pullrequestreview-6395524687) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): list the finalized block losing Gloas payload variant in native fork choice](https://github.com/ChainSafe/lodestar/pull/11174#pullrequestreview-6395493667) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): keep native FCR balances for evicted checkpoint states](https://github.com/ChainSafe/lodestar/pull/11177#pullrequestreview-6395441986) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): catch fast confirmation subscriber errors in native fork choice](https://github.com/ChainSafe/lodestar/pull/11225#pullrequestreview-6393875327) - 2026-12-17
+* [Review] [Review on: feat: schedule Gloas fork and 200M gas limit on mainnet](https://github.com/ChainSafe/lodestar/pull/11188#pullrequestreview-6393739001) - 2026-12-17
+* [Review] [Review on: docs(forkchoice): correct what native getProposerHead does to the fork choice clock](https://github.com/ChainSafe/lodestar/pull/11229#pullrequestreview-6394655259) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): reject a CONFIRMATION_BYZANTINE_THRESHOLD above 100](https://github.com/ChainSafe/lodestar/pull/11230#pullrequestreview-6393858090) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): reject an invalid `CONFIRMATION_BYZANTINE_THRESHOLD` in native fork choice](https://github.com/ChainSafe/lodestar/pull/11203#pullrequestreview-6392463881) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): verdicts on the payload a Gloas root builds on](https://github.com/ChainSafe/lodestar/pull/11172#pullrequestreview-6390042333) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): withhold proposer boost on a missing dependent root for native fork choice](https://github.com/ChainSafe/lodestar/pull/11201#pullrequestreview-6389367150) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): take `importedTimely` from the store clock of native forkchoice](https://github.com/ChainSafe/lodestar/pull/11202#pullrequestreview-6390068626) - 2026-12-17
+* [Review] [Review on: ci: unpack cached Zig packages on a cache hit](https://github.com/ChainSafe/lodestar/pull/11223#pullrequestreview-6390263516) - 2026-12-17
+* [Review] [Review on: test: generate PQ registration bench pubkeys inline](https://github.com/ChainSafe/lodestar/pull/11222#pullrequestreview-6390159210) - 2026-12-17
+* [Review] [Review on: fix: report the array limit for over-limit query arrays](https://github.com/ChainSafe/lodestar/pull/11220#pullrequestreview-6390148309) - 2026-12-17
+* [Review] [Review on: test: register real validators in the PQ registration benchmark](https://github.com/ChainSafe/lodestar/pull/11216#pullrequestreview-6389904480) - 2026-12-17
+* [Review] [Review on: fix: count validator monitor attestation misses only for the attesting set at izar](https://github.com/ChainSafe/lodestar/pull/11215#pullrequestreview-6389312463) - 2026-12-17
+* [Review] [Review on: refactor(fc): use epoch helpers from state_transition, move computeSlotsSinceEpochStart to fc](https://github.com/ChainSafe/lodestar/pull/11198#pullrequestreview-6389293902) - 2026-12-17
+* [Pull Request] [fix(fork-choice): reset stale best-child links and guard PENDING heads](https://github.com/ChainSafe/lodestar/pull/11021) - 2026-12-17
+* [Commit] [fix: count an old full parent's payment in the bid cover check (#11114)](https://github.com/ChainSafe/lodestar/commit/627ba46a95cf850f08c6abe208c2b13314b3d260) - 2026-12-17
+* [Commit] [fix: recover payloads dropped by a flood of unknown-root gossip (#11179)](https://github.com/ChainSafe/lodestar/commit/356c816d80d2ce0dd11f59d7806a397397d29c5d) - 2026-12-17
+* [Commit] [fix(fork-choice): reset stale best-child links and guard PENDING heads (#11021)](https://github.com/ChainSafe/lodestar/commit/2f91459f9ac9448eb9c347c837ec7fd4de8fae70) - 2026-12-17
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -868,6 +895,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Clarify `eth1_data` and `deposits` for Fulu proposers (#6011)](https://github.com/ethereum/consensus-specs/commit/b0d3280ffed1a98bb87d17cbb37c9b2ca8400c8f) - 2026-12-16
 * [Pull Request] [Remove PQ registration test with an invalid validator pubkey](https://github.com/ethereum/consensus-specs/pull/6015) - 2026-12-16
 * [Commit] [Remove PQ registration test with an invalid validator pubkey (#6015)](https://github.com/ethereum/consensus-specs/commit/a59b16b37a9b7c2355a6a4d6629b73456580c355) - 2026-12-16
+* [Review] [Review on: Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010#pullrequestreview-6393496656) - 2026-12-17
+* [Review] [Review on: Build the website only in the upstream repository](https://github.com/ethereum/consensus-specs/pull/6022#pullrequestreview-6393558350) - 2026-12-17
+* [Pull Request] [Ignore Izar builder exit requests that name a BLS key](https://github.com/ethereum/consensus-specs/pull/6020) - 2026-12-17
+* [Pull Request] [Document modified Heze gossip topics](https://github.com/ethereum/consensus-specs/pull/5999) - 2026-12-17
+* [Commit] [Ignore Izar builder exit requests that name a BLS key (#6020)](https://github.com/ethereum/consensus-specs/commit/18fb97344cecae5b9d42bbd5af92017b6e6f7a99) - 2026-12-17
+* [Commit] [Document modified Heze gossip topics (#5999)](https://github.com/ethereum/consensus-specs/commit/e70430afc59c437a771986fbf925afb5e225ec69) - 2026-12-17
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
@@ -878,6 +911,10 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/pull/12941) - 2026-12-16
 * [Review] [Review on: Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/pull/12941#pullrequestreview-6374303258) - 2026-12-16
 * [Commit] [Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/commit/50771581cadde81b95d89440f5a08b980e441f5e) - 2026-12-16
+* [Pull Request] [Update EIP-8560: Correct the effect of one recovered key](https://github.com/ethereum/EIPs/pull/12956) - 2026-12-17
+* [Pull Request] [Update EIP-8560: Explain why the intersection is not limited](https://github.com/ethereum/EIPs/pull/12957) - 2026-12-17
+* [Commit] [Update EIP-8560: Correct the effect of one recovered key](https://github.com/ethereum/EIPs/commit/eb0936a1113aaaf90f1d8ed6141265a75b53166a) - 2026-12-17
+* [Commit] [Update EIP-8560: Explain why the intersection is not limited](https://github.com/ethereum/EIPs/commit/37a8ae140224081c022db5a02fba7817919110a0) - 2026-12-17
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Review] [Review on: core: better caching for jumpdest analysis](https://github.com/ethereum/go-ethereum/pull/35881#pullrequestreview-5418545030) - 2026-10-05
 

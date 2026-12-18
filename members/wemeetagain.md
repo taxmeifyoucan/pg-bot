@@ -337,6 +337,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: do not create seen cache entries on lookup](https://github.com/ChainSafe/lodestar/pull/11139#pullrequestreview-6340168898) - 2026-12-14
 * [Review] [Review on: fix: resolve dependent roots below the finalized block](https://github.com/ChainSafe/lodestar/pull/11057#pullrequestreview-6340065305) - 2026-12-14
 * [Review] [Review on: fix(sync): enforce the blob schedule on blocks received by root](https://github.com/ChainSafe/lodestar/pull/11140#pullrequestreview-6340014952) - 2026-12-14
+* [Pull Request] [feat(zig): add invariant verification with Owi and Z3](https://github.com/ChainSafe/lodestar/pull/11242) - 2026-12-18
+* [Pull Request] [feat: add leanXMSS signing and verification in Zig](https://github.com/ChainSafe/lodestar/pull/11241) - 2026-12-18
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01
@@ -392,6 +394,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Update EIP-8282: Sync specification with sys-asm@83f9801](https://github.com/ethereum/EIPs/pull/12120#pullrequestreview-5865314846) - 2026-11-11
 * [Review] [Review on: Update EIP-8016: Mix in the selector as one 32-byte chunk](https://github.com/ethereum/EIPs/pull/12700#pullrequestreview-6138981916) - 2026-12-01
 * [Review] [Review on: Update EIP-7495: Define hashing in terms of BYTES_PER_CHUNK](https://github.com/ethereum/EIPs/pull/12944#pullrequestreview-6377974166) - 2026-12-16
+* [Review] [Review on: Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12937#pullrequestreview-6396975939) - 2026-12-17
+* [Review] [Review on: Update EIP-7495: Define Merkle proof paths](https://github.com/ethereum/EIPs/pull/12950#pullrequestreview-6393263925) - 2026-12-17
 ## Q3 2026
 
 

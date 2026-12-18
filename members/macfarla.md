@@ -472,6 +472,15 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Pull Request] [Rotate CHANGELOG after 26.12.0 release](https://github.com/besu-eth/besu/pull/12307) - 2026-12-16
 * [Review] [Review on: Keep a replacement that fails the promotion filter out of the prioritized layer](https://github.com/besu-eth/besu/pull/12253#pullrequestreview-6382006634) - 2026-12-16
 * [Commit] [Rotate CHANGELOG after 26.12.0 release (#12307)](https://github.com/besu-eth/besu/commit/7e0291b9b4caa75f67a978c0306f62dec6a2ff36) - 2026-12-17
+* [Review] [Review on: Report EIP-8037 gas fields in debug_trace* callTracer and opcode tracer](https://github.com/besu-eth/besu/pull/12201#pullrequestreview-6404283665) - 2026-12-18
+* [Pull Request] [Compute the blob base fee in eth_simulateV1 without validation](https://github.com/besu-eth/besu/pull/12331) - 2026-12-18
+* [Pull Request] [Reject an empty blockStateCalls in eth_simulateV1](https://github.com/besu-eth/besu/pull/12332) - 2026-12-18
+* [Pull Request] [Shorten the PR stale timers and exempt on-hold PRs](https://github.com/besu-eth/besu/pull/12333) - 2026-12-18
+* [Pull Request] [Skip DiscV5 records without an eth entry when choosing peers to dial](https://github.com/besu-eth/besu/pull/12329) - 2026-12-17
+* [Review] [Review on: Honour `txIndex` in `debug_accountRange`](https://github.com/besu-eth/besu/pull/12117#pullrequestreview-6387186412) - 2026-12-17
+* [Review] [Review on: fix(rpc): include MCOPY memory updates in vmTrace](https://github.com/besu-eth/besu/pull/11286#pullrequestreview-6385588278) - 2026-12-17
+* [Review] [Review on: fix(tracing): avoid attributing parent return memory to calls](https://github.com/besu-eth/besu/pull/11350#pullrequestreview-6385421597) - 2026-12-17
+* [Commit] [Skip DiscV5 records without an eth entry when choosing peers to dial (#12329)](https://github.com/besu-eth/besu/commit/0fe8676f6560eb41ad1e19f3c5f61bf1efe50d88) - 2026-12-17
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

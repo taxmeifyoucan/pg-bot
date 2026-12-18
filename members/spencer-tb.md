@@ -167,6 +167,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: feat(test-benchmark): add EIP-8141 frame transaction benchmarks](https://github.com/ethereum/execution-specs/pull/4056#pullrequestreview-6374996940) - 2026-12-16
 * [Review] [Review on: feat(tests): EIP-8141 - System address as sender tests](https://github.com/ethereum/execution-specs/pull/4176#pullrequestreview-6372363007) - 2026-12-16
 * [Review] [Review on: feat(tests): delegation to a precompile or verifier holding code](https://github.com/ethereum/execution-specs/pull/4194#pullrequestreview-6372590875) - 2026-12-16
+* [Pull Request] [feat(spec-specs,test-types,tests): EIP-8141 - variable-length claims and a 40-byte SHAKE256 signature hash](https://github.com/ethereum/execution-specs/pull/4209) - 2026-12-17
+* [Pull Request] [feat(test-benchmark): benchmark the frame transaction base cost](https://github.com/ethereum/execution-specs/pull/4207) - 2026-12-17
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06
@@ -194,6 +196,9 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [Update EIP-8141: specify GASPRICE under the max_fee budget](https://github.com/ethereum/EIPs/commit/f1bcca1b56ee91fe115d2a8d8fd731fd6ca38bb3) - 2026-10-22
 * [Review] [Review on: Update EIP-7723: Allow SFI decisions on ACDT](https://github.com/ethereum/EIPs/pull/12570#pullrequestreview-5628326435) - 2026-10-23
 * [Pull Request] [Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/pull/12946) - 2026-12-16
+* [Pull Request] [Update EIP-8141: Take the signing hash with SHAKE256](https://github.com/ethereum/EIPs/pull/12954) - 2026-12-17
+* [Commit] [Update EIP-8141: Take the signing hash with SHAKE256](https://github.com/ethereum/EIPs/commit/c97a3d15c9bc08cfc01d02b2005c2e9b1f278895) - 2026-12-17
+* [Commit] [Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/commit/c15747283ca41de73e920cbf6bc04c9423d424b9) - 2026-12-17
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5462620440) - 2026-10-08
 

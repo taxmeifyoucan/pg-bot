@@ -46,6 +46,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [update to Nim 2.4.4 (#5328)](https://github.com/status-im/nimbus-eth1/commit/7b914be168147bde085669b1e404b9356a72418b) - 2026-12-14
 * [Pull Request] [update nim-libp2p to 2.5.2 and nimbus-eth2](https://github.com/status-im/nimbus-eth1/pull/5335) - 2026-12-16
 * [Commit] [update nim-libp2p to 2.5.2 and nimbus-eth2 (#5335)](https://github.com/status-im/nimbus-eth1/commit/acd7b226a399b088937acdb58bdd3ecab800f99e) - 2026-12-16
+* [Pull Request] [check for Nim 2.4.4](https://github.com/status-im/nimbus-eth1/pull/5347) - 2026-12-17
+* [Commit] [check for Nim 2.4.4 (#5347)](https://github.com/status-im/nimbus-eth1/commit/56e890eed3c2c80e618748d1ccdd835367e458ad) - 2026-12-17
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -193,6 +195,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [double the make all/build binaries GitHub Actions CI step speed](https://github.com/status-im/nimbus-eth2/pull/9632) - 2026-12-16
 * [Review] [Review on: Update verification for queued envelope](https://github.com/status-im/nimbus-eth2/pull/9594#pullrequestreview-6376744351) - 2026-12-16
 * [Pull Request] [rm envelope checks not in spec anymore](https://github.com/status-im/nimbus-eth2/pull/9635) - 2026-12-16
+* [Review] [Review on: Catch up on data column pruning after downtime](https://github.com/status-im/nimbus-eth2/pull/9404#pullrequestreview-6388763530) - 2026-12-17
+* [Pull Request] [initial Izar infrastructure](https://github.com/status-im/nimbus-eth2/pull/9642) - 2026-12-17
+* [Review] [Review on: Treat a repeat of an already stored envelope as success when routing it](https://github.com/status-im/nimbus-eth2/pull/9636#pullrequestreview-6386004042) - 2026-12-17
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

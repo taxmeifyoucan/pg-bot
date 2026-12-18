@@ -134,6 +134,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Update EIP-7495: Define hashing in terms of BYTES_PER_CHUNK](https://github.com/ethereum/EIPs/pull/12944) - 2026-12-16
 * [Review] [Review on: Update EIP-7495: Define hashing in terms of BYTES_PER_CHUNK](https://github.com/ethereum/EIPs/pull/12944#pullrequestreview-6381503071) - 2026-12-16
 * [Commit] [Update EIP-7495: Define hashing in terms of BYTES_PER_CHUNK](https://github.com/ethereum/EIPs/commit/03339b653f312e688e106058f2fbffacfde95839) - 2026-12-16
+* [Review] [Review on: Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12937#pullrequestreview-6387786516) - 2026-12-17
+* [Pull Request] [Update EIP-6493: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12977) - 2026-12-17
+* [Commit] [Update EIP-7495: Define Merkle proof paths](https://github.com/ethereum/EIPs/commit/3d83dcb0ebb33f33c2b5c5aabc63427cb421d98a) - 2026-12-17
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

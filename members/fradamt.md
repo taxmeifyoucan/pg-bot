@@ -15,6 +15,8 @@ Team: Consensus R&D (EF)
 * [Pull Request] [PQ-orbit spec](https://github.com/ethereum/consensus-specs/pull/5982) - 2026-12-10
 * [Review] [Review on: Pq orbit registration consolidations](https://github.com/ethereum/consensus-specs/pull/5989#pullrequestreview-6307829566) - 2026-12-11
 * [Pull Request] [PQ orbit: maxeb increase and mass consolidations](https://github.com/ethereum/consensus-specs/pull/6013) - 2026-12-16
+* [Review] [Review on: Fix sweep thresholds before upgrade consolidations](https://github.com/ethereum/consensus-specs/pull/6016#pullrequestreview-6388100356) - 2026-12-17
+* [Review] [Review on: Ignore upgrade consolidations from unactivated sources](https://github.com/ethereum/consensus-specs/pull/6017#pullrequestreview-6386856571) - 2026-12-17
 ## Q2 2026
 
 

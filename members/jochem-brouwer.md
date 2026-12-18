@@ -106,6 +106,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Add EIP: Precompiles for SLH-DSA Verification](https://github.com/ethereum/EIPs/pull/12812#pullrequestreview-6377062747) - 2026-12-16
 * [Review] [Review on: Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/pull/12943#pullrequestreview-6374542035) - 2026-12-16
 * [Review] [Review on: Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/pull/12941#pullrequestreview-6374025550) - 2026-12-16
+* [Review] [Review on: Update EIP-7851: allow SETSELFDELEGATE in initcode](https://github.com/ethereum/EIPs/pull/12947#pullrequestreview-6388885925) - 2026-12-17
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

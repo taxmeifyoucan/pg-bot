@@ -48,6 +48,7 @@ Team: [NethermindEth contributions](https://github.com/cbermudez97?org=Nethermin
 * [Review] [Review on: ci: run CI change guard through workflow_run instead of pull_request_target](https://github.com/NethermindEth/nethermind/pull/17000#pullrequestreview-6372163106) - 2026-12-16
 * [Commit] [ci: remove the in-repo GCP runner spawner (#16998)](https://github.com/NethermindEth/nethermind/commit/2a26e77fed1504e50bbb37c4789b4f107763c764) - 2026-12-16
 * [Commit] [ci: JSON-escape free-text inputs in broker runs-on labels (#16999)](https://github.com/NethermindEth/nethermind/commit/710ee02892b9fb32686d10b1815b1725595fc8b8) - 2026-12-16
+* [Commit] [ci: use the public Chiado checkpoint endpoint for sync tests (#17002)](https://github.com/NethermindEth/nethermind/commit/9dca80829611cd78b368d843a1a552d55db87b96) - 2026-12-17
 ## Q3 2026
 
 

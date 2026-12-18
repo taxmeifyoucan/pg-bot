@@ -101,6 +101,8 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Review] [Review on: Update EIP-8483: add consolidation target and sweep threshold fields](https://github.com/ethereum/EIPs/pull/12911#pullrequestreview-6314978196) - 2026-12-12
 * [Commit] [Update EIP-8483: note block access list items added by the dequeue](https://github.com/ethereum/EIPs/commit/c589aaac4f1efe01237401e7e0be517eda256ce3) - 2026-12-12
 * [Commit] [Update EIP-8483: charge a constant registration fee](https://github.com/ethereum/EIPs/commit/690092176c2329012c61a376280017e7900f2f82) - 2026-12-13
+* [Pull Request] [Add EIP: VOUCH Instruction for ecRecover](https://github.com/ethereum/EIPs/pull/12965) - 2026-12-17
+* [Review] [Review on: Add EIP: VOUCH Instruction for ecRecover](https://github.com/ethereum/EIPs/pull/12965#pullrequestreview-6400698221) - 2026-12-17
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

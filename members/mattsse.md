@@ -1014,6 +1014,11 @@ Team: Reth
 * [Commit] [fix(discv5): decode NODES records only on match (#29254)](https://github.com/paradigmxyz/reth/commit/95c7edb4029e0db0ece4d0585b631b48b04b14ec) - 2026-12-16
 * [Commit] [fix(discv5): review follow-ups and hardening (#29233)](https://github.com/paradigmxyz/reth/commit/07f0ff240551730b6ab212e25a3ce96b33ca0c68) - 2026-12-16
 * [Commit] [fix(net): cap Transactions broadcast item count (#29242)](https://github.com/paradigmxyz/reth/commit/6ab550699055d1112e01463726b609569817434f) - 2026-12-16
+* [Review] [Review on: perf(db): avoid copying presence checks](https://github.com/paradigmxyz/reth/pull/29283#pullrequestreview-6396293081) - 2026-12-17
+* [Review] [Review on: fix(engine): meter newPayload over the SSZ route](https://github.com/paradigmxyz/reth/pull/29272#pullrequestreview-6388092761) - 2026-12-17
+* [Review] [Review on: fix(storage): use simulated time for DST metrics](https://github.com/paradigmxyz/reth/pull/29273#pullrequestreview-6387640397) - 2026-12-17
+* [Review] [Review on: perf(db): query only the storage lock owner](https://github.com/paradigmxyz/reth/pull/29271#pullrequestreview-6387485021) - 2026-12-17
+* [Commit] [perf(discv5): skip NODES records of full requests (#29259)](https://github.com/paradigmxyz/reth/commit/c3ebd91c5af87467e29d9dd70c958a394c91500d) - 2026-12-17
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

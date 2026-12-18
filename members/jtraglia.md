@@ -180,6 +180,34 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Introduce specs for Izar](https://github.com/ethereum/consensus-specs/pull/6014#pullrequestreview-6381079805) - 2026-12-16
 * [Review] [Review on: Remove PQ registration test with an invalid validator pubkey](https://github.com/ethereum/consensus-specs/pull/6015#pullrequestreview-6378345288) - 2026-12-16
 * [Commit] [Introduce specs for Izar (#6014)](https://github.com/ethereum/consensus-specs/commit/16d41698f890079bacc7e7f8e3b37661b4c55e67) - 2026-12-16
+* [Pull Request] [Add tests for skipped BLS credential deposits in Heze](https://github.com/ethereum/consensus-specs/pull/6033) - 2026-12-17
+* [Pull Request] [Add PQ registration request edge case tests](https://github.com/ethereum/consensus-specs/pull/6034) - 2026-12-17
+* [Pull Request] [Generate collapsed diffs of modified items for Izar](https://github.com/ethereum/consensus-specs/pull/6036) - 2026-12-18
+* [Review] [Review on: Accept terminal execution genesis block](https://github.com/ethereum/consensus-specs/pull/5952#pullrequestreview-6399099231) - 2026-12-17
+* [Pull Request] [Add Heze fork tests with randomized and builder payment states](https://github.com/ethereum/consensus-specs/pull/6035) - 2026-12-17
+* [Pull Request] [Add Heze transition tests for cross-fork signature domains](https://github.com/ethereum/consensus-specs/pull/6032) - 2026-12-17
+* [Pull Request] [Add Heze gossip tests for PQ registration requests](https://github.com/ethereum/consensus-specs/pull/6031) - 2026-12-17
+* [Pull Request] [Add tests for paths that remove or keep PQ registrations](https://github.com/ethereum/consensus-specs/pull/6030) - 2026-12-17
+* [Pull Request] [Make Heze PQ registration tests check what they claim](https://github.com/ethereum/consensus-specs/pull/6029) - 2026-12-17
+* [Pull Request] [Add Heze parent payload tests for PQ request checks](https://github.com/ethereum/consensus-specs/pull/6028) - 2026-12-17
+* [Pull Request] [Add tests for PQ requests that depend on the same payload](https://github.com/ethereum/consensus-specs/pull/6027) - 2026-12-17
+* [Pull Request] [Keep trailing comments in spec definitions](https://github.com/ethereum/consensus-specs/pull/6026) - 2026-12-17
+* [Pull Request] [Move the sync reward weight to the source and head flags](https://github.com/ethereum/consensus-specs/pull/6024) - 2026-12-17
+* [Pull Request] [Rename `sweep_threshold` field to `max_effective_balance`](https://github.com/ethereum/consensus-specs/pull/6023) - 2026-12-17
+* [Review] [Review on: Lock balances of validators without an execution address in Izar](https://github.com/ethereum/consensus-specs/pull/6019#pullrequestreview-6392858328) - 2026-12-17
+* [Pull Request] [Derive legacy keys with `keccak256`](https://github.com/ethereum/consensus-specs/pull/6021) - 2026-12-17
+* [Pull Request] [Build the website only in the upstream repository](https://github.com/ethereum/consensus-specs/pull/6022) - 2026-12-17
+* [Review] [Review on: Ignore Izar builder exit requests that name a BLS key](https://github.com/ethereum/consensus-specs/pull/6020#pullrequestreview-6393332084) - 2026-12-17
+* [Review] [Review on: Document modified Heze gossip topics](https://github.com/ethereum/consensus-specs/pull/5999#pullrequestreview-6385122990) - 2026-12-17
+* [Commit] [Keep trailing comments in spec definitions (#6026)](https://github.com/ethereum/consensus-specs/commit/e9232542637a69c59e82b71d9977b624db656403) - 2026-12-17
+* [Commit] [Schedule Gloas for mainnet (#6010)](https://github.com/ethereum/consensus-specs/commit/2c9db45badf116acf6b96fb256cdeb47c04a9b1a) - 2026-12-17
+* [Commit] [Move the sync reward weight to the source and head flags (#6024)](https://github.com/ethereum/consensus-specs/commit/8c3e6bba5257f473dc971ccfbf540c459c528c0f) - 2026-12-17
+* [Commit] [Rename `sweep_threshold` field to `max_effective_balance` (#6023)](https://github.com/ethereum/consensus-specs/commit/af59b365874934b4758091a72db3c3c7ba3c38c7) - 2026-12-17
+* [Commit] [Fix sweep thresholds before upgrade consolidations (#6016)](https://github.com/ethereum/consensus-specs/commit/8101f2259086d85bfcdae515bca3139bbc375159) - 2026-12-17
+* [Commit] [Derive legacy keys with `keccak256` (#6021)](https://github.com/ethereum/consensus-specs/commit/df3fdce71266c5765127456f1ae0427447089067) - 2026-12-17
+* [Commit] [Build the website only in the upstream repository (#6022)](https://github.com/ethereum/consensus-specs/commit/e9d6b35b236f894cdce46f80861ae0964a325822) - 2026-12-17
+* [Commit] [Ignore upgrade consolidations from unactivated sources (#6017)](https://github.com/ethereum/consensus-specs/commit/f938d72cea7e1a3af4e7ec3a8616e2f26c8b9660) - 2026-12-17
+* [Commit] [Remove the EIP-8148 feature (#6018)](https://github.com/ethereum/consensus-specs/commit/ad9a56b6a0216e11e572d7c5caf0528ca2a0d96f) - 2026-12-17
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

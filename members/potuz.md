@@ -70,6 +70,11 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Commit] [Request unknown attestation blocks as soon as an attestation is verified (#17858)](https://github.com/OffchainLabs/prysm/commit/0ed4897cbce3d033bb01f83865fdad5340f87468) - 2026-12-08
 * [Commit] [Bump consensus-specs version to `v1.7.0-beta.5` (#17999)](https://github.com/OffchainLabs/prysm/commit/fd284e6f536a1d99f1fdc17119309698b9ad4ab5) - 2026-12-10
 * [Review] [Review on: Clamp zero-root checkpoints for the engine payload hashes](https://github.com/OffchainLabs/prysm/pull/17688#pullrequestreview-6361956844) - 2026-12-15
+* [Review] [Review on: Preserve stored Gloas envelopes during single-envelope replay](https://github.com/OffchainLabs/prysm/pull/18108#pullrequestreview-6399439933) - 2026-12-17
+* [Review] [Review on: gloas: attempting to fix restart stall](https://github.com/OffchainLabs/prysm/pull/17735#pullrequestreview-6391556383) - 2026-12-17
+* [Pull Request] [Reduce the block retention period at Gloas](https://github.com/OffchainLabs/prysm/pull/18055) - 2026-12-17
+* [Commit] [Skip proposer boost when dependent root lookup fails (#17953)](https://github.com/OffchainLabs/prysm/commit/f6b17445290748027c50089d663a3bd38b52e82d) - 2026-12-17
+* [Commit] [Reduce the block retention period at Gloas (#18055)](https://github.com/OffchainLabs/prysm/commit/dc2a2ffa62ee6955367018868ff38791e81429cf) - 2026-12-17
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20

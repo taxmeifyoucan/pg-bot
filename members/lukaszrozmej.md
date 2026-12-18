@@ -1573,6 +1573,33 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(merge): compute withdrawals while the transaction trie is running (#16947)](https://github.com/NethermindEth/nethermind/commit/33298fa30f678ff921fcbccfb98951c9552d9bb4) - 2026-12-16
 * [Commit] [perf(state): skip trie and cache work in read-only env scopes (#16847)](https://github.com/NethermindEth/nethermind/commit/8dca0293bb0927136f08945c460e184fb11c93ff) - 2026-12-16
 * [Commit] [perf(runner): raise the thread-pool worker minimum at startup (#17005)](https://github.com/NethermindEth/nethermind/commit/f054541e80b58d06bc14b71e08a5ddd7d1a09f73) - 2026-12-16
+* [Pull Request] [perf(prewarm): prefetch the next transaction's precondition cache entries](https://github.com/NethermindEth/nethermind/pull/17071) - 2026-12-18
+* [Pull Request] [perf(prewarm): leave transactions the seeding will take over to their mempool runs](https://github.com/NethermindEth/nethermind/pull/17056) - 2026-12-17
+* [Pull Request] [perf(flat): rebuild trie leaves from flat instead of storing them](https://github.com/NethermindEth/nethermind/pull/17068) - 2026-12-18
+* [Pull Request] [perf(validation): check transactions are well formed side by side](https://github.com/NethermindEth/nethermind/pull/17070) - 2026-12-18
+* [Pull Request] [perf(prewarm): hint the writes of a mempool run when it is taken over](https://github.com/NethermindEth/nethermind/pull/17069) - 2026-12-18
+* [Pull Request] [perf(flat): drop base blob ranges from the page cache off the persistence thread](https://github.com/NethermindEth/nethermind/pull/17063) - 2026-12-17
+* [Pull Request] [perf(flat): verify the state by rebuilding its tries from flat in key order](https://github.com/NethermindEth/nethermind/pull/17067) - 2026-12-18
+* [Review] [Review on: feat: add EIP-8483 post-quantum registration requests](https://github.com/NethermindEth/nethermind/pull/16667#pullrequestreview-6388566418) - 2026-12-17
+* [Pull Request] [fix(prewarm): stop a stale mempool transaction from blocking its sender's next runs](https://github.com/NethermindEth/nethermind/pull/17055) - 2026-12-17
+* [Pull Request] [perf(newpayload): leave a core free while senders are recovered](https://github.com/NethermindEth/nethermind/pull/17057) - 2026-12-17
+* [Pull Request] [fix(rpc): log reverted calls from unauthenticated callers at debug](https://github.com/NethermindEth/nethermind/pull/17061) - 2026-12-17
+* [Review] [Review on: fix(history): keep the discovered oldest block off disk](https://github.com/NethermindEth/nethermind/pull/17033#pullrequestreview-6388512800) - 2026-12-17
+* [Pull Request] [perf(prewarm): skip seeding positions block processing has started](https://github.com/NethermindEth/nethermind/pull/17060) - 2026-12-17
+* [Pull Request] [perf(prewarm): reuse one scope across a batch of refreshes](https://github.com/NethermindEth/nethermind/pull/17058) - 2026-12-17
+* [Pull Request] [perf(prewarm): start the refresh worker with the warm pass when mempool runs are taken over](https://github.com/NethermindEth/nethermind/pull/17059) - 2026-12-17
+* [Pull Request] [perf(db): flush the block-data write-ahead logs side by side before a state persist](https://github.com/NethermindEth/nethermind/pull/17062) - 2026-12-17
+* [Review] [Review on: fix(zkevm): trim unused guest formatting methods](https://github.com/NethermindEth/nethermind/pull/17030#pullrequestreview-6388538845) - 2026-12-17
+* [Pull Request] [fix(sync): fill a beacon header gap after an unclean shutdown](https://github.com/NethermindEth/nethermind/pull/16978) - 2026-12-17
+* [Review] [Review on: EIP-8141: remove the P256_VERIFIER protocol verifier](https://github.com/NethermindEth/nethermind/pull/17010#pullrequestreview-6388541141) - 2026-12-17
+* [Review] [Review on: fix: stabilize A_read_only_query_module_for_every_kind_reaches_no_engine_path](https://github.com/NethermindEth/nethermind/pull/17034#pullrequestreview-6388538923) - 2026-12-17
+* [Review] [Review on: fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020#pullrequestreview-6388541265) - 2026-12-17
+* [Review] [Review on: refactor(sync)!: merge the full and fast forward sync feeds and modes](https://github.com/NethermindEth/nethermind/pull/17039#pullrequestreview-6388539073) - 2026-12-17
+* [Commit] [fix(bal): keep blocks parallel when they remove pre-block storage (#17019)](https://github.com/NethermindEth/nethermind/commit/c7350e0adf0ae70aa17aa15256d73e2b5702a8a6) - 2026-12-17
+* [Commit] [perf(bal): take over valid mempool pre-warm runs in parallel BAL execution (#17004)](https://github.com/NethermindEth/nethermind/commit/b1e2ce07b079e2ada55e01c77e6042855d79630d) - 2026-12-17
+* [Commit] [fix(tracing): limit collection sizes in JavaScript tracer built-ins (#16996)](https://github.com/NethermindEth/nethermind/commit/99bd8d0414eadd54f08d63d7c7e2f47e45b9c5df) - 2026-12-17
+* [Commit] [fix(sync): fill a beacon header gap after an unclean shutdown (#16978)](https://github.com/NethermindEth/nethermind/commit/2ca131611104fe2383a3594c55f5275316c8eae8) - 2026-12-17
+* [Commit] [fix(discovery): refresh the remote ENR after a bond off the lookup path (#17021)](https://github.com/NethermindEth/nethermind/commit/a6d8c9113e440fe4e6a9a3b83e13ad88a9595bd9) - 2026-12-17
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

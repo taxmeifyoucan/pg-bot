@@ -32,6 +32,8 @@ Team: Consensus R&D (EF)
 * [Commit] [Update EIP-8450: Address post-merge review](https://github.com/ethereum/EIPs/commit/e51d38a636dddbc9d823dd3ba66357fb61e85db6) - 2026-11-05
 * [Commit] [Add EIP: Post-quantum-ready deposit contract](https://github.com/ethereum/EIPs/commit/3f9cc33cc3e4841f1f2a309387568750fd919af0) - 2026-12-11
 * [Pull Request] [Update EIP-8394: allow any leaf index for proof of possession](https://github.com/ethereum/EIPs/pull/12913) - 2026-12-11
+* [Pull Request] [Add EIP: Keccak-f[1600] Permutation Opcode](https://github.com/ethereum/EIPs/pull/12961) - 2026-12-17
+* [Review] [Review on: Update EIP-8394: Prevent Validator Deposit Front-Running](https://github.com/ethereum/EIPs/pull/12968#pullrequestreview-6401226324) - 2026-12-17
 ## Q3 2026
 
 

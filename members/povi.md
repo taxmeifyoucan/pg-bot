@@ -190,6 +190,8 @@ Team: Grandine
 * [Review] [Review on: Disable MDBX reclaimable page limit](https://github.com/grandinetech/grandine/pull/1153#pullrequestreview-6374633101) - 2026-12-16
 * [Pull Request] [Ignore full votes for pre-Gloas blocks](https://github.com/grandinetech/grandine/pull/1154) - 2026-12-16
 * [Commit] [Match the remote signing API for Gloas messages and report Web3Signer rejections](https://github.com/grandinetech/grandine/commit/9f3a7332faa7ce46bff3cc0f06b1677135e332b5) - 2026-12-16
+* [Review] [Review on: Pin ZisK toolchain for CI tests](https://github.com/grandinetech/grandine/pull/1156#pullrequestreview-6393028558) - 2026-12-17
+* [Commit] [Ignore full votes for pre-Gloas blocks. Their payload envelope never arrives,](https://github.com/grandinetech/grandine/commit/4dd49439ab25f431f83dc831e0076a3187ba2f0c) - 2026-12-17
 ## Q3 2026
 
 

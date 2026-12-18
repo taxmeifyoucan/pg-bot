@@ -180,6 +180,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [Update EIP-8141: name the zero scope APPROVE_SCOPE_NONE](https://github.com/ethereum/EIPs/pull/12909) - 2026-12-11
 * [Pull Request] [Update EIP-8141: approve only in VERIFY frames](https://github.com/ethereum/EIPs/pull/12907) - 2026-12-11
 * [Pull Request] [Update EIP-8141: apply EIP-6780 per frame](https://github.com/ethereum/EIPs/pull/12898) - 2026-12-10
+* [Review] [Review on: Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/pull/12946#pullrequestreview-6387399992) - 2026-12-17
+* [Pull Request] [Update EIP-8141: document replay through an address collision](https://github.com/ethereum/EIPs/pull/12951) - 2026-12-17
 [ethereum/evmone](https://github.com/ethereum/evmone)
 * [Pull Request] [Implement EIP-8037 transaction gas limit cap](https://github.com/ipsilon/evmone/pull/1744) - 2026-10-05
 * [Pull Request] [state: Revert a failed block-start system call](https://github.com/ipsilon/evmone/pull/1745) - 2026-10-05
@@ -457,6 +459,34 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [state: Add the Address type to the public API (#1923)](https://github.com/ipsilon/evmone/commit/e5eb0df89182f4bc86fcae9723e15f0c6bab21c4) - 2026-12-16
 * [Pull Request] [state: Compare addresses by words, as EVMC does](https://github.com/ipsilon/evmone/pull/1925) - 2026-12-16
 * [Commit] [state: Compare addresses by words, as EVMC does (#1925)](https://github.com/ipsilon/evmone/commit/d48a42a6985eb6d185a4c474fa9c2ad17dc716be) - 2026-12-16
+* [Pull Request] [evm: Add version() to the public API](https://github.com/ipsilon/evmone/pull/1938) - 2026-12-18
+* [Pull Request] [crypto: Multiply the modexp values of 5+ words in 4-word blocks](https://github.com/ipsilon/evmone/pull/1935) - 2026-12-17
+* [Review] [Review on: crypto: Multiply the modexp values of 5+ words in 4-word blocks](https://github.com/ipsilon/evmone/pull/1935#pullrequestreview-6402101067) - 2026-12-17
+* [Pull Request] [state: Use the Bytes32 and Hash types in the state code](https://github.com/ipsilon/evmone/pull/1936) - 2026-12-17
+* [Review] [Review on: state: Use the Bytes32 and Hash types in the state code](https://github.com/ipsilon/evmone/pull/1936#pullrequestreview-6401751515) - 2026-12-17
+* [Pull Request] [state: Load the CALL value once and compare it with zero as a number](https://github.com/ipsilon/evmone/pull/1937) - 2026-12-17
+* [Pull Request] [state: Deduplicate the address padding helper as pad_to_bytes32()](https://github.com/ipsilon/evmone/pull/1934) - 2026-12-17
+* [Review] [Review on: state: Deduplicate the address padding helper as pad_to_bytes32()](https://github.com/ipsilon/evmone/pull/1934#pullrequestreview-6397766188) - 2026-12-17
+* [Pull Request] [evmc: Delete byte_traits::length() to stop strlen() on byte arrays](https://github.com/ipsilon/evmone/pull/1933) - 2026-12-17
+* [Pull Request] [crypto: Always inline the 1- to 4-word modexp multiplication in Clang](https://github.com/ipsilon/evmone/pull/1931) - 2026-12-17
+* [Pull Request] [state: Take byte spans in keccak256() and the trie helpers](https://github.com/ipsilon/evmone/pull/1932) - 2026-12-17
+* [Pull Request] [state: Add the Bytes32 and Hash types to the public API](https://github.com/ipsilon/evmone/pull/1929) - 2026-12-17
+* [Pull Request] [crypto: Unroll the RIPEMD-160 lines with a new unroll<N>() helper](https://github.com/ipsilon/evmone/pull/1928) - 2026-12-17
+* [Pull Request] [state: Check the precompile address range by words](https://github.com/ipsilon/evmone/pull/1927) - 2026-12-17
+* [Pull Request] [Use C++23 std::to_underlying()](https://github.com/ipsilon/evmone/pull/1926) - 2026-12-17
+* [Issue] [state: The hashes of storage keys and addresses collide for small and chosen values](https://github.com/ipsilon/evmone/issues/1930) - 2026-12-17
+* [Commit] [state: Use the Bytes32 and Hash types in the state code (#1936)](https://github.com/ipsilon/evmone/commit/0ea08b8f98faa6048af6b966208a40a4e52232c6) - 2026-12-17
+* [Commit] [state: Load the CALL value once and compare it with zero as a number (#1937)](https://github.com/ipsilon/evmone/commit/a6b34640b86a892757cc0e1403910be35b8339d6) - 2026-12-17
+* [Commit] [state: Deduplicate the address padding helper as pad_to_bytes32() (#1934)](https://github.com/ipsilon/evmone/commit/296614964185ce5d515d4270e61c273c16b954d1) - 2026-12-17
+* [Commit] [evmc: Delete byte_traits::length() to stop strlen() on byte arrays (#1933)](https://github.com/ipsilon/evmone/commit/9b769e2bf98dd6286bb21f41481f1339f50dd1e6) - 2026-12-17
+* [Commit] [crypto: Always inline the 1- to 4-word modexp multiplication in Clang (#1931)](https://github.com/ipsilon/evmone/commit/c4a3ca8f6a9e24623e501b7702be56f14d839bda) - 2026-12-17
+* [Commit] [state: Take byte spans in keccak256() and the trie helpers (#1932)](https://github.com/ipsilon/evmone/commit/5d6b6d25eb6b0c0b6906fee378885d06583f04d6) - 2026-12-17
+* [Commit] [state: Add the Bytes32 and Hash types to the public API (#1929)](https://github.com/ipsilon/evmone/commit/93c491b0e68ab8fcc8812e6109e4258d0af175f0) - 2026-12-17
+* [Commit] [crypto: Unroll the modexp multiplication of 1 to 4 words (#1922)](https://github.com/ipsilon/evmone/commit/ae0672ef77ab38582541dda7cbb6ba9ec5c9b3fd) - 2026-12-17
+* [Commit] [state: Use the Address type in the state code (#1924)](https://github.com/ipsilon/evmone/commit/12f590456fddea0d073cf1da739b2e1ba92cf3d2) - 2026-12-17
+* [Commit] [crypto: Unroll the RIPEMD-160 lines with a new unroll<N>() helper (#1928)](https://github.com/ipsilon/evmone/commit/ac70edae0326ef23a274a54bebbe6b91ec5c7186) - 2026-12-17
+* [Commit] [state: Check the precompile address range by words (#1927)](https://github.com/ipsilon/evmone/commit/171aaf71a02e2a80fa0402de2c9313aa2c80bcf6) - 2026-12-17
+* [Commit] [Use C++23 std::to_underlying() (#1926)](https://github.com/ipsilon/evmone/commit/c5acbcc30effa7bb83a8ffbb5a9fdb5e820d289b) - 2026-12-17
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -516,6 +546,7 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Review] [Review on: feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction](https://github.com/ethereum/execution-specs/pull/4166#pullrequestreview-6349943660) - 2026-12-15
 * [Commit] [fix(test-benchmark): merge KECCAK256 benchmarks and hash whole blocks (#4174)](https://github.com/ethereum/execution-specs/commit/7577049e27dc1fb9bd1ea645e5df1cb584c72a50) - 2026-12-15
 * [Commit] [feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction (#4166)](https://github.com/ethereum/execution-specs/commit/0d08aba26f67e851c38615cc081c637dee8cca71) - 2026-12-16
+* [Pull Request] [fix(test-benchmark): drop zero-value ether transfers to precompiles](https://github.com/ethereum/execution-specs/pull/4212) - 2026-12-17
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

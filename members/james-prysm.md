@@ -151,6 +151,17 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Commit] [Stop serving by-range requests once the request context is done (#18074)](https://github.com/OffchainLabs/prysm/commit/475cb06e736cc1eb343a95f63a5cb85ad7d9a8ad) - 2026-12-16
 * [Commit] [Build the DataColumnSidecarsByRoot response validators once per request (#18073)](https://github.com/OffchainLabs/prysm/commit/17574501f85aa0295ca0183b48d7223999f591c6) - 2026-12-16
 * [Commit] [loosening validation restrictions to match other clients (#18078)](https://github.com/OffchainLabs/prysm/commit/3f28586bb2b3dc01175880d728e6b191487fd17d) - 2026-12-16
+
+* [Review] [Review on: Fix misc gossip issues: clock disparity for proposer preferences & data column sidecar for bad block](https://github.com/OffchainLabs/prysm/pull/18083#pullrequestreview-6401746000) - 2026-12-17
+* [Pull Request] [Gloas initial sync now checks the parent execution payload envelope for batch](https://github.com/OffchainLabs/prysm/pull/18109) - 2026-12-17
+* [Review] [Review on: Drop Gloas payload-present votes for unknown payloads in fork choice](https://github.com/OffchainLabs/prysm/pull/17481#pullrequestreview-6401350092) - 2026-12-17
+* [Review] [Review on: Check fork choice, not the DB, for processed blocks in initial sync](https://github.com/OffchainLabs/prysm/pull/17926#pullrequestreview-6399816573) - 2026-12-17
+* [Pull Request] [Preserve stored Gloas envelopes during single-envelope replay](https://github.com/OffchainLabs/prysm/pull/18108) - 2026-12-17
+* [Review] [Review on: Preserve stored Gloas envelopes during single-envelope replay](https://github.com/OffchainLabs/prysm/pull/18108#pullrequestreview-6399734465) - 2026-12-17
+* [Review] [Review on: Schedule the Gloas fork on mainnet](https://github.com/OffchainLabs/prysm/pull/18084#pullrequestreview-6396910374) - 2026-12-17
+* [Commit] [gloas: attempting to fix restart stall (#17735)](https://github.com/OffchainLabs/prysm/commit/4f54093550f0d3eca82391f4d885d9fa1fb28c44) - 2026-12-17
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Review] [Review on: Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010#pullrequestreview-6395879825) - 2026-12-17
 ## Q3 2026
 
 

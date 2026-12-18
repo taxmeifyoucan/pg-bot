@@ -196,6 +196,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Reject non-secp256k1 p2p keys when a discovery node id is needed](https://github.com/Consensys-Incorporated/teku/pull/11990#pullrequestreview-6362716756) - 2026-12-16
 * [Pull Request] [Trim changelog after the 26.12.0 release](https://github.com/Consensys-Incorporated/teku/pull/11989) - 2026-12-16
 * [Commit] [Trim changelog after the 26.12.0 release (#11989)](https://github.com/Consensys-Incorporated/teku/commit/e590d9e45f3c62a57d2b200d0f999bd940283742) - 2026-12-16
+* [Pull Request] [Add REVIEW.md to guide Claude Code Review](https://github.com/Consensys-Incorporated/teku/pull/12034) - 2026-12-18
+* [Review] [Review on: Schedule Gloas fork on mainnet at epoch 505600](https://github.com/Consensys-Incorporated/teku/pull/11993#pullrequestreview-6403945884) - 2026-12-18
+* [Pull Request] [Check aggregation bits size before deferring attestations](https://github.com/Consensys-Incorporated/teku/pull/12033) - 2026-12-18
+* [Review] [Review on: Capture test timings on master runs only](https://github.com/Consensys-Incorporated/teku/pull/12013#pullrequestreview-6396342518) - 2026-12-17
+* [Issue] [gossipsub_slow_peer_events_total is not exported by default](https://github.com/Consensys-Incorporated/teku/issues/12028) - 2026-12-17
+* [Commit] [Check aggregation bits size before deferring attestations (#12033)](https://github.com/Consensys-Incorporated/teku/commit/fef883253d00a22e2beb3d652fb93c07a998ad0a) - 2026-12-18
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -254,6 +260,13 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Drop empty IP colocation entries from gossip scoring](https://github.com/libp2p/jvm-libp2p/pull/577#pullrequestreview-6339899724) - 2026-12-14
 * [Issue] [Gossip stops sending to a QUIC peer that closes our outbound stream with STOP_SENDING and FIN](https://github.com/libp2p/jvm-libp2p/issues/578) - 2026-12-17
 * [Issue] [Gossip silently drops messages to a QUIC peer that sent STOP_SENDING on our outbound stream](https://github.com/libp2p/jvm-libp2p/issues/579) - 2026-12-17
+* [Pull Request] [Refuse outbound gossip streams Gossip didn't open itself](https://github.com/libp2p/jvm-libp2p/pull/583) - 2026-12-18
+* [Pull Request] [Simplify how gossip tracks its outbound stream](https://github.com/libp2p/jvm-libp2p/pull/582) - 2026-12-18
+* [Pull Request] [Close the outbound pubsub stream when a write to it fails](https://github.com/libp2p/jvm-libp2p/pull/580) - 2026-12-17
+* [Issue] [Close a gossip stream whose outbound pump stays blocked](https://github.com/libp2p/jvm-libp2p/issues/581) - 2026-12-17
+* [Commit] [Simplify how gossip tracks its outbound stream (#582)](https://github.com/libp2p/jvm-libp2p/commit/9a2a16d65a7b0cb8615d20f5c77d4d5ad053542f) - 2026-12-18
+* [Commit] [Close the outbound pubsub stream when a write to it fails (#580)](https://github.com/libp2p/jvm-libp2p/commit/928dfd0bc162af3bb0d60e342569ae50a0103858) - 2026-12-17
+* [Commit] [Reopen the gossip stream after the router drops it, with a backoff (#572)](https://github.com/libp2p/jvm-libp2p/commit/b60e987e9243f6b53bee90755a0c4b8df7cdc307) - 2026-12-17
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

@@ -1803,6 +1803,32 @@ Team: Erigon
 * [Review] [Review on: cl/phase1/network/services: claim aggregates, exits and BLS changes](https://github.com/erigontech/erigon/pull/27887#pullrequestreview-6371323574) - 2026-12-16
 * [Review] [Review on: cl/phase1/network/services: check a seen aggregator before epoch checks](https://github.com/erigontech/erigon/pull/27899#pullrequestreview-6371335141) - 2026-12-16
 * [Issue] [_simulate streaming](https://github.com/erigontech/erigon/issues/27970) - 2026-12-17
+* [Review] [Review on: execution/commitment/v2/branchcache: size the tail once instead of growing it](https://github.com/erigontech/erigon/pull/28011#pullrequestreview-6403224896) - 2026-12-18
+* [Review] [Review on: execution/builder: retry transactions after nonce gaps or overestimated costs](https://github.com/erigontech/erigon/pull/27871#pullrequestreview-6403743095) - 2026-12-18
+* [Review] [Review on: db/state, db/integrity: seg integrity check AccessorSalt](https://github.com/erigontech/erigon/pull/27962#pullrequestreview-6387322361) - 2026-12-17
+* [Review] [Review on: cmd/bumper: keep selector cursor visible after terminal resize](https://github.com/erigontech/erigon/pull/27844#pullrequestreview-6404211779) - 2026-12-18
+* [Review] [Review on: rpc: resolve the earliest tag to the lowest available block](https://github.com/erigontech/erigon/pull/27517#pullrequestreview-6403853501) - 2026-12-18
+* [Review] [Review on: rpc/jsonrpc: add eth_getAccountInfo and eth_getAccount](https://github.com/erigontech/erigon/pull/27877#pullrequestreview-6404156251) - 2026-12-18
+* [Review] [Review on: txpool: reject sentry events and messages with incomplete peer IDs](https://github.com/erigontech/erigon/pull/27980#pullrequestreview-6404112355) - 2026-12-18
+* [Review] [Review on: execution/state, cl: fix four tests that fail at random on slow runners](https://github.com/erigontech/erigon/pull/28004#pullrequestreview-6403893162) - 2026-12-18
+* [Review] [Review on: cl: expose payload selection reasons and blinded block submission results](https://github.com/erigontech/erigon/pull/27976#pullrequestreview-6404099134) - 2026-12-18
+* [Review] [Review on: cmd/capcli: take the datadir lock before opening local databases](https://github.com/erigontech/erigon/pull/27990#pullrequestreview-6404035449) - 2026-12-18
+* [Review] [Review on: rpc/jsonrpc: take txn hashes for eth_getLogs from the block txn hashes cache](https://github.com/erigontech/erigon/pull/27926#pullrequestreview-6403860604) - 2026-12-18
+* [Review] [Review on: cl: use merkle_tree.GetDepth directly](https://github.com/erigontech/erigon/pull/28019#pullrequestreview-6403542506) - 2026-12-18
+* [Review] [Review on: execution/commitment/trie: use Hash and one RLP test constructor](https://github.com/erigontech/erigon/pull/28018#pullrequestreview-6403550990) - 2026-12-18
+* [Review] [Review on: db/snapshotsync: keep indexes of a same-range survivor on reclaim](https://github.com/erigontech/erigon/pull/27863#pullrequestreview-6403447832) - 2026-12-18
+* [Review] [Review on: execution/state, rpc/jsonrpc: keep the read-set maps across eth_createAccessList runs](https://github.com/erigontech/erigon/pull/27874#pullrequestreview-6403832859) - 2026-12-18
+* [Review] [Review on: node/app: keep one domain per name and handle empty names](https://github.com/erigontech/erigon/pull/28017#pullrequestreview-6403554542) - 2026-12-18
+* [Review] [Review on: execution/protocol/rules/aura: remove unused defaultCaller](https://github.com/erigontech/erigon/pull/28020#pullrequestreview-6403730747) - 2026-12-18
+* [Review] [Review on: node/app: run domain tests](https://github.com/erigontech/erigon/pull/27857#pullrequestreview-6403436022) - 2026-12-18
+* [Review] [Review on: db/snapshotsync/freezeblocks: read genesis from the db without snapshots](https://github.com/erigontech/erigon/pull/27913#pullrequestreview-6403176823) - 2026-12-18
+* [Pull Request] [execution/execmodule: use a state cache while startup batches execute](https://github.com/erigontech/erigon/pull/27993) - 2026-12-17
+* [Review] [Review on: db/kv/remotedb: simplify stream shutdown](https://github.com/erigontech/erigon/pull/28016#pullrequestreview-6403765208) - 2026-12-18
+* [Review] [Review on: cl/phase1/forkchoice: reuse the cached shuffle for checkpoint states](https://github.com/erigontech/erigon/pull/27559#pullrequestreview-6403758273) - 2026-12-18
+* [Review] [Review on: [r3.8] docs/site: fix Dependabot npm alerts (css-what, semver)](https://github.com/erigontech/erigon/pull/27989#pullrequestreview-6403188002) - 2026-12-18
+* [Commit] [go.mod: bump uint256 to 0bd188c (#27931)](https://github.com/erigontech/erigon/commit/173941de7bd65e233b6282d93a898f4e3f692ec0) - 2026-12-18
+* [Commit] [execution/state: check a partial code read against a removed account (#27881)](https://github.com/erigontech/erigon/commit/909b8de4dd68412adeaa70b4d7855f98343784a3) - 2026-12-17
+* [Commit] [docs: remove ChangeLog.md (#27826)](https://github.com/erigontech/erigon/commit/990704263b05830f97fc048b2213503b5efb38b8) - 2026-12-17
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

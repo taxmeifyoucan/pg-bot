@@ -163,6 +163,20 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix(forkchoice): withhold proposer boost on a missing dependent root for native fork choice](https://github.com/ChainSafe/lodestar/pull/11201) - 2026-12-16
 * [Review] [Review on: fix: validate `parent_root` filter of block headers](https://github.com/ChainSafe/lodestar/pull/10982#pullrequestreview-6372721998) - 2026-12-16
 * [Commit] [fix(forkchoice): pass attester slashing data to native fork choice as bigint (#11171)](https://github.com/ChainSafe/lodestar/commit/11e742a50b8357cd98aaac2d8e88cf19d2ee3a35) - 2026-12-16
+* [Pull Request] [fix(forkchoice): catch fast confirmation subscriber errors in native fork choice](https://github.com/ChainSafe/lodestar/pull/11225) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): catch fast confirmation subscriber errors in native fork choice](https://github.com/ChainSafe/lodestar/pull/11225#pullrequestreview-6392385366) - 2026-12-17
+* [Pull Request] [docs(forkchoice): correct what native getProposerHead does to the fork choice clock](https://github.com/ChainSafe/lodestar/pull/11229) - 2026-12-17
+* [Pull Request] [fix(forkchoice): reject a CONFIRMATION_BYZANTINE_THRESHOLD above 100](https://github.com/ChainSafe/lodestar/pull/11230) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): reject an invalid `CONFIRMATION_BYZANTINE_THRESHOLD` in native fork choice](https://github.com/ChainSafe/lodestar/pull/11203#pullrequestreview-6392953968) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): verdicts on the payload a Gloas root builds on](https://github.com/ChainSafe/lodestar/pull/11172#pullrequestreview-6391439261) - 2026-12-17
+* [Commit] [fix(forkchoice): reset native FCR confirmed root on pause and failed head update (#11178)](https://github.com/ChainSafe/lodestar/commit/e4ff322d2856136e97da8755f478956374b07f8e) - 2026-12-17
+* [Commit] [fix(forkchoice): list the finalized block losing Gloas payload variant in native fork choice (#11174)](https://github.com/ChainSafe/lodestar/commit/e0d3eaade659b634939ef722b4d00e57a022388c) - 2026-12-17
+* [Commit] [docs(forkchoice): correct what native getProposerHead does to the fork choice clock (#11229)](https://github.com/ChainSafe/lodestar/commit/f56e53a2ac05de2612f8f650f6c8833dfeceb425) - 2026-12-17
+* [Commit] [fix(forkchoice): reject a CONFIRMATION_BYZANTINE_THRESHOLD above 100 (#11230)](https://github.com/ChainSafe/lodestar/commit/e20296827e0d93f87ff415bf77a20018379baee0) - 2026-12-17
+* [Commit] [fix(forkchoice): reject an invalid `CONFIRMATION_BYZANTINE_THRESHOLD` in native fork choice (#11203)](https://github.com/ChainSafe/lodestar/commit/54dbeec8f0492920b9668ea2d5b870961dd9fff2) - 2026-12-17
+* [Commit] [fix(forkchoice): verdicts on the payload a Gloas root builds on (#11172)](https://github.com/ChainSafe/lodestar/commit/39f229e16de03376de4a25a05e08fdcbb22b464b) - 2026-12-17
+* [Commit] [fix(forkchoice): withhold proposer boost on a missing dependent root for native fork choice (#11201)](https://github.com/ChainSafe/lodestar/commit/7be32f69ca51f497af612c936f98f1a886a169a9) - 2026-12-17
+* [Commit] [fix(forkchoice): take `importedTimely` from the store clock of native forkchoice (#11202)](https://github.com/ChainSafe/lodestar/commit/bf541849d4fab833e963cce1be13d605c1413069) - 2026-12-17
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

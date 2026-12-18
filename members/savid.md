@@ -79,6 +79,20 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [output/xatu: add an optional per-attempt timeout and jitter retry backoff](https://github.com/ethpandaops/xatu/pull/1178) - 2026-12-17
 * [Pull Request] [sentry: send a head event when the node returns to an earlier head](https://github.com/ethpandaops/xatu/pull/1175) - 2026-12-17
 * [Pull Request] [clickhouse: keep head observation history](https://github.com/ethpandaops/xatu/pull/1174) - 2026-12-17
+* [Pull Request] [docs(sentry): restart a network's head collectors one at a time](https://github.com/ethpandaops/xatu/pull/1185) - 2026-12-17
+* [Pull Request] [docs(sentry): put the head output's shippingMethod beside type, not under config](https://github.com/ethpandaops/xatu/pull/1182) - 2026-12-17
+* [Pull Request] [sentry: collect execution blocks at chain head as EXECUTION_HEAD_* events](https://github.com/ethpandaops/xatu/pull/1180) - 2026-12-17
+* [Review] [Review on: sentry: collect execution blocks at chain head as EXECUTION_HEAD_* events](https://github.com/ethpandaops/xatu/pull/1180#pullrequestreview-6389240323) - 2026-12-17
+* [Pull Request] [cannon: reject execution ranges whose logs or transfers are not their blocks' own](https://github.com/ethpandaops/xatu/pull/1181) - 2026-12-17
+* [Pull Request] [clickhouse: add head_execution tables and events for execution blocks at chain head](https://github.com/ethpandaops/xatu/pull/1179) - 2026-12-17
+* [Review] [Review on: clickhouse: one fork choice summary row per dump, live and backfilled from Forky](https://github.com/ethpandaops/xatu/pull/1176#pullrequestreview-6385094707) - 2026-12-17
+* [Commit] [docs(sentry): restart a network's head collectors one at a time (#1185)](https://github.com/ethpandaops/xatu/commit/892b53a99bc0d50735196ae9bb48ba1fa94b67c1) - 2026-12-17
+* [Commit] [docs(sentry): put the head output's shippingMethod beside type, not under config (#1182)](https://github.com/ethpandaops/xatu/commit/89b4fb0c8ea6dc6188f30b0534afea31f484916b) - 2026-12-17
+* [Commit] [cannon: reject execution ranges whose logs or transfers are not their blocks' own (#1181)](https://github.com/ethpandaops/xatu/commit/f4086e4fd765dce425a3c1c1bae367b99e0249d4) - 2026-12-17
+* [Commit] [sentry: collect execution blocks at chain head as EXECUTION_HEAD_* events (#1180)](https://github.com/ethpandaops/xatu/commit/635c4d2cbc373f75d889a6114fe0d87361296eb0) - 2026-12-17
+* [Commit] [clickhouse: add head_execution tables and events for execution blocks at chain head (#1179)](https://github.com/ethpandaops/xatu/commit/c23da49670a7321ee693d2b818260afef6deab05) - 2026-12-17
+* [Commit] [clickhouse: one fork choice summary row per dump, live and backfilled from Forky (#1176)](https://github.com/ethpandaops/xatu/commit/4b1a8b3fc71fe2f2c37e882b2b32e36bd5f83b29) - 2026-12-17
+* [Commit] [cannon: pick up finality within 3 s instead of once per epoch (#1173)](https://github.com/ethpandaops/xatu/commit/b56ff200f58d676af609f6133785ef3e5e27d129) - 2026-12-17
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08
@@ -125,6 +139,46 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(slots): mark each slot's deadlines for its own fork, with the Gloas payload due at 6s (#602)](https://github.com/ethpandaops/lab/commit/0f06ef12f111754b4ca433b28f9eedd9791540a3) - 2026-12-16
 * [Commit] [fix(gloas): mark only the canonical root, and show failed outcome reads as unavailable (#603)](https://github.com/ethpandaops/lab/commit/792137884854eb762fef2ac97223209033b604fe) - 2026-12-16
 * [Commit] [feat(gloas): compare slot outcomes, arrival times and GossipSub traffic (#601)](https://github.com/ethpandaops/lab/commit/3f478dd5536fda52e1962f509db352f0a43a9630) - 2026-12-16
+* [Pull Request] [feat(bridges): chain chips that each toggle, Base and Robinhood Chain logos, Protocols sidebar group](https://github.com/ethpandaops/lab/pull/620) - 2026-12-18
+* [Review] [Review on: feat(bridges): chain chips that each toggle, Base and Robinhood Chain logos, Protocols sidebar group](https://github.com/ethpandaops/lab/pull/620#pullrequestreview-6403314801) - 2026-12-18
+* [Pull Request] [feat(entities): organisation labels and Group by operator](https://github.com/ethpandaops/lab/pull/614) - 2026-12-17
+* [Review] [Review on: feat(entities): organisation labels and Group by operator](https://github.com/ethpandaops/lab/pull/614#pullrequestreview-6388764515) - 2026-12-17
+* [Pull Request] [fix(entities): sum split performance rows, and say from when history has figures](https://github.com/ethpandaops/lab/pull/619) - 2026-12-17
+* [Pull Request] [feat(staking): one Staking page with a tab per protocol, under a Staking & Bridges sidebar group](https://github.com/ethpandaops/lab/pull/618) - 2026-12-17
+* [Review] [Review on: feat(staking): one Staking page with a tab per protocol, under a Staking & Bridges sidebar group](https://github.com/ethpandaops/lab/pull/618#pullrequestreview-6392604155) - 2026-12-17
+* [Pull Request] [feat(bridges): one Bridges page with Overview, Withdrawals, Proofs and Changes tabs](https://github.com/ethpandaops/lab/pull/616) - 2026-12-17
+* [Review] [Review on: feat(bridges): one Bridges page with Overview, Withdrawals, Proofs and Changes tabs](https://github.com/ethpandaops/lab/pull/616#pullrequestreview-6392511647) - 2026-12-17
+* [Pull Request] [chore(consensus): remove the finality tile and epoch finality section](https://github.com/ethpandaops/lab/pull/617) - 2026-12-17
+* [Pull Request] [fix(bridges): indexing states, whole-day rollup gates and upgrade counts](https://github.com/ethpandaops/lab/pull/615) - 2026-12-17
+* [Review] [Review on: fix(bridges): indexing states, whole-day rollup gates and upgrade counts](https://github.com/ethpandaops/lab/pull/615#pullrequestreview-6390918135) - 2026-12-17
+* [Pull Request] [feat(bridges): Overview, Withdrawals, Proofs and Changes pages with a chain filter](https://github.com/ethpandaops/lab/pull/609) - 2026-12-17
+* [Review] [Review on: feat(bridges): Overview, Withdrawals, Proofs and Changes pages with a chain filter](https://github.com/ethpandaops/lab/pull/609#pullrequestreview-6387371502) - 2026-12-17
+* [Pull Request] [feat(staking): liquid staking overview, a page per protocol, and restaking](https://github.com/ethpandaops/lab/pull/607) - 2026-12-17
+* [Review] [Review on: feat(staking): liquid staking overview, a page per protocol, and restaking](https://github.com/ethpandaops/lab/pull/607#pullrequestreview-6388061346) - 2026-12-17
+* [Pull Request] [feat(bridges): Overview, Withdrawals and Proofs pages with a chain filter](https://github.com/ethpandaops/lab/pull/610) - 2026-12-17
+* [Review] [Review on: feat(bridges): Overview, Withdrawals and Proofs pages with a chain filter](https://github.com/ethpandaops/lab/pull/610#pullrequestreview-6387296509) - 2026-12-17
+* [Pull Request] [feat(slots): fork choice at a reorg in the orphaned block alert](https://github.com/ethpandaops/lab/pull/613) - 2026-12-17
+* [Review] [Review on: feat(slots): fork choice at a reorg in the orphaned block alert](https://github.com/ethpandaops/lab/pull/613#pullrequestreview-6388162550) - 2026-12-17
+* [Pull Request] [fix(validators,consensus): follow-ups to the execution requests and finality pages](https://github.com/ethpandaops/lab/pull/611) - 2026-12-17
+* [Pull Request] [feat(consensus): finality on epoch detail and Consensus Overview](https://github.com/ethpandaops/lab/pull/608) - 2026-12-17
+* [Review] [Review on: feat(consensus): finality on epoch detail and Consensus Overview](https://github.com/ethpandaops/lab/pull/608#pullrequestreview-6387362695) - 2026-12-17
+* [Pull Request] [feat(validators): execution requests page, and rejected requests in the inspector](https://github.com/ethpandaops/lab/pull/606) - 2026-12-17
+* [Review] [Review on: feat(validators): execution requests page, and rejected requests in the inspector](https://github.com/ethpandaops/lab/pull/606#pullrequestreview-6387361710) - 2026-12-17
+* [Pull Request] [feat(validators): chart the partial withdrawal queue beside entry and exit](https://github.com/ethpandaops/lab/pull/605) - 2026-12-17
+* [Commit] [feat(bridges): chain chips that each toggle, Base and Robinhood Chain logos, Protocols sidebar group (#620)](https://github.com/ethpandaops/lab/commit/bd922cf91726c81712f8a56ab4c6afd98c882e6b) - 2026-12-18
+* [Commit] [feat(entities): organisation labels and Group by operator (#614)](https://github.com/ethpandaops/lab/commit/f5d3120e92951338737bcd0522099b674fe37196) - 2026-12-17
+* [Commit] [feat(staking): one Staking page with a tab per protocol, under a Staking & Bridges sidebar group (#618)](https://github.com/ethpandaops/lab/commit/6fb48c5f6051469a8196b7072c23582bc0c64ee9) - 2026-12-17
+* [Commit] [feat(bridges): one Bridges page with Overview, Withdrawals, Proofs and Changes tabs (#616)](https://github.com/ethpandaops/lab/commit/02d5d2430b6fa9d8f617ea191fb550b97bbb3a7d) - 2026-12-17
+* [Commit] [chore(consensus): remove the finality tile and the epoch finality section (#617)](https://github.com/ethpandaops/lab/commit/e681b2815c5e1ae9a360559d210e1ac10a1bf994) - 2026-12-17
+* [Commit] [fix(bridges): indexing states, whole-day rollup gates and upgrade counts (#615)](https://github.com/ethpandaops/lab/commit/4293db479f4ffbdf2bdadec7d8dbdc45c1c728e8) - 2026-12-17
+* [Commit] [feat(bridges): Overview, Withdrawals, Proofs and Changes pages with a chain filter (#609)](https://github.com/ethpandaops/lab/commit/014f8e45f7c822fed2179e524e1b05d7e627c0a6) - 2026-12-17
+* [Commit] [feat(staking): liquid staking overview, a page per protocol, and restaking (#607)](https://github.com/ethpandaops/lab/commit/99f09a286cb9994da3085a9dc011ba4df8e6414b) - 2026-12-17
+* [Commit] [feat(bridges): Overview, Withdrawals and Proofs pages with a chain filter (#610)](https://github.com/ethpandaops/lab/commit/8ac039b2b44bd50aa8b0956e9a565387165d7ccc) - 2026-12-17
+* [Commit] [feat(slots): fork choice at a reorg in the orphaned block alert (#613)](https://github.com/ethpandaops/lab/commit/75ba530fbfa1924b15742776be72689ab076453e) - 2026-12-17
+* [Commit] [fix(validators,consensus): follow-ups to the execution requests and finality pages (#611)](https://github.com/ethpandaops/lab/commit/d3ef1d5a655f689670827b70056aca2bc7e7a4d5) - 2026-12-17
+* [Commit] [feat(consensus): finality on epoch detail and Consensus Overview (#608)](https://github.com/ethpandaops/lab/commit/53e19ec4e6ee4077df0efc8ddd63598b313c7418) - 2026-12-17
+* [Commit] [feat(validators): execution requests page, and rejected requests in the inspector (#606)](https://github.com/ethpandaops/lab/commit/e6a8e0f6218822a6afad47ba1a920da520a9e2a1) - 2026-12-17
+* [Commit] [feat(validators): chart the partial withdrawal queue beside entry and exit (#605)](https://github.com/ethpandaops/lab/commit/9118770022db30ef0622bbe86e5980c85bd03f6f) - 2026-12-17
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

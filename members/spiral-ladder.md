@@ -216,6 +216,22 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Pull Request] [fix: record single-thread BLS time in single-thread metrics](https://github.com/ChainSafe/lodestar/pull/11199) - 2026-12-16
 * [Review] [Review on: fix(forkchoice): verdicts on the payload a Gloas root builds on](https://github.com/ChainSafe/lodestar/pull/11172#pullrequestreview-6372683938) - 2026-12-16
 * [Commit] [fix: record single-thread BLS time in single-thread metrics (#11199)](https://github.com/ChainSafe/lodestar/commit/1000fef4754878353d445ac5763421a797bc4862) - 2026-12-16
+* [Review] [Review on: fix: avoid looking up slot -1 when persisting the genesis checkpoint](https://github.com/ChainSafe/lodestar/pull/11237#pullrequestreview-6403664080) - 2026-12-18
+* [Review] [Review on: ci: run the nightly mixed client interop through gloas](https://github.com/ChainSafe/lodestar/pull/11232#pullrequestreview-6404291985) - 2026-12-18
+* [Pull Request] [ci: check arm64 native bindings for unguarded crypto extensions](https://github.com/ChainSafe/lodestar/pull/11240) - 2026-12-18
+* [Review] [Review on: ci: check arm64 native bindings for unguarded crypto extensions](https://github.com/ChainSafe/lodestar/pull/11240#pullrequestreview-6403869497) - 2026-12-18
+* [Review] [Review on: refactor(ssz): split container getValue into getValue and getValueAlloc](https://github.com/ChainSafe/lodestar/pull/11219#pullrequestreview-6403888404) - 2026-12-18
+* [Pull Request] [chore: bump zapi to 5.0.1](https://github.com/ChainSafe/lodestar/pull/11239) - 2026-12-18
+* [Review] [Review on: refactor(network): use std bit_set for capabilities and drop meshsub_versions](https://github.com/ChainSafe/lodestar/pull/11228#pullrequestreview-6403319080) - 2026-12-18
+* [Pull Request] [refactor(discv5): keep only WHOAREYOU challenge rate limiting](https://github.com/ChainSafe/lodestar/pull/11221) - 2026-12-17
+* [Review] [Review on: refactor(discv5): keep only WHOAREYOU challenge rate limiting](https://github.com/ChainSafe/lodestar/pull/11221#pullrequestreview-6389808055) - 2026-12-17
+* [Pull Request] [ci: unpack cached Zig packages on a cache hit](https://github.com/ChainSafe/lodestar/pull/11223) - 2026-12-17
+* [Review] [Review on: ci: unpack cached Zig packages on a cache hit](https://github.com/ChainSafe/lodestar/pull/11223#pullrequestreview-6390162869) - 2026-12-17
+* [Review] [Review on: refactor(fc): use epoch helpers from state_transition, move computeSlotsSinceEpochStart to fc](https://github.com/ChainSafe/lodestar/pull/11198#pullrequestreview-6385244539) - 2026-12-17
+* [Review] [Review on: refactor(ssz): split composite getValue into getValue and getValueAlloc](https://github.com/ChainSafe/lodestar/pull/11213#pullrequestreview-6386176207) - 2026-12-17
+* [Commit] [chore: bump zapi to 5.0.1 (#11239)](https://github.com/ChainSafe/lodestar/commit/b688fa9cc63f27ec396649e8484c122ef52b40d6) - 2026-12-18
+* [Commit] [ci: unpack cached Zig packages on a cache hit (#11223)](https://github.com/ChainSafe/lodestar/commit/cd1ef48b7aec517158ad6daa393e28a77e27cfe4) - 2026-12-17
+* [Commit] [refactor(fc): use epoch helpers from state_transition, move computeSlotsSinceEpochStart to fc (#11198)](https://github.com/ChainSafe/lodestar/commit/9209fd4226beef5a6d606d74b61f22837caf68bd) - 2026-12-17
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

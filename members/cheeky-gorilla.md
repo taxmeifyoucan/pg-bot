@@ -67,6 +67,11 @@ Team: [protocolguild/documentation](https://github.com/protocolguild/documentati
 * [Commit] [Merge pull request #583 from jsign/jsign-propose-alex](https://github.com/protocolguild/documentation/commit/d3c4219a6d5e0415a220f5bd65e105b6ed987cb7) - 2026-10-23
 * [Commit] [Merge pull request #582 from jsign/jsign-propose-derek](https://github.com/protocolguild/documentation/commit/910d54a179626f0a316659f9883ae8ea8298a7f7) - 2026-10-23
 * [Commit] [Merge pull request #579 from nixorokish/main](https://github.com/protocolguild/documentation/commit/953466226997668066299d98e9722a04355236a1) - 2026-10-23
+* [Pull Request] [Multisig Changes](https://github.com/protocolguild/documentation/pull/592) - 2026-12-17
+* [Commit] [Merge pull request #592 from protocolguild/cheeky-gorilla-patch-25](https://github.com/protocolguild/documentation/commit/583fde5d4bd19543b936539bd87fa898f1e39228) - 2026-12-17
+* [Commit] [Multisig Changes](https://github.com/protocolguild/documentation/commit/304635e4a76396488f5c4cd35f47e41989ce08dd) - 2026-12-17
+* [Commit] [Update multisigs](https://github.com/protocolguild/documentation/commit/0d73bb1c3c1b90ecfe4c7ee4fdae51eafde18a62) - 2026-12-17
+* [Commit] [Update multisigs](https://github.com/protocolguild/documentation/commit/0f107497045e9a7633fe81c729b87d260262b069) - 2026-12-17
 ## Q3 2026
 
 

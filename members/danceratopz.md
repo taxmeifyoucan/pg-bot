@@ -152,6 +152,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [fix(test-consume,test-exceptions,test-client-clis,spec-tools,tests): label frame transactions with overwide integer fields so wirex skips them](https://github.com/ethereum/execution-specs/pull/4196) - 2026-12-16
 * [Review] [Review on: fix(test-consume,test-exceptions,test-client-clis,spec-tools,tests): label frame transactions with overwide integer fields so wirex skips them](https://github.com/ethereum/execution-specs/pull/4196#pullrequestreview-6374833285) - 2026-12-16
 * [Commit] [fix(test-consume,test-exceptions,test-client-clis,tests): label frame transactions with overwide integer fields so wirex skips them (#4196)](https://github.com/ethereum/execution-specs/commit/b7b0485cc853401645a61dc2331419fb201d7602) - 2026-12-16
+* [Review] [Review on: feat(spec-specs,test-forks,tests): lower EIP-8151's ecrecover base gas to 2800](https://github.com/ethereum/execution-specs/pull/4154#pullrequestreview-6395818351) - 2026-12-17
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/pull/12466) - 2026-10-09
 * [Commit] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/commit/fedcaf7ffbbcaa3e98326d3f9a3b2264e39e85f3) - 2026-10-09
@@ -160,6 +161,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: Update EIP-7928: state per-index netting for withdrawals and system calls](https://github.com/ethereum/EIPs/pull/12711#pullrequestreview-6064230416) - 2026-11-25
 * [Review] [Review on: Update EIP-8151: lower gas to fix possible hardcoded gas](https://github.com/ethereum/EIPs/pull/12854#pullrequestreview-6260321046) - 2026-12-09
 * [Review] [Review on: Update EIP-7773: Add Hoodi timestamp](https://github.com/ethereum/EIPs/pull/12781#pullrequestreview-6295008485) - 2026-12-11
+* [Pull Request] [Update EIP-8151: Specify that the authorization recovery cost is unchanged](https://github.com/ethereum/EIPs/pull/12964) - 2026-12-17
+* [Commit] [Update EIP-8151: Specify that the authorization recovery cost is unchanged](https://github.com/ethereum/EIPs/commit/9a6c42dc43301e5ae97fbb94ab809e26c38d081e) - 2026-12-17
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Pull Request] [clients/nethermind: map HIVE_SYNC_LOOP_INTERVAL_MS to the sync mode selector timer](https://github.com/ethereum/hive/pull/1621) - 2026-10-14
 

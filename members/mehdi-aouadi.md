@@ -94,6 +94,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Pull Request] [Fix Fulu sidecar verification when the proposer key is unavailable](https://github.com/Consensys-Incorporated/teku/pull/12000) - 2026-12-16
 * [Pull Request] [Account for evicted parent payments in builder bid validation](https://github.com/Consensys-Incorporated/teku/pull/12003) - 2026-12-16
 * [Commit] [Fix Fulu sidecar verification when the proposer key is unavailable (#12000)](https://github.com/Consensys-Incorporated/teku/commit/2370ab15dd120a4bbfeb09e3393b9f39171539d8) - 2026-12-16
+* [Review] [Review on: Preserve the previous storage mode when reopening fails](https://github.com/Consensys-Incorporated/teku/pull/12010#pullrequestreview-6397260877) - 2026-12-17
+* [Pull Request] [Gate validator duties on doppelganger clearance](https://github.com/Consensys-Incorporated/teku/pull/12022) - 2026-12-17
 ## Q3 2026
 
 

@@ -243,6 +243,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [refactor(ssz): split composite getValue into getValue and getValueAlloc](https://github.com/ChainSafe/lodestar/pull/11213) - 2026-12-17
 * [Pull Request] [chore: remove redundant quic Engine sendOwner](https://github.com/ChainSafe/lodestar/pull/11211) - 2026-12-17
 * [Commit] [refactor: store PQ registration positions in a fixed-size slice (#11166)](https://github.com/ChainSafe/lodestar/commit/2b4cfce711a2e62333089b3cfa8ab9a2e87cf21a) - 2026-12-16
+* [Pull Request] [refactor(ssz): split container getValue into getValue and getValueAlloc](https://github.com/ChainSafe/lodestar/pull/11219) - 2026-12-17
+* [Review] [Review on: refactor(network): resolve advertised endpoints without discv5](https://github.com/ChainSafe/lodestar/pull/11217#pullrequestreview-6403968799) - 2026-12-18
+* [Pull Request] [refactor(network): poll-style transmit API between Transport and Engine](https://github.com/ChainSafe/lodestar/pull/11224) - 2026-12-17
+* [Review] [Review on: refactor(network): poll-style transmit API between Transport and Engine](https://github.com/ChainSafe/lodestar/pull/11224#pullrequestreview-6404069398) - 2026-12-18
+* [Review] [Review on: fix(forkchoice): withhold proposer boost on a missing dependent root for native fork choice](https://github.com/ChainSafe/lodestar/pull/11201#pullrequestreview-6389200088) - 2026-12-17
+* [Review] [Review on: fix(forkchoice): take `importedTimely` from the store clock of native forkchoice](https://github.com/ChainSafe/lodestar/pull/11202#pullrequestreview-6389414862) - 2026-12-17
+* [Review] [Review on: test: register real validators in the PQ registration benchmark](https://github.com/ChainSafe/lodestar/pull/11216#pullrequestreview-6389650681) - 2026-12-17
+* [Commit] [refactor(ssz): split composite getValue into getValue and getValueAlloc (#11213)](https://github.com/ChainSafe/lodestar/commit/1a316c9d4f32bb3b2a8410a3dba090d2e5efe10f) - 2026-12-17
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

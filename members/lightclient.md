@@ -57,6 +57,20 @@ Team: Geth
 * [Review] [Review on: Update EIP-8141: Use SSZ with tree hashes](https://github.com/ethereum/EIPs/pull/12845#pullrequestreview-6253427645) - 2026-12-09
 * [Review] [Review on: Update EIP-8141: follow the leanSPHINCS of ethereum/lean-sphincs](https://github.com/ethereum/EIPs/pull/12912#pullrequestreview-6301421903) - 2026-12-11
 * [Pull Request] [Add EIP: SLH-DSA protocol verifiers for proof frames](https://github.com/ethereum/EIPs/pull/12945) - 2026-12-16
+* [Review] [Review on: Add EIP: Keccak-f[1600] Permutation Opcode](https://github.com/ethereum/EIPs/pull/12961#pullrequestreview-6394548649) - 2026-12-17
+* [Pull Request] [Add EIP: P-384 and P-521 verifiers for proof frames](https://github.com/ethereum/EIPs/pull/12955) - 2026-12-17
+* [Review] [Review on: Add EIP: P-384 and P-521 verifiers for proof frames](https://github.com/ethereum/EIPs/pull/12955#pullrequestreview-6396386817) - 2026-12-17
+* [Review] [Review on: Update EIP-8141: Verify 40-byte leanSPHINCS messages without padding](https://github.com/ethereum/EIPs/pull/12932#pullrequestreview-6397642520) - 2026-12-17
+* [Review] [Review on: Add EIP: VOUCH Instruction for ecRecover](https://github.com/ethereum/EIPs/pull/12965#pullrequestreview-6396389111) - 2026-12-17
+* [Pull Request] [Update EIP-8141: delegate to the default code with a key in state](https://github.com/ethereum/EIPs/pull/12975) - 2026-12-17
+* [Review] [Review on: Update EIP-7851: allow SETSELFDELEGATE in initcode](https://github.com/ethereum/EIPs/pull/12947#pullrequestreview-6397620135) - 2026-12-17
+* [Pull Request] [Update EIP-8141: keep data costs out of MAX_VERIFY_GAS](https://github.com/ethereum/EIPs/pull/12972) - 2026-12-17
+* [Pull Request] [Update EIP-8141: price protocol verifier signatures at a signature floor](https://github.com/ethereum/EIPs/pull/12973) - 2026-12-17
+* [Pull Request] [Update EIP-8141: use the signature hash as the transaction hash](https://github.com/ethereum/EIPs/pull/12974) - 2026-12-17
+* [Review] [Review on: Update EIP-8141: Drop the signature hash from TXPARAM](https://github.com/ethereum/EIPs/pull/12958#pullrequestreview-6397997964) - 2026-12-17
+* [Review] [Review on: Update EIP-8141: Take the signing hash with SHAKE256](https://github.com/ethereum/EIPs/pull/12954#pullrequestreview-6397616097) - 2026-12-17
+* [Review] [Review on: Update EIP-8141: lower FRAME_TX_INTRINSIC_COST to 9000](https://github.com/ethereum/EIPs/pull/12966#pullrequestreview-6397620774) - 2026-12-17
+* [Review] [Review on: Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/pull/12946#pullrequestreview-6397619776) - 2026-12-17
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 
@@ -81,6 +95,8 @@ Team: Geth
 * [Review] [Review on: core/types: improve transaction field validation](https://github.com/ethereum/go-ethereum/pull/36003#pullrequestreview-5627519209) - 2026-10-23
 * [Pull Request] [hegota-devnet-0 tracker](https://github.com/ethereum/go-ethereum/pull/36378) - 2026-12-11
 * [Review] [Review on: hegota-devnet-0 tracker](https://github.com/ethereum/go-ethereum/pull/36378#pullrequestreview-6323793275) - 2026-12-14
+* [Pull Request] [core/txpool/framepool: add the frame transaction pool](https://github.com/ethereum/go-ethereum/pull/36447) - 2026-12-17
+* [Pull Request] [core, eth, tests: implement EIP-8141 frame transactions](https://github.com/ethereum/go-ethereum/pull/36446) - 2026-12-17
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/pull/2260) - 2026-10-05
 * [Commit] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/commit/04a85746fad0f2d694d73126c476ceaf80fc05fd) - 2026-10-05

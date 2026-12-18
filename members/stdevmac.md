@@ -930,6 +930,12 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020#pullrequestreview-6371694326) - 2026-12-16
 * [Review] [Review on: fix(xdc): ignore trailing partial address in header penalties](https://github.com/NethermindEth/nethermind/pull/17022#pullrequestreview-6371442572) - 2026-12-16
 * [Review] [Review on: fix(network): size eth/70 receipt limits of frame transactions from their full gas budget](https://github.com/NethermindEth/nethermind/pull/16977#pullrequestreview-6371716988) - 2026-12-16
+* [Review] [Review on: Allow SETSELFDELEGATE in initcode (EIP-7851)](https://github.com/NethermindEth/nethermind/pull/17036#pullrequestreview-6392619018) - 2026-12-17
+* [Review] [Review on: fix(zkevm): trim unused guest formatting methods](https://github.com/NethermindEth/nethermind/pull/17030#pullrequestreview-6392719298) - 2026-12-17
+* [Review] [Review on: feat(xdc): match XDPoS_* RPC response structure to XDPoSChain](https://github.com/NethermindEth/nethermind/pull/17047#pullrequestreview-6392584642) - 2026-12-17
+* [Review] [Review on: EIP-8141: remove the P256_VERIFIER protocol verifier](https://github.com/NethermindEth/nethermind/pull/17010#pullrequestreview-6385129614) - 2026-12-17
+* [Review] [Review on: refactor(sync)!: merge the full and fast forward sync feeds and modes](https://github.com/NethermindEth/nethermind/pull/17039#pullrequestreview-6385129658) - 2026-12-17
+* [Issue] [debug_traceCallMany returns a fabricated `failed` struct-log trace when tracing a call throws, whatever tracer was requested](https://github.com/NethermindEth/nethermind/issues/17041) - 2026-12-17
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

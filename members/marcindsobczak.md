@@ -622,6 +622,16 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: fix(xdc): ignore trailing partial address in header penalties](https://github.com/NethermindEth/nethermind/pull/17022#pullrequestreview-6378777232) - 2026-12-16
 * [Review] [Review on: fix(history): attach the inline changeset capture only to blocks its policy captures](https://github.com/NethermindEth/nethermind/pull/17029#pullrequestreview-6378767774) - 2026-12-16
 * [Review] [Review on: feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828#pullrequestreview-6374611342) - 2026-12-16
+* [Review] [Review on: fix(history): keep the discovered oldest block off disk](https://github.com/NethermindEth/nethermind/pull/17033#pullrequestreview-6389857748) - 2026-12-17
+* [Review] [Review on: fix(zkevm): trim unused guest formatting methods](https://github.com/NethermindEth/nethermind/pull/17030#pullrequestreview-6387349302) - 2026-12-17
+* [Review] [Review on: refactor(consensus): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17043#pullrequestreview-6390230297) - 2026-12-17
+* [Review] [Review on: build(zkevm): update the ZisK runtime to 1.4.0-alpha.163](https://github.com/NethermindEth/nethermind/pull/17048#pullrequestreview-6394532009) - 2026-12-17
+* [Review] [Review on: fix(rpc): return invalid params for conflicting storage overrides](https://github.com/NethermindEth/nethermind/pull/17050#pullrequestreview-6396902676) - 2026-12-17
+* [Review] [Review on: feat(xdc): match XDPoS_* RPC response structure to XDPoSChain](https://github.com/NethermindEth/nethermind/pull/17047#pullrequestreview-6396156223) - 2026-12-17
+* [Review] [Review on: EIP-8141: remove the P256_VERIFIER protocol verifier](https://github.com/NethermindEth/nethermind/pull/17010#pullrequestreview-6387847738) - 2026-12-17
+* [Review] [Review on: fix: stabilize A_read_only_query_module_for_every_kind_reaches_no_engine_path](https://github.com/NethermindEth/nethermind/pull/17034#pullrequestreview-6388464731) - 2026-12-17
+* [Review] [Review on: fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020#pullrequestreview-6387772764) - 2026-12-17
+* [Review] [Review on: refactor(sync)!: merge the full and fast forward sync feeds and modes](https://github.com/NethermindEth/nethermind/pull/17039#pullrequestreview-6390300523) - 2026-12-17
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

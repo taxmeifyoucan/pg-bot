@@ -815,6 +815,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: Update EIP-8141: Use ALLOWSETCODE to identify mutable code](https://github.com/ethereum/EIPs/pull/12865#pullrequestreview-6241268287) - 2026-12-08
 * [Pull Request] [Update EIP-8298: Disallow SETCODEFROM in DELEGATECALL and CALLCODE frames](https://github.com/ethereum/EIPs/pull/12843) - 2026-12-08
 * [Commit] [Update EIP-8298: Disallow SETCODEFROM in DELEGATECALL and CALLCODE frames](https://github.com/ethereum/EIPs/commit/43032fdb1a08b3b2dadafeb96402a3ff0b879d39) - 2026-12-08
+* [Review] [Review on: Add EIP: Keccak-f[1600] Permutation Opcode](https://github.com/ethereum/EIPs/pull/12961#pullrequestreview-6396665459) - 2026-12-17
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: pal: reclaim ZisK accelerator scratch memory, halt on Rust OOM](https://github.com/NethermindEth/bflat-riscv64/pull/52#pullrequestreview-5464545346) - 2026-10-09
 

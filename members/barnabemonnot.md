@@ -16,6 +16,10 @@ Team: Robust Incentives Group (RIG)
 
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8198: target 10-second slots and align with the reference specs](https://github.com/ethereum/EIPs/commit/0ce679f4654ba4d120c97113626f320475e22fa9) - 2026-10-19
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Lock balances of validators without an execution address in Izar](https://github.com/ethereum/consensus-specs/pull/6019) - 2026-12-17
+* [Commit] [Lock balances of validators without an execution address in Izar (#6019)](https://github.com/ethereum/consensus-specs/commit/68c2a88552dd9ecd7f7e5150cbae07d52818fc8f) - 2026-12-17
 ## Q3 2026
 
 

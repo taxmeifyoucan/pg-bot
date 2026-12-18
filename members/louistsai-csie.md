@@ -143,6 +143,11 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: fix(test-execute): start at slot 1 on a pre-fork genesis head](https://github.com/ethereum/execution-specs/pull/4177#pullrequestreview-6344640608) - 2026-12-15
 * [Pull Request] [fix(tests): make EIP-7976 and EIP-7981 mainnet tests executable on live networks](https://github.com/ethereum/execution-specs/pull/4197) - 2026-12-16
 * [Commit] [feat(test-benchmark): add EIP-8141 frame transaction benchmarks (#4056)](https://github.com/ethereum/execution-specs/commit/ed1bfe8aacb3aa4bf4afc173d6e44f2f52ec3a8d) - 2026-12-16
+* [Pull Request] [feat(test-benchmark): benchmark EIP-8141 protocol verifier prices](https://github.com/ethereum/execution-specs/pull/4210) - 2026-12-17
+* [Pull Request] [feat(test-benchmark): benchmark EIP-8141 transaction and frame charges](https://github.com/ethereum/execution-specs/pull/4208) - 2026-12-17
+* [Pull Request] [feat(test-benchmark): cover the EIP-8141 opcode pricing benchmarks](https://github.com/ethereum/execution-specs/pull/4206) - 2026-12-17
+* [Review] [Review on: feat(tests): delegation to a precompile or verifier holding code](https://github.com/ethereum/execution-specs/pull/4194#pullrequestreview-6386267096) - 2026-12-17
+* [Review] [Review on: feat(tests): EIP-8141 - System address as sender tests](https://github.com/ethereum/execution-specs/pull/4176#pullrequestreview-6386661661) - 2026-12-17
 ## Q3 2026
 
 

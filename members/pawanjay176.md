@@ -71,6 +71,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Apawa
 * [Review] [Review on: Ignore Gloas aggregates before the Gloas fork](https://github.com/sigp/lighthouse/pull/10811#pullrequestreview-6363192525) - 2026-12-16
 * [Review] [Review on: Prevent PTC duty requests at the fork from triggering separate fork upgrades](https://github.com/sigp/lighthouse/pull/10836#pullrequestreview-6379401070) - 2026-12-16
 * [Review] [Review on: Speed up PTC selection in Gloas epoch processing](https://github.com/sigp/lighthouse/pull/10835#pullrequestreview-6378932190) - 2026-12-16
+* [Review] [Review on: Envelope queue checks](https://github.com/sigp/lighthouse/pull/10824#pullrequestreview-6402967662) - 2026-12-18
+* [Review] [Review on: Fetch missing envelope on payload-present PTC votes](https://github.com/sigp/lighthouse/pull/10823#pullrequestreview-6403048051) - 2026-12-18
+* [Review] [Review on: Use proposer preferences fee recipient for Gloas self-built payloads](https://github.com/sigp/lighthouse/pull/10848#pullrequestreview-6398495387) - 2026-12-17
+* [Review] [Review on: Prevent PTC duty requests at the fork from triggering separate fork upgrades](https://github.com/sigp/lighthouse/pull/10836#pullrequestreview-6397035799) - 2026-12-17
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5424113559) - 2026-10-06
 

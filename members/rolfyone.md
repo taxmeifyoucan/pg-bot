@@ -397,6 +397,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Extract full hot state storage and persistence policy](https://github.com/Consensys-Incorporated/teku/pull/12002#pullrequestreview-6379488200) - 2026-12-16
 * [Commit] [Remove stale Gloas builder list limits from presets (#11994)](https://github.com/Consensys-Incorporated/teku/commit/a7c3511bdd2994dab65b79cc2ca6fefae9cd2b0d) - 2026-12-16
 * [Commit] [Skip state regeneration for payload attributes when not our proposer (#11971)](https://github.com/Consensys-Incorporated/teku/commit/c42a55c774d19cc113ba515e82b84cac7364b015) - 2026-12-16
+* [Review] [Review on: Penalise peer for block with invalid signature](https://github.com/Consensys-Incorporated/teku/pull/11995#pullrequestreview-6384713093) - 2026-12-17
+* [Review] [Review on: Integrate checkpoint state diff persistence behind disabled configuration](https://github.com/Consensys-Incorporated/teku/pull/12005#pullrequestreview-6388837455) - 2026-12-17
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

@@ -57,6 +57,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3AGa
 * [Review] [Review on: Map more invalid transaction reasons to eth_simulateV1 error codes](https://github.com/besu-eth/besu/pull/12193#pullrequestreview-6367893454) - 2026-12-16
 * [Issue] [State overrides: `movePrecompileToAddress` accepts conflicting moves without an error](https://github.com/besu-eth/besu/issues/12301) - 2026-12-16
 * [Review] [Review on: Apply the EIP-7825 gas cap in eth_simulateV1 with validation](https://github.com/besu-eth/besu/pull/12194#pullrequestreview-6381782957) - 2026-12-16
+* [Review] [Review on: Compute the blob base fee in eth_simulateV1 without validation](https://github.com/besu-eth/besu/pull/12331#pullrequestreview-6404254747) - 2026-12-18
+* [Review] [Review on: Reject an empty blockStateCalls in eth_simulateV1](https://github.com/besu-eth/besu/pull/12332#pullrequestreview-6404234403) - 2026-12-18
+* [Review] [Review on: Skip DiscV5 records without an eth entry when choosing peers to dial](https://github.com/besu-eth/besu/pull/12329#pullrequestreview-6401238509) - 2026-12-17
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(tests): EIP-8025 - witness codes for a shared 7702 delegation marker](https://github.com/ethereum/execution-specs/pull/3737) - 2026-10-07
 * [Pull Request] [feat(tests): EIP-8025 - witness codes for a same-tx CREATE of a pre-state code hash](https://github.com/ethereum/execution-specs/pull/3741) - 2026-10-08

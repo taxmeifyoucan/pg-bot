@@ -79,6 +79,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6251931631) - 2026-12-09
 * [Pull Request] [Orb devnet 0](https://github.com/OffchainLabs/prysm/pull/18064) - 2026-12-15
 * [Pull Request] [Schedule the Gloas fork on mainnet](https://github.com/OffchainLabs/prysm/pull/18084) - 2026-12-16
+* [Commit] [Ignore Gloas payload-present attestations while the payload is optimistic (#17574)](https://github.com/OffchainLabs/prysm/commit/41c10b2a079360cfdc06d91513fe2f4840a6cdf4) - 2026-12-17
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 

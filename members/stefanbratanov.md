@@ -91,6 +91,18 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Review] [Review on: Add finalization, retention and the offline drain of the state diff DAG](https://github.com/Consensys-Incorporated/teku/pull/11985#pullrequestreview-6368232842) - 2026-12-16
 * [Issue] [Gloas: expiry warnings and readiness checks still rely on prepared proposers and validator registrations](https://github.com/Consensys-Incorporated/teku/issues/11999) - 2026-12-16
 * [Commit] [Count validators subscribed to beacon committees towards custody (#11997)](https://github.com/Consensys-Incorporated/teku/commit/6fd90525fd2029b55af0105667167a3a070f09e4) - 2026-12-16
+* [Review] [Review on: Verify custody before advancing the backfill cursor](https://github.com/Consensys-Incorporated/teku/pull/11984#pullrequestreview-6389502365) - 2026-12-17
+* [Pull Request] [Fix readiness checks and expiry warnings for Gloas](https://github.com/Consensys-Incorporated/teku/pull/12016) - 2026-12-17
+* [Review] [Review on: Fix readiness checks and expiry warnings for Gloas](https://github.com/Consensys-Incorporated/teku/pull/12016#pullrequestreview-6394185784) - 2026-12-17
+* [Pull Request] [Fetch a missing payload at payload due and retry it within the slot](https://github.com/Consensys-Incorporated/teku/pull/12011) - 2026-12-17
+* [Review] [Review on: Parallelize the Gloas state upgrade for large validator registries](https://github.com/Consensys-Incorporated/teku/pull/12009#pullrequestreview-6389525916) - 2026-12-17
+* [Pull Request] [Set the User-Agent header on Gloas builder requests](https://github.com/Consensys-Incorporated/teku/pull/12014) - 2026-12-17
+* [Pull Request] [Only queue Gloas payloads signed by their builder for the current slot](https://github.com/Consensys-Incorporated/teku/pull/12012) - 2026-12-17
+* [Issue] [Gloas: expected_withdrawals ignores the parent payload status](https://github.com/Consensys-Incorporated/teku/issues/12015) - 2026-12-17
+* [Commit] [Verify custody before advancing the backfill cursor (#11984)](https://github.com/Consensys-Incorporated/teku/commit/8077bce7266b58aa04b91d5d9e99396098d649e5) - 2026-12-17
+* [Commit] [Fix readiness checks and expiry warnings for Gloas (#12016)](https://github.com/Consensys-Incorporated/teku/commit/4581da5c391779d53bef8faf7c8beebc55e52c3b) - 2026-12-17
+* [Commit] [Fetch a missing payload at payload due and retry it within the slot (#12011)](https://github.com/Consensys-Incorporated/teku/commit/13152c62e2949ffc9b75e051fe9af155dd5ae98e) - 2026-12-17
+* [Commit] [Set the User-Agent header on Gloas builder requests (#12014)](https://github.com/Consensys-Incorporated/teku/commit/a47376a9ea4246ce7e35fe2fe1c863101639b0b6) - 2026-12-17
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

@@ -313,6 +313,13 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc, rpc/jsonrpc: write the transaction error of debug_traceBlock* as a string (#27613)](https://github.com/erigontech/erigon/commit/dd3b7db478a7e5be5fe4232cc391601f89ad2778) - 2026-12-14
 * [Commit] [rpc/jsonrpc, rpc/ethapi, db/rawdb, db/snapshotsync/freezeblocks, execution/types: cache block txn hashes for eth_getBlockBy* without full txns (#27554)](https://github.com/erigontech/erigon/commit/8ebdbcb945b788f72ead8704a11c1eb56d957c5b) - 2026-12-14
 * [Commit] [QA: disable debug_traceCall/test_41-43 and eth_simulateV1 in RPC Integration Tests Latest (#27920)](https://github.com/erigontech/erigon/commit/ac0e21d4c058bd56ad0d2820b1b4742503b4a1ee) - 2026-12-16
+* [Review] [Review on: rpc: resolve the earliest tag to the lowest available block](https://github.com/erigontech/erigon/pull/27517#pullrequestreview-6388407950) - 2026-12-17
+* [Review] [Review on: execution/state, rpc/jsonrpc: keep the read-set maps across eth_createAccessList runs](https://github.com/erigontech/erigon/pull/27874#pullrequestreview-6391703217) - 2026-12-17
+* [Pull Request] [rpc/jsonrpc: return invalid params for an empty eth_simulateV1 request](https://github.com/erigontech/erigon/pull/27984) - 2026-12-17
+* [Pull Request] [rpc/jsonrpc: compute the blob base fee in eth_simulateV1 without validation](https://github.com/erigontech/erigon/pull/27985) - 2026-12-17
+* [Commit] [.github/workflows: add eth_getBalance, eth_getTransactionCount and eth_getTransactionReceipt latest patterns to RPC perf tests, bump rpc-tests to v2.48.8 (#27996)](https://github.com/erigontech/erigon/commit/c85f7a36bb8dceab3720c279ccb1ec8749467d27) - 2026-12-17
+* [Commit] [execution/types: compute Block.Size from the encoding lengths instead of encoding the block (#27922)](https://github.com/erigontech/erigon/commit/01a23d422756308638fc79f52919adadb3b87e06) - 2026-12-17
+* [Commit] [db/rawdb, execution/types, rpc/jsonrpc: derive the bloom of cached block receipts on demand (#27774)](https://github.com/erigontech/erigon/commit/711733453f4fb7020f60c818e1a29f6aa296a5b7) - 2026-12-17
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

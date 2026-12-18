@@ -234,6 +234,13 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf(sync): let the snap and state request limit follow processing (#17012)](https://github.com/NethermindEth/nethermind/commit/87b20560c8e45742eee6e4f78ed9af58b362aeda) - 2026-12-16
 * [Commit] [refactor(blockchain): enable nullable checks in BlockTree and its interfaces (#17018)](https://github.com/NethermindEth/nethermind/commit/cc2b11c7569edb56d67bc1fde663355b1d1c5bae) - 2026-12-16
 * [Commit] [refactor(beaconchain): join on-demand gossip topics by name (#17015)](https://github.com/NethermindEth/nethermind/commit/c754da315520dfd768aa2d498086d6a9684a3a36) - 2026-12-16
+* [Review] [Review on: perf(flat): verify the state by rebuilding its tries from flat in key order](https://github.com/NethermindEth/nethermind/pull/17067#pullrequestreview-6403036527) - 2026-12-18
+* [Pull Request] [refactor(consensus): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17043) - 2026-12-17
+* [Review] [Review on: refactor(consensus): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17043#pullrequestreview-6391493180) - 2026-12-17
+* [Review] [Review on: refactor(sync)!: merge the full and fast forward sync feeds and modes](https://github.com/NethermindEth/nethermind/pull/17039#pullrequestreview-6390456449) - 2026-12-17
+* [Commit] [feat(beaconchain): accept SSZ request bodies on the beacon API (#16816)](https://github.com/NethermindEth/nethermind/commit/4610a0e4968fa5dea51a687e996dafaf54f820e9) - 2026-12-17
+* [Commit] [perf(flat): avoid an array per trie node log read (#17040)](https://github.com/NethermindEth/nethermind/commit/c10d2cba13ba5c5053e7525fbf05bd3b56aa60d7) - 2026-12-17
+* [Commit] [refactor(blockchain): enable nullable reference types (#17026)](https://github.com/NethermindEth/nethermind/commit/0534901569a69c2fbf200ad6807f1cf04e6ba57e) - 2026-12-17
 ## Q3 2026
 
 

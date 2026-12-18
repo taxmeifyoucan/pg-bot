@@ -80,6 +80,7 @@ Team: Codex DAS
 * [Pull Request] [core/txpool/framepool: reject reserved senders before simulation](https://github.com/ethereum/go-ethereum/pull/36430) - 2026-12-16
 * [Pull Request] [miner, cmd/utils: apply the build ahead's executions in payload builds](https://github.com/ethereum/go-ethereum/pull/36428) - 2026-12-15
 * [Pull Request] [core/txpool, eth, internal/ethapi: add txpool_transactionStatus](https://github.com/ethereum/go-ethereum/pull/36429) - 2026-12-15
+* [Pull Request] [core/txpool/blobpool: break tip ties by first-seen time](https://github.com/ethereum/go-ethereum/pull/36452) - 2026-12-17
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08
@@ -91,6 +92,10 @@ Team: Codex DAS
 * [Pull Request] [Add EIP: Bounded Storage Credit and Debit](https://github.com/ethereum/EIPs/pull/12707) - 2026-11-23
 * [Review] [Review on: Update EIP-7870: Specify required CPU instruction sets](https://github.com/ethereum/EIPs/pull/12886#pullrequestreview-6275807971) - 2026-12-10
 * [Pull Request] [Add EIP: Fast Beacon Block Broadcast](https://github.com/ethereum/EIPs/pull/12890) - 2026-12-10
+* [Pull Request] [Update EIP-8449: correct EIP-8198's slot duration](https://github.com/ethereum/EIPs/pull/12970) - 2026-12-17
+* [Pull Request] [Add EIP: State Conditions for Frame Transactions](https://github.com/ethereum/EIPs/pull/12953) - 2026-12-17
+* [Pull Request] [Add EIP: eth/XX - Relay Frame Validity Conditions](https://github.com/ethereum/EIPs/pull/12952) - 2026-12-17
+* [Commit] [Update EIP-8449: correct EIP-8198's slot duration](https://github.com/ethereum/EIPs/commit/2c4c78068000180f87fcad32d7f9b79b5a797669) - 2026-12-17
 ## Q3 2026
 
 

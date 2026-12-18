@@ -195,6 +195,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Issue] [Layered txpool: same-nonce replacement can exceed the per-type prioritized limit](https://github.com/besu-eth/besu/issues/12306) - 2026-12-16
 * [Issue] [Layered txpool: give back the sender balance charged for transactions that end up not prioritized](https://github.com/besu-eth/besu/issues/12305) - 2026-12-16
 * [Issue] [Layered txpool: give back the sender balance charged for transactions that end up not prioritized](https://github.com/besu-eth/besu/issues/12304) - 2026-12-16
+* [Pull Request] [Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311) - 2026-12-17
+* [Review] [Review on: Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311#pullrequestreview-6394775134) - 2026-12-17
+* [Issue] [Extend plugin ordering groups to the other kinds of events](https://github.com/besu-eth/besu/issues/12312) - 2026-12-17
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

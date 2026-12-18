@@ -645,6 +645,24 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Pull Request] [cl/phase1/network: use virtual time in blob downloader timeout tests](https://github.com/erigontech/erigon/pull/27961) - 2026-12-16
 * [Review] [Review on: execution: prefetch displaced leaf values in the HPH branch prefetch](https://github.com/erigontech/erigon/pull/27903#pullrequestreview-6369854567) - 2026-12-16
 * [Commit] [cl/phase1/network: use virtual time in blob downloader timeout tests (#27961)](https://github.com/erigontech/erigon/commit/ae2bf1b3d84b51a6ddc748dc0781a43cd2d1fa0b) - 2026-12-16
+* [Pull Request] [tests: check reorg recovery on a six-node Kurtosis devnet](https://github.com/erigontech/erigon/pull/27843) - 2026-12-18
+* [Review] [Review on: tests: check reorg recovery on a six-node Kurtosis devnet](https://github.com/erigontech/erigon/pull/27843#pullrequestreview-6393104525) - 2026-12-17
+* [Pull Request] [execution/builder: retry transactions after nonce gaps or overestimated costs](https://github.com/erigontech/erigon/pull/27871) - 2026-12-18
+* [Issue] [cl/phase1/forkchoice: measure lock contention when verifying payloads after forward sync](https://github.com/erigontech/erigon/issues/28000) - 2026-12-17
+* [Issue] [tracing: cross-client differences in prestateTracer for EIP-7702 and EIP-8141](https://github.com/erigontech/erigon/issues/27999) - 2026-12-17
+* [Issue] [txpool: fetch skips blob proofs when RPC admits the transaction before the peer’s reply](https://github.com/erigontech/erigon/issues/27998) - 2026-12-17
+* [Issue] [txpool: retrying a blocked frame can discard another frame’s successful simulation](https://github.com/erigontech/erigon/issues/27997) - 2026-12-17
+* [Issue] [execution/builder: remove the redundant stagedsync.ExecuteBlockCfg parameter](https://github.com/erigontech/erigon/issues/27995) - 2026-12-17
+* [Issue] [cl: forward sync drops forkchoiceUpdated verdicts for Gloas payloads](https://github.com/erigontech/erigon/issues/27983) - 2026-12-17
+* [Issue] [p2p/sentry: a late write error can disconnect a peer after it reconnects](https://github.com/erigontech/erigon/issues/27975) - 2026-12-17
+* [Commit] [tests: check reorg recovery on a six-node Kurtosis devnet (#27843)](https://github.com/erigontech/erigon/commit/8f10337a02a089e20f4f84a20aab78debfa7dfa0) - 2026-12-18
+* [Commit] [execution/builder: retry transactions after nonce gaps or overestimated costs (#27871)](https://github.com/erigontech/erigon/commit/a394716e5bf30c65faa3c184987524a79206d425) - 2026-12-18
+* [Commit] [txpool: check remote blob sidecars even when duplicates fail pool policy (#26892)](https://github.com/erigontech/erigon/commit/8e2be407af95f9264d16271e4853ffdf048949e4) - 2026-12-17
+* [Commit] [txpool: skip redundant frame simulations and report nonce conflicts (#26889)](https://github.com/erigontech/erigon/commit/3fb8071baca56a14d61e4c650344e953556fa4c6) - 2026-12-17
+* [Commit] [execution, txpool: replace EIP-8298 with EIP-7851 for Hegotá devnet-0 (#27615)](https://github.com/erigontech/erigon/commit/b8441f754c24e7bef5a79e54f1a2812f7facfa6d) - 2026-12-17
+* [Commit] [tests: expand reorg, unwind and crash recovery coverage (#25869)](https://github.com/erigontech/erigon/commit/1457e43596e01a757aad41b603ee9a1b50ed3b86) - 2026-12-17
+* [Commit] [p2p/sentry: pace pooled transaction requests and replies per peer (#27694)](https://github.com/erigontech/erigon/commit/163745f452872626709e3ea64110c43af7795106) - 2026-12-17
+* [Commit] [stagedsync: report incomplete execution batches as retryable errors (#27873)](https://github.com/erigontech/erigon/commit/f9f9b55bae5210aae3464fca62b75c63c75bf777) - 2026-12-17
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

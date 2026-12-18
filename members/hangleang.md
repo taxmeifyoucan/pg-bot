@@ -67,6 +67,9 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Review] [Review on: Verify gossip attester slashings off the validator loop](https://github.com/grandinetech/grandine/pull/1117#pullrequestreview-6296417573) - 2026-12-11
 * [Review] [Review on: Skip PQ attesters under doppelganger detection](https://github.com/grandinetech/grandine/pull/1118#pullrequestreview-6280574109) - 2026-12-10
 * [Commit] [Return 400 only for payload bids that cannot be used](https://github.com/grandinetech/grandine/commit/3aa4b9e86fd240407a21ee2d345b5079be1033bb) - 2026-12-14
+
+[OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
+* [Issue] [PQ: minimal preset keeps mainnet attestation signature limits, so Prysm proposes blocks that other clients reject](https://github.com/OffchainLabs/prysm/issues/18102) - 2026-12-17
 ## Q3 2026
 
 

@@ -253,6 +253,29 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Pull Request] [Limit attester slashing size from Gloas](https://github.com/Consensys-Incorporated/teku/pull/12001) - 2026-12-16
 * [Review] [Review on: Bound PeerDAS sampler block retention](https://github.com/Consensys-Incorporated/teku/pull/11928#pullrequestreview-6376775238) - 2026-12-16
 * [Commit] [Extract full hot state storage and persistence policy (#12002)](https://github.com/Consensys-Incorporated/teku/commit/fe1aed9c913fa701680d5b7d0a2397992bb71a2a) - 2026-12-16
+* [Pull Request] [Report and filter RocksDB column usage](https://github.com/Consensys-Incorporated/teku/pull/12025) - 2026-12-17
+* [Pull Request] [Return only the requested block's data column sidecars](https://github.com/Consensys-Incorporated/teku/pull/12020) - 2026-12-17
+* [Pull Request] [Preserve the previous storage mode when reopening fails](https://github.com/Consensys-Incorporated/teku/pull/12010) - 2026-12-17
+* [Review] [Review on: Preserve the previous storage mode when reopening fails](https://github.com/Consensys-Incorporated/teku/pull/12010#pullrequestreview-6397926306) - 2026-12-17
+* [Pull Request] [Skip blob garbage collection for finalized blocks when all blocks are kept](https://github.com/Consensys-Incorporated/teku/pull/12023) - 2026-12-17
+* [Pull Request] [Return only the canonical block's data column sidecars by slot](https://github.com/Consensys-Incorporated/teku/pull/12021) - 2026-12-17
+* [Pull Request] [Capture test timings on master runs only](https://github.com/Consensys-Incorporated/teku/pull/12013) - 2026-12-17
+* [Pull Request] [Fix canonical flag for non-canonical blocks at finalized slots](https://github.com/Consensys-Incorporated/teku/pull/12019) - 2026-12-17
+* [Review] [Review on: Fix finalization flags for non-canonical block headers](https://github.com/Consensys-Incorporated/teku/pull/11884#pullrequestreview-6395945018) - 2026-12-17
+* [Review] [Review on: Verify custody before advancing the backfill cursor](https://github.com/Consensys-Incorporated/teku/pull/11984#pullrequestreview-6395108223) - 2026-12-17
+* [Review] [Review on: Fix readiness checks and expiry warnings for Gloas](https://github.com/Consensys-Incorporated/teku/pull/12016#pullrequestreview-6393742116) - 2026-12-17
+* [Review] [Review on: Fetch a missing payload at payload due and retry it within the slot](https://github.com/Consensys-Incorporated/teku/pull/12011#pullrequestreview-6390608328) - 2026-12-17
+* [Pull Request] [Ask peers again once a fetch task has asked all of them](https://github.com/Consensys-Incorporated/teku/pull/12018) - 2026-12-17
+* [Review] [Review on: Limit attester slashing size from Gloas](https://github.com/Consensys-Incorporated/teku/pull/12001#pullrequestreview-6388759749) - 2026-12-17
+* [Pull Request] [Parallelize the Gloas state upgrade for large validator registries](https://github.com/Consensys-Incorporated/teku/pull/12009) - 2026-12-17
+* [Review] [Review on: Set the User-Agent header on Gloas builder requests](https://github.com/Consensys-Incorporated/teku/pull/12014#pullrequestreview-6390694793) - 2026-12-17
+* [Review] [Review on: Compute the Gloas execution block hash over the whole uint64 range](https://github.com/Consensys-Incorporated/teku/pull/11996#pullrequestreview-6389876244) - 2026-12-17
+* [Review] [Review on: Integrate checkpoint state diff persistence behind disabled configuration](https://github.com/Consensys-Incorporated/teku/pull/12005#pullrequestreview-6388643684) - 2026-12-17
+* [Issue] [Skip blob garbage collection for state diff columns in archive mode](https://github.com/Consensys-Incorporated/teku/issues/12024) - 2026-12-17
+* [Commit] [Preserve the previous storage mode when reopening fails (#12010)](https://github.com/Consensys-Incorporated/teku/commit/c26cf6898a6e578e9bcb8411998dc7c0ac7d896c) - 2026-12-17
+* [Commit] [Capture test timings on master runs only (#12013)](https://github.com/Consensys-Incorporated/teku/commit/dfe03387205e77740debd8fc214d926210bd38d5) - 2026-12-17
+* [Commit] [Parallelize the Gloas state upgrade for large validator registries (#12009)](https://github.com/Consensys-Incorporated/teku/commit/7d723606f21d08a4b9b2509a9cb12ee29242305b) - 2026-12-17
+* [Commit] [Integrate checkpoint state diff persistence behind disabled configuration (#12005)](https://github.com/Consensys-Incorporated/teku/commit/210b26c8d261785e081f7561a117702a7fc56f30) - 2026-12-17
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

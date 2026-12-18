@@ -104,6 +104,12 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Prevent PTC duty requests at the fork from triggering separate fork upgrades](https://github.com/sigp/lighthouse/pull/10836#pullrequestreview-6382067430) - 2026-12-16
 * [Pull Request] [Speed up PTC selection in Gloas epoch processing](https://github.com/sigp/lighthouse/pull/10835) - 2026-12-16
 * [Review] [Review on: Always verify block production ops, only re-check signatures in paranoid mode](https://github.com/sigp/lighthouse/pull/10516#pullrequestreview-6376011971) - 2026-12-16
+* [Pull Request] [Use proposer preferences fee recipient for Gloas self-built payloads](https://github.com/sigp/lighthouse/pull/10848) - 2026-12-17
+* [Review] [Review on: Use proposer preferences fee recipient for Gloas self-built payloads](https://github.com/sigp/lighthouse/pull/10848#pullrequestreview-6402138032) - 2026-12-17
+* [Review] [Review on: Handle duplicate payload import](https://github.com/sigp/lighthouse/pull/10697#pullrequestreview-6402559665) - 2026-12-18
+* [Review] [Review on: Prevent PTC duty requests at the fork from triggering separate fork upgrades](https://github.com/sigp/lighthouse/pull/10836#pullrequestreview-6392977086) - 2026-12-17
+* [Issue] [Gloas: proposer prep reuses cached payload attributes after preferences arrive](https://github.com/sigp/lighthouse/issues/10849) - 2026-12-17
+* [Issue] [Gloas: validator custody misses validators whose VC stops calling prepare_beacon_proposer](https://github.com/sigp/lighthouse/issues/10850) - 2026-12-17
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

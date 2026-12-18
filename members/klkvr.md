@@ -48,6 +48,7 @@ Team: [Reth](https://github.com/paradigmxyz/reth/pulls?q=is%3Apr+author%3Aklkvr)
 * [Pull Request] [feat(node): drain RPC servers on graceful shutdown](https://github.com/paradigmxyz/reth/pull/29252) - 2026-12-16
 * [Pull Request] [perf(engine): let transaction iterators report their conversion cost](https://github.com/paradigmxyz/reth/pull/29082) - 2026-12-16
 * [Commit] [perf(engine): let transaction iterators report their conversion cost (#29082)](https://github.com/paradigmxyz/reth/commit/a702a502ee237c342a828ba349a2224e8d8e2219) - 2026-12-16
+* [Review] [Review on: feat: drain RPC on shutdown before stopping node tasks](https://github.com/paradigmxyz/reth/pull/29252#pullrequestreview-6392600381) - 2026-12-17
 ## Q3 2026
 
 

@@ -67,6 +67,8 @@ Team: EthereumJS
 * [Review] [Review on: Preserve branch values on sibling and root empty-key deletes (mpt)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4448#pullrequestreview-6358404951) - 2026-12-15
 * [Review] [Review on: statemanager: RPCStateManager.commit commits the storage and code caches too](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4439#pullrequestreview-6358301271) - 2026-12-15
 * [Review] [Review on: Tx: reject leading zeroes in typed tx chainId](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4433#pullrequestreview-6356370466) - 2026-12-15
+* [Pull Request] [deps: bump vite to 7.3.8 (GHSA-p4f5-76q4-ffq7)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4517) - 2026-12-17
+* [Commit] [deps: bump vite to 7.3.8 for GHSA-p4f5-76q4-ffq7 (#4517)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/9b2a9a4bc7089096e9f44fd7bc135f50922036c7) - 2026-12-17
 ## Q3 2026
 
 

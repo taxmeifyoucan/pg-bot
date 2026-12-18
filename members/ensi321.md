@@ -126,6 +126,10 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(fork-choice): reset stale best-child links and guard PENDING heads](https://github.com/ChainSafe/lodestar/pull/11021#pullrequestreview-6342429644) - 2026-12-15
 * [Review] [Review on: feat: add cl, cl-attestation and orbit measurement profiles to orb-devnet-0](https://github.com/ChainSafe/lodestar/pull/11191#pullrequestreview-6364351388) - 2026-12-16
 * [Review] [Review on: feat: implement pq-orbit for orb-devnet-0](https://github.com/ChainSafe/lodestar/pull/11176#pullrequestreview-6362052610) - 2026-12-15
+* [Pull Request] [test: register real validators in the PQ registration benchmark](https://github.com/ChainSafe/lodestar/pull/11216) - 2026-12-17
+* [Pull Request] [fix: count validator monitor attestation misses only for the attesting set at izar](https://github.com/ChainSafe/lodestar/pull/11215) - 2026-12-17
+* [Review] [Review on: fix(fork-choice): reset stale best-child links and guard PENDING heads](https://github.com/ChainSafe/lodestar/pull/11021#pullrequestreview-6387136922) - 2026-12-17
+* [Commit] [test: register real validators in the PQ registration benchmark (#11216)](https://github.com/ChainSafe/lodestar/commit/38d4fb01974820460dfe49d9b501f4b2d9a57c9a) - 2026-12-17
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

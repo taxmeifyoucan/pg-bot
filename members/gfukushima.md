@@ -75,6 +75,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Pull Request] [Reject non-secp256k1 p2p keys when a discovery node id is needed](https://github.com/Consensys-Incorporated/teku/pull/11990) - 2026-12-16
 * [Commit] [Reject non-secp256k1 p2p keys when a discovery node id is needed (#11990)](https://github.com/Consensys-Incorporated/teku/commit/7fa4a5749ccb5d3b357220e0ed7e20ae86332c7f) - 2026-12-16
 * [Review] [Review on: Compute the Gloas execution block hash over the whole uint64 range](https://github.com/Consensys-Incorporated/teku/pull/11996#pullrequestreview-6382708565) - 2026-12-17
+* [Pull Request] [Run root-free gossip block checks first and tighten handling of badly signed blocks](https://github.com/Consensys-Incorporated/teku/pull/12008) - 2026-12-17
+* [Review] [Review on: Report and filter RocksDB column usage](https://github.com/Consensys-Incorporated/teku/pull/12025#pullrequestreview-6403961763) - 2026-12-18
+* [Review] [Review on: Schedule Gloas fork on mainnet at epoch 505600](https://github.com/Consensys-Incorporated/teku/pull/11993#pullrequestreview-6403951214) - 2026-12-18
+* [Review] [Review on: Check aggregation bits size before deferring attestations](https://github.com/Consensys-Incorporated/teku/pull/12033#pullrequestreview-6403776128) - 2026-12-18
+* [Review] [Review on: Account for evicted parent payments in builder bid validation](https://github.com/Consensys-Incorporated/teku/pull/12003#pullrequestreview-6386424349) - 2026-12-17
+* [Commit] [Compute the Gloas execution block hash over the whole uint64 range (#11996)](https://github.com/Consensys-Incorporated/teku/commit/5bc0b07db9eea032fe63051819e6b3cb8ce49430) - 2026-12-17
 ## Q3 2026
 
 

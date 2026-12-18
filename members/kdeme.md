@@ -231,6 +231,14 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Issue] [txpool: evict on a full pool instead of rejecting new txs](https://github.com/status-im/nimbus-eth1/issues/5341) - 2026-12-16
 * [Issue] [eth: announced tx is lost when its first announcer doesn't deliver it](https://github.com/status-im/nimbus-eth1/issues/5340) - 2026-12-16
 * [Commit] [eth: drop tx gossip undecoded while syncing (#5337)](https://github.com/status-im/nimbus-eth1/commit/5399fd35d8d3d4421502f852d752af8847af3aec) - 2026-12-16
+* [Pull Request] [txpool: limit blob txs per sender, reject nonce gaps, cap their size](https://github.com/status-im/nimbus-eth1/pull/5352) - 2026-12-17
+* [Pull Request] [eth: limit pool lookups in GetPooledTransactions](https://github.com/status-im/nimbus-eth1/pull/5351) - 2026-12-17
+* [Pull Request] [eth: stop GetBlockBodies and eth/69 GetReceipts at the first unknown block](https://github.com/status-im/nimbus-eth1/pull/5350) - 2026-12-17
+* [Pull Request] [rlpx: yield between received messages](https://github.com/status-im/nimbus-eth1/pull/5349) - 2026-12-17
+* [Issue] [txpool: bound the memory of blob txs, move them to a separate blob pool](https://github.com/status-im/nimbus-eth1/issues/5353) - 2026-12-17
+* [Commit] [eth: limit pool lookups in GetPooledTransactions (#5351)](https://github.com/status-im/nimbus-eth1/commit/ce36574765164efbe867880086b58f2ef5eaa548) - 2026-12-17
+* [Commit] [eth: stop GetBlockBodies and eth/69 GetReceipts at the first unknown block (#5350)](https://github.com/status-im/nimbus-eth1/commit/af9bce526fa8c4af5ea6044058db3410970af304) - 2026-12-17
+* [Commit] [rlpx: yield between received messages (#5349)](https://github.com/status-im/nimbus-eth1/commit/a1d1b4725264087b3ebf1e7fd6a3cea38312e549) - 2026-12-17
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

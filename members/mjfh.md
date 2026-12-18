@@ -55,6 +55,8 @@ Team: Nimbus
 * [Commit] [Snap2 session resume and other updates (#5285)](https://github.com/status-im/nimbus-eth1/commit/0f91b47e626e42e06915299786b35bb88df869c5) - 2026-12-10
 * [Pull Request] [Snap2 update state download commit failure handling](https://github.com/status-im/nimbus-eth1/pull/5330) - 2026-12-15
 * [Commit] [Snap2 update state download commit failure handling (#5330)](https://github.com/status-im/nimbus-eth1/commit/61241eb36f2e8ac2cc11ee93b7a5ec202207dbba) - 2026-12-15
+* [Pull Request] [Move persistent header cache to main kvt](https://github.com/status-im/nimbus-eth1/pull/5348) - 2026-12-17
+* [Commit] [Move persistent header cache to main kvt (#5348)](https://github.com/status-im/nimbus-eth1/commit/d977270f259baedfbb6b236c0e83f7f2a8998d66) - 2026-12-17
 ## Q3 2026
 
 

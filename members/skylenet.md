@@ -30,6 +30,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [ci: cut release branches for ethereum-devnets' networks](https://github.com/ethpandaops/xatu/pull/1172) - 2026-12-16
 * [Commit] [Merge pull request #1172 from ethpandaops/devnet-release-branches-ethereum-devnets](https://github.com/ethpandaops/xatu/commit/aff45cbb13b2d278ab510cde7b5a1bac9f5e7e43) - 2026-12-16
 * [Commit] [ci: cut release branches for ethereum-devnets' networks](https://github.com/ethpandaops/xatu/commit/666805e8d9b24e76c581f6910b3568a8c189d5a0) - 2026-12-16
+
+[erigontech/erigon](https://github.com/erigontech/erigon)
+* [Pull Request] [cmd, execution, node: add --override.bogota](https://github.com/erigontech/erigon/pull/27974) - 2026-12-17
 ## Q3 2026
 
 

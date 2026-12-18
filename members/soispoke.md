@@ -45,6 +45,7 @@ Team: [ethresearch](https://ethresear.ch/u/soispoke/summary/)
 * [Pull Request] [Update EIP-8141: Extend the canonical signing hash to 40 bytes](https://github.com/ethereum/EIPs/pull/12931) - 2026-12-15
 * [Pull Request] [Update EIP-8141: Verify 40-byte leanSPHINCS messages without padding](https://github.com/ethereum/EIPs/pull/12932) - 2026-12-15
 * [Pull Request] [Update EIP-8141: Allow variable-length keys and messages in proof frames](https://github.com/ethereum/EIPs/pull/12930) - 2026-12-15
+* [Commit] [Update EIP-8141: Extend the canonical signing hash to 40 bytes](https://github.com/ethereum/EIPs/commit/17e50434e1fa956e166e6904da52d7d704b8ed87) - 2026-12-17
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6090177944) - 2026-11-27
 

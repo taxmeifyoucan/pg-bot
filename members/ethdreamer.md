@@ -31,6 +31,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Issue] [Envelope publish endpoint publishes and imports data columns without KZG verification](https://github.com/sigp/lighthouse/issues/10606) - 2026-11-17
 * [Issue] [Investigate whether the early envelope reprocess queue is reachable](https://github.com/sigp/lighthouse/issues/10614) - 2026-11-18
 
+* [Pull Request] [Eip 8560 Attester Slashing Limit](https://github.com/sigp/lighthouse/pull/10851) - 2026-12-17
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 * [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02

@@ -110,6 +110,7 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Use EEST benchmark tests v0.0.11 for Amsterdam](https://github.com/status-im/nimbus-eth1/pull/5336) - 2026-12-16
 * [Commit] [Build the EEST benchmark tests in CI (#5345)](https://github.com/status-im/nimbus-eth1/commit/d9a7e77eaa4b547770fc39d30fcc77f5b09d074f) - 2026-12-17
 * [Commit] [Use EEST benchmark tests v0.0.11 for Amsterdam (#5336)](https://github.com/status-im/nimbus-eth1/commit/1b19bb3a3d25aa84627da47eddd4c7480c54b8be) - 2026-12-16
+* [Commit] [EEST benchmark slow tests report (#5344)](https://github.com/status-im/nimbus-eth1/commit/77b43442347afdeb76b45e859497023a3e1c9575) - 2026-12-17
 ## Q3 2026
 
 

@@ -355,6 +355,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: cannon: pick up finality within 3 s instead of once per epoch](https://github.com/ethpandaops/xatu/pull/1173#pullrequestreview-6384108335) - 2026-12-17
 * [Pull Request] [libp2p: record the gossip validation outcome of operation events](https://github.com/ethpandaops/xatu/pull/1177) - 2026-12-17
 * [Commit] [Merge pull request #1177 from ethpandaops/gossipsub-operation-validation-result](https://github.com/ethpandaops/xatu/commit/9ff399479d1a40f714a6ce2e690f5a9997c955eb) - 2026-12-17
+* [Pull Request] [Accept Lodestar's izar name for the PQ fork](https://github.com/ethpandaops/xatu/pull/1186) - 2026-12-17
+* [Pull Request] [discovery: advertise the discv5 UDP port in the local ENR](https://github.com/ethpandaops/xatu/pull/1183) - 2026-12-17
+* [Pull Request] [discovery: advertise the discv5 UDP port in the local ENR](https://github.com/ethpandaops/xatu/pull/1184) - 2026-12-17
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -419,6 +422,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(config): expand ${VAR} placeholders in config values](https://github.com/ethpandaops/tracoor/pull/78) - 2026-11-27
 * [Commit] [fix(config): keep a placeholder value that reads as null as a string (#79)](https://github.com/ethpandaops/tracoor/commit/08ea92d4db7717877e5af83f5decaf5cb54e8a81) - 2026-11-27
 * [Commit] [feat(config): expand ${VAR} placeholders in config values (#78)](https://github.com/ethpandaops/tracoor/commit/0ba8b2c840ca55c96501dc2b3db2f139ca52aed2) - 2026-11-27
+* [Pull Request] [fix(agent): fetch beacon blocks by the root of each block event](https://github.com/ethpandaops/tracoor/pull/82) - 2026-12-18
+* [Commit] [fix(agent): fetch beacon blocks by the root of each block event (#82)](https://github.com/ethpandaops/tracoor/commit/8c6e26bb7426800f05ba8a752449bafd6858ea96) - 2026-12-18
 [ethpandaops/lab](https://github.com/ethpandaops/lab)
 * [Pull Request] [feat(slots): proposer client card on the slot page](https://github.com/ethpandaops/lab/pull/450) - 2026-10-20
 * [Pull Request] [feat(ethereum): proposer clients page from block graffiti](https://github.com/ethpandaops/lab/pull/449) - 2026-10-19
@@ -688,6 +693,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(post-quantum): Bunker Mode idle exposed keys and who signs again; paginate every table that grew in place (#595)](https://github.com/ethpandaops/lab/commit/7fb55ae45b3c69bf77f5366a36c6d669559b68af) - 2026-12-13
 * [Pull Request] [feat(post-quantum): cut Bunker Mode down to the bunker question](https://github.com/ethpandaops/lab/pull/596) - 2026-12-14
 * [Commit] [feat(post-quantum): cut Bunker Mode down to the bunker question (#596)](https://github.com/ethpandaops/lab/commit/11311e8442b5edf62443794efe6f3884347deae3) - 2026-12-14
+* [Pull Request] [feat(post-quantum): split bunker outflows by first signing, and show what large moves explain](https://github.com/ethpandaops/lab/pull/612) - 2026-12-17
+* [Commit] [feat(post-quantum): split bunker outflows by first signing, and show what large moves explain (#612)](https://github.com/ethpandaops/lab/commit/1b26686b65fad4caa61cb9f8b248a6829034c713) - 2026-12-17
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

@@ -629,6 +629,21 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/phase1/forkchoice, cl/transition: warm the target-balance cache for epoch-first blocks](https://github.com/erigontech/erigon/pull/27807#pullrequestreview-6374112829) - 2026-12-16
 * [Review] [Review on: node/eth, cmd/utils/app: resolve one chain identity at start and reset](https://github.com/erigontech/erigon/pull/27921#pullrequestreview-6366219714) - 2026-12-16
 * [Commit] [cl/p2p, go.mod: keep gossip to a peer that restarts with the same identity (#27907)](https://github.com/erigontech/erigon/commit/f54e2513f358092980c0caf774936f8e65a9cce0) - 2026-12-16
+* [Pull Request] [cl/phase1/network/services: ignore gossip aggregates covered by a validated aggregate](https://github.com/erigontech/erigon/pull/28007) - 2026-12-17
+* [Pull Request] [cl, db/snapshotsync, db/integrity: report missing RANDAO mix rows instead of skipping them](https://github.com/erigontech/erigon/pull/28003) - 2026-12-17
+* [Pull Request] [cl/phase1/network/services, cl/phase1/forkchoice: accept Gloas gossip bids only on payloads seen through gossip validation](https://github.com/erigontech/erigon/pull/27854) - 2026-12-17
+* [Pull Request] [execution/state, cl: fix four tests that fail at random on slow runners](https://github.com/erigontech/erigon/pull/28004) - 2026-12-17
+* [Pull Request] [cl/persistence/state, cl/beacon/handler: read the epoch data of the first Fulu epoch](https://github.com/erigontech/erigon/pull/27987) - 2026-12-17
+* [Review] [Review on: cl/persistence/state, cl/beacon/handler: read the epoch data of the first Fulu epoch](https://github.com/erigontech/erigon/pull/27987#pullrequestreview-6397431839) - 2026-12-17
+* [Commit] [cl: add EIP-8483 post-quantum material registration to Heze (#27538)](https://github.com/erigontech/erigon/commit/9e1403b1bf9bfffa1335b420fac0a25d9a47a2c2) - 2026-12-17
+* [Commit] [cl/phase1/network/services, cl/phase1/forkchoice: accept Gloas gossip bids only on payloads seen through gossip validation (#27854)](https://github.com/erigontech/erigon/commit/a7c40b41e2483480f091b2d4ae815b34aaa91d53) - 2026-12-17
+* [Commit] [cl/persistence/beacon_indicies: reuse one zstd encoder for block writes (#27806)](https://github.com/erigontech/erigon/commit/a8b2eecaa39bb04c5c0fce5d5cb96e299bed4324) - 2026-12-17
+* [Commit] [cl/phase1/stages: wait for the engine verdict before storing the Gloas checkpoint anchor envelope (#27851)](https://github.com/erigontech/erigon/commit/31a1e5d9d323fa9d2d15914ebc73a85ae1eb9072) - 2026-12-17
+* [Commit] [cl/phase1/core/state, cl/transition: compact the pubkey index and memoize sync-committee indices (#27820)](https://github.com/erigontech/erigon/commit/6cdcbb86ed812f73f3e72aa43b1ac079bb7ecf6c) - 2026-12-17
+* [Commit] [cl/phase1/forkchoice, cl/beacon/handler: keep raw randao mixes in the API cache (#27819)](https://github.com/erigontech/erigon/commit/72338ccbcc7ab2cb774dc12bd71bac497998e3c2) - 2026-12-17
+* [Commit] [cl/merkle_tree: size layers to the leaf limit, fix marking before the first root (#27818)](https://github.com/erigontech/erigon/commit/2d7643a3601c3c41e7318ebbba1b1d22c2d22bda) - 2026-12-17
+* [Commit] [cl/phase1/forkchoice, cl/transition: warm the target-balance cache for epoch-first blocks (#27807)](https://github.com/erigontech/erigon/commit/3f00ee55b95527e1b3b8a04c86512aa83b8fdfd5) - 2026-12-17
+* [Commit] [cl/utils/bls: key the public-key cache by the full key (#27805)](https://github.com/erigontech/erigon/commit/13a1f79e0b5a0807cd47ce7193f41698e2dff05d) - 2026-12-17
 ## Q3 2026
 
 

@@ -32,6 +32,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Bound nbc_disconnects_count reason label cardinality](https://github.com/status-im/nimbus-eth2/pull/9576) - 2026-12-08
 * [Pull Request] [VC: validate attestation data epochs from the beacon node](https://github.com/status-im/nimbus-eth2/pull/9575) - 2026-12-08
 * [Pull Request] [Stop column backfiller from advertising eaSlot over unstored blocks](https://github.com/status-im/nimbus-eth2/pull/9615) - 2026-12-13
+* [Pull Request] [Orb devnet 0](https://github.com/status-im/nimbus-eth2/pull/9643) - 2026-12-17
 ## Q3 2026
 
 

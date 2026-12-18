@@ -142,6 +142,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Reduce Gloas epoch transition overhead](https://github.com/Consensys-Incorporated/teku/pull/11978#pullrequestreview-6360100777) - 2026-12-15
 * [Review] [Review on: Limit attester slashing size from Gloas](https://github.com/Consensys-Incorporated/teku/pull/12001#pullrequestreview-6378312335) - 2026-12-16
 * [Review] [Review on: Fix Fulu sidecar verification when the proposer key is unavailable](https://github.com/Consensys-Incorporated/teku/pull/12000#pullrequestreview-6376280482) - 2026-12-16
+* [Pull Request] [Revert holding the gossip result of envelopes received before their block](https://github.com/Consensys-Incorporated/teku/pull/12026) - 2026-12-17
+* [Review] [Review on: Limit attester slashing size from Gloas](https://github.com/Consensys-Incorporated/teku/pull/12001#pullrequestreview-6391971240) - 2026-12-17
 ## Q3 2026
 
 

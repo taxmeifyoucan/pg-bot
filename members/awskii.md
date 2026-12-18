@@ -1131,6 +1131,36 @@ Team: Erigon
 * [Issue] [cmd/downloader: --verify.files alone does not start manual verification](https://github.com/erigontech/erigon/issues/27958) - 2026-12-16
 * [Commit] [go.mod: bump anacrolix/torrent to v1.66.2 (#27964)](https://github.com/erigontech/erigon/commit/4fdb288e562aa4f34ca352363f87d2f614066318) - 2026-12-16
 * [Commit] [cl: reject unknown slot versions and clear stale state leaves (#27910)](https://github.com/erigontech/erigon/commit/46ac74a840d7382de2ba4889e349d31d2d6c2d9d) - 2026-12-16
+* [Review] [Review on: cl/phase1/network/services: ignore gossip aggregates covered by a validated aggregate](https://github.com/erigontech/erigon/pull/28007#pullrequestreview-6404316569) - 2026-12-18
+* [Pull Request] [execution/commitment/v2/branchcache: size the tail once instead of growing it](https://github.com/erigontech/erigon/pull/28011) - 2026-12-17
+* [Review] [Review on: execution/commitment/v2/branchcache: size the tail once instead of growing it](https://github.com/erigontech/erigon/pull/28011#pullrequestreview-6403660339) - 2026-12-18
+* [Review] [Review on: cl, db/snapshotsync, db/integrity: report missing RANDAO mix rows instead of skipping them](https://github.com/erigontech/erigon/pull/28003#pullrequestreview-6404293103) - 2026-12-18
+* [Review] [Review on: rpc: resolve the earliest tag to the lowest available block](https://github.com/erigontech/erigon/pull/27517#pullrequestreview-6386619184) - 2026-12-17
+* [Review] [Review on: cl/phase1/network/services, cl/phase1/forkchoice: accept Gloas gossip bids only on payloads seen through gossip validation](https://github.com/erigontech/erigon/pull/27854#pullrequestreview-6386414197) - 2026-12-17
+* [Review] [Review on: execution/state, cl: fix four tests that fail at random on slow runners](https://github.com/erigontech/erigon/pull/28004#pullrequestreview-6404101474) - 2026-12-18
+* [Review] [Review on: cl/persistence/state, cl/beacon/handler: read the epoch data of the first Fulu epoch](https://github.com/erigontech/erigon/pull/27987#pullrequestreview-6404067360) - 2026-12-18
+* [Review] [Review on: rpc/jsonrpc: take txn hashes for eth_getLogs from the block txn hashes cache](https://github.com/erigontech/erigon/pull/27926#pullrequestreview-6403974992) - 2026-12-18
+* [Pull Request] [cl: use merkle_tree.GetDepth directly](https://github.com/erigontech/erigon/pull/28019) - 2026-12-18
+* [Pull Request] [execution/commitment/trie: use Hash and one RLP test constructor](https://github.com/erigontech/erigon/pull/28018) - 2026-12-18
+* [Pull Request] [db/snapshotsync: keep indexes of a same-range survivor on reclaim](https://github.com/erigontech/erigon/pull/27863) - 2026-12-18
+* [Review] [Review on: execution/state, rpc/jsonrpc: keep the read-set maps across eth_createAccessList runs](https://github.com/erigontech/erigon/pull/27874#pullrequestreview-6403929442) - 2026-12-18
+* [Pull Request] [node/app: keep one domain per name and handle empty names](https://github.com/erigontech/erigon/pull/28017) - 2026-12-18
+* [Pull Request] [execution/protocol/rules/aura: remove unused defaultCaller](https://github.com/erigontech/erigon/pull/28020) - 2026-12-18
+* [Pull Request] [node/app: run domain tests](https://github.com/erigontech/erigon/pull/27857) - 2026-12-18
+* [Review] [Review on: db/downloader: follow symlinked snapshot dirs, refuse symlinked files](https://github.com/erigontech/erigon/pull/27895#pullrequestreview-6385373651) - 2026-12-17
+* [Pull Request] [db/kv/remotedb: simplify stream shutdown](https://github.com/erigontech/erigon/pull/28016) - 2026-12-18
+* [Issue] [cl/persistence/state: ReadEpochData panics on an epoch row with a corrupt length word](https://github.com/erigontech/erigon/issues/28024) - 2026-12-18
+* [Issue] [cl/phase1/stages: HTTP-only forward sync does not collect the deferred Gloas anchor payload](https://github.com/erigontech/erigon/issues/27973) - 2026-12-17
+* [Commit] [execution/commitment/v2/branchcache: size the tail once instead of growing it (#28011)](https://github.com/erigontech/erigon/commit/12e0390c1e97ba29e6e88e1c3d26a0cd078845f2) - 2026-12-18
+* [Commit] [db/state, db/integrity: seg integrity check AccessorSalt (#27962)](https://github.com/erigontech/erigon/commit/7539de2924f140c9f8734f4de55190d5f63c4557) - 2026-12-18
+* [Commit] [db/snapshotsync: keep indexes of a same-range survivor on reclaim (#27863)](https://github.com/erigontech/erigon/commit/d8d9cfba309132c412726220d41ea05c20b74ff1) - 2026-12-18
+* [Commit] [node/app: run domain tests (#27857)](https://github.com/erigontech/erigon/commit/07d1656e0f4489c304daec34fc9a0d0c730b4970) - 2026-12-18
+* [Commit] [db/downloader: follow symlinked snapshot dirs, refuse symlinked files (#27895)](https://github.com/erigontech/erigon/commit/a4d04020cc2a5d7bc429918bddf23a3668b24da5) - 2026-12-18
+* [Commit] [db/snapshotsync/freezeblocks: read genesis from the db without snapshots (#27913)](https://github.com/erigontech/erigon/commit/d5289688528fc5e341ff7d17d55a5cb136b09313) - 2026-12-18
+* [Commit] [db/state/statecfg: bump rcache history .v to v3.2, as on release/3.8 (#27971)](https://github.com/erigontech/erigon/commit/d1eb2001ac04df93d0742268636d0f8b96592efd) - 2026-12-17
+* [Commit] [cl: gate sync committee and light client networking by fork (#27912)](https://github.com/erigontech/erigon/commit/97192195f21c99ec1a2572203da634a5ef1468a4) - 2026-12-17
+* [Commit] [cl/phase1: use the shared shuffle cache only where its key fixes the shuffle (#27713)](https://github.com/erigontech/erigon/commit/955ff0e912a478a2c09ed5f3921ea184daabfcc6) - 2026-12-17
+* [Commit] [execution: prefetch displaced leaf values in the HPH branch prefetch (#27903)](https://github.com/erigontech/erigon/commit/56aaeda7b12cda933ec88a838eff085e47cdd622) - 2026-12-17
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026
