@@ -1829,6 +1829,38 @@ Team: Erigon
 * [Commit] [go.mod: bump uint256 to 0bd188c (#27931)](https://github.com/erigontech/erigon/commit/173941de7bd65e233b6282d93a898f4e3f692ec0) - 2026-12-18
 * [Commit] [execution/state: check a partial code read against a removed account (#27881)](https://github.com/erigontech/erigon/commit/909b8de4dd68412adeaa70b4d7855f98343784a3) - 2026-12-17
 * [Commit] [docs: remove ChangeLog.md (#27826)](https://github.com/erigontech/erigon/commit/990704263b05830f97fc048b2213503b5efb38b8) - 2026-12-17
+* [Pull Request] [rpc, cmd/rpcdaemon: accept Engine API request bodies up to 128 MiB](https://github.com/erigontech/erigon/pull/28078) - 2026-12-19
+* [Review] [Review on: cl, common: align Heze PQ registrations with consensus-specs v1.7.0](https://github.com/erigontech/erigon/pull/28071#pullrequestreview-6421229808) - 2026-12-19
+* [Review] [Review on: cl: address review notes on #28004, #27908 and #27797](https://github.com/erigontech/erigon/pull/28050#pullrequestreview-6421066003) - 2026-12-19
+* [Review] [Review on: cl/utils/bls, cl/aggregation, cl/beacon/handler, cl/validator: skip aggregates whose signature is the point at infinity](https://github.com/erigontech/erigon/pull/28052#pullrequestreview-6421060977) - 2026-12-19
+* [Review] [Review on: cmd/capcli: take the datadir lock before opening local databases](https://github.com/erigontech/erigon/pull/27990#pullrequestreview-6421051133) - 2026-12-19
+* [Review] [Review on: cl/beacon/handler: share the route in the envelope header-check test](https://github.com/erigontech/erigon/pull/28069#pullrequestreview-6421242063) - 2026-12-19
+* [Review] [Review on: cl/phase1/forkchoice: record a pre-Gloas payload for bid gossip only after its block is imported](https://github.com/erigontech/erigon/pull/28037#pullrequestreview-6421240484) - 2026-12-19
+* [Review] [Review on: db/state/execctx: an in-memory storage wipe hides the v3 storage root](https://github.com/erigontech/erigon/pull/27888#pullrequestreview-6411985549) - 2026-12-18
+* [Review] [Review on: [r3.9] rpc/jsonrpc, execution/types, db/rawdb, common/concurrent: RPC performance backports](https://github.com/erigontech/erigon/pull/28076#pullrequestreview-6420963284) - 2026-12-19
+* [Review] [Review on: [r3.9] cl, cmd: limit attester slashings to one index per attestation from Gloas (EIP-8560)](https://github.com/erigontech/erigon/pull/28063#pullrequestreview-6420931430) - 2026-12-19
+* [Review] [Review on: cmd/txnbench: propagate context cancellation during data generation](https://github.com/erigontech/erigon/pull/27848#pullrequestreview-6406056110) - 2026-12-18
+* [Review] [Review on: [r3.9] QA: disable eth_simulateV1/test_81 and test_114 in RPC Integration Tests Latest](https://github.com/erigontech/erigon/pull/28067#pullrequestreview-6420930694) - 2026-12-19
+* [Review] [Review on: cmd/utils/app: return errors from snapshots meta instead of panicking](https://github.com/erigontech/erigon/pull/28070#pullrequestreview-6421082467) - 2026-12-19
+* [Review] [Review on: cl/phase1/forkchoice: reuse the latest message lookup when counting votes](https://github.com/erigontech/erigon/pull/28059#pullrequestreview-6411941058) - 2026-12-18
+* [Review] [Review on: rpc/jsonrpc: return pool transactions from debug_getRawTransaction](https://github.com/erigontech/erigon/pull/28073#pullrequestreview-6421070806) - 2026-12-19
+* [Pull Request] [execution/vm: skip the BN254 pairing for one non-identity pair](https://github.com/erigontech/erigon/pull/28039) - 2026-12-18
+* [Pull Request] [execution/vm: faster precompile cache](https://github.com/erigontech/erigon/pull/28045) - 2026-12-18
+* [Review] [Review on: execution/vm: faster precompile cache](https://github.com/erigontech/erigon/pull/28045#pullrequestreview-6407899104) - 2026-12-18
+* [Review] [Review on: rpc/ethapi, rpc/jsonrpc: cap the call gas price at maxFeePerGas when tip plus base fee overflows](https://github.com/erigontech/erigon/pull/27798#pullrequestreview-6420988523) - 2026-12-19
+* [Review] [Review on: rpc/jsonrpc: filter by sender before decoding in txpool_contentFrom](https://github.com/erigontech/erigon/pull/28075#pullrequestreview-6420971525) - 2026-12-19
+* [Review] [Review on: cl/phase1/network/services: never forget a validator's seen operation](https://github.com/erigontech/erigon/pull/27900#pullrequestreview-6420946391) - 2026-12-19
+* [Review] [Review on: execution/execmodule: prune while a startup batch executes](https://github.com/erigontech/erigon/pull/27934#pullrequestreview-6406216099) - 2026-12-18
+* [Pull Request] [tools: upgrade golangci-lint from v2.15.0 to v2.16.0](https://github.com/erigontech/erigon/pull/28028) - 2026-12-18
+* [Pull Request] [p2p/discover: unsubscribe in the waitForNodes forwarder](https://github.com/erigontech/erigon/pull/28040) - 2026-12-18
+* [Pull Request] [execution/tracing/tracers/js: give JS tracers a copy of the call input](https://github.com/erigontech/erigon/pull/28041) - 2026-12-18
+* [Pull Request] [rpc/jsonrpc: stop eth_getLogs above the max response size](https://github.com/erigontech/erigon/pull/28043) - 2026-12-18
+* [Pull Request] [rpc/ethapi: answer -32602 when an override sets state and stateDiff](https://github.com/erigontech/erigon/pull/28042) - 2026-12-18
+* [Review] [Review on: execution/execmodule: use a state cache while startup batches execute](https://github.com/erigontech/erigon/pull/27993#pullrequestreview-6405475537) - 2026-12-18
+* [Review] [Review on: execution/engineapi: reject forkchoiceState with missing fields](https://github.com/erigontech/erigon/pull/28001#pullrequestreview-6405259596) - 2026-12-18
+* [Review] [Review on: execution/stagedsync: return errors from SpawnCustomTrace instead of panicking](https://github.com/erigontech/erigon/pull/28066#pullrequestreview-6411890453) - 2026-12-18
+* [Review] [Review on: [r3.9] cl: align Caplin with consensus-specs v1.7.0](https://github.com/erigontech/erigon/pull/28062#pullrequestreview-6411833752) - 2026-12-18
+* [Commit] [cl, db, execution: cut CPU of slow race tests (#28027)](https://github.com/erigontech/erigon/commit/706b9fcd0b7565c88454a07f9c4eab134eb2d8e4) - 2026-12-18
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

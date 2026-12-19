@@ -68,6 +68,10 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Review] [Review on: Skip PQ attesters under doppelganger detection](https://github.com/grandinetech/grandine/pull/1118#pullrequestreview-6280574109) - 2026-12-10
 * [Commit] [Return 400 only for payload bids that cannot be used](https://github.com/grandinetech/grandine/commit/3aa4b9e86fd240407a21ee2d345b5079be1033bb) - 2026-12-14
 
+* [Pull Request] [Ignore zero finalized roots in peer status check](https://github.com/grandinetech/grandine/pull/1163) - 2026-12-18
+* [Pull Request] [Prune payload votes after finalization](https://github.com/grandinetech/grandine/pull/1162) - 2026-12-18
+* [Commit] [Test replaying persisted execution payload envelopes at restart](https://github.com/grandinetech/grandine/commit/3e3cf5f60f24c8ab871b895ecd0d7dfff3e61118) - 2026-12-18
+* [Commit] [Replay persisted execution payload envelopes at restart](https://github.com/grandinetech/grandine/commit/2d6f8235052a3b11b657653a9de9d46b29f35b9c) - 2026-12-18
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [PQ: minimal preset keeps mainnet attestation signature limits, so Prysm proposes blocks that other clients reject](https://github.com/OffchainLabs/prysm/issues/18102) - 2026-12-17
 ## Q3 2026

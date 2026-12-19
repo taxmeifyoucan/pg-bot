@@ -208,6 +208,8 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Build the website only in the upstream repository (#6022)](https://github.com/ethereum/consensus-specs/commit/e9d6b35b236f894cdce46f80861ae0964a325822) - 2026-12-17
 * [Commit] [Ignore upgrade consolidations from unactivated sources (#6017)](https://github.com/ethereum/consensus-specs/commit/f938d72cea7e1a3af4e7ec3a8616e2f26c8b9660) - 2026-12-17
 * [Commit] [Remove the EIP-8148 feature (#6018)](https://github.com/ethereum/consensus-specs/commit/ad9a56b6a0216e11e572d7c5caf0528ca2a0d96f) - 2026-12-17
+* [Pull Request] [Simplify `compute_subnet_for_attestation` docstring](https://github.com/ethereum/consensus-specs/pull/6041) - 2026-12-19
+* [Commit] [Generate collapsed diffs of modified items for Izar (#6036)](https://github.com/ethereum/consensus-specs/commit/518f3954360f78c6f9842d5d16169720aa3490fd) - 2026-12-18
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

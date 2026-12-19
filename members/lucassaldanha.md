@@ -202,6 +202,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Capture test timings on master runs only](https://github.com/Consensys-Incorporated/teku/pull/12013#pullrequestreview-6396342518) - 2026-12-17
 * [Issue] [gossipsub_slow_peer_events_total is not exported by default](https://github.com/Consensys-Incorporated/teku/issues/12028) - 2026-12-17
 * [Commit] [Check aggregation bits size before deferring attestations (#12033)](https://github.com/Consensys-Incorporated/teku/commit/fef883253d00a22e2beb3d652fb93c07a998ad0a) - 2026-12-18
+* [Pull Request] [Export gossipsub slow-peer and misbehaviour counters by default](https://github.com/Consensys-Incorporated/teku/pull/12035) - 2026-12-18
+* [Review] [Review on: Export gossipsub slow-peer and misbehaviour counters by default](https://github.com/Consensys-Incorporated/teku/pull/12035#pullrequestreview-6405151285) - 2026-12-18
+* [Review] [Review on: Add REVIEW.md to guide Claude Code Review](https://github.com/Consensys-Incorporated/teku/pull/12034#pullrequestreview-6404519594) - 2026-12-18
+* [Commit] [Export gossipsub slow-peer and misbehaviour counters by default (#12035)](https://github.com/Consensys-Incorporated/teku/commit/78237a619e8e53517d0f5e8b092f429c454af975) - 2026-12-18
+* [Commit] [Add REVIEW.md to guide Claude Code Review (#12034)](https://github.com/Consensys-Incorporated/teku/commit/4f6f4a2e3d9aeac532a68320e9d8ca2b83da9a9a) - 2026-12-18
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -267,6 +272,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Simplify how gossip tracks its outbound stream (#582)](https://github.com/libp2p/jvm-libp2p/commit/9a2a16d65a7b0cb8615d20f5c77d4d5ad053542f) - 2026-12-18
 * [Commit] [Close the outbound pubsub stream when a write to it fails (#580)](https://github.com/libp2p/jvm-libp2p/commit/928dfd0bc162af3bb0d60e342569ae50a0103858) - 2026-12-17
 * [Commit] [Reopen the gossip stream after the router drops it, with a backoff (#572)](https://github.com/libp2p/jvm-libp2p/commit/b60e987e9243f6b53bee90755a0c4b8df7cdc307) - 2026-12-17
+* [Pull Request] [Answer QUIC Initials carrying a foreign token with a Retry](https://github.com/libp2p/jvm-libp2p/pull/584) - 2026-12-19
+* [Commit] [Refuse outbound gossip streams Gossip didn't open itself (#583)](https://github.com/libp2p/jvm-libp2p/commit/228515b2a8902c0dd62e2958032b678b5540383b) - 2026-12-18
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

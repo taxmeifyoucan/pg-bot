@@ -198,6 +198,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Pull Request] [Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311) - 2026-12-17
 * [Review] [Review on: Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311#pullrequestreview-6394775134) - 2026-12-17
 * [Issue] [Extend plugin ordering groups to the other kinds of events](https://github.com/besu-eth/besu/issues/12312) - 2026-12-17
+* [Review] [Review on: Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311#pullrequestreview-6413827450) - 2026-12-18
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

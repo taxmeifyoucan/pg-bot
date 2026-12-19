@@ -276,6 +276,15 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Commit] [Capture test timings on master runs only (#12013)](https://github.com/Consensys-Incorporated/teku/commit/dfe03387205e77740debd8fc214d926210bd38d5) - 2026-12-17
 * [Commit] [Parallelize the Gloas state upgrade for large validator registries (#12009)](https://github.com/Consensys-Incorporated/teku/commit/7d723606f21d08a4b9b2509a9cb12ee29242305b) - 2026-12-17
 * [Commit] [Integrate checkpoint state diff persistence behind disabled configuration (#12005)](https://github.com/Consensys-Incorporated/teku/commit/210b26c8d261785e081f7561a117702a7fc56f30) - 2026-12-17
+* [Pull Request] [Enable opt-in state diff storage for prune and minimal nodes](https://github.com/Consensys-Incorporated/teku/pull/12038) - 2026-12-18
+* [Review] [Review on: Bound PeerDAS sampler block retention](https://github.com/Consensys-Incorporated/teku/pull/11928#pullrequestreview-6409601322) - 2026-12-18
+* [Review] [Review on: Upgrade to consensus-specs v1.7.0](https://github.com/Consensys-Incorporated/teku/pull/12036#pullrequestreview-6408986822) - 2026-12-18
+* [Pull Request] [Apply mixed-depth state diff updates in one traversal](https://github.com/Consensys-Incorporated/teku/pull/12040) - 2026-12-18
+* [Pull Request] [Reject non-canonical state diff varints and simplify decoding](https://github.com/Consensys-Incorporated/teku/pull/12039) - 2026-12-18
+* [Pull Request] [Add offline state diff verification](https://github.com/Consensys-Incorporated/teku/pull/12037) - 2026-12-18
+* [Issue] [Evaluate delta encoding of copied entries in state diff payloads](https://github.com/Consensys-Incorporated/teku/issues/12042) - 2026-12-18
+* [Commit] [Add offline state diff verification (#12037)](https://github.com/Consensys-Incorporated/teku/commit/f2242a0f0333495de0052b609f7b94c95f9b9023) - 2026-12-18
+* [Commit] [Report and filter RocksDB column usage (#12025)](https://github.com/Consensys-Incorporated/teku/commit/c676519ec0816c50931b8966679385ba7c3c6148) - 2026-12-18
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

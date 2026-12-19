@@ -48,6 +48,8 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Review] [Review on: perf(zkevm): compile known contracts' hot paths into the ZisK guest](https://github.com/NethermindEth/nethermind/pull/17066#pullrequestreview-6403474629) - 2026-12-18
 * [Pull Request] [build(zkevm): update the ZisK runtime to 1.4.0-alpha.163](https://github.com/NethermindEth/nethermind/pull/17048) - 2026-12-17
 * [Commit] [perf(zkevm): native state and storage tries and the handler cache on ZisK (#16772)](https://github.com/NethermindEth/nethermind/commit/6b805bb189e678411c02b713026099da153281f6) - 2026-12-17
+* [Pull Request] [perf(zkevm): resolve tagged dispatch entries in their own handlers; inline the slot hash and dictionary lookup](https://github.com/NethermindEth/nethermind/pull/17085) - 2026-12-18
+* [Commit] [build(zkevm): update the ZisK runtime to 1.4.0-alpha.163 (#17048)](https://github.com/NethermindEth/nethermind/commit/71e19cdd05ff7c8e7be6e901d719bb5d9c3ca652) - 2026-12-18
 [nethermindeth/dotnet-riscv](https://github.com/nethermindeth/dotnet-riscv)
 * [Pull Request] [Various patches](https://github.com/NethermindEth/dotnet-riscv/pull/15) - 2026-10-01
 

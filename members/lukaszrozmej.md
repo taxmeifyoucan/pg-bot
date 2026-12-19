@@ -1600,6 +1600,38 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [fix(tracing): limit collection sizes in JavaScript tracer built-ins (#16996)](https://github.com/NethermindEth/nethermind/commit/99bd8d0414eadd54f08d63d7c7e2f47e45b9c5df) - 2026-12-17
 * [Commit] [fix(sync): fill a beacon header gap after an unclean shutdown (#16978)](https://github.com/NethermindEth/nethermind/commit/2ca131611104fe2383a3594c55f5275316c8eae8) - 2026-12-17
 * [Commit] [fix(discovery): refresh the remote ENR after a bond off the lookup path (#17021)](https://github.com/NethermindEth/nethermind/commit/a6d8c9113e440fe4e6a9a3b83e13ad88a9595bd9) - 2026-12-17
+* [Review] [Review on: perf(flat): rebuild trie leaves from flat instead of storing them](https://github.com/NethermindEth/nethermind/pull/17068#pullrequestreview-6411723436) - 2026-12-18
+* [Review] [Review on: refactor(consensus): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17043#pullrequestreview-6409571520) - 2026-12-18
+* [Review] [Review on: feat(xdc): match XDPoS_* RPC response structure to XDPoSChain](https://github.com/NethermindEth/nethermind/pull/17047#pullrequestreview-6409583517) - 2026-12-18
+* [Review] [Review on: fix(xdc): match the reference on typed sign-transaction receipt roots](https://github.com/NethermindEth/nethermind/pull/17045#pullrequestreview-6409583383) - 2026-12-18
+* [Review] [Review on: EIP-8141: SHAKE256 signature hash, 40 bytes wide](https://github.com/NethermindEth/nethermind/pull/17037#pullrequestreview-6409571398) - 2026-12-18
+* [Review] [Review on: feat(eip8141): drop the signature hash from TXPARAM](https://github.com/NethermindEth/nethermind/pull/17051#pullrequestreview-6409571658) - 2026-12-18
+* [Review] [Review on: feat(eip8141): revert SELFDESTRUCT inside a frame transaction](https://github.com/NethermindEth/nethermind/pull/17065#pullrequestreview-6409571747) - 2026-12-18
+* [Review] [Review on: perf(xdc): stop scanning the vote pool on every received vote](https://github.com/NethermindEth/nethermind/pull/17046#pullrequestreview-6409583457) - 2026-12-18
+* [Review] [Review on: test(evm): fix master build, port #16665 prefix tests to PROOF frames](https://github.com/NethermindEth/nethermind/pull/17089#pullrequestreview-6419396790) - 2026-12-18
+* [Pull Request] [test(mcp): widen the timing margins of the queued price clock test](https://github.com/NethermindEth/nethermind/pull/17087) - 2026-12-18
+* [Review] [Review on: perf(rpc): add JsonRpc.PreferInlineScheduling for public JSON-RPC endpoints](https://github.com/NethermindEth/nethermind/pull/17078#pullrequestreview-6409571921) - 2026-12-18
+* [Review] [Review on: perf(prewarm): leave transactions the seeding will take over to their mempool runs](https://github.com/NethermindEth/nethermind/pull/17056#pullrequestreview-6411469958) - 2026-12-18
+* [Review] [Review on: perf(prewarm): hint the writes of a mempool run when it is taken over](https://github.com/NethermindEth/nethermind/pull/17069#pullrequestreview-6411399161) - 2026-12-18
+* [Pull Request] [test(rpc): give the JavaScript tracer in read-only query tests a 30 s timeout](https://github.com/NethermindEth/nethermind/pull/17083) - 2026-12-18
+* [Review] [Review on: feat: add EIP-8483 post-quantum registration requests](https://github.com/NethermindEth/nethermind/pull/16667#pullrequestreview-6409571228) - 2026-12-18
+* [Review] [Review on: perf(newpayload): leave a core free while senders are recovered](https://github.com/NethermindEth/nethermind/pull/17057#pullrequestreview-6411497254) - 2026-12-18
+* [Review] [Review on: perf(receipts): cache recent transaction locations and size the receipts cache by config](https://github.com/NethermindEth/nethermind/pull/17076#pullrequestreview-6409571802) - 2026-12-18
+* [Review] [Review on: fix(rpc): apply trace_call state overrides after block system calls](https://github.com/NethermindEth/nethermind/pull/16937#pullrequestreview-6411890402) - 2026-12-18
+* [Review] [Review on: fix(scripts): validate retrospective preview arguments](https://github.com/NethermindEth/nethermind/pull/16934#pullrequestreview-6412902103) - 2026-12-18
+* [Commit] [test(rpc): give the JavaScript tracer in read-only query tests a 30 s timeout (#17083)](https://github.com/NethermindEth/nethermind/commit/d4874ec2371a74614b7c44b9f5b386667474ae7a) - 2026-12-18
+* [Commit] [fix(history): keep the discovered oldest block off disk (#17033)](https://github.com/NethermindEth/nethermind/commit/88b157fa9626cf17d585db5d8831e58ad493dffd) - 2026-12-18
+* [Commit] [perf(prewarm): reuse one scope across a batch of refreshes (#17058)](https://github.com/NethermindEth/nethermind/commit/5a02a78078890450aaf316dd8496556738413940) - 2026-12-18
+* [Commit] [perf(prewarm): skip seeding positions block processing has started (#17060)](https://github.com/NethermindEth/nethermind/commit/48b575b98e360c37d748497e834748bbfe8acf78) - 2026-12-18
+* [Commit] [perf(prewarm): prefetch the next transaction's precondition cache entries (#17071)](https://github.com/NethermindEth/nethermind/commit/b0c0a3a86a97a60d436f1bab101771aaedaf3baf) - 2026-12-18
+* [Commit] [perf(prewarm): check account preconditions against one read of the account (#17074)](https://github.com/NethermindEth/nethermind/commit/5e5483254db963a036e20f33d02787164b26b7f4) - 2026-12-18
+* [Commit] [perf(newpayload): leave a core free while senders are recovered (#17057)](https://github.com/NethermindEth/nethermind/commit/7839ecf8476288686bb47e6b1faff9df7ed3c677) - 2026-12-18
+* [Commit] [perf(prewarm): refresh seeded runs on the seeding helper when mempool runs are taken over (#17059)](https://github.com/NethermindEth/nethermind/commit/a9dfc4f01e090c56e080735a47f46a7a82a4e506) - 2026-12-18
+* [Commit] [perf(db): flush the block-data write-ahead logs side by side before a state persist (#17062)](https://github.com/NethermindEth/nethermind/commit/b3f5bfa5b833be435c399a4ad938363cae6c785e) - 2026-12-18
+* [Commit] [perf(flat): drop base blob ranges from the page cache off the persistence thread (#17063)](https://github.com/NethermindEth/nethermind/commit/7ed0d5397937c9b9338c3aeee9b36ad861ae07d8) - 2026-12-18
+* [Commit] [perf(validation): check transactions are well formed side by side (#17070)](https://github.com/NethermindEth/nethermind/commit/85b08aac6e281332a3d171148d57e40fd5e33e2f) - 2026-12-18
+* [Commit] [fix(prewarm): stop a stale mempool transaction from blocking its sender's next runs (#17055)](https://github.com/NethermindEth/nethermind/commit/4e57a2b95ea8e837f2ce1b921e70a512452c3c4e) - 2026-12-18
+* [Commit] [fix(rpc): log reverted calls from unauthenticated callers at debug (#17061)](https://github.com/NethermindEth/nethermind/commit/36379ab44eaf1d1504345ec26a5c316577c729d1) - 2026-12-18
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

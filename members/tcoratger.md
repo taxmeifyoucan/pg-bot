@@ -612,6 +612,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [feat(tests): EIP-8141 - test tip products beyond 256 bits](https://github.com/ethereum/execution-specs/pull/4186) - 2026-12-15
 * [Review] [Review on: feat(tests): EIP-8141 - test tip products beyond 256 bits](https://github.com/ethereum/execution-specs/pull/4186#pullrequestreview-6357268489) - 2026-12-15
 * [Commit] [feat(tests): EIP-8141 - test tip products beyond 256 bits (#4186)](https://github.com/ethereum/execution-specs/commit/0e5e8db25af8371453444d6c8778966a47d219b0) - 2026-12-15
+* [Pull Request] [feat(tests): EIP-8141 - test frame opcode operands beyond 64 bits](https://github.com/ethereum/execution-specs/pull/4220) - 2026-12-18
+* [Review] [Review on: feat(tests): EIP-8141 - test frame opcode operands beyond 64 bits](https://github.com/ethereum/execution-specs/pull/4220#pullrequestreview-6415775761) - 2026-12-18
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 
@@ -686,6 +688,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: fix(erae): find receipts and total difficulty by entry type in the index](https://github.com/NethermindEth/nethermind/pull/16608#pullrequestreview-6276373180) - 2026-12-10
 * [Commit] [fix(network): accept an empty eth/70 receipts continuation as no data (#16636)](https://github.com/NethermindEth/nethermind/commit/b6e6604a712200c53cb1c1a7399e0e366fbd1184) - 2026-12-09
 * [Commit] [Snap sync: accept an account range proof of absence (#16630)](https://github.com/NethermindEth/nethermind/commit/3a2356c37efed78cc7016a93407c6e3578ae5bd2) - 2026-12-14
+* [Commit] [fix(erae): find receipts and total difficulty by entry type in the index (#16608)](https://github.com/NethermindEth/nethermind/commit/77dddfcd25ec21d6e144eeb38d19dd75e7aa3503) - 2026-12-18
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 

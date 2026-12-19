@@ -77,6 +77,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aah
 * [Pull Request] [Undo the selection when a selector callback fails](https://github.com/besu-eth/besu/pull/12313) - 2026-12-17
 * [Pull Request] [Roll back the full transaction bundle when onTransactionSelected throws](https://github.com/besu-eth/besu/pull/12310) - 2026-12-17
 * [Commit] [Revert sequenced txpool lock from ReentrantLock(true) back to synchronized (#12303)](https://github.com/besu-eth/besu/commit/3fedb0b36c79a0b6ced573cc77203c1d90c1ab99) - 2026-12-17
+* [Review] [Review on: Undo the selection when a selector callback fails](https://github.com/besu-eth/besu/pull/12313#pullrequestreview-6413368584) - 2026-12-18
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558) - 2026-10-05
 * [Review] [Review on: Reduce siladu weighting](https://github.com/protocolguild/documentation/pull/557#pullrequestreview-5410980411) - 2026-10-05

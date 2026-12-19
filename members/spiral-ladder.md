@@ -232,6 +232,8 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Commit] [chore: bump zapi to 5.0.1 (#11239)](https://github.com/ChainSafe/lodestar/commit/b688fa9cc63f27ec396649e8484c122ef52b40d6) - 2026-12-18
 * [Commit] [ci: unpack cached Zig packages on a cache hit (#11223)](https://github.com/ChainSafe/lodestar/commit/cd1ef48b7aec517158ad6daa393e28a77e27cfe4) - 2026-12-17
 * [Commit] [refactor(fc): use epoch helpers from state_transition, move computeSlotsSinceEpochStart to fc (#11198)](https://github.com/ChainSafe/lodestar/commit/9209fd4226beef5a6d606d74b61f22837caf68bd) - 2026-12-17
+* [Review] [Review on: chore: pin pre-Gloas payload status handling at the Gloas fork](https://github.com/ChainSafe/lodestar/pull/11167#pullrequestreview-6410344920) - 2026-12-18
+* [Commit] [chore: bump Node.js 26.15.1  (#11245)](https://github.com/ChainSafe/lodestar/commit/b43d77374daa78e87f8142af6c97f4fd4b562a4f) - 2026-12-18
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

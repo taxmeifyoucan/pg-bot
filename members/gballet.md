@@ -42,6 +42,7 @@ Team: [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum/pulls?q=is%
 * [Pull Request] [cmd/fetchpayload: accept RLP-encoded witness headers](https://github.com/ethereum/go-ethereum/pull/36352) - 2026-12-07
 * [Commit] [core/state: size the access list for the addresses Prepare adds (#36320)](https://github.com/ethereum/go-ethereum/commit/3ffef733ca1a5135d2de461a14e177373a4b7af4) - 2026-12-10
 * [Review] [Review on: accounts/scwallet: write the pairing file with 0600 permissions](https://github.com/ethereum/go-ethereum/pull/36383#pullrequestreview-6315779010) - 2026-12-12
+* [Review] [Review on: all: deprecate hash-based state scheme](https://github.com/ethereum/go-ethereum/pull/36440#pullrequestreview-6411232269) - 2026-12-18
 ## Q3 2026
 
 

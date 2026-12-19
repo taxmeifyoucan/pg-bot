@@ -122,6 +122,8 @@ Team: Reth
 * [Commit] [chore(deps): bump evm2 to 1.0.0 (#28962)](https://github.com/paradigmxyz/reth/commit/7798d6022156b288fe0ca90e985c6d840533126f) - 2026-12-04
 * [Review] [Review on: perf(evm): replace moka in the precompile cache](https://github.com/paradigmxyz/reth/pull/28339#pullrequestreview-6278123950) - 2026-12-10
 * [Pull Request] [feat: make c-kzg optional](https://github.com/paradigmxyz/reth/pull/29162) - 2026-12-10
+* [Pull Request] [chore(cli): default thread stacks to 8 MiB](https://github.com/paradigmxyz/reth/pull/29213) - 2026-12-18
+* [Commit] [chore(cli): default thread stacks to 8 MiB (#29213)](https://github.com/paradigmxyz/reth/commit/50761eeb4f041c09df926e5de3c7f8a41124d3f9) - 2026-12-18
 [bluealloy/revm](https://github.com/bluealloy/revm)
 * [Review] [Review on: refactor(bytecode): avoid refcounting empty bytecode](https://github.com/bluealloy/revm/pull/3963#pullrequestreview-5444951270) - 2026-10-07
 

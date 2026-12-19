@@ -251,6 +251,15 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(forkchoice): take `importedTimely` from the store clock of native forkchoice](https://github.com/ChainSafe/lodestar/pull/11202#pullrequestreview-6389414862) - 2026-12-17
 * [Review] [Review on: test: register real validators in the PQ registration benchmark](https://github.com/ChainSafe/lodestar/pull/11216#pullrequestreview-6389650681) - 2026-12-17
 * [Commit] [refactor(ssz): split composite getValue into getValue and getValueAlloc (#11213)](https://github.com/ChainSafe/lodestar/commit/1a316c9d4f32bb3b2a8410a3dba090d2e5efe10f) - 2026-12-17
+* [Review] [Review on: feat: add slot and consolidations to PQ registrations](https://github.com/ChainSafe/lodestar/pull/11131#pullrequestreview-6408087439) - 2026-12-18
+* [Pull Request] [refactor(network): remove Transport.process](https://github.com/ChainSafe/lodestar/pull/11262) - 2026-12-18
+* [Review] [Review on: fix: cache checkpoint shufflings when regen creates the checkpoint state](https://github.com/ChainSafe/lodestar/pull/11236#pullrequestreview-6410368207) - 2026-12-18
+* [Pull Request] [refactor(network): move test-only Transport methods to test support](https://github.com/ChainSafe/lodestar/pull/11259) - 2026-12-18
+* [Pull Request] [refactor(network): drop Transport.beginTurn](https://github.com/ChainSafe/lodestar/pull/11258) - 2026-12-18
+* [Pull Request] [refactor(network): drop Transport receive and deadline forwarders](https://github.com/ChainSafe/lodestar/pull/11256) - 2026-12-18
+* [Pull Request] [refactor(network): move QUIC schedule policy into Engine](https://github.com/ChainSafe/lodestar/pull/11255) - 2026-12-18
+* [Review] [Review on: refactor(network): move QUIC schedule policy into Engine](https://github.com/ChainSafe/lodestar/pull/11255#pullrequestreview-6407613636) - 2026-12-18
+* [Review] [Review on: refactor(network): poll-style transmit API between Transport and Engine](https://github.com/ChainSafe/lodestar/pull/11224#pullrequestreview-6404427660) - 2026-12-18
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

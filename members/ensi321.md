@@ -130,6 +130,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix: count validator monitor attestation misses only for the attesting set at izar](https://github.com/ChainSafe/lodestar/pull/11215) - 2026-12-17
 * [Review] [Review on: fix(fork-choice): reset stale best-child links and guard PENDING heads](https://github.com/ChainSafe/lodestar/pull/11021#pullrequestreview-6387136922) - 2026-12-17
 * [Commit] [test: register real validators in the PQ registration benchmark (#11216)](https://github.com/ChainSafe/lodestar/commit/38d4fb01974820460dfe49d9b501f4b2d9a57c9a) - 2026-12-17
+* [Review] [Review on: fix: keep failed shuffling regen in ShufflingCache](https://github.com/ChainSafe/lodestar/pull/10970#pullrequestreview-6405515687) - 2026-12-18
+* [Review] [Review on: feat: add slot and consolidations to PQ registrations](https://github.com/ChainSafe/lodestar/pull/11131#pullrequestreview-6405885499) - 2026-12-18
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

@@ -96,6 +96,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Commit] [Fix Fulu sidecar verification when the proposer key is unavailable (#12000)](https://github.com/Consensys-Incorporated/teku/commit/2370ab15dd120a4bbfeb09e3393b9f39171539d8) - 2026-12-16
 * [Review] [Review on: Preserve the previous storage mode when reopening fails](https://github.com/Consensys-Incorporated/teku/pull/12010#pullrequestreview-6397260877) - 2026-12-17
 * [Pull Request] [Gate validator duties on doppelganger clearance](https://github.com/Consensys-Incorporated/teku/pull/12022) - 2026-12-17
+* [Review] [Review on: Gate validator duties on doppelganger clearance](https://github.com/Consensys-Incorporated/teku/pull/12022#pullrequestreview-6415468670) - 2026-12-18
+* [Review] [Review on: Account for evicted parent payments in builder bid validation](https://github.com/Consensys-Incorporated/teku/pull/12003#pullrequestreview-6414954913) - 2026-12-18
+* [Pull Request] [Update Heze PQ registrations](https://github.com/Consensys-Incorporated/teku/pull/12043) - 2026-12-18
+* [Review] [Review on: Report and filter RocksDB column usage](https://github.com/Consensys-Incorporated/teku/pull/12025#pullrequestreview-6407392031) - 2026-12-18
+* [Commit] [Bound PeerDAS sampler block retention (#11928)](https://github.com/Consensys-Incorporated/teku/commit/eb69e9af2330c64f9e5f9338ea0d53bc6da75ffe) - 2026-12-18
 ## Q3 2026
 
 

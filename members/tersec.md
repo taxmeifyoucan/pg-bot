@@ -48,6 +48,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [update nim-libp2p to 2.5.2 and nimbus-eth2 (#5335)](https://github.com/status-im/nimbus-eth1/commit/acd7b226a399b088937acdb58bdd3ecab800f99e) - 2026-12-16
 * [Pull Request] [check for Nim 2.4.4](https://github.com/status-im/nimbus-eth1/pull/5347) - 2026-12-17
 * [Commit] [check for Nim 2.4.4 (#5347)](https://github.com/status-im/nimbus-eth1/commit/56e890eed3c2c80e618748d1ccdd835367e458ad) - 2026-12-17
+* [Pull Request] [rm FOCIL remnants](https://github.com/status-im/nimbus-eth1/pull/5360) - 2026-12-18
+* [Commit] [rm FOCIL remnants (#5360)](https://github.com/status-im/nimbus-eth1/commit/6f3b33a934eea5a0df00d3e961a82d0760395c89) - 2026-12-19
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -198,6 +200,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Catch up on data column pruning after downtime](https://github.com/status-im/nimbus-eth2/pull/9404#pullrequestreview-6388763530) - 2026-12-17
 * [Pull Request] [initial Izar infrastructure](https://github.com/status-im/nimbus-eth2/pull/9642) - 2026-12-17
 * [Review] [Review on: Treat a repeat of an already stored envelope as success when routing it](https://github.com/status-im/nimbus-eth2/pull/9636#pullrequestreview-6386004042) - 2026-12-17
+* [Pull Request] [ schedule Glamsterdam on mainnet at epoch 505600](https://github.com/status-im/nimbus-eth2/pull/9656) - 2026-12-18
+* [Pull Request] [add izar sync protocol](https://github.com/status-im/nimbus-eth2/pull/9655) - 2026-12-18
+* [Pull Request] [use v1.7.0 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9654) - 2026-12-18
+* [Pull Request] [accept fork digest on either side of timing tolerance window during fork transition](https://github.com/status-im/nimbus-eth2/pull/9652) - 2026-12-18
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

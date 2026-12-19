@@ -148,6 +148,11 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Pull Request] [feat(test-benchmark): cover the EIP-8141 opcode pricing benchmarks](https://github.com/ethereum/execution-specs/pull/4206) - 2026-12-17
 * [Review] [Review on: feat(tests): delegation to a precompile or verifier holding code](https://github.com/ethereum/execution-specs/pull/4194#pullrequestreview-6386267096) - 2026-12-17
 * [Review] [Review on: feat(tests): EIP-8141 - System address as sender tests](https://github.com/ethereum/execution-specs/pull/4176#pullrequestreview-6386661661) - 2026-12-17
+* [Pull Request] [fix(test-benchmark): run the ECRECOVER warm benchmarks on snapshot signers](https://github.com/ethereum/execution-specs/pull/4219) - 2026-12-18
+* [Review] [Review on: fix(test-benchmark): drop duplicate ether transfer benchmark cases](https://github.com/ethereum/execution-specs/pull/4215#pullrequestreview-6410438766) - 2026-12-18
+* [Review] [Review on: fix(test-benchmark): drop zero-value ether transfers to precompiles](https://github.com/ethereum/execution-specs/pull/4212#pullrequestreview-6410330421) - 2026-12-18
+* [Issue] [Benchmark Tracker: Hegotá Gas Repricing](https://github.com/ethereum/execution-specs/issues/4216) - 2026-12-18
+* [Commit] [fix(tests): make EIP-7976 and EIP-7981 mainnet tests executable on live networks (#4197)](https://github.com/ethereum/execution-specs/commit/d91b08e2a87a6f0f22c2c117243c319a06b16dfb) - 2026-12-18
 ## Q3 2026
 
 

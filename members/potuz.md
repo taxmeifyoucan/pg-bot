@@ -75,6 +75,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Pull Request] [Reduce the block retention period at Gloas](https://github.com/OffchainLabs/prysm/pull/18055) - 2026-12-17
 * [Commit] [Skip proposer boost when dependent root lookup fails (#17953)](https://github.com/OffchainLabs/prysm/commit/f6b17445290748027c50089d663a3bd38b52e82d) - 2026-12-17
 * [Commit] [Reduce the block retention period at Gloas (#18055)](https://github.com/OffchainLabs/prysm/commit/dc2a2ffa62ee6955367018868ff38791e81429cf) - 2026-12-17
+* [Review] [Review on: Add hidden --reject-attester-slashings flag](https://github.com/OffchainLabs/prysm/pull/18004#pullrequestreview-6417255826) - 2026-12-18
+* [Review] [Review on: Drop Gloas payload-present votes for unknown payloads in fork choice](https://github.com/OffchainLabs/prysm/pull/17481#pullrequestreview-6415615090) - 2026-12-18
+* [Review] [Review on: Check fork choice, not the DB, for processed blocks in initial sync](https://github.com/OffchainLabs/prysm/pull/17926#pullrequestreview-6415417695) - 2026-12-18
+* [Review] [Review on: Preserve stored Gloas envelopes during single-envelope replay](https://github.com/OffchainLabs/prysm/pull/18108#pullrequestreview-6408973806) - 2026-12-18
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20

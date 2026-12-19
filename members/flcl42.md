@@ -179,6 +179,7 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Pull Request] [fix(eip8141): correct PROOF execution, gas estimates and pending transaction restore](https://github.com/NethermindEth/nethermind/pull/17028) - 2026-12-16
 * [Review] [Review on: feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828#pullrequestreview-6365093147) - 2026-12-16
 * [Commit] [fix(eip8141): correct PROOF execution, gas estimates and pending transaction restore (#17028)](https://github.com/NethermindEth/nethermind/commit/88f53a68c6a6825662a5fa9f60091d501d221d80) - 2026-12-17
+* [Review] [Review on: fix(rpc): apply trace_call state overrides after block system calls](https://github.com/NethermindEth/nethermind/pull/16937#pullrequestreview-6408625743) - 2026-12-18
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

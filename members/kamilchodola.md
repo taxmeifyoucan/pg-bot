@@ -144,6 +144,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf(txpool): warm the best blob transactions after each head (#16770)](https://github.com/NethermindEth/nethermind/commit/fb487b571612eefafab335466a7f7caddf14c56d) - 2026-12-16
 * [Commit] [perf(txpool): re-request transactions a pooled response left out at once (#16771)](https://github.com/NethermindEth/nethermind/commit/b92c3e9f9e3c9193be644c2edba6306a6063dd8a) - 2026-12-16
 * [Commit] [perf(evm): fuse fixed-gas and stack-bounds checks (#16617)](https://github.com/NethermindEth/nethermind/commit/fc1483876c1aed37b6c16b4aa4563e89e45c9a55) - 2026-12-16
+* [Pull Request] [perf(rpc): add JsonRpc.PreferInlineScheduling for public JSON-RPC endpoints](https://github.com/NethermindEth/nethermind/pull/17078) - 2026-12-18
+* [Review] [Review on: perf(rpc): add JsonRpc.PreferInlineScheduling for public JSON-RPC endpoints](https://github.com/NethermindEth/nethermind/pull/17078#pullrequestreview-6410728272) - 2026-12-18
+* [Pull Request] [perf(receipts): cache recent transaction locations and size the receipts cache by config](https://github.com/NethermindEth/nethermind/pull/17076) - 2026-12-18
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

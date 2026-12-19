@@ -399,6 +399,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Commit] [Skip state regeneration for payload attributes when not our proposer (#11971)](https://github.com/Consensys-Incorporated/teku/commit/c42a55c774d19cc113ba515e82b84cac7364b015) - 2026-12-16
 * [Review] [Review on: Penalise peer for block with invalid signature](https://github.com/Consensys-Incorporated/teku/pull/11995#pullrequestreview-6384713093) - 2026-12-17
 * [Review] [Review on: Integrate checkpoint state diff persistence behind disabled configuration](https://github.com/Consensys-Incorporated/teku/pull/12005#pullrequestreview-6388837455) - 2026-12-17
+* [Review] [Review on: Disable attester slashings from Gloas (EIP-8560)](https://github.com/Consensys-Incorporated/teku/pull/12044#pullrequestreview-6419361374) - 2026-12-18
+* [Review] [Review on: Gossip Gloas data columns after the execution payload envelope](https://github.com/Consensys-Incorporated/teku/pull/12045#pullrequestreview-6417935809) - 2026-12-18
+* [Review] [Review on: Add offline state diff verification](https://github.com/Consensys-Incorporated/teku/pull/12037#pullrequestreview-6408481410) - 2026-12-18
+* [Review] [Review on: Add REVIEW.md to guide Claude Code Review](https://github.com/Consensys-Incorporated/teku/pull/12034#pullrequestreview-6404494080) - 2026-12-18
+* [Commit] [Schedule Gloas fork on mainnet at epoch 505600 (#11993)](https://github.com/Consensys-Incorporated/teku/commit/b12ff5bce736ed0c3a8ee2947627a28968307862) - 2026-12-18
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

@@ -162,6 +162,8 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Pull Request] [Deprecate `--force-checkpoint-sync`](https://github.com/grandinetech/grandine/pull/1155) - 2026-12-17
 * [Review] [Review on: Limit gossip blocks waiting for validation, per peer and in total](https://github.com/grandinetech/grandine/pull/1150#pullrequestreview-6392119081) - 2026-12-17
 * [Commit] [Disable MDBX reclaimable page limit](https://github.com/grandinetech/grandine/commit/3cc313b4ea65578b4790562593db6395666e3069) - 2026-12-17
+* [Pull Request] [Store payload-less finalized blocks as zstd](https://github.com/grandinetech/grandine/pull/1160) - 2026-12-18
+* [Commit] [Pin ZisK toolchain for CI tests](https://github.com/grandinetech/grandine/commit/7851a91555c3986fa3e3c3d193b9c96b6e19e3b1) - 2026-12-18
 ## Q3 2026
 
 

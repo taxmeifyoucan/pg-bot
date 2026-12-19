@@ -103,6 +103,11 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Commit] [Update EIP-8483: charge a constant registration fee](https://github.com/ethereum/EIPs/commit/690092176c2329012c61a376280017e7900f2f82) - 2026-12-13
 * [Pull Request] [Add EIP: VOUCH Instruction for ecRecover](https://github.com/ethereum/EIPs/pull/12965) - 2026-12-17
 * [Review] [Review on: Add EIP: VOUCH Instruction for ecRecover](https://github.com/ethereum/EIPs/pull/12965#pullrequestreview-6400698221) - 2026-12-17
+* [Review] [Review on: Update EIP-8141: lower FRAME_TX_INTRINSIC_COST to 9000](https://github.com/ethereum/EIPs/pull/12966#pullrequestreview-6411987130) - 2026-12-18
+* [Pull Request] [Update EIP-8483: add a fixed BAL allowance for system items](https://github.com/ethereum/EIPs/pull/12978) - 2026-12-18
+* [Commit] [Update EIP-8141: exclude calldata cost from MAX_VERIFY_GAS](https://github.com/ethereum/EIPs/commit/d2bd6d427490825147734314238257fd69b8e35e) - 2026-12-18
+* [Commit] [Update EIP-8483: add a fixed BAL allowance for system items](https://github.com/ethereum/EIPs/commit/113fd3392a07ea82caefceed53ace32b2ae64f8f) - 2026-12-18
+* [Commit] [Add EIP: VOUCH Instruction for ecRecover (#12965)](https://github.com/ethereum/EIPs/commit/b178fd67360d5bb959d84e14b53813dd93d3db71) - 2026-12-18
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01
@@ -111,6 +116,7 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 
 * [Pull Request] [feat(tests): test BAL factory nonce when create init code fails](https://github.com/ethereum/execution-specs/pull/4113) - 2026-12-02
 * [Commit] [feat(tests): test BAL factory nonce when create init code fails (#4113)](https://github.com/ethereum/execution-specs/commit/a77f408928b7aa61c02e518581245ada59dfda77) - 2026-12-02
+* [Pull Request] [feat(spec-specs,test-forks,tests): add EIP-8483 fixed BAL item allowance](https://github.com/ethereum/execution-specs/pull/4214) - 2026-12-18
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Pull Request] [beacon/engine: size tx-decode workers by bytes as well as count](https://github.com/ethereum/go-ethereum/pull/36215) - 2026-11-24
 * [Review] [Review on: beacon/engine: size tx-decode workers by bytes as well as count](https://github.com/ethereum/go-ethereum/pull/36215#pullrequestreview-6040511541) - 2026-11-24

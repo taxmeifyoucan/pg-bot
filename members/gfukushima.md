@@ -81,6 +81,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Review] [Review on: Check aggregation bits size before deferring attestations](https://github.com/Consensys-Incorporated/teku/pull/12033#pullrequestreview-6403776128) - 2026-12-18
 * [Review] [Review on: Account for evicted parent payments in builder bid validation](https://github.com/Consensys-Incorporated/teku/pull/12003#pullrequestreview-6386424349) - 2026-12-17
 * [Commit] [Compute the Gloas execution block hash over the whole uint64 range (#11996)](https://github.com/Consensys-Incorporated/teku/commit/5bc0b07db9eea032fe63051819e6b3cb8ce49430) - 2026-12-17
+* [Review] [Review on: Fix finalization flags for non-canonical block headers](https://github.com/Consensys-Incorporated/teku/pull/11884#pullrequestreview-6407107644) - 2026-12-18
+* [Review] [Review on: Export gossipsub slow-peer and misbehaviour counters by default](https://github.com/Consensys-Incorporated/teku/pull/12035#pullrequestreview-6404870628) - 2026-12-18
 ## Q3 2026
 
 

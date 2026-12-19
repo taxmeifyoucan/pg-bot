@@ -365,6 +365,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ada
 * [Review] [Review on: Merge main into hegota-devnet-0](https://github.com/besu-eth/besu/pull/12300#pullrequestreview-6368328280) - 2026-12-16
 * [Commit] [Reset the world state on any exception while processing a block (s299)](https://github.com/besu-eth/besu/commit/bf6fac45e153f36bf36ef4f0a2defb5bab7a219d) - 2026-12-15
 * [Commit] [Use lossy direct-mapped caches for address and storage slot hashes (#12259)](https://github.com/besu-eth/besu/commit/bf31a27be2ccc5f7388eb8e9f07f505d0f2c8581) - 2026-12-15
+* [Commit] [Compute only the low 256 bits of a MUL product (#12296)](https://github.com/besu-eth/besu/commit/1cd0d0ac38e48c18eca51ac97fab83db4dec4528) - 2026-12-18
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Besu incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2246) - 2026-10-02
 

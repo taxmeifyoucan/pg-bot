@@ -80,6 +80,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Orb devnet 0](https://github.com/OffchainLabs/prysm/pull/18064) - 2026-12-15
 * [Pull Request] [Schedule the Gloas fork on mainnet](https://github.com/OffchainLabs/prysm/pull/18084) - 2026-12-16
 * [Commit] [Ignore Gloas payload-present attestations while the payload is optimistic (#17574)](https://github.com/OffchainLabs/prysm/commit/41c10b2a079360cfdc06d91513fe2f4840a6cdf4) - 2026-12-17
+* [Pull Request] [Orb devnet 1](https://github.com/OffchainLabs/prysm/pull/18115) - 2026-12-18
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 
@@ -94,6 +95,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Limit orbit attestation signatures per block](https://github.com/ethereum/consensus-specs/pull/5997) - 2026-12-13
 * [Pull Request] [Bind legacy deposit keys to their withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5996) - 2026-12-13
 * [Pull Request] [Set CORE_SIZE to 7,168 and ORBIT_SIZE to 1,024](https://github.com/ethereum/consensus-specs/pull/6007) - 2026-12-15
+* [Pull Request] [PQ Orbit: Allow a one-time validator XMSS signing key rotation](https://github.com/ethereum/consensus-specs/pull/6040) - 2026-12-19
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
 * [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11

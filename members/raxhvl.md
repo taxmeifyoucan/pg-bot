@@ -39,6 +39,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Issue] [Investigate coverage gap for EIP-7768 tx admission checks](https://github.com/ethereum/execution-specs/issues/4144) - 2026-12-08
 * [Commit] [🏌️perf(fill): Optimize pre state allocation (#4115)](https://github.com/ethereum/execution-specs/commit/05a99ac9a75818255482e6bf9aafd541c9a241f0) - 2026-12-08
 * [Commit] [fix(tests): EIP-7778 transaction admission check (#4142)](https://github.com/ethereum/execution-specs/commit/8c92e62306b11c02fbb31c09cd5ca5f9188f274f) - 2026-12-16
+* [Pull Request] [🐞 fix(tests): EIP-7778 block header gas](https://github.com/ethereum/execution-specs/pull/4221) - 2026-12-19
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8141: Move mode section under Frame definition](https://github.com/ethereum/EIPs/commit/d02998e877c6589597f887df324d550a8e07389a) - 2026-10-22
 

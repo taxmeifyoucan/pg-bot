@@ -481,6 +481,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: fix(rpc): include MCOPY memory updates in vmTrace](https://github.com/besu-eth/besu/pull/11286#pullrequestreview-6385588278) - 2026-12-17
 * [Review] [Review on: fix(tracing): avoid attributing parent return memory to calls](https://github.com/besu-eth/besu/pull/11350#pullrequestreview-6385421597) - 2026-12-17
 * [Commit] [Skip DiscV5 records without an eth entry when choosing peers to dial (#12329)](https://github.com/besu-eth/besu/commit/0fe8676f6560eb41ad1e19f3c5f61bf1efe50d88) - 2026-12-17
+* [Commit] [Compute the blob base fee in eth_simulateV1 without validation (#12331)](https://github.com/besu-eth/besu/commit/645cbad6471f39da6e381836c6175d920865e5cb) - 2026-12-18
+* [Commit] [Reject an empty blockStateCalls in eth_simulateV1 (#12332)](https://github.com/besu-eth/besu/commit/202526beaa73199fe1b2ee5446434261f21cf4bd) - 2026-12-18
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

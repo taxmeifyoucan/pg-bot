@@ -644,6 +644,27 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/merkle_tree: size layers to the leaf limit, fix marking before the first root (#27818)](https://github.com/erigontech/erigon/commit/2d7643a3601c3c41e7318ebbba1b1d22c2d22bda) - 2026-12-17
 * [Commit] [cl/phase1/forkchoice, cl/transition: warm the target-balance cache for epoch-first blocks (#27807)](https://github.com/erigontech/erigon/commit/3f00ee55b95527e1b3b8a04c86512aa83b8fdfd5) - 2026-12-17
 * [Commit] [cl/utils/bls: key the public-key cache by the full key (#27805)](https://github.com/erigontech/erigon/commit/13a1f79e0b5a0807cd47ce7193f41698e2dff05d) - 2026-12-17
+* [Pull Request] [cl, common: align Heze PQ registrations with consensus-specs v1.7.0](https://github.com/erigontech/erigon/pull/28071) - 2026-12-18
+* [Pull Request] [cl: address review notes on #28004, #27908 and #27797](https://github.com/erigontech/erigon/pull/28050) - 2026-12-18
+* [Pull Request] [cl/utils/bls, cl/aggregation, cl/beacon/handler, cl/validator: skip aggregates whose signature is the point at infinity](https://github.com/erigontech/erigon/pull/28052) - 2026-12-18
+* [Review] [Review on: cmd/capcli: take the datadir lock before opening local databases](https://github.com/erigontech/erigon/pull/27990#pullrequestreview-6406762423) - 2026-12-18
+* [Pull Request] [cl/beacon/handler: share the route in the envelope header-check test](https://github.com/erigontech/erigon/pull/28069) - 2026-12-18
+* [Pull Request] [cl/phase1/forkchoice: record a pre-Gloas payload for bid gossip only after its block is imported](https://github.com/erigontech/erigon/pull/28037) - 2026-12-18
+* [Pull Request] [[r3.9] cl, cmd: limit attester slashings to one index per attestation from Gloas (EIP-8560)](https://github.com/erigontech/erigon/pull/28063) - 2026-12-18
+* [Review] [Review on: cl/phase1/forkchoice: reuse the latest message lookup when counting votes](https://github.com/erigontech/erigon/pull/28059#pullrequestreview-6415441714) - 2026-12-18
+* [Review] [Review on: cl/phase1/forkchoice, cl/phase1/network/services: apply block attester slashings in OnBlock](https://github.com/erigontech/erigon/pull/27902#pullrequestreview-6406976878) - 2026-12-18
+* [Pull Request] [cl, cmd: limit attester slashings to one index per attestation from Gloas (EIP-8560)](https://github.com/erigontech/erigon/pull/28054) - 2026-12-18
+* [Review] [Review on: cl/phase1/network/services: ignore gossip aggregates covered by a validated aggregate](https://github.com/erigontech/erigon/pull/28007#pullrequestreview-6407849196) - 2026-12-18
+* [Pull Request] [[r3.8] cl/phase1/forkchoice, cl/phase1/network: apply the EIP-8560 limit to the checkpoint successor](https://github.com/erigontech/erigon/pull/28068) - 2026-12-18
+* [Pull Request] [[r3.9] cl: align Caplin with consensus-specs v1.7.0](https://github.com/erigontech/erigon/pull/28062) - 2026-12-18
+* [Commit] [cl: address review notes on #28004, #27908 and #27797 (#28050)](https://github.com/erigontech/erigon/commit/b93766e7618657634e857f0235b90362561232d7) - 2026-12-19
+* [Commit] [cl/utils/bls, cl/aggregation, cl/beacon/handler, cl/validator: skip aggregates whose signature is the point at infinity (#28052)](https://github.com/erigontech/erigon/commit/212a99d7e58d7e9259299c14dbf9726420d52fae) - 2026-12-19
+* [Commit] [cl/antiquary, cl/persistence, db: archive the Heze PQ registration lists (#27541)](https://github.com/erigontech/erigon/commit/70f6f0a4974da57125639622c9d9fbfae28647d6) - 2026-12-18
+* [Commit] [chainspec, clparams: schedule Glamsterdam on mainnet (#28046)](https://github.com/erigontech/erigon/commit/9f2a458cdca77cd74c1de77709c19b9e816505aa) - 2026-12-18
+* [Commit] [cl: align Caplin with consensus-specs v1.7.0 (#28058)](https://github.com/erigontech/erigon/commit/d420d1cf95dc421cc774d7a54f367b1304d8c5dd) - 2026-12-18
+* [Commit] [cl/p2p, cl/sentinel, cl/beacon/handler: refuse validator duties while most peers are an epoch ahead (#27797)](https://github.com/erigontech/erigon/commit/ff2cb695501b6ee84f5c53b38c1dd5a73dc18f11) - 2026-12-18
+* [Commit] [cl/phase1/forkchoice: mark every retained block with an INVALID inline payload as invalid (#27908)](https://github.com/erigontech/erigon/commit/9c34bd7e78d30f5520b5badef2af9d6dc6b890e1) - 2026-12-18
+* [Commit] [execution/state, cl: fix four tests that fail at random on slow runners (#28004)](https://github.com/erigontech/erigon/commit/9e577a269e49a8ca1f0b8cf69e4e7fa6b0a4c166) - 2026-12-18
 ## Q3 2026
 
 

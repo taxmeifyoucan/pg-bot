@@ -18,6 +18,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aanto
 * [Review] [Review on: Move release builds to GitHub-hosted runners](https://github.com/sigp/lighthouse/pull/10282#pullrequestreview-5487225458) - 2026-10-12
 * [Review] [Review on: Fix commit hash not showing in release build](https://github.com/sigp/lighthouse/pull/10406#pullrequestreview-5595181125) - 2026-10-21
 * [Review] [Review on: Back merge v8.3.3 into unstable](https://github.com/sigp/lighthouse/pull/10553#pullrequestreview-5823019914) - 2026-11-09
+* [Issue] [VC computes sync selection proofs 2 epochs ahead and never retries failures](https://github.com/sigp/lighthouse/issues/10864) - 2026-12-18
 ## Q3 2026
 
 

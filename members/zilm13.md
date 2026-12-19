@@ -144,6 +144,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Fix Fulu sidecar verification when the proposer key is unavailable](https://github.com/Consensys-Incorporated/teku/pull/12000#pullrequestreview-6376280482) - 2026-12-16
 * [Pull Request] [Revert holding the gossip result of envelopes received before their block](https://github.com/Consensys-Incorporated/teku/pull/12026) - 2026-12-17
 * [Review] [Review on: Limit attester slashing size from Gloas](https://github.com/Consensys-Incorporated/teku/pull/12001#pullrequestreview-6391971240) - 2026-12-17
+* [Pull Request] [Disable attester slashings from Gloas (EIP-8560)](https://github.com/Consensys-Incorporated/teku/pull/12044) - 2026-12-18
+* [Pull Request] [Gossip Gloas data columns after the execution payload envelope](https://github.com/Consensys-Incorporated/teku/pull/12045) - 2026-12-18
+* [Review] [Review on: Return only the requested block's data column sidecars](https://github.com/Consensys-Incorporated/teku/pull/12020#pullrequestreview-6416549077) - 2026-12-18
+* [Review] [Review on: Fix canonical flag for non-canonical blocks at finalized slots](https://github.com/Consensys-Incorporated/teku/pull/12019#pullrequestreview-6412902778) - 2026-12-18
+* [Commit] [Fix finalization flags for non-canonical block headers (#11884)](https://github.com/Consensys-Incorporated/teku/commit/205ac30c1d5ac7224d2c30154311289da81974ea) - 2026-12-18
 ## Q3 2026
 
 

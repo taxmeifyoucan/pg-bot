@@ -29,6 +29,8 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6352252020) - 2026-12-15
 * [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6375917064) - 2026-12-16
 * [Pull Request] [Update EIP-8483: use standalone leanXMSS verifier and update bytecodes](https://github.com/ethereum/EIPs/pull/12962) - 2026-12-17
+* [Review] [Review on: Update EIP-8483: add a fixed BAL allowance for system items](https://github.com/ethereum/EIPs/pull/12978#pullrequestreview-6410098727) - 2026-12-18
+* [Commit] [Update EIP-8483: use standalone leanXMSS verifier and update bytecodes](https://github.com/ethereum/EIPs/commit/35150b7f2bd6bc6bb7291e2e370d09ddb7d24dc2) - 2026-12-18
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03

@@ -320,6 +320,11 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [.github/workflows: add eth_getBalance, eth_getTransactionCount and eth_getTransactionReceipt latest patterns to RPC perf tests, bump rpc-tests to v2.48.8 (#27996)](https://github.com/erigontech/erigon/commit/c85f7a36bb8dceab3720c279ccb1ec8749467d27) - 2026-12-17
 * [Commit] [execution/types: compute Block.Size from the encoding lengths instead of encoding the block (#27922)](https://github.com/erigontech/erigon/commit/01a23d422756308638fc79f52919adadb3b87e06) - 2026-12-17
 * [Commit] [db/rawdb, execution/types, rpc/jsonrpc: derive the bloom of cached block receipts on demand (#27774)](https://github.com/erigontech/erigon/commit/711733453f4fb7020f60c818e1a29f6aa296a5b7) - 2026-12-17
+* [Pull Request] [[r3.9] rpc/jsonrpc, execution/types, db/rawdb, common/concurrent: RPC performance backports](https://github.com/erigontech/erigon/pull/28076) - 2026-12-18
+* [Pull Request] [[r3.9] QA: disable eth_simulateV1/test_81 and test_114 in RPC Integration Tests Latest](https://github.com/erigontech/erigon/pull/28067) - 2026-12-18
+* [Pull Request] [execution/tracing: report execution and state gas on nested callTracer frames](https://github.com/erigontech/erigon/pull/28048) - 2026-12-18
+* [Pull Request] [db/kv/mdbx, db/kv/temporal, rpc/jsonrpc: serve point reads at latest from pooled read views](https://github.com/erigontech/erigon/pull/28053) - 2026-12-18
+* [Commit] [execution/state, rpc/jsonrpc: keep the read-set maps across eth_createAccessList runs (#27874)](https://github.com/erigontech/erigon/commit/01f51d49c8f7adf2ba880bb7122245cd3f33a58d) - 2026-12-18
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

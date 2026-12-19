@@ -179,6 +179,18 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(consensus): finality on epoch detail and Consensus Overview (#608)](https://github.com/ethpandaops/lab/commit/53e19ec4e6ee4077df0efc8ddd63598b313c7418) - 2026-12-17
 * [Commit] [feat(validators): execution requests page, and rejected requests in the inspector (#606)](https://github.com/ethpandaops/lab/commit/e6a8e0f6218822a6afad47ba1a920da520a9e2a1) - 2026-12-17
 * [Commit] [feat(validators): chart the partial withdrawal queue beside entry and exit (#605)](https://github.com/ethpandaops/lab/commit/9118770022db30ef0622bbe86e5980c85bd03f6f) - 2026-12-17
+* [Pull Request] [fix: tell the hovered option from the selected one in three more pickers](https://github.com/ethpandaops/lab/pull/625) - 2026-12-18
+* [Pull Request] [fix(forms): tell SelectMenu's hovered option from the selected one](https://github.com/ethpandaops/lab/pull/623) - 2026-12-18
+* [Pull Request] [feat(validators): request type cards pick what the execution requests page shows](https://github.com/ethpandaops/lab/pull/624) - 2026-12-18
+* [Pull Request] [feat(entities): operator pages](https://github.com/ethpandaops/lab/pull/622) - 2026-12-18
+* [Review] [Review on: feat(entities): operator pages](https://github.com/ethpandaops/lab/pull/622#pullrequestreview-6405434134) - 2026-12-18
+* [Pull Request] [feat(entities): compact entity header, Stakalytics credit in the page footer](https://github.com/ethpandaops/lab/pull/621) - 2026-12-18
+* [Review] [Review on: feat(entities): compact entity header, Stakalytics credit in the page footer](https://github.com/ethpandaops/lab/pull/621#pullrequestreview-6405080406) - 2026-12-18
+* [Commit] [fix: tell the hovered option from the selected one in three more pickers (#625)](https://github.com/ethpandaops/lab/commit/5e5a96a5013e1cbfa8190c3d9a3ce140707860b2) - 2026-12-18
+* [Commit] [fix(forms): tell SelectMenu's hovered option from the selected one (#623)](https://github.com/ethpandaops/lab/commit/f5f6e7f4e5dfe0338936c4d84d227e1195a4e5de) - 2026-12-18
+* [Commit] [feat(validators): request type cards pick what the execution requests page shows (#624)](https://github.com/ethpandaops/lab/commit/93ea0242034089e64d909e11487f12f0cadc8311) - 2026-12-18
+* [Commit] [feat(entities): operator pages (#622)](https://github.com/ethpandaops/lab/commit/2e89620762e95f470662ae097d14a71b33adaf71) - 2026-12-18
+* [Commit] [feat(entities): compact entity header, Stakalytics credit in the page footer (#621)](https://github.com/ethpandaops/lab/commit/c6f5e2611d520b9abb6222d3dde8a3f3745633f2) - 2026-12-18
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

@@ -339,6 +339,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(sync): enforce the blob schedule on blocks received by root](https://github.com/ChainSafe/lodestar/pull/11140#pullrequestreview-6340014952) - 2026-12-14
 * [Pull Request] [feat(zig): add invariant verification with Owi and Z3](https://github.com/ChainSafe/lodestar/pull/11242) - 2026-12-18
 * [Pull Request] [feat: add leanXMSS signing and verification in Zig](https://github.com/ChainSafe/lodestar/pull/11241) - 2026-12-18
+* [Review] [Review on: perf: recover data columns one blob at a time so gossip column verification is not starved](https://github.com/ChainSafe/lodestar/pull/11264#pullrequestreview-6414100863) - 2026-12-18
+* [Review] [Review on: test(fork-choice): cover native fork choice test gaps](https://github.com/ChainSafe/lodestar/pull/11033#pullrequestreview-6414623566) - 2026-12-18
+* [Review] [Review on: feat: require a known block for sync committee gossip](https://github.com/ChainSafe/lodestar/pull/10842#pullrequestreview-6414527322) - 2026-12-18
+* [Review] [Review on: fix: floor total active balance at one increment after epoch processing](https://github.com/ChainSafe/lodestar/pull/11192#pullrequestreview-6414320017) - 2026-12-18
+* [Review] [Review on: perf: stop tagging gossipsub mesh peers in the peer store](https://github.com/ChainSafe/lodestar/pull/11233#pullrequestreview-6414171488) - 2026-12-18
+* [Review] [Review on: fix(reqresp): wrap non-Error rejections from libp2p in an Error](https://github.com/ChainSafe/lodestar/pull/11235#pullrequestreview-6414121018) - 2026-12-18
+* [Review] [Review on: chore: run beacon api spec tests against v5.0.0](https://github.com/ChainSafe/lodestar/pull/11266#pullrequestreview-6412682343) - 2026-12-18
+* [Review] [Review on: feat: add slot and consolidations to PQ registrations](https://github.com/ChainSafe/lodestar/pull/11131#pullrequestreview-6412637128) - 2026-12-18
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

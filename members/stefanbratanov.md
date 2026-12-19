@@ -103,6 +103,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Commit] [Fix readiness checks and expiry warnings for Gloas (#12016)](https://github.com/Consensys-Incorporated/teku/commit/4581da5c391779d53bef8faf7c8beebc55e52c3b) - 2026-12-17
 * [Commit] [Fetch a missing payload at payload due and retry it within the slot (#12011)](https://github.com/Consensys-Incorporated/teku/commit/13152c62e2949ffc9b75e051fe9af155dd5ae98e) - 2026-12-17
 * [Commit] [Set the User-Agent header on Gloas builder requests (#12014)](https://github.com/Consensys-Incorporated/teku/commit/a47376a9ea4246ce7e35fe2fe1c863101639b0b6) - 2026-12-17
+* [Pull Request] [Upgrade to consensus-specs v1.7.0](https://github.com/Consensys-Incorporated/teku/pull/12036) - 2026-12-18
+* [Issue] [Gloas: verify backfilled envelope signatures where the signer is known](https://github.com/Consensys-Incorporated/teku/issues/12041) - 2026-12-18
+* [Commit] [Upgrade to consensus-specs v1.7.0 (#12036)](https://github.com/Consensys-Incorporated/teku/commit/7add4975d931209a0e5c545b35182d1ea8eac2f5) - 2026-12-18
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

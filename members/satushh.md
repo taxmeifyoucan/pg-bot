@@ -126,6 +126,9 @@ Github: [@satushh](https://github.com/satushh)
 * [Commit] [Log blob pruning failures instead of panicking (#18032)](https://github.com/OffchainLabs/prysm/commit/3cba0a605144e4984df61f816977b3e74a0a6d38) - 2026-12-15
 * [Commit] [Check the keystore pubkey against its secret key on import (#17961)](https://github.com/OffchainLabs/prysm/commit/38ebec2d537f2a859eac500601dd264f9634bb37) - 2026-12-15
 * [Commit] [Skip epoch-mismatched blob files during the cache warm-up (#18021)](https://github.com/OffchainLabs/prysm/commit/9e73cb89088b773eb69343ce20ea5210efc911f4) - 2026-12-15
+* [Pull Request] [Verify backfilled envelope block hashes without decoding transactions](https://github.com/OffchainLabs/prysm/pull/18116) - 2026-12-18
+* [Commit] [Check fork choice, not the DB, for processed blocks in initial sync (#17926)](https://github.com/OffchainLabs/prysm/commit/e9dd2adb3ebe4aaf15eadaef5cf6deefff57064f) - 2026-12-18
+* [Commit] [Treat over-long snappy data as invalid in gossip message IDs (#17928)](https://github.com/OffchainLabs/prysm/commit/e5113c47cf73d9bb37b3aeeb0e7821d2d17a6b36) - 2026-12-18
 ## Q3 2026
 
 

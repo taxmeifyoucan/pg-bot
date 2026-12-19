@@ -241,6 +241,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [feat(beaconchain): accept SSZ request bodies on the beacon API (#16816)](https://github.com/NethermindEth/nethermind/commit/4610a0e4968fa5dea51a687e996dafaf54f820e9) - 2026-12-17
 * [Commit] [perf(flat): avoid an array per trie node log read (#17040)](https://github.com/NethermindEth/nethermind/commit/c10d2cba13ba5c5053e7525fbf05bd3b56aa60d7) - 2026-12-17
 * [Commit] [refactor(blockchain): enable nullable reference types (#17026)](https://github.com/NethermindEth/nethermind/commit/0534901569a69c2fbf200ad6807f1cf04e6ba57e) - 2026-12-17
+* [Pull Request] [refactor(sync): move headers sync to the simple dispatcher](https://github.com/NethermindEth/nethermind/pull/16990) - 2026-12-19
+* [Commit] [refactor(sync): move headers sync to the simple dispatcher (#16990)](https://github.com/NethermindEth/nethermind/commit/c38e19c01d31522da33a3126c443f2f3e611a345) - 2026-12-19
+* [Commit] [refactor(sync)!: merge the full and fast forward sync feeds and modes (#17039)](https://github.com/NethermindEth/nethermind/commit/1075c3904ccebf0003f648f132df00a523893f68) - 2026-12-18
 ## Q3 2026
 
 

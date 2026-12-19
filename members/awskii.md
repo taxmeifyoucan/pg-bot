@@ -1161,6 +1161,26 @@ Team: Erigon
 * [Commit] [cl: gate sync committee and light client networking by fork (#27912)](https://github.com/erigontech/erigon/commit/97192195f21c99ec1a2572203da634a5ef1468a4) - 2026-12-17
 * [Commit] [cl/phase1: use the shared shuffle cache only where its key fixes the shuffle (#27713)](https://github.com/erigontech/erigon/commit/955ff0e912a478a2c09ed5f3921ea184daabfcc6) - 2026-12-17
 * [Commit] [execution: prefetch displaced leaf values in the HPH branch prefetch (#27903)](https://github.com/erigontech/erigon/commit/56aaeda7b12cda933ec88a838eff085e47cdd622) - 2026-12-17
+* [Pull Request] [cmd/capcli: add blob-snapshots-repair for broken frozen blob segments](https://github.com/erigontech/erigon/pull/28077) - 2026-12-19
+* [Pull Request] [cl/phase1/forkchoice: reuse the latest message lookup when counting votes](https://github.com/erigontech/erigon/pull/28059) - 2026-12-18
+* [Review] [Review on: cl/phase1/forkchoice, cl/phase1/network/services: apply block attester slashings in OnBlock](https://github.com/erigontech/erigon/pull/27902#pullrequestreview-6406091780) - 2026-12-18
+* [Review] [Review on: execution/engineapi: reject forkchoiceState with missing fields](https://github.com/erigontech/erigon/pull/28001#pullrequestreview-6406050856) - 2026-12-18
+* [Review] [Review on: cl/phase1/network/services: ban the sender when a replayed aggregate is rejected](https://github.com/erigontech/erigon/pull/27670#pullrequestreview-6406142799) - 2026-12-18
+* [Issue] [commitment v3: open points after the default flip (#26826)](https://github.com/erigontech/erigon/issues/28034) - 2026-12-18
+* [Issue] [cl/beacon/handler: the proposer lookahead cache is keyed by epoch only and can serve another branch's schedule](https://github.com/erigontech/erigon/issues/28031) - 2026-12-18
+* [Issue] [cl: a missing active-index row gives an empty committee, which is cached and can panic a retry](https://github.com/erigontech/erigon/issues/28030) - 2026-12-18
+* [Issue] [cl/persistence/state: historical reads treat missing mandatory rows as unchanged](https://github.com/erigontech/erigon/issues/28029) - 2026-12-18
+* [Commit] [db/state/execctx: an in-memory storage wipe hides the v3 storage root (#27888)](https://github.com/erigontech/erigon/commit/7f1cfcd614430efbe4bda3389e7ec0a9dd9562dc) - 2026-12-19
+* [Commit] [cl/phase1/forkchoice: reuse the latest message lookup when counting votes (#28059)](https://github.com/erigontech/erigon/commit/a58764f260c054334a14120b46c836e2e6816145) - 2026-12-19
+* [Commit] [execution: decode historic incarnation with the v3 account codec (#27858)](https://github.com/erigontech/erigon/commit/8ee5f59b8f50bc9c0d400001f62460b2c48ad064) - 2026-12-18
+* [Commit] [cl/beacon/handler: report failed gossip publishes on pool submissions (#28013)](https://github.com/erigontech/erigon/commit/4df5c8366ab9d6fdf08a2244bab75b3b069e01be) - 2026-12-18
+* [Commit] [cl: use merkle_tree.GetDepth directly (#28019)](https://github.com/erigontech/erigon/commit/b55276b5987f4fd4f96d736f67e6154a431b0dec) - 2026-12-18
+* [Commit] [db/kv/remotedb: simplify stream shutdown (#28016)](https://github.com/erigontech/erigon/commit/46501f617b88c392963e2459eb56d84cda5fea1e) - 2026-12-18
+* [Commit] [execution/protocol/rules/aura: remove unused defaultCaller (#28020)](https://github.com/erigontech/erigon/commit/8c49ae4d3b07469fff683f86012bd9eec7355ce4) - 2026-12-18
+* [Commit] [execution/exec: skip queued v3 retries when mempool warmup stops (#28032)](https://github.com/erigontech/erigon/commit/228e641c1788f277a578182cae6f0f8dc5b1ba9b) - 2026-12-18
+* [Commit] [cl/phase1/network/services: claim aggregates, exits and BLS changes (#27887)](https://github.com/erigontech/erigon/commit/e4db5cf7c9cf111f8402d91104f1b094eb9c78e6) - 2026-12-18
+* [Commit] [rpc/jsonrpc, node/eth, docs: fix commitment history recovery hints (#27861)](https://github.com/erigontech/erigon/commit/83589895e54614806566c05983db3435dca60f80) - 2026-12-18
+* [Commit] [node/app/util: remove the unused Result prototype (#28023)](https://github.com/erigontech/erigon/commit/a44c7c8827e916668380d4c0d1ec520d6121465e) - 2026-12-18
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

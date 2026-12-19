@@ -27,6 +27,8 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: feat(test-benchmark): support invalid-block benchmarks](https://github.com/ethereum/execution-specs/pull/3823#pullrequestreview-5635511147) - 2026-10-23
 * [Review] [Review on: refactor(test-benchmark): remove fixed opcode count mode](https://github.com/ethereum/execution-specs/pull/4085#pullrequestreview-6088445577) - 2026-11-27
 * [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4188#pullrequestreview-6352879805) - 2026-12-15
+* [Review] [Review on: fix(test-benchmark): run the ECRECOVER warm benchmarks on snapshot signers](https://github.com/ethereum/execution-specs/pull/4219#pullrequestreview-6412670170) - 2026-12-18
+* [Review] [Review on: feat(test-benchmark): cover the EIP-8141 opcode pricing benchmarks](https://github.com/ethereum/execution-specs/pull/4206#pullrequestreview-6411114086) - 2026-12-18
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7928: Clarify storage key ordering](https://github.com/ethereum/EIPs/pull/12415#pullrequestreview-5390798586) - 2026-10-02
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392368932) - 2026-10-02
@@ -107,6 +109,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/pull/12943#pullrequestreview-6374542035) - 2026-12-16
 * [Review] [Review on: Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/pull/12941#pullrequestreview-6374025550) - 2026-12-16
 * [Review] [Review on: Update EIP-7851: allow SETSELFDELEGATE in initcode](https://github.com/ethereum/EIPs/pull/12947#pullrequestreview-6388885925) - 2026-12-17
+* [Pull Request] [Update EIP-8141: replace state gas with reservoir gas ](https://github.com/ethereum/EIPs/pull/12981) - 2026-12-18
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

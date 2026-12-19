@@ -213,6 +213,9 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 * [Review] [Review on: remove column duplicates for same slot](https://github.com/OffchainLabs/prysm/pull/18077#pullrequestreview-6375530259) - 2026-12-16
 * [Commit] [Aggregate gossip (un)subscription logs (#18080)](https://github.com/OffchainLabs/prysm/commit/f71bcc63f758437cd85fdc8697460fd0f5fbaa5f) - 2026-12-16
 * [Review] [Review on: REST VC: return from PostSSZWithFallback on the first node that accepts](https://github.com/OffchainLabs/prysm/pull/17629#pullrequestreview-6387648932) - 2026-12-17
+* [Pull Request] [Hegota Devnet 1](https://github.com/OffchainLabs/prysm/pull/18111) - 2026-12-18
+* [Pull Request] [Don't fail block requests when the execution client lacks a payload](https://github.com/OffchainLabs/prysm/pull/18113) - 2026-12-18
+* [Commit] [Don't fail block requests when the execution client lacks a payload (#18113)](https://github.com/OffchainLabs/prysm/commit/3100e77528de8f9735b80ae268d59f5698c5ebed) - 2026-12-18
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 

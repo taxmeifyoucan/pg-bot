@@ -57,6 +57,10 @@ Team: Nimbus
 * [Commit] [Snap2 update state download commit failure handling (#5330)](https://github.com/status-im/nimbus-eth1/commit/61241eb36f2e8ac2cc11ee93b7a5ec202207dbba) - 2026-12-15
 * [Pull Request] [Move persistent header cache to main kvt](https://github.com/status-im/nimbus-eth1/pull/5348) - 2026-12-17
 * [Commit] [Move persistent header cache to main kvt (#5348)](https://github.com/status-im/nimbus-eth1/commit/d977270f259baedfbb6b236c0e83f7f2a8998d66) - 2026-12-17
+* [Pull Request] [Snap2 parallelise storage download backup](https://github.com/status-im/nimbus-eth1/pull/5359) - 2026-12-18
+* [Pull Request] [Snap2 maint update](https://github.com/status-im/nimbus-eth1/pull/5357) - 2026-12-18
+* [Review] [Review on: snap: reject range proofs that do not cover the returned items](https://github.com/status-im/nimbus-eth1/pull/5243#pullrequestreview-6409844811) - 2026-12-18
+* [Commit] [Snap2 maint update (#5357)](https://github.com/status-im/nimbus-eth1/commit/2130715a8ac0b1174913fc246964347ad6c689c0) - 2026-12-18
 ## Q3 2026
 
 

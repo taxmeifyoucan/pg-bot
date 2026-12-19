@@ -35,6 +35,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cmd/integration: stage_custom_trace asks to enable persisted receipts when producing rcache (#27083)](https://github.com/erigontech/erigon/commit/f53a3fc08af90d117d4df05669ff281490148189) - 2026-12-01
 * [Issue] [bsc: check system transactions against the expected Parlia calls](https://github.com/erigontech/erigon/issues/27608) - 2026-12-08
 * [Pull Request] [bsc: port the main perf PRs onto the cas20 stack](https://github.com/erigontech/erigon/pull/27917) - 2026-12-15
+* [Commit] [cl/cltypes: select gloas body schema fields with active fields (#28026)](https://github.com/erigontech/erigon/commit/803356cb0029f8ac519aa351a88b7a711caa68c3) - 2026-12-18
 ## Q3 2026
 
 

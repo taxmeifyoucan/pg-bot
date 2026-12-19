@@ -487,6 +487,20 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [crypto: Unroll the RIPEMD-160 lines with a new unroll<N>() helper (#1928)](https://github.com/ipsilon/evmone/commit/ac70edae0326ef23a274a54bebbe6b91ec5c7186) - 2026-12-17
 * [Commit] [state: Check the precompile address range by words (#1927)](https://github.com/ipsilon/evmone/commit/171aaf71a02e2a80fa0402de2c9313aa2c80bcf6) - 2026-12-17
 * [Commit] [Use C++23 std::to_underlying() (#1926)](https://github.com/ipsilon/evmone/commit/c5acbcc30effa7bb83a8ffbb5a9fdb5e820d289b) - 2026-12-17
+* [Pull Request] [crypto: Multiply the modexp values of 5+ words with BMI2 and ADX](https://github.com/ipsilon/evmone/pull/1945) - 2026-12-18
+* [Pull Request] [evm: Keep the execution state on the native stack](https://github.com/ipsilon/evmone/pull/1943) - 2026-12-18
+* [Pull Request] [evm: Pass the instruction function to invoke() as a template argument](https://github.com/ipsilon/evmone/pull/1944) - 2026-12-18
+* [Pull Request] [evm: Read the return data from the call result](https://github.com/ipsilon/evmone/pull/1942) - 2026-12-18
+* [Pull Request] [crypto: Add in place in the span addmul()](https://github.com/ipsilon/evmone/pull/1941) - 2026-12-18
+* [Pull Request] [build: Remove the unused evmone-buildinfo library](https://github.com/ipsilon/evmone/pull/1940) - 2026-12-18
+* [Pull Request] [build: Remove stale main.cpp from unittests' version define](https://github.com/ipsilon/evmone/pull/1939) - 2026-12-18
+* [Commit] [evm: Pass the instruction function to invoke() as a template argument (#1944)](https://github.com/ipsilon/evmone/commit/297b48f6cfeefab51e77251c0fbce1c25a995018) - 2026-12-18
+* [Commit] [evm: Read the return data from the call result (#1942)](https://github.com/ipsilon/evmone/commit/bebeb0aedb8b9b3a03d3d75030efce659e0199d8) - 2026-12-18
+* [Commit] [crypto: Add in place in the span addmul() (#1941)](https://github.com/ipsilon/evmone/commit/73c5a105b11197baea1848268573d24e6b7ef095) - 2026-12-18
+* [Commit] [crypto: Multiply the modexp values of 5+ words in 4-word blocks (#1935)](https://github.com/ipsilon/evmone/commit/3d0ae79b8a7b80808cf122f8789a32d5845b74d1) - 2026-12-18
+* [Commit] [build: Remove the unused evmone-buildinfo library (#1940)](https://github.com/ipsilon/evmone/commit/037d940501364974275f981b4801c26d2301808d) - 2026-12-18
+* [Commit] [build: Remove stale main.cpp from unittests' version define (#1939)](https://github.com/ipsilon/evmone/commit/ab90e8fbf2c6c6bc9e3ae08550f8af9820e084d0) - 2026-12-18
+* [Commit] [evm: Add version() to the public API (#1938)](https://github.com/ipsilon/evmone/commit/88d9da7b563e3fb81cf34dd74a652c850fe14775) - 2026-12-18
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -547,6 +561,10 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [fix(test-benchmark): merge KECCAK256 benchmarks and hash whole blocks (#4174)](https://github.com/ethereum/execution-specs/commit/7577049e27dc1fb9bd1ea645e5df1cb584c72a50) - 2026-12-15
 * [Commit] [feat(tests): EIP-8141 - replay a self-destructed sender's sponsored transaction (#4166)](https://github.com/ethereum/execution-specs/commit/0d08aba26f67e851c38615cc081c637dee8cca71) - 2026-12-16
 * [Pull Request] [fix(test-benchmark): drop zero-value ether transfers to precompiles](https://github.com/ethereum/execution-specs/pull/4212) - 2026-12-17
+* [Pull Request] [fix(test-benchmark): drop duplicate ether transfer benchmark cases](https://github.com/ethereum/execution-specs/pull/4215) - 2026-12-18
+* [Pull Request] [feat(tests): add a modexp case with a carry into a nonzero word](https://github.com/ethereum/execution-specs/pull/4218) - 2026-12-18
+* [Pull Request] [fix(test-benchmark): drop dead call context benchmark cases](https://github.com/ethereum/execution-specs/pull/4217) - 2026-12-18
+* [Commit] [fix(test-benchmark): drop zero-value ether transfers to precompiles (#4212)](https://github.com/ethereum/execution-specs/commit/10b6ce9c664e44099bca63387faf88504fa68e1f) - 2026-12-18
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

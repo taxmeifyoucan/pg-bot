@@ -63,6 +63,12 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: Add Vivek Singh Solanki as maintainer](https://github.com/besu-eth/besu/pull/12202#pullrequestreview-6293794708) - 2026-12-11
 * [Review] [Review on: Accept an EIP-1898 blockNumber object in eth_estimateGas, eth_createAccessList and debug_traceCall](https://github.com/besu-eth/besu/pull/12208#pullrequestreview-6325606387) - 2026-12-14
 * [Review] [Review on: Backward sync: header steps](https://github.com/besu-eth/besu/pull/12030#pullrequestreview-6385710951) - 2026-12-17
+* [Pull Request] [Add archive value history writer (unified archive 1/6)](https://github.com/besu-eth/besu/pull/12334) - 2026-12-18
+* [Pull Request] [Allow snap and checkpoint sync with archive state proofs (unified archive 6/6)](https://github.com/besu-eth/besu/pull/12339) - 2026-12-18
+* [Pull Request] [Remove the old bonsai archive implementation (unified archive 5/6)](https://github.com/besu-eth/besu/pull/12338) - 2026-12-18
+* [Pull Request] [Serve account proofs from node history and make it the archive's proof path (unified archive 4/6)](https://github.com/besu-eth/besu/pull/12337) - 2026-12-18
+* [Pull Request] [Capture trie node history on persist and write it (unified archive 3/6)](https://github.com/besu-eth/besu/pull/12336) - 2026-12-18
+* [Pull Request] [Serve past account and storage values from value history (unified archive 2/6)](https://github.com/besu-eth/besu/pull/12335) - 2026-12-18
 ## Q3 2026
 
 

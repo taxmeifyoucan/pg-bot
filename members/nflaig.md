@@ -833,6 +833,29 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: count an old full parent's payment in the bid cover check (#11114)](https://github.com/ChainSafe/lodestar/commit/627ba46a95cf850f08c6abe208c2b13314b3d260) - 2026-12-17
 * [Commit] [fix: recover payloads dropped by a flood of unknown-root gossip (#11179)](https://github.com/ChainSafe/lodestar/commit/356c816d80d2ce0dd11f59d7806a397397d29c5d) - 2026-12-17
 * [Commit] [fix(fork-choice): reset stale best-child links and guard PENDING heads (#11021)](https://github.com/ChainSafe/lodestar/commit/2f91459f9ac9448eb9c347c837ec7fd4de8fae70) - 2026-12-17
+* [Pull Request] [fix: recheck highest execution payload bid after signature verification](https://github.com/ChainSafe/lodestar/pull/11271) - 2026-12-18
+* [Pull Request] [feat: ban builders that do not deliver their payload](https://github.com/ChainSafe/lodestar/pull/11276) - 2026-12-18
+* [Review] [Review on: fix(api): reject stale produceBlockV4 requests with HTTP 400](https://github.com/ChainSafe/lodestar/pull/11273#pullrequestreview-6418038728) - 2026-12-18
+* [Review] [Review on: fix(forkchoice): keep native FCR balances for evicted checkpoint states](https://github.com/ChainSafe/lodestar/pull/11177#pullrequestreview-6409637550) - 2026-12-18
+* [Pull Request] [chore: v2.1.0 release](https://github.com/ChainSafe/lodestar/pull/11270) - 2026-12-18
+* [Pull Request] [docs: update beacon-APIs badge and fix reqresp spec references](https://github.com/ChainSafe/lodestar/pull/11268) - 2026-12-18
+* [Review] [Review on: docs: update beacon-APIs badge and fix reqresp spec references](https://github.com/ChainSafe/lodestar/pull/11268#pullrequestreview-6414921624) - 2026-12-18
+* [Review] [Review on: test(fork-choice): cover native fork choice test gaps](https://github.com/ChainSafe/lodestar/pull/11033#pullrequestreview-6414729798) - 2026-12-18
+* [Review] [Review on: fix: floor total active balance at one increment after epoch processing](https://github.com/ChainSafe/lodestar/pull/11192#pullrequestreview-6414379240) - 2026-12-18
+* [Review] [Review on: perf: stop tagging gossipsub mesh peers in the peer store](https://github.com/ChainSafe/lodestar/pull/11233#pullrequestreview-6405471073) - 2026-12-18
+* [Review] [Review on: fix(reqresp): wrap non-Error rejections from libp2p in an Error](https://github.com/ChainSafe/lodestar/pull/11235#pullrequestreview-6414133998) - 2026-12-18
+* [Pull Request] [chore: run beacon api spec tests against v5.0.0](https://github.com/ChainSafe/lodestar/pull/11266) - 2026-12-18
+* [Review] [Review on: feat: add slot and consolidations to PQ registrations](https://github.com/ChainSafe/lodestar/pull/11131#pullrequestreview-6409613179) - 2026-12-18
+* [Pull Request] [fix: ignore attester slashings with a target epoch of a future fork](https://github.com/ChainSafe/lodestar/pull/11263) - 2026-12-18
+* [Review] [Review on: fix: detect duplicate data column publishes so they skip the zero-peer warning](https://github.com/ChainSafe/lodestar/pull/11261#pullrequestreview-6410763226) - 2026-12-18
+* [Review] [Review on: ci: run the nightly mixed client interop through gloas](https://github.com/ChainSafe/lodestar/pull/11232#pullrequestreview-6409357581) - 2026-12-18
+* [Review] [Review on: chore: pin pre-Gloas payload status handling at the Gloas fork](https://github.com/ChainSafe/lodestar/pull/11167#pullrequestreview-6410379458) - 2026-12-18
+* [Review] [Review on: fix: cache checkpoint shufflings when regen creates the checkpoint state](https://github.com/ChainSafe/lodestar/pull/11236#pullrequestreview-6405497080) - 2026-12-18
+* [Review] [Review on: fix: penalize by-range response timeouts leniently](https://github.com/ChainSafe/lodestar/pull/11226#pullrequestreview-6405703601) - 2026-12-18
+* [Commit] [feat: require a known block for sync committee gossip (#10842)](https://github.com/ChainSafe/lodestar/commit/1b0382a8b5a39c676e609d1ec802c6d9e6a84444) - 2026-12-18
+* [Commit] [feat: disable attester slashings from Gloas until Izar (#11076)](https://github.com/ChainSafe/lodestar/commit/df159ea7d3b16807c6814e4517a2263fe02bdca5) - 2026-12-18
+* [Commit] [chore: run beacon api spec tests against v5.0.0 (#11266)](https://github.com/ChainSafe/lodestar/commit/6dc0235c8941adf6d2323e241f3f1b9a00ac5977) - 2026-12-18
+* [Commit] [feat: add slot and consolidations to PQ registrations (#11131)](https://github.com/ChainSafe/lodestar/commit/c67cb25bd32612de3f6f8545bab826919854fa98) - 2026-12-18
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -901,6 +924,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Document modified Heze gossip topics](https://github.com/ethereum/consensus-specs/pull/5999) - 2026-12-17
 * [Commit] [Ignore Izar builder exit requests that name a BLS key (#6020)](https://github.com/ethereum/consensus-specs/commit/18fb97344cecae5b9d42bbd5af92017b6e6f7a99) - 2026-12-17
 * [Commit] [Document modified Heze gossip topics (#5999)](https://github.com/ethereum/consensus-specs/commit/e70430afc59c437a771986fbf925afb5e225ec69) - 2026-12-17
+* [Pull Request] [Accept bids for slots more than an epoch past their parent](https://github.com/ethereum/consensus-specs/pull/6038) - 2026-12-18
+* [Review] [Review on: Generate collapsed diffs of modified items for Izar](https://github.com/ethereum/consensus-specs/pull/6036#pullrequestreview-6405682645) - 2026-12-18
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
@@ -915,6 +940,10 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Update EIP-8560: Explain why the intersection is not limited](https://github.com/ethereum/EIPs/pull/12957) - 2026-12-17
 * [Commit] [Update EIP-8560: Correct the effect of one recovered key](https://github.com/ethereum/EIPs/commit/eb0936a1113aaaf90f1d8ed6141265a75b53166a) - 2026-12-17
 * [Commit] [Update EIP-8560: Explain why the intersection is not limited](https://github.com/ethereum/EIPs/commit/37a8ae140224081c022db5a02fba7817919110a0) - 2026-12-17
+* [Pull Request] [Update EIP-8560: Reword description](https://github.com/ethereum/EIPs/pull/12985) - 2026-12-18
+* [Pull Request] [Update EIP-8560: Disable attester slashings until Izar](https://github.com/ethereum/EIPs/pull/12982) - 2026-12-18
+* [Commit] [Update EIP-8560: Reword description](https://github.com/ethereum/EIPs/commit/a70daaeae4ecb77d68a3643e2c8d1f2dc39a23e7) - 2026-12-18
+* [Commit] [Update EIP-8560: Disable attester slashings until Izar](https://github.com/ethereum/EIPs/commit/a9f199317725160219937b31337a8c4e28cbef62) - 2026-12-18
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Review] [Review on: core: better caching for jumpdest analysis](https://github.com/ethereum/go-ethereum/pull/35881#pullrequestreview-5418545030) - 2026-10-05
 

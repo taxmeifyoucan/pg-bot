@@ -197,6 +197,12 @@ Github: [@matkt](https://github.com/matkt)
 * [Commit] [Cancel the BAL state root future before setting the cancelled flag (s323)](https://github.com/besu-eth/besu/commit/67ae66d7f42be7c2dfb5a472db07858ce20534c8) - 2026-12-15
 * [Commit] [Retry an account range request whose snap response fails to process (s321)](https://github.com/besu-eth/besu/commit/edc793eb5524890720256b3667c242bdc3d4224f) - 2026-12-15
 * [Review] [Review on: EIP-8141: Disconnect on a false proof claim and bound proof verification per peer](https://github.com/besu-eth/besu/pull/12288#pullrequestreview-6373864105) - 2026-12-16
+* [Review] [Review on: Skip executing blocks built by this node in engine_newPayload](https://github.com/besu-eth/besu/pull/11767#pullrequestreview-6410882555) - 2026-12-18
+* [Review] [Review on: Undo the selection when a selector callback fails](https://github.com/besu-eth/besu/pull/12313#pullrequestreview-6409827760) - 2026-12-18
+* [Pull Request] [SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai](https://github.com/besu-eth/besu/pull/12240) - 2026-12-18
+* [Pull Request] [Schedule Amsterdam on mainnet](https://github.com/besu-eth/besu/pull/12351) - 2026-12-18
+* [Commit] [SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai (#12240)](https://github.com/besu-eth/besu/commit/88e7ea8f784b8ada5fe159cda21da9b5bd894ca8) - 2026-12-18
+* [Commit] [Schedule Amsterdam on mainnet (#12351)](https://github.com/besu-eth/besu/commit/4f806f9726790ea344d0066a4c94454ceb64f80a) - 2026-12-18
 ## Q3 2026
 
 

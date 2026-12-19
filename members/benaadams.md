@@ -816,6 +816,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [Update EIP-8298: Disallow SETCODEFROM in DELEGATECALL and CALLCODE frames](https://github.com/ethereum/EIPs/pull/12843) - 2026-12-08
 * [Commit] [Update EIP-8298: Disallow SETCODEFROM in DELEGATECALL and CALLCODE frames](https://github.com/ethereum/EIPs/commit/43032fdb1a08b3b2dadafeb96402a3ff0b879d39) - 2026-12-08
 * [Review] [Review on: Add EIP: Keccak-f[1600] Permutation Opcode](https://github.com/ethereum/EIPs/pull/12961#pullrequestreview-6396665459) - 2026-12-17
+* [Review] [Review on: Update EIP-6493: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12977#pullrequestreview-6409327443) - 2026-12-18
+* [Review] [Review on: Add EIP: Keccak-f[1600] Permutation Opcode](https://github.com/ethereum/EIPs/pull/12961#pullrequestreview-6406737227) - 2026-12-18
+* [Review] [Review on: Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12937#pullrequestreview-6409143072) - 2026-12-18
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: pal: reclaim ZisK accelerator scratch memory, halt on Rust OOM](https://github.com/NethermindEth/bflat-riscv64/pull/52#pullrequestreview-5464545346) - 2026-10-09
 

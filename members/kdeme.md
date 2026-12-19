@@ -239,6 +239,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [eth: limit pool lookups in GetPooledTransactions (#5351)](https://github.com/status-im/nimbus-eth1/commit/ce36574765164efbe867880086b58f2ef5eaa548) - 2026-12-17
 * [Commit] [eth: stop GetBlockBodies and eth/69 GetReceipts at the first unknown block (#5350)](https://github.com/status-im/nimbus-eth1/commit/af9bce526fa8c4af5ea6044058db3410970af304) - 2026-12-17
 * [Commit] [rlpx: yield between received messages (#5349)](https://github.com/status-im/nimbus-eth1/commit/a1d1b4725264087b3ebf1e7fd6a3cea38312e549) - 2026-12-17
+* [Commit] [txpool: limit blob txs per sender, reject nonce gaps, cap their size (#5352)](https://github.com/status-im/nimbus-eth1/commit/65ee1ef0fa571004a4a5a18eec01ddfe0648a715) - 2026-12-18
+* [Commit] [snap: reject range proofs that do not cover the returned items (#5243)](https://github.com/status-im/nimbus-eth1/commit/dafd18f86e1b215c4ea7c99b8c2263f623ac722d) - 2026-12-18
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

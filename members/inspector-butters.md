@@ -55,6 +55,7 @@ Github: [@inspector-butters](https://github.com/inspector-butters)
 * [Commit] [Keep cached LC updates when migration to cold storage fails (#17883)](https://github.com/OffchainLabs/prysm/commit/739b94b5b489add674ff897153d3710f201b65dc) - 2026-12-03
 * [Review] [Review on: Update changelog for v7.4.0](https://github.com/OffchainLabs/prysm/pull/18025#pullrequestreview-6228343298) - 2026-12-07
 * [Review] [Review on: Use the finalized root to detect genesis in light client updates](https://github.com/OffchainLabs/prysm/pull/18038#pullrequestreview-6297415890) - 2026-12-11
+* [Review] [Review on: Don't fail block requests when the execution client lacks a payload](https://github.com/OffchainLabs/prysm/pull/18113#pullrequestreview-6411333675) - 2026-12-18
 ## Q3 2026
 
 

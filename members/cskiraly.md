@@ -81,6 +81,8 @@ Team: Codex DAS
 * [Pull Request] [miner, cmd/utils: apply the build ahead's executions in payload builds](https://github.com/ethereum/go-ethereum/pull/36428) - 2026-12-15
 * [Pull Request] [core/txpool, eth, internal/ethapi: add txpool_transactionStatus](https://github.com/ethereum/go-ethereum/pull/36429) - 2026-12-15
 * [Pull Request] [core/txpool/blobpool: break tip ties by first-seen time](https://github.com/ethereum/go-ethereum/pull/36452) - 2026-12-17
+* [Review] [Review on: core/txpool/blobpool: break tip ties by first-seen time](https://github.com/ethereum/go-ethereum/pull/36452#pullrequestreview-6412554903) - 2026-12-18
+* [Pull Request] [core/txpool, eth/fetcher: drop peers on invalid frame proof claims](https://github.com/ethereum/go-ethereum/pull/36459) - 2026-12-18
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08

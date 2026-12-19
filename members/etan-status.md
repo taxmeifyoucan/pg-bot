@@ -137,6 +137,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12937#pullrequestreview-6387786516) - 2026-12-17
 * [Pull Request] [Update EIP-6493: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12977) - 2026-12-17
 * [Commit] [Update EIP-7495: Define Merkle proof paths](https://github.com/ethereum/EIPs/commit/3d83dcb0ebb33f33c2b5c5aabc63427cb421d98a) - 2026-12-17
+* [Pull Request] [Update EIP-8526: Name test vectors in sequence, Union path in proofs](https://github.com/ethereum/EIPs/pull/12990) - 2026-12-19
+* [Review] [Review on: Update EIP-6493: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/pull/12977#pullrequestreview-6416444506) - 2026-12-18
+* [Pull Request] [Update EIP-7773: Mainnet schedule](https://github.com/ethereum/EIPs/pull/12986) - 2026-12-18
+* [Commit] [Update EIP-8526: Name test vectors in sequence, Union path in proofs](https://github.com/ethereum/EIPs/commit/608e014ca95fcacb09075b02dae508c21a4836e3) - 2026-12-19
+* [Commit] [Update EIP-6493: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/commit/dbc456950040521a928c4852758ce733b2ea2e6d) - 2026-12-18
+* [Commit] [Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/commit/d80f23fc578b1e63b28b485b057a5a4fe75dea63) - 2026-12-18
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

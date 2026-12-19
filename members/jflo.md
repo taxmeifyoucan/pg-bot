@@ -175,6 +175,20 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Issue] [EIP-8141: Drop the signature hash from TXPARAM](https://github.com/besu-eth/besu/issues/12317) - 2026-12-17
 * [Issue] [EIP-8141: 40-byte SHAKE256/320 signing hash and variable-length PROOF claims](https://github.com/besu-eth/besu/issues/12316) - 2026-12-17
 * [Issue] [EIP-8141: Move leanSPHINCS to 160-bit parameters (lean-pq 0.24.0)](https://github.com/besu-eth/besu/issues/12315) - 2026-12-17
+* [Pull Request] [EIP-8141: Revert SELFDESTRUCT in frame transactions](https://github.com/besu-eth/besu/pull/12357) - 2026-12-18
+* [Pull Request] [EIP-8565: Add VOUCH and read EIP-8151 vouches from it](https://github.com/besu-eth/besu/pull/12356) - 2026-12-18
+* [Pull Request] [EIP-8141: Add default-code delegation and set-key](https://github.com/besu-eth/besu/pull/12355) - 2026-12-18
+* [Pull Request] [EIP-8141: Lower frame transaction gas for hegota-devnet-1](https://github.com/besu-eth/besu/pull/12354) - 2026-12-18
+* [Pull Request] [EIP-8141: Drop the signature hash from TXPARAM](https://github.com/besu-eth/besu/pull/12347) - 2026-12-18
+* [Pull Request] [EIP-8141: Sign over SHAKE256 and take variable-length claims](https://github.com/besu-eth/besu/pull/12346) - 2026-12-18
+* [Pull Request] [EIP-8141: Move leanSPHINCS to 160-bit parameters](https://github.com/besu-eth/besu/pull/12345) - 2026-12-18
+* [Pull Request] [EIP-8483: Move to the devnet-1 predeploys and add the BAL allowance](https://github.com/besu-eth/besu/pull/12353) - 2026-12-18
+* [Review] [Review on: Schedule Amsterdam on mainnet](https://github.com/besu-eth/besu/pull/12351#pullrequestreview-6406581822) - 2026-12-18
+* [Pull Request] [EIP-8563: Add the KECCAKF1600 opcode to Bogota](https://github.com/besu-eth/besu/pull/12350) - 2026-12-18
+* [Pull Request] [EIP-8151: Lower the ecrecover base cost to 2,800 gas](https://github.com/besu-eth/besu/pull/12349) - 2026-12-18
+* [Pull Request] [EIP-7851: Allow SETSELFDELEGATE in initcode](https://github.com/besu-eth/besu/pull/12348) - 2026-12-18
+* [Pull Request] [Restore the brace that the main merge dropped in TransactionBroadcasterTest](https://github.com/besu-eth/besu/pull/12344) - 2026-12-18
+* [Issue] [EIP-8565: Add the VOUCH instruction and use it for EIP-8151 vouches](https://github.com/besu-eth/besu/issues/12352) - 2026-12-18
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

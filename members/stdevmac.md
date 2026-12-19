@@ -936,6 +936,18 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: EIP-8141: remove the P256_VERIFIER protocol verifier](https://github.com/NethermindEth/nethermind/pull/17010#pullrequestreview-6385129614) - 2026-12-17
 * [Review] [Review on: refactor(sync)!: merge the full and fast forward sync feeds and modes](https://github.com/NethermindEth/nethermind/pull/17039#pullrequestreview-6385129658) - 2026-12-17
 * [Issue] [debug_traceCallMany returns a fabricated `failed` struct-log trace when tracing a call throws, whatever tracer was requested](https://github.com/NethermindEth/nethermind/issues/17041) - 2026-12-17
+* [Review] [Review on: refactor(blockchain): compute total difficulty from a block info skip list](https://github.com/NethermindEth/nethermind/pull/16967#pullrequestreview-6405512626) - 2026-12-18
+* [Review] [Review on: feat(eip8141): revert SELFDESTRUCT inside a frame transaction](https://github.com/NethermindEth/nethermind/pull/17065#pullrequestreview-6405449341) - 2026-12-18
+* [Review] [Review on: perf(zkevm): run ADD, SUB, MUL, DIV and SDIV of the ZisK guest on inline zkvmcalls and the division hint](https://github.com/NethermindEth/nethermind/pull/16619#pullrequestreview-6414043892) - 2026-12-18
+* [Review] [Review on: feat(eip8563): add KECCAKF1600 opcode](https://github.com/NethermindEth/nethermind/pull/17054#pullrequestreview-6405470238) - 2026-12-18
+* [Review] [Review on: perf(rpc): add JsonRpc.PreferInlineScheduling for public JSON-RPC endpoints](https://github.com/NethermindEth/nethermind/pull/17078#pullrequestreview-6412355083) - 2026-12-18
+* [Review] [Review on: perf(prewarm): leave transactions the seeding will take over to their mempool runs](https://github.com/NethermindEth/nethermind/pull/17056#pullrequestreview-6405469395) - 2026-12-18
+* [Review] [Review on: perf(prewarm): hint the writes of a mempool run when it is taken over](https://github.com/NethermindEth/nethermind/pull/17069#pullrequestreview-6405423921) - 2026-12-18
+* [Review] [Review on: test(rpc): give the JavaScript tracer in read-only query tests a 30 s timeout](https://github.com/NethermindEth/nethermind/pull/17083#pullrequestreview-6413997526) - 2026-12-18
+* [Review] [Review on: perf(newpayload): leave a core free while senders are recovered](https://github.com/NethermindEth/nethermind/pull/17057#pullrequestreview-6405459252) - 2026-12-18
+* [Review] [Review on: perf(receipts): cache recent transaction locations and size the receipts cache by config](https://github.com/NethermindEth/nethermind/pull/17076#pullrequestreview-6412321635) - 2026-12-18
+* [Commit] [fix(rpc): report the chain id of a typed transaction in parity_pendingTransactions (#17073)](https://github.com/NethermindEth/nethermind/commit/682c2a1b3b0762a527bd2bbca5dead562822a737) - 2026-12-18
+* [Commit] [fix(flat): count active snapshot bundles atomically (#17042)](https://github.com/NethermindEth/nethermind/commit/15897daf077a9e31c876a45880881f6e8af0ee56) - 2026-12-18
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

@@ -192,6 +192,9 @@ Team: Grandine
 * [Commit] [Match the remote signing API for Gloas messages and report Web3Signer rejections](https://github.com/grandinetech/grandine/commit/9f3a7332faa7ce46bff3cc0f06b1677135e332b5) - 2026-12-16
 * [Review] [Review on: Pin ZisK toolchain for CI tests](https://github.com/grandinetech/grandine/pull/1156#pullrequestreview-6393028558) - 2026-12-17
 * [Commit] [Ignore full votes for pre-Gloas blocks. Their payload envelope never arrives,](https://github.com/grandinetech/grandine/commit/4dd49439ab25f431f83dc831e0076a3187ba2f0c) - 2026-12-17
+* [Pull Request] [Discover and keep at least minimum amount of peers in all attestation and sync committee subnets](https://github.com/grandinetech/grandine/pull/1161) - 2026-12-18
+* [Review] [Review on: Store payload-less finalized blocks as zstd](https://github.com/grandinetech/grandine/pull/1160#pullrequestreview-6413105493) - 2026-12-18
+* [Review] [Review on: Deprecate `--force-checkpoint-sync`](https://github.com/grandinetech/grandine/pull/1155#pullrequestreview-6410199120) - 2026-12-18
 ## Q3 2026
 
 

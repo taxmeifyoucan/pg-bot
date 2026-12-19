@@ -110,6 +110,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Prevent PTC duty requests at the fork from triggering separate fork upgrades](https://github.com/sigp/lighthouse/pull/10836#pullrequestreview-6392977086) - 2026-12-17
 * [Issue] [Gloas: proposer prep reuses cached payload attributes after preferences arrive](https://github.com/sigp/lighthouse/issues/10849) - 2026-12-17
 * [Issue] [Gloas: validator custody misses validators whose VC stops calling prepare_beacon_proposer](https://github.com/sigp/lighthouse/issues/10850) - 2026-12-17
+* [Review] [Review on: Filter unrevealed payload `block_hash` from invalidation ](https://github.com/sigp/lighthouse/pull/10729#pullrequestreview-6419074026) - 2026-12-18
+* [Review] [Review on: Fix data column subnet increase edge cases](https://github.com/sigp/lighthouse/pull/10715#pullrequestreview-6419099804) - 2026-12-18
+* [Review] [Review on: Fetch missing envelope on payload-present PTC votes](https://github.com/sigp/lighthouse/pull/10823#pullrequestreview-6414425251) - 2026-12-18
+* [Review] [Review on: Envelope queue checks](https://github.com/sigp/lighthouse/pull/10824#pullrequestreview-6414824114) - 2026-12-18
+* [Review] [Review on: Fix builder preference retries and HTTP status handling](https://github.com/sigp/lighthouse/pull/9929#pullrequestreview-6414675171) - 2026-12-18
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

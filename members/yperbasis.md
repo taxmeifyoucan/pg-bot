@@ -663,6 +663,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [tests: expand reorg, unwind and crash recovery coverage (#25869)](https://github.com/erigontech/erigon/commit/1457e43596e01a757aad41b603ee9a1b50ed3b86) - 2026-12-17
 * [Commit] [p2p/sentry: pace pooled transaction requests and replies per peer (#27694)](https://github.com/erigontech/erigon/commit/163745f452872626709e3ea64110c43af7795106) - 2026-12-17
 * [Commit] [stagedsync: report incomplete execution batches as retryable errors (#27873)](https://github.com/erigontech/erigon/commit/f9f9b55bae5210aae3464fca62b75c63c75bf777) - 2026-12-17
+* [Commit] [execution/state, vm: verify code hashes and preserve JUMPDEST cache reuse (#27332)](https://github.com/erigontech/erigon/commit/13fd46c3657ce486a84904b625e4ba0b2e4c74c3) - 2026-12-18
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Pull Request] [db: share SQLite memory databases across connections](https://github.com/ethpandaops/assertoor/pull/236) - 2026-10-01
 

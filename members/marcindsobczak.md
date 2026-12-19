@@ -632,6 +632,16 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: fix: stabilize A_read_only_query_module_for_every_kind_reaches_no_engine_path](https://github.com/NethermindEth/nethermind/pull/17034#pullrequestreview-6388464731) - 2026-12-17
 * [Review] [Review on: fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020#pullrequestreview-6387772764) - 2026-12-17
 * [Review] [Review on: refactor(sync)!: merge the full and fast forward sync feeds and modes](https://github.com/NethermindEth/nethermind/pull/17039#pullrequestreview-6390300523) - 2026-12-17
+* [Review] [Review on: perf(flat): rebuild trie leaves from flat instead of storing them](https://github.com/NethermindEth/nethermind/pull/17068#pullrequestreview-6410137851) - 2026-12-18
+* [Review] [Review on: EIP-8141: SHAKE256 signature hash, 40 bytes wide](https://github.com/NethermindEth/nethermind/pull/17037#pullrequestreview-6408973992) - 2026-12-18
+* [Review] [Review on: feat(eip8141): drop the signature hash from TXPARAM](https://github.com/NethermindEth/nethermind/pull/17051#pullrequestreview-6408897295) - 2026-12-18
+* [Review] [Review on: feat(eip8141): revert SELFDESTRUCT inside a frame transaction](https://github.com/NethermindEth/nethermind/pull/17065#pullrequestreview-6417345643) - 2026-12-18
+* [Review] [Review on: perf(rpc): add JsonRpc.PreferInlineScheduling for public JSON-RPC endpoints](https://github.com/NethermindEth/nethermind/pull/17078#pullrequestreview-6411136135) - 2026-12-18
+* [Review] [Review on: perf(prewarm): leave transactions the seeding will take over to their mempool runs](https://github.com/NethermindEth/nethermind/pull/17056#pullrequestreview-6408882299) - 2026-12-18
+* [Review] [Review on: perf(prewarm): hint the writes of a mempool run when it is taken over](https://github.com/NethermindEth/nethermind/pull/17069#pullrequestreview-6410151994) - 2026-12-18
+* [Review] [Review on: perf(newpayload): leave a core free while senders are recovered](https://github.com/NethermindEth/nethermind/pull/17057#pullrequestreview-6409733932) - 2026-12-18
+* [Review] [Review on: perf(receipts): cache recent transaction locations and size the receipts cache by config](https://github.com/NethermindEth/nethermind/pull/17076#pullrequestreview-6411207114) - 2026-12-18
+* [Commit] [test(eip8141): drop the P256 verifier floor case to fix the master build (#17080)](https://github.com/NethermindEth/nethermind/commit/e72b58ae6458efd9c85fdb36816f163c70c9c88d) - 2026-12-18
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 
