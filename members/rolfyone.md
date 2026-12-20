@@ -404,6 +404,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Add offline state diff verification](https://github.com/Consensys-Incorporated/teku/pull/12037#pullrequestreview-6408481410) - 2026-12-18
 * [Review] [Review on: Add REVIEW.md to guide Claude Code Review](https://github.com/Consensys-Incorporated/teku/pull/12034#pullrequestreview-6404494080) - 2026-12-18
 * [Commit] [Schedule Gloas fork on mainnet at epoch 505600 (#11993)](https://github.com/Consensys-Incorporated/teku/commit/b12ff5bce736ed0c3a8ee2947627a28968307862) - 2026-12-18
+* [Review] [Review on: Disable attester slashings from Gloas (EIP-8560)](https://github.com/Consensys-Incorporated/teku/pull/12044#pullrequestreview-6426219937) - 2026-12-19
+* [Review] [Review on: Update 3rd party libraries](https://github.com/Consensys-Incorporated/teku/pull/12049#pullrequestreview-6426070357) - 2026-12-19
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

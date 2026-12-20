@@ -244,6 +244,14 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [refactor(sync): move headers sync to the simple dispatcher](https://github.com/NethermindEth/nethermind/pull/16990) - 2026-12-19
 * [Commit] [refactor(sync): move headers sync to the simple dispatcher (#16990)](https://github.com/NethermindEth/nethermind/commit/c38e19c01d31522da33a3126c443f2f3e611a345) - 2026-12-19
 * [Commit] [refactor(sync)!: merge the full and fast forward sync feeds and modes (#17039)](https://github.com/NethermindEth/nethermind/commit/1075c3904ccebf0003f648f132df00a523893f68) - 2026-12-18
+* [Pull Request] [refactor(beacon): handle each gossip topic through IGossipMessageHandler](https://github.com/NethermindEth/nethermind/pull/17106) - 2026-12-19
+* [Review] [Review on: refactor(beacon): handle each gossip topic through IGossipMessageHandler](https://github.com/NethermindEth/nethermind/pull/17106#pullrequestreview-6427843133) - 2026-12-20
+* [Pull Request] [fix(beaconchain): serve a custom network's deposit contract and spec values](https://github.com/NethermindEth/nethermind/pull/16574) - 2026-12-19
+* [Pull Request] [refactor(blockchain)!: remove total difficulty from block headers](https://github.com/NethermindEth/nethermind/pull/16576) - 2026-12-19
+* [Commit] [fix(beaconchain): serve a custom network's deposit contract and spec values (#16574)](https://github.com/NethermindEth/nethermind/commit/93476896bd96dbff14b54e5c0ed9afceb68a387f) - 2026-12-19
+* [Commit] [refactor(blockchain)!: remove total difficulty from block headers (#16576)](https://github.com/NethermindEth/nethermind/commit/7b59ca35f1808c05b375e0bab0564f06a5bbd5f1) - 2026-12-19
+* [Commit] [fix(blockchain): keep canonical transaction index when removing in-memory receipts of a fork (#17038)](https://github.com/NethermindEth/nethermind/commit/31f35822d7308f97fd4ce12e7bb10bbce3b1d7ed) - 2026-12-19
+* [Commit] [refactor(consensus): enable nullable reference types (#17043)](https://github.com/NethermindEth/nethermind/commit/f386696a9577aef433029dab10a56d9cafec6b4f) - 2026-12-19
 ## Q3 2026
 
 

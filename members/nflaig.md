@@ -856,6 +856,19 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [feat: disable attester slashings from Gloas until Izar (#11076)](https://github.com/ChainSafe/lodestar/commit/df159ea7d3b16807c6814e4517a2263fe02bdca5) - 2026-12-18
 * [Commit] [chore: run beacon api spec tests against v5.0.0 (#11266)](https://github.com/ChainSafe/lodestar/commit/6dc0235c8941adf6d2323e241f3f1b9a00ac5977) - 2026-12-18
 * [Commit] [feat: add slot and consolidations to PQ registrations (#11131)](https://github.com/ChainSafe/lodestar/commit/c67cb25bd32612de3f6f8545bab826919854fa98) - 2026-12-18
+* [Pull Request] [fix: pq-devnet-5 follow-ups](https://github.com/ChainSafe/lodestar/pull/11285) - 2026-12-19
+* [Review] [Review on: fix(utils): handle negative bigints in formatBigDecimal](https://github.com/ChainSafe/lodestar/pull/11278#pullrequestreview-6423758172) - 2026-12-19
+* [Pull Request] [fix: pad the parent execution requests of a pre-izar parent](https://github.com/ChainSafe/lodestar/pull/11286) - 2026-12-19
+* [Review] [Review on: feat: upgrade the state to izar with registered pq keys](https://github.com/ChainSafe/lodestar/pull/11210#pullrequestreview-6425180682) - 2026-12-19
+* [Pull Request] [feat: add PQ registration state endpoints](https://github.com/ChainSafe/lodestar/pull/11284) - 2026-12-19
+* [Pull Request] [feat: implement pq-devnet-5](https://github.com/ChainSafe/lodestar/pull/11281) - 2026-12-19
+* [Pull Request] [fix: name the izar proposer by its XMSS key in block production](https://github.com/ChainSafe/lodestar/pull/11283) - 2026-12-19
+* [Pull Request] [feat: base orb-devnet-1 on the izar upgrade](https://github.com/ChainSafe/lodestar/pull/11282) - 2026-12-19
+* [Review] [Review on: feat: base orb-devnet-1 on the izar upgrade](https://github.com/ChainSafe/lodestar/pull/11282#pullrequestreview-6425364839) - 2026-12-19
+* [Review] [Review on: feat: upgrade to izar without changing the validator type](https://github.com/ChainSafe/lodestar/pull/11169#pullrequestreview-6425181394) - 2026-12-19
+* [Review] [Review on: feat: ban builders that do not deliver their payload](https://github.com/ChainSafe/lodestar/pull/11276#pullrequestreview-6423979200) - 2026-12-19
+* [Review] [Review on: test: retry state and block fixture downloads](https://github.com/ChainSafe/lodestar/pull/11280#pullrequestreview-6424090842) - 2026-12-19
+* [Pull Request] [fix: apply attestations submitted via the api to fork choice](https://github.com/ChainSafe/lodestar/pull/11279) - 2026-12-19
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -926,6 +939,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Document modified Heze gossip topics (#5999)](https://github.com/ethereum/consensus-specs/commit/e70430afc59c437a771986fbf925afb5e225ec69) - 2026-12-17
 * [Pull Request] [Accept bids for slots more than an epoch past their parent](https://github.com/ethereum/consensus-specs/pull/6038) - 2026-12-18
 * [Review] [Review on: Generate collapsed diffs of modified items for Izar](https://github.com/ethereum/consensus-specs/pull/6036#pullrequestreview-6405682645) - 2026-12-18
+* [Review] [Review on: Preserve PQ registrations upon exiting](https://github.com/ethereum/consensus-specs/pull/6037#pullrequestreview-6425433952) - 2026-12-19
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
@@ -954,6 +968,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 
 * [Issue] [Validator client doppelganger detection trips on its own block proposal in the activation epoch](https://github.com/status-im/nimbus-eth2/issues/9278) - 2026-10-12
 * [Issue] [`getBlobs` returns duplicate blobs when a block repeats a KZG commitment](https://github.com/status-im/nimbus-eth2/issues/9467) - 2026-11-23
+* [Issue] [Pre-establish builder connections before requesting Gloas bids](https://github.com/status-im/nimbus-eth2/issues/9660) - 2026-12-19
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Pull Request] [fix: align fork choice v2 with beacon api spec](https://github.com/OffchainLabs/prysm/pull/17636) - 2026-10-07
 
@@ -1006,6 +1021,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Issue] [Gossipsub ignores the whole subscription RPC of a peer announcing more than 200 topics, a Lodestar supernode with all subnets announces 205](https://github.com/Consensys-Incorporated/teku/issues/11482) - 2026-10-12
 
 * [Issue] [`getBlobs` misorders and drops blobs when a block repeats a KZG commitment](https://github.com/Consensys-Incorporated/teku/issues/11715) - 2026-11-23
+* [Issue] [Pre-establish builder connections before requesting Gloas bids](https://github.com/Consensys-Incorporated/teku/issues/12050) - 2026-12-19
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Issue] [Engine REST `/blobs/v4` returns compact cell lists instead of 128 indexed entries](https://github.com/paradigmxyz/reth/issues/28625) - 2026-11-20
 
@@ -1018,6 +1034,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Pull Request] [fix: index hegota-devnet-0 blocks and payloads](https://github.com/ethpandaops/dora/pull/962) - 2026-12-07
+
+[grandinetech/grandine](https://github.com/grandinetech/grandine)
+* [Issue] [Pre-establish builder connections before requesting Gloas bids](https://github.com/grandinetech/grandine/issues/1165) - 2026-12-19
+
+[sigp/lighthouse](https://github.com/sigp/lighthouse)
+* [Issue] [Pre-establish builder connections before requesting Gloas bids](https://github.com/sigp/lighthouse/issues/10882) - 2026-12-19
 ## Q3 2026
 
 

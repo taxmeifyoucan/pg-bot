@@ -948,6 +948,14 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: perf(receipts): cache recent transaction locations and size the receipts cache by config](https://github.com/NethermindEth/nethermind/pull/17076#pullrequestreview-6412321635) - 2026-12-18
 * [Commit] [fix(rpc): report the chain id of a typed transaction in parity_pendingTransactions (#17073)](https://github.com/NethermindEth/nethermind/commit/682c2a1b3b0762a527bd2bbca5dead562822a737) - 2026-12-18
 * [Commit] [fix(flat): count active snapshot bundles atomically (#17042)](https://github.com/NethermindEth/nethermind/commit/15897daf077a9e31c876a45880881f6e8af0ee56) - 2026-12-18
+* [Review] [Review on: feat(eip8563): add KECCAKF1600 opcode](https://github.com/NethermindEth/nethermind/pull/17054#pullrequestreview-6427934778) - 2026-12-20
+* [Review] [Review on: refactor(beacon): handle each gossip topic through IGossipMessageHandler](https://github.com/NethermindEth/nethermind/pull/17106#pullrequestreview-6427927744) - 2026-12-20
+* [Review] [Review on: fix(xdc): align XDPoS v2 round handling with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/17096#pullrequestreview-6427924238) - 2026-12-20
+* [Review] [Review on: fix(merge): treat an SSZ-REST body the client did not send as a client error](https://github.com/NethermindEth/nethermind/pull/17084#pullrequestreview-6427919821) - 2026-12-20
+* [Review] [Review on: fix(xdc): activate Berlin-era EIPs at the EIP-1559 block](https://github.com/NethermindEth/nethermind/pull/17094#pullrequestreview-6426173705) - 2026-12-19
+* [Review] [Review on: fix(xdc): match XDPoSChain epochs and signer order in masternode RPCs](https://github.com/NethermindEth/nethermind/pull/17095#pullrequestreview-6426183634) - 2026-12-19
+* [Review] [Review on: perf(db): keep a whole snap response in one no-WAL write](https://github.com/NethermindEth/nethermind/pull/17102#pullrequestreview-6426173865) - 2026-12-19
+* [Review] [Review on: fix(xdc): align eth_call base fee, eth_blobBaseFee and XDPoS config RPCs with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/17097#pullrequestreview-6426183832) - 2026-12-19
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

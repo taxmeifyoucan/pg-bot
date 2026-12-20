@@ -49,6 +49,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Ajimm
 * [Pull Request] [Add `--builder-bid-timeout` and a slot deadline for Gloas bid requests](https://github.com/sigp/lighthouse/pull/10789) - 2026-12-11
 * [Pull Request] [Update payload attributes when the PTC votes against the head's payload](https://github.com/sigp/lighthouse/pull/10528) - 2026-12-15
 * [Pull Request] [Allow limiting builder bid streams to listed builders](https://github.com/sigp/lighthouse/pull/10863) - 2026-12-18
+* [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6424080514) - 2026-12-19
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Remove Jimmy](https://github.com/protocolguild/documentation/pull/560) - 2026-10-06
 

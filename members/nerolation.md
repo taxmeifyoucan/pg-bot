@@ -108,6 +108,7 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Commit] [Update EIP-8141: exclude calldata cost from MAX_VERIFY_GAS](https://github.com/ethereum/EIPs/commit/d2bd6d427490825147734314238257fd69b8e35e) - 2026-12-18
 * [Commit] [Update EIP-8483: add a fixed BAL allowance for system items](https://github.com/ethereum/EIPs/commit/113fd3392a07ea82caefceed53ace32b2ae64f8f) - 2026-12-18
 * [Commit] [Add EIP: VOUCH Instruction for ecRecover (#12965)](https://github.com/ethereum/EIPs/commit/b178fd67360d5bb959d84e14b53813dd93d3db71) - 2026-12-18
+* [Commit] [Update EIP-8141: price the default transaction like other types (#12919)](https://github.com/ethereum/EIPs/commit/cb3cde07849e7e8066789c44a5cffac3e66cad48) - 2026-12-19
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

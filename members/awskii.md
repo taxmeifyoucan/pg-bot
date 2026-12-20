@@ -1181,6 +1181,15 @@ Team: Erigon
 * [Commit] [cl/phase1/network/services: claim aggregates, exits and BLS changes (#27887)](https://github.com/erigontech/erigon/commit/e4db5cf7c9cf111f8402d91104f1b094eb9c78e6) - 2026-12-18
 * [Commit] [rpc/jsonrpc, node/eth, docs: fix commitment history recovery hints (#27861)](https://github.com/erigontech/erigon/commit/83589895e54614806566c05983db3435dca60f80) - 2026-12-18
 * [Commit] [node/app/util: remove the unused Result prototype (#28023)](https://github.com/erigontech/erigon/commit/a44c7c8827e916668380d4c0d1ec520d6121465e) - 2026-12-18
+* [Pull Request] [db/kv, db/state: skip log index ranges that cannot match](https://github.com/erigontech/erigon/pull/28104) - 2026-12-19
+* [Pull Request] [rpc: read cold fee history from remote header ranges](https://github.com/erigontech/erigon/pull/28102) - 2026-12-19
+* [Pull Request] [execution/commitment/v3: never block a fold worker on the read-tx limit](https://github.com/erigontech/erigon/pull/28098) - 2026-12-19
+* [Pull Request] [rpc/jsonrpc: reuse each remote block during log replay](https://github.com/erigontech/erigon/pull/28100) - 2026-12-19
+* [Pull Request] [[r3.9] execution/commitment: one worker context per goroutine, lazy collectors](https://github.com/erigontech/erigon/pull/28099) - 2026-12-19
+* [Pull Request] [txnprovider/txpool: batch lookups for pooled transaction replies](https://github.com/erigontech/erigon/pull/28097) - 2026-12-19
+* [Pull Request] [execution/state: reuse address records in ApplyWrites](https://github.com/erigontech/erigon/pull/28093) - 2026-12-19
+* [Commit] [cl/phase1/network/services: never forget a validator's seen operation (#27900)](https://github.com/erigontech/erigon/commit/2723a20b391811ffbe3981590743285f7c2466bc) - 2026-12-19
+* [Commit] [execution/state: decide EIP-161 removals from tracked reads (#28082)](https://github.com/erigontech/erigon/commit/46312fcec643841962d1f7063e0878727d2e19e5) - 2026-12-19
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

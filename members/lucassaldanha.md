@@ -207,6 +207,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Review] [Review on: Add REVIEW.md to guide Claude Code Review](https://github.com/Consensys-Incorporated/teku/pull/12034#pullrequestreview-6404519594) - 2026-12-18
 * [Commit] [Export gossipsub slow-peer and misbehaviour counters by default (#12035)](https://github.com/Consensys-Incorporated/teku/commit/78237a619e8e53517d0f5e8b092f429c454af975) - 2026-12-18
 * [Commit] [Add REVIEW.md to guide Claude Code Review (#12034)](https://github.com/Consensys-Incorporated/teku/commit/4f6f4a2e3d9aeac532a68320e9d8ca2b83da9a9a) - 2026-12-18
+* [Pull Request] [Update 3rd party libraries](https://github.com/Consensys-Incorporated/teku/pull/12049) - 2026-12-19
+* [Pull Request] [Persist metadata seq_number across restarts](https://github.com/Consensys-Incorporated/teku/pull/12048) - 2026-12-19
+* [Pull Request] [DO NOT MERGE: Teku with jvm-libp2p #584 for a Hoodi test](https://github.com/Consensys-Incorporated/teku/pull/12047) - 2026-12-19
+* [Issue] [Metadata seq_number resets to 0 on restart and Prysm peers ban Teku](https://github.com/Consensys-Incorporated/teku/issues/12046) - 2026-12-19
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01

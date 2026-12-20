@@ -40,6 +40,7 @@ Team: Grandine
 * [Pull Request] [Updated crates](https://github.com/grandinetech/grandine/pull/1104) - 2026-12-03
 * [Commit] [Updated crates](https://github.com/grandinetech/grandine/commit/92f7b818fee21e603c78d331c1f4f17afa8f3353) - 2026-12-03
 * [Issue] [Check compliance to the latest remote-signing-api spec](https://github.com/grandinetech/grandine/issues/1111) - 2026-12-04
+* [Pull Request] [Pick bid not so early in the block building process](https://github.com/grandinetech/grandine/pull/1166) - 2026-12-19
 ## Q3 2026
 
 

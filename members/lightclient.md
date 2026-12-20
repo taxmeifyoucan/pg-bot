@@ -71,6 +71,9 @@ Team: Geth
 * [Review] [Review on: Update EIP-8141: Take the signing hash with SHAKE256](https://github.com/ethereum/EIPs/pull/12954#pullrequestreview-6397616097) - 2026-12-17
 * [Review] [Review on: Update EIP-8141: lower FRAME_TX_INTRINSIC_COST to 9000](https://github.com/ethereum/EIPs/pull/12966#pullrequestreview-6397620774) - 2026-12-17
 * [Review] [Review on: Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/pull/12946#pullrequestreview-6397619776) - 2026-12-17
+* [Review] [Review on: Update EIP-8141: transaction hash without proofs](https://github.com/ethereum/EIPs/pull/12882#pullrequestreview-6426515712) - 2026-12-19
+* [Pull Request] [Update EIP-8141: restrict public propagation to self-paying senders](https://github.com/ethereum/EIPs/pull/12991) - 2026-12-19
+* [Review] [Review on: Update EIP-8141: price the default transaction like other types](https://github.com/ethereum/EIPs/pull/12919#pullrequestreview-6425383163) - 2026-12-19
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 

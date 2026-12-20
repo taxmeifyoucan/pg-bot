@@ -358,6 +358,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Accept Lodestar's izar name for the PQ fork](https://github.com/ethpandaops/xatu/pull/1186) - 2026-12-17
 * [Pull Request] [discovery: advertise the discv5 UDP port in the local ENR](https://github.com/ethpandaops/xatu/pull/1183) - 2026-12-17
 * [Pull Request] [discovery: advertise the discv5 UDP port in the local ENR](https://github.com/ethpandaops/xatu/pull/1184) - 2026-12-17
+* [Pull Request] [Accept proposer duty keys of any length](https://github.com/ethpandaops/xatu/pull/1187) - 2026-12-19
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

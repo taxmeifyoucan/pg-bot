@@ -697,6 +697,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [aristo: reject a proof with a missing node instead of reading absence](https://github.com/status-im/nimbus-eth1/pull/5262) - 2026-12-04
 * [Pull Request] [Reject keyed frame transactions without the nonce manager code](https://github.com/status-im/nimbus-eth1/pull/5264) - 2026-12-05
 * [Commit] [aristo: reject a proof with a missing node instead of reading absence (#5262)](https://github.com/status-im/nimbus-eth1/commit/180bf7ec2c2ea43cebe46f3b6a5cc4e5a88b5edd) - 2026-12-05
+* [Issue] [Truncated PUSH at the end of code pushes its value without the zero padding](https://github.com/status-im/nimbus-eth1/issues/5362) - 2026-12-19
 [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
 * [Issue] [Builder bid signature and parent hash are not verified](https://github.com/ChainSafe/lodestar/issues/10709) - 2026-11-22
 
@@ -1067,6 +1068,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [tx: reject a five-item blob network wrapper with a version other than 1 (#4468)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/2a37ea7138deaa30bbc3ff6529a522cb0c337c52) - 2026-12-08
 * [Commit] [e2store: count era1 block index offsets from the index entry (#4464)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/f75e49cd8e7584e467443a2cce86e8ad57c2bc9f) - 2026-12-09
 * [Commit] [e2store: reject an entry whose data ends before its length (#4465)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/e7e9954452c7c5dbb8e1d41cb7eedfa740a316b9) - 2026-12-09
+* [Pull Request] [evm: check BLS12-381 points without matching noble's error text](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4523) - 2026-12-19
 [ethereum/portal-network-specs](https://github.com/ethereum/portal-network-specs)
 * [Pull Request] [Add the Gloas proof of HistoricalSummariesWithProof](https://github.com/ethereum/portal-network-specs/pull/420) - 2026-12-03
 

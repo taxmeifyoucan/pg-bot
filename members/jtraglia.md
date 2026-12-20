@@ -210,6 +210,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Remove the EIP-8148 feature (#6018)](https://github.com/ethereum/consensus-specs/commit/ad9a56b6a0216e11e572d7c5caf0528ca2a0d96f) - 2026-12-17
 * [Pull Request] [Simplify `compute_subnet_for_attestation` docstring](https://github.com/ethereum/consensus-specs/pull/6041) - 2026-12-19
 * [Commit] [Generate collapsed diffs of modified items for Izar (#6036)](https://github.com/ethereum/consensus-specs/commit/518f3954360f78c6f9842d5d16169720aa3490fd) - 2026-12-18
+* [Review] [Review on: Preserve PQ registrations upon exiting](https://github.com/ethereum/consensus-specs/pull/6037#pullrequestreview-6424705884) - 2026-12-19
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

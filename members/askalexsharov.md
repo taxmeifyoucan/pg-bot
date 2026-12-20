@@ -1861,6 +1861,18 @@ Team: Erigon
 * [Review] [Review on: execution/stagedsync: return errors from SpawnCustomTrace instead of panicking](https://github.com/erigontech/erigon/pull/28066#pullrequestreview-6411890453) - 2026-12-18
 * [Review] [Review on: [r3.9] cl: align Caplin with consensus-specs v1.7.0](https://github.com/erigontech/erigon/pull/28062#pullrequestreview-6411833752) - 2026-12-18
 * [Commit] [cl, db, execution: cut CPU of slow race tests (#28027)](https://github.com/erigontech/erigon/commit/706b9fcd0b7565c88454a07f9c4eab134eb2d8e4) - 2026-12-18
+* [Pull Request] [execution/state: journal a transient slot once per snapshot](https://github.com/erigontech/erigon/pull/28079) - 2026-12-19
+* [Pull Request] [execution/vm: hand a large nested output over without a copy](https://github.com/erigontech/erigon/pull/28080) - 2026-12-19
+* [Pull Request] [cl, db/state, execution, txnprovider: cut CPU of slow race tests](https://github.com/erigontech/erigon/pull/28087) - 2026-12-19
+* [Review] [Review on: rpc/jsonrpc/receipts: stop the commitment-history replay on cancel](https://github.com/erigontech/erigon/pull/28096#pullrequestreview-6422933903) - 2026-12-19
+* [Review] [Review on: execution/state: reuse address records in ApplyWrites](https://github.com/erigontech/erigon/pull/28093#pullrequestreview-6423038000) - 2026-12-19
+* [Pull Request] [execution/state: journal a storage slot once per snapshot](https://github.com/erigontech/erigon/pull/28086) - 2026-12-19
+* [Pull Request] [execution/execmodule: debug_setHead never leaves old blocks in files](https://github.com/erigontech/erigon/pull/28081) - 2026-12-19
+* [Review] [Review on: build(deps): bump SonarSource/sonarqube-scan-action from 8 to 9](https://github.com/erigontech/erigon/pull/28091#pullrequestreview-6422187083) - 2026-12-19
+* [Pull Request] [execution/state: read a created account's record once in ApplyWrites](https://github.com/erigontech/erigon/pull/28083) - 2026-12-19
+* [Review] [Review on: build(deps): bump gacts/run-and-post-run from 1.5.0 to 2.0.0](https://github.com/erigontech/erigon/pull/28092#pullrequestreview-6422186600) - 2026-12-19
+* [Review] [Review on: build(deps): bump github/gh-aw/actions/setup from 1.4.8 to 1.4.10](https://github.com/erigontech/erigon/pull/28090#pullrequestreview-6422184511) - 2026-12-19
+* [Review] [Review on: build(deps): bump actions/setup-go from 6 to 7](https://github.com/erigontech/erigon/pull/28088#pullrequestreview-6422185830) - 2026-12-19
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

@@ -204,6 +204,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [add izar sync protocol](https://github.com/status-im/nimbus-eth2/pull/9655) - 2026-12-18
 * [Pull Request] [use v1.7.0 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9654) - 2026-12-18
 * [Pull Request] [accept fork digest on either side of timing tolerance window during fork transition](https://github.com/status-im/nimbus-eth2/pull/9652) - 2026-12-18
+* [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6427563693) - 2026-12-20
+* [Pull Request] [resolve 5 debugGloasComments](https://github.com/status-im/nimbus-eth2/pull/9661) - 2026-12-19
+* [Review] [Review on: Return one entry per validator in getSyncCommitteeRewards](https://github.com/status-im/nimbus-eth2/pull/9639#pullrequestreview-6424280029) - 2026-12-19
+* [Review] [Review on: require parent payload before importing a block on a full parent](https://github.com/status-im/nimbus-eth2/pull/9640#pullrequestreview-6424119265) - 2026-12-19
+* [Pull Request] [don't retry nontransient JSON-RPC errors](https://github.com/status-im/nimbus-eth2/pull/9659) - 2026-12-19
+* [Review] [Review on: accept bids building on a payload at or before finality](https://github.com/status-im/nimbus-eth2/pull/9550#pullrequestreview-6421507092) - 2026-12-19
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

@@ -325,6 +325,9 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [execution/tracing: report execution and state gas on nested callTracer frames](https://github.com/erigontech/erigon/pull/28048) - 2026-12-18
 * [Pull Request] [db/kv/mdbx, db/kv/temporal, rpc/jsonrpc: serve point reads at latest from pooled read views](https://github.com/erigontech/erigon/pull/28053) - 2026-12-18
 * [Commit] [execution/state, rpc/jsonrpc: keep the read-set maps across eth_createAccessList runs (#27874)](https://github.com/erigontech/erigon/commit/01f51d49c8f7adf2ba880bb7122245cd3f33a58d) - 2026-12-18
+* [Pull Request] [rpc/jsonrpc: serve eth_blockNumber from the read view pool's head key](https://github.com/erigontech/erigon/pull/28116) - 2026-12-19
+* [Review] [Review on: tools: upgrade golangci-lint from v2.15.0 to v2.16.0](https://github.com/erigontech/erigon/pull/28028#pullrequestreview-6425444677) - 2026-12-19
+* [Pull Request] [.github/workflows: symmetric Erigon status with a ±5% even band in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/28107) - 2026-12-19
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

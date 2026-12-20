@@ -195,6 +195,8 @@ Team: Grandine
 * [Pull Request] [Discover and keep at least minimum amount of peers in all attestation and sync committee subnets](https://github.com/grandinetech/grandine/pull/1161) - 2026-12-18
 * [Review] [Review on: Store payload-less finalized blocks as zstd](https://github.com/grandinetech/grandine/pull/1160#pullrequestreview-6413105493) - 2026-12-18
 * [Review] [Review on: Deprecate `--force-checkpoint-sync`](https://github.com/grandinetech/grandine/pull/1155#pullrequestreview-6410199120) - 2026-12-18
+* [Pull Request] [Various improvements](https://github.com/grandinetech/grandine/pull/1167) - 2026-12-20
+* [Review] [Review on: Ignore zero finalized roots in peer status check](https://github.com/grandinetech/grandine/pull/1163#pullrequestreview-6427374559) - 2026-12-20
 ## Q3 2026
 
 

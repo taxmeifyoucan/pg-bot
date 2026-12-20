@@ -1632,6 +1632,16 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(validation): check transactions are well formed side by side (#17070)](https://github.com/NethermindEth/nethermind/commit/85b08aac6e281332a3d171148d57e40fd5e33e2f) - 2026-12-18
 * [Commit] [fix(prewarm): stop a stale mempool transaction from blocking its sender's next runs (#17055)](https://github.com/NethermindEth/nethermind/commit/4e57a2b95ea8e837f2ce1b921e70a512452c3c4e) - 2026-12-18
 * [Commit] [fix(rpc): log reverted calls from unauthenticated callers at debug (#17061)](https://github.com/NethermindEth/nethermind/commit/36379ab44eaf1d1504345ec26a5c316577c729d1) - 2026-12-18
+* [Review] [Review on: feat(eip8141): drop the signature hash from TXPARAM](https://github.com/NethermindEth/nethermind/pull/17051#pullrequestreview-6422210888) - 2026-12-19
+* [Review] [Review on: fix(merge): treat an SSZ-REST body the client did not send as a client error](https://github.com/NethermindEth/nethermind/pull/17084#pullrequestreview-6427441450) - 2026-12-20
+* [Pull Request] [perf(db): keep a whole snap response in one no-WAL write](https://github.com/NethermindEth/nethermind/pull/17102) - 2026-12-19
+* [Pull Request] [perf(flat): ingest snap sync state ranges as SST files (opt-in)](https://github.com/NethermindEth/nethermind/pull/17103) - 2026-12-19
+* [Review] [Review on: perf(flat): ingest snap sync state ranges as SST files (opt-in)](https://github.com/NethermindEth/nethermind/pull/17103#pullrequestreview-6427474493) - 2026-12-20
+* [Pull Request] [perf(zkevm): run ADD, SUB, MUL, DIV and SDIV of the ZisK guest on inline zkvmcalls and the division hint](https://github.com/NethermindEth/nethermind/pull/16619) - 2026-12-20
+* [Review] [Review on: fix(rpc-tests): correct source line numbers in JsonlProcessor](https://github.com/NethermindEth/nethermind/pull/16976#pullrequestreview-6422200654) - 2026-12-19
+* [Commit] [perf(zkevm): run ADD, SUB, MUL, DIV and SDIV of the ZisK guest on inline zkvmcalls and the division hint (#16619)](https://github.com/NethermindEth/nethermind/commit/47f39a2ca48646ba0f48de8ab87f15a76b6ee627) - 2026-12-20
+* [Commit] [perf(prewarm): leave transactions the seeding will take over to their mempool runs (#17056)](https://github.com/NethermindEth/nethermind/commit/e489fbfd193d8108df94e03f4465c6429bb50b95) - 2026-12-19
+* [Commit] [test(mcp): widen the timing margins of the queued price clock test (#17087)](https://github.com/NethermindEth/nethermind/commit/d7b326263a1f6a729b274928804c70ea7e6d8a09) - 2026-12-19
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02
