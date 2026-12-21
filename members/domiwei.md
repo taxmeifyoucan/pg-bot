@@ -669,6 +669,15 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl, common: align Heze PQ registrations with consensus-specs v1.7.0 (#28071)](https://github.com/erigontech/erigon/commit/a67edf11ea478d88d6871771271b9b4767998d85) - 2026-12-19
 * [Commit] [cl/beacon/handler: share the route in the envelope header-check test (#28069)](https://github.com/erigontech/erigon/commit/b4449ab1c2cb013df7b8c126958f2bb8752c0ad1) - 2026-12-19
 * [Commit] [cl/phase1/forkchoice: record a pre-Gloas payload for bid gossip only after its block is imported (#28037)](https://github.com/erigontech/erigon/commit/986173ebf513b28512171965e7276d29967377f4) - 2026-12-19
+* [Review] [Review on: cl/beacon/handler: fix misleading proposer preferences request errors](https://github.com/erigontech/erigon/pull/28106#pullrequestreview-6431954272) - 2026-12-20
+* [Pull Request] [execution, cl: align EIP-8483 with hegota-devnet-1](https://github.com/erigontech/erigon/pull/28129) - 2026-12-20
+* [Review] [Review on: execution, cl: align EIP-8483 with hegota-devnet-1](https://github.com/erigontech/erigon/pull/28129#pullrequestreview-6434452274) - 2026-12-21
+* [Review] [Review on: cl/phase1/network/services: reject out of range committee index before ignoring aggregates](https://github.com/erigontech/erigon/pull/28103#pullrequestreview-6431960418) - 2026-12-20
+* [Review] [Review on: cl/sentinel/handlers: do not punish a peer for a rejected batch charge](https://github.com/erigontech/erigon/pull/28101#pullrequestreview-6431948980) - 2026-12-20
+* [Pull Request] [cl, db: detect broken PQ registration diff chains](https://github.com/erigontech/erigon/pull/28139) - 2026-12-20
+* [Review] [Review on: cl, db: detect broken PQ registration diff chains](https://github.com/erigontech/erigon/pull/28139#pullrequestreview-6431129599) - 2026-12-20
+* [Review] [Review on: cl/antiquary: keep beacon blocks below the first segment in the db](https://github.com/erigontech/erigon/pull/28009#pullrequestreview-6431965405) - 2026-12-20
+* [Review] [Review on: cl/beacon/handler: broadcast valid slashings that are not stored in the pool](https://github.com/erigontech/erigon/pull/28105#pullrequestreview-6431956628) - 2026-12-20
 ## Q3 2026
 
 

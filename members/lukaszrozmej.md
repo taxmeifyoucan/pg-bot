@@ -1642,6 +1642,9 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Commit] [perf(zkevm): run ADD, SUB, MUL, DIV and SDIV of the ZisK guest on inline zkvmcalls and the division hint (#16619)](https://github.com/NethermindEth/nethermind/commit/47f39a2ca48646ba0f48de8ab87f15a76b6ee627) - 2026-12-20
 * [Commit] [perf(prewarm): leave transactions the seeding will take over to their mempool runs (#17056)](https://github.com/NethermindEth/nethermind/commit/e489fbfd193d8108df94e03f4465c6429bb50b95) - 2026-12-19
 * [Commit] [test(mcp): widen the timing margins of the queued price clock test (#17087)](https://github.com/NethermindEth/nethermind/commit/d7b326263a1f6a729b274928804c70ea7e6d8a09) - 2026-12-19
+* [Pull Request] [perf(flat): split snap SST files by account range (opt-in)](https://github.com/NethermindEth/nethermind/pull/17116) - 2026-12-20
+* [Review] [Review on: perf(flat): split snap SST files by account range (opt-in)](https://github.com/NethermindEth/nethermind/pull/17116#pullrequestreview-6432233200) - 2026-12-20
+* [Commit] [perf(prewarm): hint the writes of a mempool run when it is taken over (#17069)](https://github.com/NethermindEth/nethermind/commit/f1bcabb50ab5afed9e9855619cbf4da0c6687054) - 2026-12-20
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

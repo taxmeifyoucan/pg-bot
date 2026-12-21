@@ -1190,6 +1190,32 @@ Team: Erigon
 * [Pull Request] [execution/state: reuse address records in ApplyWrites](https://github.com/erigontech/erigon/pull/28093) - 2026-12-19
 * [Commit] [cl/phase1/network/services: never forget a validator's seen operation (#27900)](https://github.com/erigontech/erigon/commit/2723a20b391811ffbe3981590743285f7c2466bc) - 2026-12-19
 * [Commit] [execution/state: decide EIP-161 removals from tracked reads (#28082)](https://github.com/erigontech/erigon/commit/46312fcec643841962d1f7063e0878727d2e19e5) - 2026-12-19
+* [Review] [Review on: cl/beacon/handler: fix misleading proposer preferences request errors](https://github.com/erigontech/erigon/pull/28106#pullrequestreview-6428718325) - 2026-12-20
+* [Review] [Review on: execution/state: read a created account's record once in ApplyWrites](https://github.com/erigontech/erigon/pull/28083#pullrequestreview-6434523141) - 2026-12-21
+* [Review] [Review on: [r3.9] execution/state: backport #27881](https://github.com/erigontech/erigon/pull/28014#pullrequestreview-6434499694) - 2026-12-21
+* [Review] [Review on: execution, cl: align EIP-8483 with hegota-devnet-1](https://github.com/erigontech/erigon/pull/28129#pullrequestreview-6434412423) - 2026-12-21
+* [Review] [Review on: p2p/dnsdisc, db/downloader/downloadercfg: use the standard library DNS resolver](https://github.com/erigontech/erigon/pull/28137#pullrequestreview-6434436618) - 2026-12-21
+* [Review] [Review on: cl/phase1/network/services: reject out of range committee index before ignoring aggregates](https://github.com/erigontech/erigon/pull/28103#pullrequestreview-6428803375) - 2026-12-20
+* [Review] [Review on: cl/sentinel/handlers: do not punish a peer for a rejected batch charge](https://github.com/erigontech/erigon/pull/28101#pullrequestreview-6428767250) - 2026-12-20
+* [Review] [Review on: p2p: accumulate per-message ingress metrics](https://github.com/erigontech/erigon/pull/28109#pullrequestreview-6428721055) - 2026-12-20
+* [Review] [Review on: p2p: use the new endpoint when a static peer is added again](https://github.com/erigontech/erigon/pull/28113#pullrequestreview-6428739554) - 2026-12-20
+* [Review] [Review on: execution/state: formally-backed consolidation of the parallel-executor cell store](https://github.com/erigontech/erigon/pull/27618#pullrequestreview-6431072606) - 2026-12-20
+* [Review] [Review on: execution/state: journal a storage slot once per snapshot](https://github.com/erigontech/erigon/pull/28086#pullrequestreview-6428632209) - 2026-12-20
+* [Review] [Review on: rpc, cmd/rpcdaemon: accept Engine API request bodies up to 128 MiB](https://github.com/erigontech/erigon/pull/28078#pullrequestreview-6428763392) - 2026-12-20
+* [Review] [Review on: cl/beacon/handler: broadcast valid slashings that are not stored in the pool](https://github.com/erigontech/erigon/pull/28105#pullrequestreview-6428697976) - 2026-12-20
+* [Review] [Review on: p2p/dnsdisc: try the next nameserver when one fails](https://github.com/erigontech/erigon/pull/28111#pullrequestreview-6428729557) - 2026-12-20
+* [Issue] [rpc/jsonrpc: a remote log scan can mix two forks after the remote transaction is renewed](https://github.com/erigontech/erigon/issues/28152) - 2026-12-21
+* [Issue] [execution/execmodule: a failed NewSharedDomains after a startup commit leaks the new write tx and blocks shutdown](https://github.com/erigontech/erigon/issues/28119) - 2026-12-20
+* [Issue] [db/downloader/downloadercfg: TTLDNSDialer does not try the next nameserver after SERVFAIL or a silent server](https://github.com/erigontech/erigon/issues/28123) - 2026-12-20
+* [Issue] [cl/phase1/stages: with a remote Engine API, a history worker error after the stage returns stops backfill with no retry](https://github.com/erigontech/erigon/issues/28122) - 2026-12-20
+* [Issue] [cl/beacon/handler: Electra attestation packing sorts candidates by bitlist length, not by vote count](https://github.com/erigontech/erigon/issues/28120) - 2026-12-20
+* [Commit] [cl/sentinel: reuse encoding buffers in Beacon block range replies (#28128)](https://github.com/erigontech/erigon/commit/392fd87c3a3d580f3470e4e8a4bd205d0bf2e14f) - 2026-12-20
+* [Commit] [cl/beacon: stream the validator registry in SSZ state responses (#28121)](https://github.com/erigontech/erigon/commit/732a1c9fc86ebc69bedee8c2b4e768f437de062d) - 2026-12-20
+* [Commit] [rpc/jsonrpc: reuse each remote block during log replay (#28100)](https://github.com/erigontech/erigon/commit/86f92b2d5636a628677bf9cf2209a4ae63c3801f) - 2026-12-20
+* [Commit] [execution/engineapi, rpc: reject incomplete newPayload arguments (#28033)](https://github.com/erigontech/erigon/commit/6cb2dcc9466529cc00ba93b0059e6933bf11d765) - 2026-12-20
+* [Commit] [cl/phase1/forkchoice: read the vote count once per Gloas rebuild (#28117)](https://github.com/erigontech/erigon/commit/7118552f214625d9ef041d7c24ad10eb63421d6e) - 2026-12-20
+* [Commit] [execution: skip shared v3 path prefixes in BAL prefetch (#28118)](https://github.com/erigontech/erigon/commit/29cc3738e1aed117eb3926568e9dc78cfb913859) - 2026-12-20
+* [Commit] [txnprovider/txpool: batch lookups for pooled transaction replies (#28097)](https://github.com/erigontech/erigon/commit/4f4a59ca6fe9c919f0928c5c9d2cf75566945ebc) - 2026-12-20
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

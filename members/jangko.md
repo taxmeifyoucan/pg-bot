@@ -107,6 +107,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Pull Request] [getPayloadBodiesByRangeV1/V2 now serves from forkchoice head](https://github.com/status-im/nimbus-eth1/pull/5342) - 2026-12-16
 * [Commit] [getPayloadBodiesByRangeV1/V2 now serves from forkchoice head (#5342)](https://github.com/status-im/nimbus-eth1/commit/0b2e5f45da7c298a331a043fe5d1f8c1529f8096) - 2026-12-17
 * [Pull Request] [hegota-devnet-0: Check for Frame Transaction gas sums overflow](https://github.com/status-im/nimbus-eth1/pull/5358) - 2026-12-18
+* [Pull Request] [Frame Transaction use rlp hash from nim-eth](https://github.com/status-im/nimbus-eth1/pull/5367) - 2026-12-20
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

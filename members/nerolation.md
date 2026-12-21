@@ -146,6 +146,7 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Pull Request] [Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504) - 2026-12-02
 * [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6164584464) - 2026-12-03
 * [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6311754263) - 2026-12-12
+* [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6430838246) - 2026-12-20
 ## Q3 2026
 
 

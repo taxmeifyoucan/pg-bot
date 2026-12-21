@@ -69,6 +69,12 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [Serve account proofs from node history and make it the archive's proof path (unified archive 4/6)](https://github.com/besu-eth/besu/pull/12337) - 2026-12-18
 * [Pull Request] [Capture trie node history on persist and write it (unified archive 3/6)](https://github.com/besu-eth/besu/pull/12336) - 2026-12-18
 * [Pull Request] [Serve past account and storage values from value history (unified archive 2/6)](https://github.com/besu-eth/besu/pull/12335) - 2026-12-18
+* [Pull Request] [Allow snap and checkpoint sync with archive state proofs (unified archive 6/6)](https://github.com/besu-eth/besu/pull/12366) - 2026-12-21
+* [Pull Request] [Remove the old bonsai archive implementation (unified archive 5/6)](https://github.com/besu-eth/besu/pull/12365) - 2026-12-21
+* [Pull Request] [Serve account proofs from node history and make it the archive's proof path (unified archive 4/6)](https://github.com/besu-eth/besu/pull/12364) - 2026-12-21
+* [Pull Request] [Capture trie node history on persist and write it (unified archive 3/6)](https://github.com/besu-eth/besu/pull/12363) - 2026-12-21
+* [Pull Request] [Serve past account and storage values from value history (unified archive 2/6)](https://github.com/besu-eth/besu/pull/12362) - 2026-12-21
+* [Pull Request] [Add archive value history writer (unified archive 1/6)](https://github.com/besu-eth/besu/pull/12361) - 2026-12-21
 ## Q3 2026
 
 

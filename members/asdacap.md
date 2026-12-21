@@ -252,6 +252,11 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [refactor(blockchain)!: remove total difficulty from block headers (#16576)](https://github.com/NethermindEth/nethermind/commit/7b59ca35f1808c05b375e0bab0564f06a5bbd5f1) - 2026-12-19
 * [Commit] [fix(blockchain): keep canonical transaction index when removing in-memory receipts of a fork (#17038)](https://github.com/NethermindEth/nethermind/commit/31f35822d7308f97fd4ce12e7bb10bbce3b1d7ed) - 2026-12-19
 * [Commit] [refactor(consensus): enable nullable reference types (#17043)](https://github.com/NethermindEth/nethermind/commit/f386696a9577aef433029dab10a56d9cafec6b4f) - 2026-12-19
+* [Pull Request] [refactor: drop byte[] overloads that duplicate span overloads](https://github.com/NethermindEth/nethermind/pull/17120) - 2026-12-21
+* [Review] [Review on: refactor(beacon): handle each gossip topic through IGossipMessageHandler](https://github.com/NethermindEth/nethermind/pull/17106#pullrequestreview-6433862356) - 2026-12-21
+* [Pull Request] [refactor(sync): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17118) - 2026-12-20
+* [Pull Request] [refactor: enable nullable in Consensus.Ethash, HealthChecks and Monitoring](https://github.com/NethermindEth/nethermind/pull/17114) - 2026-12-20
+* [Commit] [refactor: enable nullable in Consensus.Ethash, HealthChecks and Monitoring (#17114)](https://github.com/NethermindEth/nethermind/commit/4211644b74e62b1c8b290630bbd84bbc6900cf7d) - 2026-12-20
 ## Q3 2026
 
 

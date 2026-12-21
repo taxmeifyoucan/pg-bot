@@ -803,6 +803,15 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(xdc): unblock reward-body hold under history pruning and refresh mainnet pivot](https://github.com/NethermindEth/nethermind/pull/17024#pullrequestreview-6377390274) - 2026-12-16
 * [Review] [Review on: ci: use the public Chiado checkpoint endpoint for sync tests](https://github.com/NethermindEth/nethermind/pull/17002#pullrequestreview-6377371814) - 2026-12-16
 * [Review] [Review on: perf(evm): defer fixed-gas checks to the next charging opcode](https://github.com/NethermindEth/nethermind/pull/17044#pullrequestreview-6422630824) - 2026-12-19
+* [Review] [Review on: refactor(beacon): handle each gossip topic through IGossipMessageHandler](https://github.com/NethermindEth/nethermind/pull/17106#pullrequestreview-6433682252) - 2026-12-21
+* [Review] [Review on: perf(db): keep a whole snap response in one no-WAL write](https://github.com/NethermindEth/nethermind/pull/17102#pullrequestreview-6433671215) - 2026-12-21
+* [Review] [Review on: EIP-8141: use the signature hash as the frame transaction hash, full hash on the wire](https://github.com/NethermindEth/nethermind/pull/17101#pullrequestreview-6433671699) - 2026-12-21
+* [Review] [Review on: perf(flat): ingest snap sync state ranges as SST files (opt-in)](https://github.com/NethermindEth/nethermind/pull/17103#pullrequestreview-6433673076) - 2026-12-21
+* [Review] [Review on: Honor Geth debug_traceTransaction deadlines and validation order](https://github.com/NethermindEth/nethermind/pull/14251#pullrequestreview-6433682556) - 2026-12-21
+* [Review] [Review on: perf(flat): split snap SST files by account range (opt-in)](https://github.com/NethermindEth/nethermind/pull/17116#pullrequestreview-6433673679) - 2026-12-21
+* [Review] [Review on: fix(xdc): align eth_call base fee, eth_blobBaseFee and XDPoS config RPCs with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/17097#pullrequestreview-6433671582) - 2026-12-21
+* [Review] [Review on: fix(xdc): match XDPoSChain epochs and signer order in masternode RPCs](https://github.com/NethermindEth/nethermind/pull/17095#pullrequestreview-6433669470) - 2026-12-21
+* [Review] [Review on: fix(tracing): preserve failed JavaScript code deposit output](https://github.com/NethermindEth/nethermind/pull/16486#pullrequestreview-6433667426) - 2026-12-21
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

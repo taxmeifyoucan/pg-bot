@@ -80,6 +80,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Check fork choice, not the DB, for processed blocks in initial sync](https://github.com/OffchainLabs/prysm/pull/17926#pullrequestreview-6415417695) - 2026-12-18
 * [Review] [Review on: Preserve stored Gloas envelopes during single-envelope replay](https://github.com/OffchainLabs/prysm/pull/18108#pullrequestreview-6408973806) - 2026-12-18
 * [Commit] [Add hidden --reject-attester-slashings flag (#18004)](https://github.com/OffchainLabs/prysm/commit/b469a26e036224e96396f5ae40011898bfefac26) - 2026-12-19
+* [Pull Request] [Apply --reject-attester-slashings to submitted slashings and blocks](https://github.com/OffchainLabs/prysm/pull/18120) - 2026-12-20
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20

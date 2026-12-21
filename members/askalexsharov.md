@@ -1873,6 +1873,49 @@ Team: Erigon
 * [Review] [Review on: build(deps): bump gacts/run-and-post-run from 1.5.0 to 2.0.0](https://github.com/erigontech/erigon/pull/28092#pullrequestreview-6422186600) - 2026-12-19
 * [Review] [Review on: build(deps): bump github/gh-aw/actions/setup from 1.4.8 to 1.4.10](https://github.com/erigontech/erigon/pull/28090#pullrequestreview-6422184511) - 2026-12-19
 * [Review] [Review on: build(deps): bump actions/setup-go from 6 to 7](https://github.com/erigontech/erigon/pull/28088#pullrequestreview-6422185830) - 2026-12-19
+* [Pull Request] [db/kv: lock-contention solving in BeginRo+Rollback ](https://github.com/erigontech/erigon/pull/28150) - 2026-12-21
+* [Pull Request] [db/kv/mdbx: per-P read txn limiter, parallel BeginRo up to 58% faster](https://github.com/erigontech/erigon/pull/28153) - 2026-12-21
+* [Review] [Review on: execution, cl: align EIP-8483 with hegota-devnet-1](https://github.com/erigontech/erigon/pull/28129#pullrequestreview-6433843303) - 2026-12-21
+* [Pull Request] [execution/cache: chain-tip exec reads do not fill the state cache](https://github.com/erigontech/erigon/pull/28151) - 2026-12-21
+* [Review] [Review on: execution/types: count the derived bloom in Receipt.Size](https://github.com/erigontech/erigon/pull/28142#pullrequestreview-6433624845) - 2026-12-21
+* [Review] [Review on: ci: run the rpc-tests debug_traceBlock tests](https://github.com/erigontech/erigon/pull/28141#pullrequestreview-6433626792) - 2026-12-21
+* [Review] [Review on: execution/tracing: report execution and state gas on nested callTracer frames](https://github.com/erigontech/erigon/pull/28048#pullrequestreview-6433630996) - 2026-12-21
+* [Pull Request] [execution/state, execution/vm, db/kv: do not fill the state cache on SSTORE's read](https://github.com/erigontech/erigon/pull/28149) - 2026-12-21
+* [Pull Request] [go.mod, Makefile: bump golang.org/x, grpc, mcp-go, protoc and other deps](https://github.com/erigontech/erigon/pull/28145) - 2026-12-21
+* [Review] [Review on: cl, db: detect broken PQ registration diff chains](https://github.com/erigontech/erigon/pull/28139#pullrequestreview-6433838247) - 2026-12-21
+* [Pull Request] [go.mod: move to golang-set/v3, bump klauspost/compress and xsync](https://github.com/erigontech/erigon/pull/28146) - 2026-12-21
+* [Review] [Review on: p2p: accumulate per-message ingress metrics](https://github.com/erigontech/erigon/pull/28109#pullrequestreview-6428751504) - 2026-12-20
+* [Pull Request] [execution/stagedsync: run the lowest uncommitted tx on the exec loop and send its final run at once](https://github.com/erigontech/erigon/pull/28148) - 2026-12-21
+* [Review] [Review on: rpc/rpchelper: return filter IDs without leading zeros](https://github.com/erigontech/erigon/pull/28143#pullrequestreview-6433623196) - 2026-12-21
+* [Pull Request] [execution: publish receipts by reference and pool the per-tx log copy](https://github.com/erigontech/erigon/pull/28130) - 2026-12-20
+* [Pull Request] [rpc/jsonrpc: debug_getRawTransaction answers 0x without a txpool](https://github.com/erigontech/erigon/pull/28126) - 2026-12-20
+* [Review] [Review on: execution/state: journal a storage slot once per snapshot](https://github.com/erigontech/erigon/pull/28086#pullrequestreview-6428737256) - 2026-12-20
+* [Pull Request] [execution/vm: speed up zero-length copies and KECCAK256 of memory](https://github.com/erigontech/erigon/pull/28136) - 2026-12-20
+* [Review] [Review on: execution/vm: speed up zero-length copies and KECCAK256 of memory](https://github.com/erigontech/erigon/pull/28136#pullrequestreview-6433448087) - 2026-12-21
+* [Pull Request] [exec: flush a startup batch while it executes](https://github.com/erigontech/erigon/pull/28124) - 2026-12-20
+* [Review] [Review on: exec: flush a startup batch while it executes](https://github.com/erigontech/erigon/pull/28124#pullrequestreview-6429708985) - 2026-12-20
+* [Review] [Review on: rpc, cmd/rpcdaemon: accept Engine API request bodies up to 128 MiB](https://github.com/erigontech/erigon/pull/28078#pullrequestreview-6428893887) - 2026-12-20
+* [Review] [Review on: rpc/jsonrpc: check receipt cacheability once per block in getLogs](https://github.com/erigontech/erigon/pull/28135#pullrequestreview-6430338351) - 2026-12-20
+* [Review] [Review on: cl, cmd/caplin, node/eth: refuse a beacon network mismatch at start](https://github.com/erigontech/erigon/pull/28008#pullrequestreview-6429684100) - 2026-12-20
+* [Review] [Review on: cl/antiquary: keep beacon blocks below the first segment in the db](https://github.com/erigontech/erigon/pull/28009#pullrequestreview-6429682967) - 2026-12-20
+* [Review] [Review on: cl/utils: guard branch length and shift bit check in IsValidMerkleBranch](https://github.com/erigontech/erigon/pull/28085#pullrequestreview-6430332006) - 2026-12-20
+* [Review] [Review on: db/downloader/downloadercfg: try the next nameserver when one fails](https://github.com/erigontech/erigon/pull/28134#pullrequestreview-6430394505) - 2026-12-20
+* [Review] [Review on: p2p/dnsdisc: try the next nameserver when one fails](https://github.com/erigontech/erigon/pull/28111#pullrequestreview-6430394071) - 2026-12-20
+* [Commit] [rpc/jsonrpc: debug_getRawTransaction answers empty without a reachable txpool (#28126)](https://github.com/erigontech/erigon/commit/3f0f6359b915726347c0181adebed99a148214d5) - 2026-12-21
+* [Commit] [execution/execmodule: prune while a startup batch executes (#27934)](https://github.com/erigontech/erigon/commit/b9c8b3de714844eddcfdd92d246c6e5e224ad85d) - 2026-12-20
+* [Commit] [execution/tracing/tracers/js: give JS tracers a copy of the call input (#28041)](https://github.com/erigontech/erigon/commit/585a39039393e41a559711e817086e1742a22c96) - 2026-12-20
+* [Commit] [execution/vm: faster precompile cache (#28045)](https://github.com/erigontech/erigon/commit/32a5127c849ae337c93eef72fd8dd71e626ead3f) - 2026-12-20
+* [Commit] [p2p/sentry: a late write error removes only the connection that failed (#28025)](https://github.com/erigontech/erigon/commit/3993bcec6698789586069f11673ac353cce96b20) - 2026-12-20
+* [Commit] [execution/execmodule: use a state cache while startup batches execute (#27993)](https://github.com/erigontech/erigon/commit/c97ae454f6790ce75e9b101eb3837cf1c0057e44) - 2026-12-20
+* [Commit] [execution, txnprovider/txpool: one sender cache shared across the node (#27943)](https://github.com/erigontech/erigon/commit/95f9fdd36d64cdf9fbd29a1b8dafd0cd6ac71063) - 2026-12-20
+* [Commit] [execution/state: journal a transient slot once per snapshot (#28079)](https://github.com/erigontech/erigon/commit/6f7461b73841074400366f6288c430ce9e848809) - 2026-12-20
+* [Commit] [cl, db/state, execution, txnprovider: cut CPU of slow race tests (#28087)](https://github.com/erigontech/erigon/commit/551fa972e018084b7a906b1f7f8a2ade5eedc95e) - 2026-12-20
+* [Commit] [rpc/ethapi: answer -32602 when an override sets state and stateDiff (#28042)](https://github.com/erigontech/erigon/commit/dc586046380ea3e7e4327b1dcb5adeeccd8537d0) - 2026-12-20
+* [Commit] [execution/vm: hand a large nested output over without a copy (#28080)](https://github.com/erigontech/erigon/commit/39978f40196b5058e07229faa8dd9182911802ae) - 2026-12-20
+* [Commit] [rpc, cmd/rpcdaemon: accept Engine API request bodies up to 128 MiB (#28078)](https://github.com/erigontech/erigon/commit/994f586f4307457bb4e5a1c17cc9db7533156a9d) - 2026-12-20
+* [Commit] [p2p/discover: unsubscribe in the waitForNodes forwarder (#28040)](https://github.com/erigontech/erigon/commit/7e5719d945656a09e74907cabf0b0c21d9d44a84) - 2026-12-20
+* [Commit] [execution/vm: skip the BN254 pairing for one non-identity pair (#28039)](https://github.com/erigontech/erigon/commit/e062697be77e2015e52f7ec284eceb7cd229a3d8) - 2026-12-20
+* [Commit] [common/crypto/bn254: invert with variable-time safegcd in AddG1 (#27661)](https://github.com/erigontech/erigon/commit/74eb9475bbe442411b21710d05e9738111c0239b) - 2026-12-20
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

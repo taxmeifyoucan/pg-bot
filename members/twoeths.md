@@ -260,6 +260,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [refactor(network): move QUIC schedule policy into Engine](https://github.com/ChainSafe/lodestar/pull/11255) - 2026-12-18
 * [Review] [Review on: refactor(network): move QUIC schedule policy into Engine](https://github.com/ChainSafe/lodestar/pull/11255#pullrequestreview-6407613636) - 2026-12-18
 * [Review] [Review on: refactor(network): poll-style transmit API between Transport and Engine](https://github.com/ChainSafe/lodestar/pull/11224#pullrequestreview-6404427660) - 2026-12-18
+* [Review] [Review on: fix: pq-devnet-5 follow-ups](https://github.com/ChainSafe/lodestar/pull/11285#pullrequestreview-6428771057) - 2026-12-20
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

@@ -29,6 +29,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4188#pullrequestreview-6352879805) - 2026-12-15
 * [Review] [Review on: fix(test-benchmark): run the ECRECOVER warm benchmarks on snapshot signers](https://github.com/ethereum/execution-specs/pull/4219#pullrequestreview-6412670170) - 2026-12-18
 * [Review] [Review on: feat(test-benchmark): cover the EIP-8141 opcode pricing benchmarks](https://github.com/ethereum/execution-specs/pull/4206#pullrequestreview-6411114086) - 2026-12-18
+* [Review] [Review on: feat(spec-specs,tests): ban SELFDESTRUCT in EIP-8141 frame transactions](https://github.com/ethereum/execution-specs/pull/4199#pullrequestreview-6430559410) - 2026-12-20
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7928: Clarify storage key ordering](https://github.com/ethereum/EIPs/pull/12415#pullrequestreview-5390798586) - 2026-10-02
 * [Review] [Review on: Update EIP-7870: realistic minimum numbers](https://github.com/ethereum/EIPs/pull/11356#pullrequestreview-5392368932) - 2026-10-02

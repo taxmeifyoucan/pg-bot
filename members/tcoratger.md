@@ -1039,6 +1039,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Reject negative JSON numbers in UnsignedLongParameter (#12177)](https://github.com/besu-eth/besu/commit/9fd1008a00e400feeabf3bf2ee786f5969eca32d) - 2026-12-08
 * [Commit] [Run system calls with the beneficiary and blob gas price of their block (#12078)](https://github.com/besu-eth/besu/commit/8476a68cbefbafc6dd3b0bdec78c4a6f4b2f205f) - 2026-12-10
 * [Commit] [Require the proof of the start key in a range proof (#12182)](https://github.com/besu-eth/besu/commit/b6a6a7723dcefcb73c53692a32b63149f9e12a8d) - 2026-12-10
+* [Commit] [Follow the e2store record header and skip unknown types in Era1Reader (#12142)](https://github.com/besu-eth/besu/commit/b3ecdda12ffa3e8a9c2a2c52d1e52d8a4cde9888) - 2026-12-21
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
 * [Commit] [fix(engine): require targetGasLimit in fcU V4 attributes (#28839)](https://github.com/paradigmxyz/reth/commit/c962e252e1ed9cc5c5dd1ffaba75e480e9a96b89) - 2026-11-29

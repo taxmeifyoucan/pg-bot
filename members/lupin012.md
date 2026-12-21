@@ -328,6 +328,20 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [rpc/jsonrpc: serve eth_blockNumber from the read view pool's head key](https://github.com/erigontech/erigon/pull/28116) - 2026-12-19
 * [Review] [Review on: tools: upgrade golangci-lint from v2.15.0 to v2.16.0](https://github.com/erigontech/erigon/pull/28028#pullrequestreview-6425444677) - 2026-12-19
 * [Pull Request] [.github/workflows: symmetric Erigon status with a ±5% even band in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/28107) - 2026-12-19
+* [Pull Request] [execution/types: count the derived bloom in Receipt.Size](https://github.com/erigontech/erigon/pull/28142) - 2026-12-20
+* [Pull Request] [ci: run the rpc-tests debug_traceBlock tests](https://github.com/erigontech/erigon/pull/28141) - 2026-12-20
+* [Pull Request] [rpc/rpchelper: return filter IDs without leading zeros](https://github.com/erigontech/erigon/pull/28143) - 2026-12-20
+* [Review] [Review on: rpc/jsonrpc: debug_getRawTransaction answers 0x without a txpool](https://github.com/erigontech/erigon/pull/28126#pullrequestreview-6432435690) - 2026-12-20
+* [Pull Request] [rpc/jsonrpc, db/kv: answer latest-to-latest eth_getLogs without a read tx](https://github.com/erigontech/erigon/pull/28140) - 2026-12-20
+* [Pull Request] [rpc/jsonrpc: check receipt cacheability once per block in getLogs](https://github.com/erigontech/erigon/pull/28135) - 2026-12-20
+* [Pull Request] [rpc/jsonrpc: make the block parameter of eth_simulateV1 optional](https://github.com/erigontech/erigon/pull/28144) - 2026-12-20
+* [Commit] [execution/types: count the derived bloom in Receipt.Size (#28142)](https://github.com/erigontech/erigon/commit/a91431f6532d0be68646fb408b213a215e33081e) - 2026-12-21
+* [Commit] [ci: run the rpc-tests debug_traceBlock tests (#28141)](https://github.com/erigontech/erigon/commit/c2018dc5fd024e9d9489143e2951e6b4e2db7d3f) - 2026-12-21
+* [Commit] [execution/tracing: report execution and state gas on nested callTracer frames (#28048)](https://github.com/erigontech/erigon/commit/cad10911676b9b43d1dbba5799cf23902325871d) - 2026-12-21
+* [Commit] [rpc/rpchelper: return filter IDs without leading zeros (#28143)](https://github.com/erigontech/erigon/commit/3e48b208777e643c0b20dcc08dc35fd7d9d7ed98) - 2026-12-21
+* [Commit] [rpc/jsonrpc: check receipt cacheability once per block in getLogs (#28135)](https://github.com/erigontech/erigon/commit/47cadea91b748e09856ee21b849157422d583107) - 2026-12-20
+* [Commit] [ci: skip debug_getRawTransaction/test_06 in the mainnet RPC integration tests (#28127)](https://github.com/erigontech/erigon/commit/5e6a1bcce31c38d2fa066417c8abc4d822f02671) - 2026-12-20
+* [Commit] [rpc/jsonrpc: return invalid params for an empty eth_simulateV1 request (#27984)](https://github.com/erigontech/erigon/commit/21298974ba13c927e73d4d3446ec66c3465c7173) - 2026-12-20
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -447,6 +461,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc_perf: describe the blocks of the eth_subscribe errors (#677)](https://github.com/erigontech/rpc-tests/commit/418a8d4c46c6aa876837646e418d0f80eb426a83) - 2026-12-11
 * [Pull Request] [rpc_perf: take the timestamp of receipts without logs from their head](https://github.com/erigontech/rpc-tests/pull/680) - 2026-12-15
 * [Commit] [rpc_perf: take the timestamp of receipts without logs from their head (#680)](https://github.com/erigontech/rpc-tests/commit/ae2cb706ec47fc6d11e241f1170f9e2efc397218) - 2026-12-15
+* [Pull Request] [integration: add debug_traceBlock tests](https://github.com/erigontech/rpc-tests/pull/681) - 2026-12-20
+* [Commit] [integration: add debug_traceBlock tests (#681)](https://github.com/erigontech/rpc-tests/commit/028a9bd0a4112ee4fc90a86337a975ee45d4140f) - 2026-12-20
 ## Q3 2026
 
 

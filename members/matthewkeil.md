@@ -38,6 +38,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: ci: page through PR reviews in project board reconciler](https://github.com/ChainSafe/lodestar/pull/11127#pullrequestreview-6304549521) - 2026-12-11
 * [Pull Request] [fix(cli): reject conflicting persisted validator signers](https://github.com/ChainSafe/lodestar/pull/11209) - 2026-12-16
 * [Pull Request] [fix(cli): reject conflicting validator key sources](https://github.com/ChainSafe/lodestar/pull/11208) - 2026-12-16
+* [Review] [Review on: fix(cli): reject duplicate validator keys across signer sources](https://github.com/ChainSafe/lodestar/pull/11209#pullrequestreview-6431867660) - 2026-12-20
+* [Pull Request] [fix(release): ship the root license with Lodestar packages and binaries](https://github.com/ChainSafe/lodestar/pull/11298) - 2026-12-20
 ## Q3 2026
 
 

@@ -241,6 +241,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [rlpx: yield between received messages (#5349)](https://github.com/status-im/nimbus-eth1/commit/a1d1b4725264087b3ebf1e7fd6a3cea38312e549) - 2026-12-17
 * [Commit] [txpool: limit blob txs per sender, reject nonce gaps, cap their size (#5352)](https://github.com/status-im/nimbus-eth1/commit/65ee1ef0fa571004a4a5a18eec01ddfe0648a715) - 2026-12-18
 * [Commit] [snap: reject range proofs that do not cover the returned items (#5243)](https://github.com/status-im/nimbus-eth1/commit/dafd18f86e1b215c4ea7c99b8c2263f623ac722d) - 2026-12-18
+* [Pull Request] [Hegota devnet 0](https://github.com/status-im/nimbus-eth1/pull/5370) - 2026-12-20
+* [Pull Request] [Hegota devnet 1](https://github.com/status-im/nimbus-eth1/pull/5371) - 2026-12-20
+* [Review] [Review on: tx_pool: reject and evict ECDSA txs for EIP-7851 (0xef0101) senders](https://github.com/status-im/nimbus-eth1/pull/5363#pullrequestreview-6430935563) - 2026-12-20
+* [Pull Request] [Hegota devnet 0 merge fixes](https://github.com/status-im/nimbus-eth1/pull/5369) - 2026-12-20
+* [Pull Request] [Hegota devnet 0 merge master](https://github.com/status-im/nimbus-eth1/pull/5368) - 2026-12-20
+* [Commit] [Hegota devnet 0 (#5370)](https://github.com/status-im/nimbus-eth1/commit/b6e55277a8b24c45f550904ca4b95b5b79b045db) - 2026-12-20
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

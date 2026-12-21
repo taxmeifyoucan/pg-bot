@@ -61,6 +61,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [eth: rlpbuf bump](https://github.com/status-im/nimbus-eth1/pull/5313) - 2026-12-11
 * [Commit] [eth: rlpbuf bump (#5313)](https://github.com/status-im/nimbus-eth1/commit/ac99b4e6a280655350fb0cd200f6a66ef2307a84) - 2026-12-14
 * [Pull Request] [eth: bump to nodekey-based ordered_trie](https://github.com/status-im/nimbus-eth1/pull/5333) - 2026-12-15
+* [Pull Request] [eth: HashKey -> NodeKey](https://github.com/status-im/nimbus-eth1/pull/5366) - 2026-12-20
+* [Commit] [eth: bump to nodekey-based ordered_trie (#5333)](https://github.com/status-im/nimbus-eth1/commit/4d2794f3dfd501012f9c1b9e211ab5e4cfcb41d2) - 2026-12-20
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [fix regular payloads not being sent](https://github.com/status-im/nimbus-eth2/pull/9330) - 2026-10-20
 * [Pull Request] [unified client docs](https://github.com/status-im/nimbus-eth2/pull/9339) - 2026-10-22

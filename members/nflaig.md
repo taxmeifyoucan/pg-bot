@@ -869,6 +869,20 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: feat: ban builders that do not deliver their payload](https://github.com/ChainSafe/lodestar/pull/11276#pullrequestreview-6423979200) - 2026-12-19
 * [Review] [Review on: test: retry state and block fixture downloads](https://github.com/ChainSafe/lodestar/pull/11280#pullrequestreview-6424090842) - 2026-12-19
 * [Pull Request] [fix: apply attestations submitted via the api to fork choice](https://github.com/ChainSafe/lodestar/pull/11279) - 2026-12-19
+* [Pull Request] [chore: add Gloas Builder API row to block production dashboard](https://github.com/ChainSafe/lodestar/pull/11297) - 2026-12-20
+* [Pull Request] [feat: bump leanVM to bindings-v0.25.0](https://github.com/ChainSafe/lodestar/pull/11296) - 2026-12-20
+* [Pull Request] [fix: record fork choice notReorgedReason metric for late heads](https://github.com/ChainSafe/lodestar/pull/11299) - 2026-12-20
+* [Pull Request] [feat: add experimental Gloas builder bid streaming](https://github.com/ChainSafe/lodestar/pull/11292) - 2026-12-20
+* [Review] [Review on: feat: add experimental Gloas builder bid streaming](https://github.com/ChainSafe/lodestar/pull/11292#pullrequestreview-6431123487) - 2026-12-20
+* [Pull Request] [fix: waggle lookup leak and proposer preference batches across forks](https://github.com/ChainSafe/lodestar/pull/11293) - 2026-12-20
+* [Pull Request] [fix: orb-devnet-1 CI](https://github.com/ChainSafe/lodestar/pull/11290) - 2026-12-20
+* [Review] [Review on: feat: implement pq-devnet-5](https://github.com/ChainSafe/lodestar/pull/11281#pullrequestreview-6430789886) - 2026-12-20
+* [Pull Request] [chore: name the PQ fork Izar only](https://github.com/ChainSafe/lodestar/pull/11291) - 2026-12-20
+* [Pull Request] [fix: key the izar upgrade epoch by the last block before it](https://github.com/ChainSafe/lodestar/pull/11288) - 2026-12-20
+* [Review] [Review on: fix: key the izar upgrade epoch by the last block before it](https://github.com/ChainSafe/lodestar/pull/11288#pullrequestreview-6430485200) - 2026-12-20
+* [Pull Request] [fix: leanXMSS proposer keys and preregistrations in Izar deposits](https://github.com/ChainSafe/lodestar/pull/11289) - 2026-12-20
+* [Pull Request] [test: cap ops per input in nested opaque proof fuzz harness](https://github.com/ChainSafe/lodestar/pull/11287) - 2026-12-20
+* [Review] [Review on: fix: pq-devnet-5 follow-ups](https://github.com/ChainSafe/lodestar/pull/11285#pullrequestreview-6430078160) - 2026-12-20
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

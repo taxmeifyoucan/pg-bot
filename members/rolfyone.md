@@ -406,6 +406,13 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Commit] [Schedule Gloas fork on mainnet at epoch 505600 (#11993)](https://github.com/Consensys-Incorporated/teku/commit/b12ff5bce736ed0c3a8ee2947627a28968307862) - 2026-12-18
 * [Review] [Review on: Disable attester slashings from Gloas (EIP-8560)](https://github.com/Consensys-Incorporated/teku/pull/12044#pullrequestreview-6426219937) - 2026-12-19
 * [Review] [Review on: Update 3rd party libraries](https://github.com/Consensys-Incorporated/teku/pull/12049#pullrequestreview-6426070357) - 2026-12-19
+* [Pull Request] [Update Netty to 4.2.22.Final on orb-devnet-0](https://github.com/Consensys-Incorporated/teku/pull/12052) - 2026-12-21
+* [Review] [Review on: Persist metadata seq_number across restarts](https://github.com/Consensys-Incorporated/teku/pull/12048#pullrequestreview-6432892981) - 2026-12-20
+* [Review] [Review on: Apply mixed-depth state diff updates in one traversal](https://github.com/Consensys-Incorporated/teku/pull/12040#pullrequestreview-6433318022) - 2026-12-21
+* [Review] [Review on: Reject non-canonical state diff varints and simplify decoding](https://github.com/Consensys-Incorporated/teku/pull/12039#pullrequestreview-6433291347) - 2026-12-20
+* [Review] [Review on: Skip blob garbage collection for finalized blocks when all blocks are kept](https://github.com/Consensys-Incorporated/teku/pull/12023#pullrequestreview-6433274475) - 2026-12-20
+* [Review] [Review on: Enable opt-in state diff storage for prune and minimal nodes](https://github.com/Consensys-Incorporated/teku/pull/12038#pullrequestreview-6433208446) - 2026-12-20
+* [Review] [Review on: Return only the canonical block's data column sidecars by slot](https://github.com/Consensys-Incorporated/teku/pull/12021#pullrequestreview-6433159719) - 2026-12-20
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

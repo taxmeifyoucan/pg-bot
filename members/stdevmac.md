@@ -956,6 +956,12 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(xdc): match XDPoSChain epochs and signer order in masternode RPCs](https://github.com/NethermindEth/nethermind/pull/17095#pullrequestreview-6426183634) - 2026-12-19
 * [Review] [Review on: perf(db): keep a whole snap response in one no-WAL write](https://github.com/NethermindEth/nethermind/pull/17102#pullrequestreview-6426173865) - 2026-12-19
 * [Review] [Review on: fix(xdc): align eth_call base fee, eth_blobBaseFee and XDPoS config RPCs with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/17097#pullrequestreview-6426183832) - 2026-12-19
+* [Pull Request] [Port fixes back to master](https://github.com/NethermindEth/nethermind/pull/17119) - 2026-12-21
+* [Review] [Review on: refactor: enable nullable in Consensus.Ethash, HealthChecks and Monitoring](https://github.com/NethermindEth/nethermind/pull/17114#pullrequestreview-6430658683) - 2026-12-20
+* [Review] [Review on: feat(eip8563): add KECCAKF1600 opcode](https://github.com/NethermindEth/nethermind/pull/17054#pullrequestreview-6430658869) - 2026-12-20
+* [Review] [Review on: refactor(evm): record an accepted paymaster delegate once](https://github.com/NethermindEth/nethermind/pull/17090#pullrequestreview-6430654065) - 2026-12-20
+* [Review] [Review on: refactor(blockchain): compute total difficulty from a block info skip list](https://github.com/NethermindEth/nethermind/pull/16967#pullrequestreview-6430701927) - 2026-12-20
+* [Issue] [ReceiptTxHashesMigration: receipts DB grows ~2-3x the bytes it adds until compaction](https://github.com/NethermindEth/nethermind/issues/17112) - 2026-12-20
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

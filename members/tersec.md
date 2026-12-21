@@ -210,6 +210,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: require parent payload before importing a block on a full parent](https://github.com/status-im/nimbus-eth2/pull/9640#pullrequestreview-6424119265) - 2026-12-19
 * [Pull Request] [don't retry nontransient JSON-RPC errors](https://github.com/status-im/nimbus-eth2/pull/9659) - 2026-12-19
 * [Review] [Review on: accept bids building on a payload at or before finality](https://github.com/status-im/nimbus-eth2/pull/9550#pullrequestreview-6421507092) - 2026-12-19
+* [Pull Request] [rm unused scripts/copyfile.sh](https://github.com/status-im/nimbus-eth2/pull/9665) - 2026-12-21
+* [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6431276168) - 2026-12-20
+* [Pull Request] [Revert "Fix wakeup sleeping peers on missing root event."](https://github.com/status-im/nimbus-eth2/pull/9664) - 2026-12-20
+* [Review] [Review on: require parent payload before importing a block on a full parent](https://github.com/status-im/nimbus-eth2/pull/9640#pullrequestreview-6430293677) - 2026-12-20
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

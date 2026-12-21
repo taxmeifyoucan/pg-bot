@@ -211,6 +211,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Pull Request] [Persist metadata seq_number across restarts](https://github.com/Consensys-Incorporated/teku/pull/12048) - 2026-12-19
 * [Pull Request] [DO NOT MERGE: Teku with jvm-libp2p #584 for a Hoodi test](https://github.com/Consensys-Incorporated/teku/pull/12047) - 2026-12-19
 * [Issue] [Metadata seq_number resets to 0 on restart and Prysm peers ban Teku](https://github.com/Consensys-Incorporated/teku/issues/12046) - 2026-12-19
+* [Review] [Review on: Persist metadata seq_number across restarts](https://github.com/Consensys-Incorporated/teku/pull/12048#pullrequestreview-6433356487) - 2026-12-21
+* [Commit] [Update 3rd party libraries (#12049)](https://github.com/Consensys-Incorporated/teku/commit/019ea0b16e5294335c1d36112e97505d96e83ef2) - 2026-12-20
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
