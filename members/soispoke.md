@@ -48,6 +48,8 @@ Team: [ethresearch](https://ethresear.ch/u/soispoke/summary/)
 * [Commit] [Update EIP-8141: Extend the canonical signing hash to 40 bytes](https://github.com/ethereum/EIPs/commit/17e50434e1fa956e166e6904da52d7d704b8ed87) - 2026-12-17
 * [Pull Request] [Update EIP-8141: transaction hash without proofs](https://github.com/ethereum/EIPs/pull/12882) - 2026-12-19
 * [Commit] [Update EIP-8141: transaction hash without proofs](https://github.com/ethereum/EIPs/commit/c1f411a6865502735085d31db56703b33103ff21) - 2026-12-19
+* [Commit] [Update EIP-8141: Verify 40-byte leanSPHINCS messages without padding (#12932)](https://github.com/ethereum/EIPs/commit/4f04861db98989304507e1bce87ae11e0de4f33f) - 2026-12-21
+* [Commit] [Update EIP-8141: cap fee fields at 2**128 (#12863)](https://github.com/ethereum/EIPs/commit/26793eea88681dac40149a5a2600603d26f4b09d) - 2026-12-21
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Support FOCIL and Frames interaction](https://github.com/ethereum/consensus-specs/pull/5772#pullrequestreview-6090177944) - 2026-11-27
 

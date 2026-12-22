@@ -84,6 +84,12 @@ Team: Codex DAS
 * [Review] [Review on: core/txpool/blobpool: break tip ties by first-seen time](https://github.com/ethereum/go-ethereum/pull/36452#pullrequestreview-6412554903) - 2026-12-18
 * [Pull Request] [core/txpool, eth/fetcher: drop peers on invalid frame proof claims](https://github.com/ethereum/go-ethereum/pull/36459) - 2026-12-18
 * [Commit] [core/txpool/blobpool: break tip ties by first-seen time (#36452)](https://github.com/ethereum/go-ethereum/commit/b3564aed329f7559db86317f2ee6bbe4c63a8068) - 2026-12-20
+* [Pull Request] [eth/protocols/eth: batch transaction announcements](https://github.com/ethereum/go-ethereum/pull/36484) - 2026-12-21
+* [Pull Request] [miner, miner/parallel: keep the committer's executions for payload builds](https://github.com/ethereum/go-ethereum/pull/36488) - 2026-12-21
+* [Pull Request] [core/txpool/legacypool: keep the price heaps across base fee changes](https://github.com/ethereum/go-ethereum/pull/36481) - 2026-12-21
+* [Commit] [eth: add request-latency peer-drop protection (#34771)](https://github.com/ethereum/go-ethereum/commit/af885e2afaedabdf999cef98b8482d4c126f7bdb) - 2026-12-21
+* [Commit] [triedb/pathdb: merge state histories in deep rollbacks (#36068)](https://github.com/ethereum/go-ethereum/commit/57aac8350488d5a908bf51232356e9c74832689f) - 2026-12-21
+* [Commit] [triedb/pathdb: fix the unindexing of reverted histories (#36085)](https://github.com/ethereum/go-ethereum/commit/af02a08678fbf75c0c2fa599bcc5b5da758e3786) - 2026-12-21
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08
@@ -99,6 +105,9 @@ Team: Codex DAS
 * [Pull Request] [Add EIP: State Conditions for Frame Transactions](https://github.com/ethereum/EIPs/pull/12953) - 2026-12-17
 * [Pull Request] [Add EIP: eth/XX - Relay Frame Validity Conditions](https://github.com/ethereum/EIPs/pull/12952) - 2026-12-17
 * [Commit] [Update EIP-8449: correct EIP-8198's slot duration](https://github.com/ethereum/EIPs/commit/2c4c78068000180f87fcad32d7f9b79b5a797669) - 2026-12-17
+
+[ethereum/execution-apis](https://github.com/ethereum/execution-apis)
+* [Pull Request] [txpool: add txpool_transactionStatus](https://github.com/ethereum/execution-apis/pull/1081) - 2026-12-21
 ## Q3 2026
 
 

@@ -164,6 +164,12 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Disable MDBX reclaimable page limit](https://github.com/grandinetech/grandine/commit/3cc313b4ea65578b4790562593db6395666e3069) - 2026-12-17
 * [Pull Request] [Store payload-less finalized blocks as zstd](https://github.com/grandinetech/grandine/pull/1160) - 2026-12-18
 * [Commit] [Pin ZisK toolchain for CI tests](https://github.com/grandinetech/grandine/commit/7851a91555c3986fa3e3c3d193b9c96b6e19e3b1) - 2026-12-18
+* [Pull Request] [Add database compaction command](https://github.com/grandinetech/grandine/pull/1171) - 2026-12-21
+* [Pull Request] [Document database free space stats](https://github.com/grandinetech/grandine/pull/1170) - 2026-12-21
+* [Pull Request] [Configure parallel ERA downloads](https://github.com/grandinetech/grandine/pull/1168) - 2026-12-21
+* [Commit] [Preserve databases across runtime restarts](https://github.com/grandinetech/grandine/commit/b93de668cdac9dc54cdb2169b4f8cb9b11f51beb) - 2026-12-21
+* [Commit] [Deprecate forced checkpoint sync](https://github.com/grandinetech/grandine/commit/da61afb56fafc82b3eca52d929b373f3ba0c5eac) - 2026-12-21
+* [Commit] [Store payload-less finalized blocks as zstd](https://github.com/grandinetech/grandine/commit/be383142698bd69f782c03dc61ebf35970015eab) - 2026-12-21
 ## Q3 2026
 
 

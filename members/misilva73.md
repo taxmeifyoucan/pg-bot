@@ -25,6 +25,8 @@ Github: [@misilva73](https://github.com/misilva73)
 * [Review] [Review on: Update EIP-8483: charge a constant registration fee](https://github.com/ethereum/EIPs/pull/12906#pullrequestreview-6328038096) - 2026-12-14
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: feat(test-benchmark): benchmark EIP-8151 account code restricted ECRECOVER](https://github.com/ethereum/execution-specs/pull/4163#pullrequestreview-6300450928) - 2026-12-11
+* [Review] [Review on: feat(test-benchmark): cover the EIP-8141 opcode pricing benchmarks](https://github.com/ethereum/execution-specs/pull/4206#pullrequestreview-6438534342) - 2026-12-21
+* [Review] [Review on: feat(test-benchmark): benchmark EIP-8141 transaction and frame charges](https://github.com/ethereum/execution-specs/pull/4208#pullrequestreview-6438586076) - 2026-12-21
 ## Q3 2026
 
 

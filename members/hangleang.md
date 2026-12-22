@@ -72,6 +72,9 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Pull Request] [Prune payload votes after finalization](https://github.com/grandinetech/grandine/pull/1162) - 2026-12-18
 * [Commit] [Test replaying persisted execution payload envelopes at restart](https://github.com/grandinetech/grandine/commit/3e3cf5f60f24c8ab871b895ecd0d7dfff3e61118) - 2026-12-18
 * [Commit] [Replay persisted execution payload envelopes at restart](https://github.com/grandinetech/grandine/commit/2d6f8235052a3b11b657653a9de9d46b29f35b9c) - 2026-12-18
+* [Pull Request] [Support Gloas deposit requests beyond Electra limit](https://github.com/grandinetech/grandine/pull/1172) - 2026-12-21
+* [Pull Request] [Decode ssz attestation list by phase](https://github.com/grandinetech/grandine/pull/1169) - 2026-12-21
+* [Commit] [Ignore zero finalized roots in peer status check](https://github.com/grandinetech/grandine/commit/3722e95cf4bb5a89e49b830b3da1718b7f08b8b7) - 2026-12-21
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [PQ: minimal preset keeps mainnet attestation signature limits, so Prysm proposes blocks that other clients reject](https://github.com/OffchainLabs/prysm/issues/18102) - 2026-12-17
 ## Q3 2026

@@ -236,6 +236,9 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Commit] [chore: bump Node.js 26.15.1  (#11245)](https://github.com/ChainSafe/lodestar/commit/b43d77374daa78e87f8142af6c97f4fd4b562a4f) - 2026-12-18
 * [Review] [Review on: refactor(network): remove unreachable code from the stream layer](https://github.com/ChainSafe/lodestar/pull/11274#pullrequestreview-6421825912) - 2026-12-19
 * [Review] [Review on: refactor(network): use std and existing helpers in the stream layer](https://github.com/ChainSafe/lodestar/pull/11272#pullrequestreview-6421827319) - 2026-12-19
+* [Review] [Review on: refactor(zig): use BoundedArray for fixed-capacity lists and stacks](https://github.com/ChainSafe/lodestar/pull/11306#pullrequestreview-6441697652) - 2026-12-21
+* [Review] [Review on: fix: verify xmss signatures with the key of the verifying branch](https://github.com/ChainSafe/lodestar/pull/11304#pullrequestreview-6439095492) - 2026-12-21
+* [Review] [Review on: fix: recheck highest execution payload bid after signature verification](https://github.com/ChainSafe/lodestar/pull/11271#pullrequestreview-6439205761) - 2026-12-21
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

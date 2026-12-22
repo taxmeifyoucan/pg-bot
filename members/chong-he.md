@@ -60,6 +60,8 @@ Github: [@chong-he](https://github.com/chong-he)
 * [Review] [Review on: Add CLI parameters for ePBS builder configuration (#10185)](https://github.com/sigp/lighthouse/pull/10374#pullrequestreview-6349514200) - 2026-12-15
 * [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6342227774) - 2026-12-15
 * [Pull Request] [Update serde yanked dependencies](https://github.com/sigp/lighthouse/pull/10831) - 2026-12-16
+* [Pull Request] [Fix beta compiler CI error](https://github.com/sigp/lighthouse/pull/10892) - 2026-12-22
+* [Review] [Review on: Reuse EL cell proofs for envelope-only submissions](https://github.com/sigp/lighthouse/pull/10885#pullrequestreview-6452579960) - 2026-12-22
 ## Q3 2026
 
 

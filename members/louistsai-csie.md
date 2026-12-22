@@ -153,6 +153,9 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: fix(test-benchmark): drop zero-value ether transfers to precompiles](https://github.com/ethereum/execution-specs/pull/4212#pullrequestreview-6410330421) - 2026-12-18
 * [Issue] [Benchmark Tracker: Hegotá Gas Repricing](https://github.com/ethereum/execution-specs/issues/4216) - 2026-12-18
 * [Commit] [fix(tests): make EIP-7976 and EIP-7981 mainnet tests executable on live networks (#4197)](https://github.com/ethereum/execution-specs/commit/d91b08e2a87a6f0f22c2c117243c319a06b16dfb) - 2026-12-18
+* [Review] [Review on: feat(tests): EIP-8141 - replay a self-paid sender that self-destructs](https://github.com/ethereum/execution-specs/pull/4200#pullrequestreview-6435544986) - 2026-12-21
+* [Review] [Review on: feat(test-benchmark): cover the EIP-8141 opcode pricing benchmarks](https://github.com/ethereum/execution-specs/pull/4206#pullrequestreview-6437055319) - 2026-12-21
+* [Review] [Review on: feat(test-forks,tests): EIP-8141 - test request predeploys reached from frames](https://github.com/ethereum/execution-specs/pull/4205#pullrequestreview-6436689088) - 2026-12-21
 ## Q3 2026
 
 

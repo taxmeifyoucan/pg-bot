@@ -428,6 +428,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Update EIP-8483: align request types and names with consensus-specs](https://github.com/ethereum/EIPs/commit/097e4a9c8648aab13c15b417dbddb2c68a1155f7) - 2026-12-07
 * [Commit] [Update EIP-8141: specify leanSPHINCS by its leanVM crate](https://github.com/ethereum/EIPs/commit/1f9cc15999082b64570502da504f914532d673de) - 2026-12-09
 * [Review] [Review on: Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/pull/12823#pullrequestreview-6355648573) - 2026-12-15
+* [Commit] [Update EIP-8298: scope the shared created set of protocol calls](https://github.com/ethereum/EIPs/commit/fe87cdec84fe63ad65fe6976fb9268d81a1beb0c) - 2026-12-21
+* [Commit] [Update EIP-8141: use the defined APPROVE_NONE constant (#12821)](https://github.com/ethereum/EIPs/commit/9d3f9505124460a9c2bfe1b5e3a78b052c1b16c1) - 2026-12-21
+* [Commit] [Update EIP-8141: allow approval scope on every mode but PROOF (#12839)](https://github.com/ethereum/EIPs/commit/8ba1260da0b22966227f0a71456d36a6fbcf4fa4) - 2026-12-21
+* [Commit] [Update EIP-8141: halt APPROVE in a static context outside VERIFY frames (#12827)](https://github.com/ethereum/EIPs/commit/1b3cfa3cafe50951fe03165a60aafb87542a345a) - 2026-12-21
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5461324537) - 2026-10-08
 
@@ -614,6 +618,11 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [feat(tests): EIP-8141 - test tip products beyond 256 bits (#4186)](https://github.com/ethereum/execution-specs/commit/0e5e8db25af8371453444d6c8778966a47d219b0) - 2026-12-15
 * [Pull Request] [feat(tests): EIP-8141 - test frame opcode operands beyond 64 bits](https://github.com/ethereum/execution-specs/pull/4220) - 2026-12-18
 * [Review] [Review on: feat(tests): EIP-8141 - test frame opcode operands beyond 64 bits](https://github.com/ethereum/execution-specs/pull/4220#pullrequestreview-6415775761) - 2026-12-18
+* [Pull Request] [feat(tests): EIP-8037 - test a restoration refill spent in the same basic block](https://github.com/ethereum/execution-specs/pull/4238) - 2026-12-21
+* [Review] [Review on: feat(tests): EIP-8037 - test a restoration refill spent in the same basic block](https://github.com/ethereum/execution-specs/pull/4238#pullrequestreview-6450944133) - 2026-12-22
+* [Pull Request] [feat(tests): EIP-8141 - test EIP-7702 delegations to the default account](https://github.com/ethereum/execution-specs/pull/4232) - 2026-12-21
+* [Commit] [feat(tests): EIP-8141 - test EIP-7702 delegations to the default account (#4232)](https://github.com/ethereum/execution-specs/commit/a13d37df358fb2ebc79b0ef9200b4a0f40a604cc) - 2026-12-21
+* [Commit] [feat(tests): EIP-8141 - test frame opcode operands beyond 64 bits (#4220)](https://github.com/ethereum/execution-specs/commit/02d0f406618ae7265ab1abcc6f15628df4f7bd5a) - 2026-12-21
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 
@@ -689,6 +698,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [fix(network): accept an empty eth/70 receipts continuation as no data (#16636)](https://github.com/NethermindEth/nethermind/commit/b6e6604a712200c53cb1c1a7399e0e366fbd1184) - 2026-12-09
 * [Commit] [Snap sync: accept an account range proof of absence (#16630)](https://github.com/NethermindEth/nethermind/commit/3a2356c37efed78cc7016a93407c6e3578ae5bd2) - 2026-12-14
 * [Commit] [fix(erae): find receipts and total difficulty by entry type in the index (#16608)](https://github.com/NethermindEth/nethermind/commit/77dddfcd25ec21d6e144eeb38d19dd75e7aa3503) - 2026-12-18
+* [Pull Request] [fix(eip8141): halt APPROVE in a static context outside a VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17133) - 2026-12-21
+* [Pull Request] [fix(eip8141): follow an EIP-7702 delegation to DEFAULT_ACCOUNT instead of running the default code](https://github.com/NethermindEth/nethermind/pull/17132) - 2026-12-21
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 
@@ -698,6 +709,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Reject keyed frame transactions without the nonce manager code](https://github.com/status-im/nimbus-eth1/pull/5264) - 2026-12-05
 * [Commit] [aristo: reject a proof with a missing node instead of reading absence (#5262)](https://github.com/status-im/nimbus-eth1/commit/180bf7ec2c2ea43cebe46f3b6a5cc4e5a88b5edd) - 2026-12-05
 * [Issue] [Truncated PUSH at the end of code pushes its value without the zero padding](https://github.com/status-im/nimbus-eth1/issues/5362) - 2026-12-19
+* [Issue] [EIP-8141: frame transaction fees must be below 2**128](https://github.com/status-im/nimbus-eth1/issues/5381) - 2026-12-21
+* [Issue] [EIP-8141: APPROVE must halt in a static context outside a VERIFY frame](https://github.com/status-im/nimbus-eth1/issues/5380) - 2026-12-21
 [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
 * [Issue] [Builder bid signature and parent hash are not verified](https://github.com/ChainSafe/lodestar/issues/10709) - 2026-11-22
 
@@ -1040,6 +1053,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Run system calls with the beneficiary and blob gas price of their block (#12078)](https://github.com/besu-eth/besu/commit/8476a68cbefbafc6dd3b0bdec78c4a6f4b2f205f) - 2026-12-10
 * [Commit] [Require the proof of the start key in a range proof (#12182)](https://github.com/besu-eth/besu/commit/b6a6a7723dcefcb73c53692a32b63149f9e12a8d) - 2026-12-10
 * [Commit] [Follow the e2store record header and skip unknown types in Era1Reader (#12142)](https://github.com/besu-eth/besu/commit/b3ecdda12ffa3e8a9c2a2c52d1e52d8a4cde9888) - 2026-12-21
+* [Pull Request] [Return INVALID for newPayload blockNumber, gasLimit or gasUsed ≥ 2^63](https://github.com/besu-eth/besu/pull/12369) - 2026-12-21
+* [Pull Request] [EIP-8141: Bound frame transaction fees below 2^128](https://github.com/besu-eth/besu/pull/12375) - 2026-12-21
+* [Pull Request] [EIP-8141: Halt APPROVE in a static context outside a VERIFY frame](https://github.com/besu-eth/besu/pull/12374) - 2026-12-21
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
 * [Commit] [fix(engine): require targetGasLimit in fcU V4 attributes (#28839)](https://github.com/paradigmxyz/reth/commit/c962e252e1ed9cc5c5dd1ffaba75e480e9a96b89) - 2026-11-29
@@ -1091,6 +1107,13 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [Set the ephemeral header payload limit to 256](https://github.com/ethereumjs/ultralight/pull/799) - 2026-12-03
 * [Pull Request] [Return false for proof slots outside the historical roots and summaries](https://github.com/ethereumjs/ultralight/pull/798) - 2026-12-03
 * [Pull Request] [Reject post-Capella headers whose proof does not verify](https://github.com/ethereumjs/ultralight/pull/797) - 2026-12-03
+
+[bluealloy/revm](https://github.com/bluealloy/revm)
+* [Pull Request] [fix(context): clear Amsterdam flags when the spec moves below Amsterdam](https://github.com/bluealloy/revm/pull/4034) - 2026-12-21
+* [Pull Request] [fix(handler): re-sync static gas table when the spec changes](https://github.com/bluealloy/revm/pull/4033) - 2026-12-21
+
+[ethereum/evmone](https://github.com/ethereum/evmone)
+* [Pull Request] [advanced: End the basic block after an instruction that refills state gas](https://github.com/ipsilon/evmone/pull/1946) - 2026-12-21
 ## Q3 2026
 
 

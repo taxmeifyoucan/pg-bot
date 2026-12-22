@@ -883,6 +883,29 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix: leanXMSS proposer keys and preregistrations in Izar deposits](https://github.com/ChainSafe/lodestar/pull/11289) - 2026-12-20
 * [Pull Request] [test: cap ops per input in nested opaque proof fuzz harness](https://github.com/ChainSafe/lodestar/pull/11287) - 2026-12-20
 * [Review] [Review on: fix: pq-devnet-5 follow-ups](https://github.com/ChainSafe/lodestar/pull/11285#pullrequestreview-6430078160) - 2026-12-20
+* [Pull Request] [refactor: rename orbit constants to Izar and drop the PQ fork aliases](https://github.com/ChainSafe/lodestar/pull/11322) - 2026-12-21
+* [Pull Request] [fix: verify Izar builder bid signatures with XMSS in block processing](https://github.com/ChainSafe/lodestar/pull/11323) - 2026-12-21
+* [Pull Request] [fix: allow an Izar upgrade at genesis](https://github.com/ChainSafe/lodestar/pull/11324) - 2026-12-22
+* [Review] [Review on: chore: replace deprecated Zig 0.17.1 standard library APIs](https://github.com/ChainSafe/lodestar/pull/11314#pullrequestreview-6444442994) - 2026-12-21
+* [Review] [Review on: fix(network): stop resubscribing to expired fork subnets](https://github.com/ChainSafe/lodestar/pull/11321#pullrequestreview-6448049511) - 2026-12-21
+* [Review] [Review on: perf: check API array uniqueness in linear time](https://github.com/ChainSafe/lodestar/pull/11295#pullrequestreview-6448110516) - 2026-12-21
+* [Pull Request] [fix: align telemetry with the orb-devnet-1 measurement spec](https://github.com/ChainSafe/lodestar/pull/11309) - 2026-12-21
+* [Review] [Review on: fix: align telemetry with the orb-devnet-1 measurement spec](https://github.com/ChainSafe/lodestar/pull/11309#pullrequestreview-6444258207) - 2026-12-21
+* [Review] [Review on: test: use Ethash engine in Nethermind sim chain spec](https://github.com/ChainSafe/lodestar/pull/11318#pullrequestreview-6444426775) - 2026-12-21
+* [Pull Request] [fix: verify xmss signatures with the key of the verifying branch](https://github.com/ChainSafe/lodestar/pull/11304) - 2026-12-21
+* [Review] [Review on: fix: verify xmss signatures with the key of the verifying branch](https://github.com/ChainSafe/lodestar/pull/11304#pullrequestreview-6439210809) - 2026-12-21
+* [Pull Request] [fix: cap the advertised bid timeout at the block production cutoff](https://github.com/ChainSafe/lodestar/pull/11311) - 2026-12-21
+* [Review] [Review on: fix: cap the advertised bid timeout at the block production cutoff](https://github.com/ChainSafe/lodestar/pull/11311#pullrequestreview-6443440667) - 2026-12-21
+* [Review] [Review on: chore(deps): bump the actions group with 5 updates](https://github.com/ChainSafe/lodestar/pull/11313#pullrequestreview-6443628877) - 2026-12-21
+* [Pull Request] [fix: wait for gossip before looking up a block of the current slot](https://github.com/ChainSafe/lodestar/pull/11307) - 2026-12-21
+* [Pull Request] [fix: empty committees for the epoch before the izar upgrade](https://github.com/ChainSafe/lodestar/pull/11310) - 2026-12-21
+* [Review] [Review on: fix: record fork choice notReorgedReason metric for late heads](https://github.com/ChainSafe/lodestar/pull/11299#pullrequestreview-6436605937) - 2026-12-21
+* [Issue] [Previous fork's attestation and sync committee subnets stay subscribed after a fork](https://github.com/ChainSafe/lodestar/issues/11319) - 2026-12-21
+* [Issue] [Blocks of the current slot are often downloaded by root while gossip still delivers them](https://github.com/ChainSafe/lodestar/issues/11320) - 2026-12-21
+* [Commit] [fix: apply attestations submitted via the api to fork choice (#11279)](https://github.com/ChainSafe/lodestar/commit/368658b8a65d5a57f6d69889e32b06997c6579c0) - 2026-12-22
+* [Commit] [fix: recheck highest execution payload bid after signature verification (#11271)](https://github.com/ChainSafe/lodestar/commit/5fed845935cd1f9a18457fd0bc2cfed30619809e) - 2026-12-21
+* [Commit] [fix: record fork choice notReorgedReason metric for late heads (#11299)](https://github.com/ChainSafe/lodestar/commit/97533936db31485d704d179c2b82ae5a1210b183) - 2026-12-21
+* [Commit] [test: cap ops per input in nested opaque proof fuzz harness (#11287)](https://github.com/ChainSafe/lodestar/commit/60c3f65040f2e2be8dae4375ab908cd0b3653249) - 2026-12-21
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -954,6 +977,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Accept bids for slots more than an epoch past their parent](https://github.com/ethereum/consensus-specs/pull/6038) - 2026-12-18
 * [Review] [Review on: Generate collapsed diffs of modified items for Izar](https://github.com/ethereum/consensus-specs/pull/6036#pullrequestreview-6405682645) - 2026-12-18
 * [Review] [Review on: Preserve PQ registrations upon exiting](https://github.com/ethereum/consensus-specs/pull/6037#pullrequestreview-6425433952) - 2026-12-19
+* [Review] [Review on: Add EIP-8560 to Gloas](https://github.com/ethereum/consensus-specs/pull/6043#pullrequestreview-6448302235) - 2026-12-21
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

@@ -115,6 +115,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Fetch missing envelope on payload-present PTC votes](https://github.com/sigp/lighthouse/pull/10823#pullrequestreview-6414425251) - 2026-12-18
 * [Review] [Review on: Envelope queue checks](https://github.com/sigp/lighthouse/pull/10824#pullrequestreview-6414824114) - 2026-12-18
 * [Review] [Review on: Fix builder preference retries and HTTP status handling](https://github.com/sigp/lighthouse/pull/9929#pullrequestreview-6414675171) - 2026-12-18
+* [Review] [Review on: Fix stale PTC cache lookups during Gloas fork epoch gossip verification](https://github.com/sigp/lighthouse/pull/10876#pullrequestreview-6446291399) - 2026-12-21
+* [Review] [Review on: EIP-8560: temporarily disable attester slashings](https://github.com/sigp/lighthouse/pull/10851#pullrequestreview-6448683159) - 2026-12-21
+* [Pull Request] [Lower the builder bid timeout default to 500 ms](https://github.com/sigp/lighthouse/pull/10888) - 2026-12-21
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

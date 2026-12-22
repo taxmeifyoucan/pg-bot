@@ -106,6 +106,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Pull Request] [Upgrade to consensus-specs v1.7.0](https://github.com/Consensys-Incorporated/teku/pull/12036) - 2026-12-18
 * [Issue] [Gloas: verify backfilled envelope signatures where the signer is known](https://github.com/Consensys-Incorporated/teku/issues/12041) - 2026-12-18
 * [Commit] [Upgrade to consensus-specs v1.7.0 (#12036)](https://github.com/Consensys-Incorporated/teku/commit/7add4975d931209a0e5c545b35182d1ea8eac2f5) - 2026-12-18
+* [Pull Request] [Lower the builder bid timeout to 500 ms in Gloas](https://github.com/Consensys-Incorporated/teku/pull/11977) - 2026-12-21
+* [Review] [Review on: Warm up Gloas builder connections before proposal slots](https://github.com/Consensys-Incorporated/teku/pull/12051#pullrequestreview-6439303416) - 2026-12-21
+* [Review] [Review on: Stop hashing deserializable type definitions twice per level](https://github.com/Consensys-Incorporated/teku/pull/12057#pullrequestreview-6438481552) - 2026-12-21
+* [Review] [Review on: Disable OpenAPI docs in REST API integration tests that don't check them](https://github.com/Consensys-Incorporated/teku/pull/12056#pullrequestreview-6438360337) - 2026-12-21
+* [Review] [Review on: Update jvm-libp2p to 1.4.2](https://github.com/Consensys-Incorporated/teku/pull/12053#pullrequestreview-6436863332) - 2026-12-21
+* [Commit] [Lower the builder bid timeout to 500 ms in Gloas (#11977)](https://github.com/Consensys-Incorporated/teku/commit/4f6c2d434c7e6cac6cec92d6852f8eda69762338) - 2026-12-21
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

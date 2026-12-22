@@ -191,6 +191,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Issue] [EIP-8565: Add the VOUCH instruction and use it for EIP-8151 vouches](https://github.com/besu-eth/besu/issues/12352) - 2026-12-18
 * [Pull Request] [Merge hegota-devnet-0 into hegota-devnet-1](https://github.com/besu-eth/besu/pull/12360) - 2026-12-19
 * [Review] [Review on: Evict parked ECDSA transactions for EIP-7851 (0xef0101) senders on block import](https://github.com/besu-eth/besu/pull/12359#pullrequestreview-6432203171) - 2026-12-20
+* [Pull Request] [EIP-4758: Replace SELFDESTRUCT with SENDALL in Bogota](https://github.com/besu-eth/besu/pull/12371) - 2026-12-21
+* [Pull Request] [Fix flaky AddressStorageSlotKeyHashingTest by choosing a well-conditioned solver lane](https://github.com/besu-eth/besu/pull/12372) - 2026-12-21
+* [Issue] [2026-12-22 Contributor Call](https://github.com/besu-eth/besu/issues/12370) - 2026-12-21
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

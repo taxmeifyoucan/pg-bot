@@ -1216,6 +1216,31 @@ Team: Erigon
 * [Commit] [cl/phase1/forkchoice: read the vote count once per Gloas rebuild (#28117)](https://github.com/erigontech/erigon/commit/7118552f214625d9ef041d7c24ad10eb63421d6e) - 2026-12-20
 * [Commit] [execution: skip shared v3 path prefixes in BAL prefetch (#28118)](https://github.com/erigontech/erigon/commit/29cc3738e1aed117eb3926568e9dc78cfb913859) - 2026-12-20
 * [Commit] [txnprovider/txpool: batch lookups for pooled transaction replies (#28097)](https://github.com/erigontech/erigon/commit/4f4a59ca6fe9c919f0928c5c9d2cf75566945ebc) - 2026-12-20
+* [Pull Request] [cl: shuffle validator pairs and select Gloas committees in parallel](https://github.com/erigontech/erigon/pull/28196) - 2026-12-22
+* [Pull Request] [lint, execution/types: enable staticcheck SA1019 with a per-symbol baseline](https://github.com/erigontech/erigon/pull/28199) - 2026-12-22
+* [Review] [Review on: [r3.9] cl/utils/bls, cl/aggregation, cl/beacon/handler, cl/validator: skip aggregates whose signature is the point at infinity](https://github.com/erigontech/erigon/pull/28061#pullrequestreview-6453151997) - 2026-12-22
+* [Pull Request] [cl: share a validator scan across registry updates and slashings](https://github.com/erigontech/erigon/pull/28195) - 2026-12-22
+* [Review] [Review on: db/kv/mdbx: per-P read txn limiter, parallel BeginRo ](https://github.com/erigontech/erigon/pull/28153#pullrequestreview-6438928477) - 2026-12-21
+* [Review] [Review on: execution: ecrecover reads the signer's code size before its code](https://github.com/erigontech/erigon/pull/28164#pullrequestreview-6452596787) - 2026-12-22
+* [Pull Request] [cl: parallelize proposer selection and effective balance scans](https://github.com/erigontech/erigon/pull/28190) - 2026-12-21
+* [Review] [Review on: types: faster newPayload decode of a large BAL and large transactions](https://github.com/erigontech/erigon/pull/28167#pullrequestreview-6439300432) - 2026-12-21
+* [Review] [Review on: execution/state: reuse log entries across txs](https://github.com/erigontech/erigon/pull/26953#pullrequestreview-6438447881) - 2026-12-21
+* [Review] [Review on: common/crypto/kzg: verify point evaluation with fixed G2 points](https://github.com/erigontech/erigon/pull/27725#pullrequestreview-6438574939) - 2026-12-21
+* [Review] [Review on: exec: flush a startup batch while it executes](https://github.com/erigontech/erigon/pull/28124#pullrequestreview-6452610242) - 2026-12-22
+* [Pull Request] [cmd/rpctest: fix ots_getBlockTransactions page loop and nil result](https://github.com/erigontech/erigon/pull/27859) - 2026-12-22
+* [Review] [Review on: rpc/jsonrpc, db/kv: answer latest-to-latest eth_getLogs without a read tx](https://github.com/erigontech/erigon/pull/28140#pullrequestreview-6452582503) - 2026-12-22
+* [Pull Request] [[r3.9] execution/commitment/v3: never block a fold worker on the read-tx limit](https://github.com/erigontech/erigon/pull/28179) - 2026-12-21
+* [Issue] [cl/forkchoice: a block whose import fails after its header is stored is never imported fully](https://github.com/erigontech/erigon/issues/28197) - 2026-12-22
+* [Issue] [caplin: the network ID reset in RunCaplinService turns off the default checkpoint URL for the Gloas anchor successor](https://github.com/erigontech/erigon/issues/28178) - 2026-12-21
+* [Issue] [release/3.8: the attester slashing pool API publishes unvalidated slashings and reads an unbounded body](https://github.com/erigontech/erigon/issues/28177) - 2026-12-21
+* [Issue] [rpc/jsonrpc: remote overlay_getLogs checks the block hash in one view and replays by height in another](https://github.com/erigontech/erigon/issues/28172) - 2026-12-21
+* [Commit] [cl/crypto/pq: verify XMSS, VRF and aggregate proofs through leanvm.org/go (#27651)](https://github.com/erigontech/erigon/commit/b5de0bc4d31a3235f3fd87b4e3ddc19f0111fae2) - 2026-12-22
+* [Commit] [lint, execution/types: enable staticcheck SA1019 with a per-symbol baseline (#28199)](https://github.com/erigontech/erigon/commit/8ebe37bb6c98ea23e9bd1655b82d3aa5373bda7c) - 2026-12-22
+* [Commit] [cl: parallelize proposer selection and effective balance scans (#28190)](https://github.com/erigontech/erigon/commit/1e74d6c4924420d686f25a353f64c51eb8c9d462) - 2026-12-22
+* [Commit] [cmd/rpctest: fix ots_getBlockTransactions page loop and nil result (#27859)](https://github.com/erigontech/erigon/commit/ca89f6367af43eac989da1dcaa50b05843a95c62) - 2026-12-22
+* [Commit] [cmd/capcli: add blob-snapshots-repair for broken frozen blob segments (#28077)](https://github.com/erigontech/erigon/commit/f2ee9865f50ddd089d6182e899282c60dcbb7123) - 2026-12-22
+* [Commit] [docs: prune my implementation plans from docs/plans (#28182)](https://github.com/erigontech/erigon/commit/ba6d67e95d8ff2716f0d90e6e176108ec4513ed1) - 2026-12-22
+* [Commit] [cl: collect eligible validators and participation in one epoch scan (#28189)](https://github.com/erigontech/erigon/commit/a13a6d1c91f1010bd1969b746d4b2d75dec85a94) - 2026-12-22
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 ## Q3 2026

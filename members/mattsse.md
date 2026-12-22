@@ -1021,6 +1021,11 @@ Team: Reth
 * [Commit] [perf(discv5): skip NODES records of full requests (#29259)](https://github.com/paradigmxyz/reth/commit/c3ebd91c5af87467e29d9dd70c958a394c91500d) - 2026-12-17
 * [Review] [Review on: feat: drain RPC on shutdown before stopping node tasks](https://github.com/paradigmxyz/reth/pull/29252#pullrequestreview-6413043370) - 2026-12-18
 * [Review] [Review on: chore(cli): default thread stacks to 8 MiB](https://github.com/paradigmxyz/reth/pull/29213#pullrequestreview-6409180196) - 2026-12-18
+* [Pull Request] [feat: schedule mainnet Amsterdam activation](https://github.com/paradigmxyz/reth/pull/29330) - 2026-12-21
+* [Review] [Review on: fix(snap-sync): ask another peer before waiting on an empty reply](https://github.com/paradigmxyz/reth/pull/29329#pullrequestreview-6448997934) - 2026-12-21
+* [Review] [Review on: refactor(txpool): simplify frame reservation code](https://github.com/paradigmxyz/reth/pull/29297#pullrequestreview-6448991281) - 2026-12-21
+* [Review] [Review on: fix(txpool): evict local parked txs last](https://github.com/paradigmxyz/reth/pull/29322#pullrequestreview-6439368424) - 2026-12-21
+* [Commit] [feat: schedule mainnet Amsterdam activation (#29330)](https://github.com/paradigmxyz/reth/commit/962f8d043dbb8e289faccf0f004c0309f21b6d45) - 2026-12-21
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

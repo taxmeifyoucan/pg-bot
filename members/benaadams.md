@@ -812,6 +812,11 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(xdc): align eth_call base fee, eth_blobBaseFee and XDPoS config RPCs with XDPoSChain](https://github.com/NethermindEth/nethermind/pull/17097#pullrequestreview-6433671582) - 2026-12-21
 * [Review] [Review on: fix(xdc): match XDPoSChain epochs and signer order in masternode RPCs](https://github.com/NethermindEth/nethermind/pull/17095#pullrequestreview-6433669470) - 2026-12-21
 * [Review] [Review on: fix(tracing): preserve failed JavaScript code deposit output](https://github.com/NethermindEth/nethermind/pull/16486#pullrequestreview-6433667426) - 2026-12-21
+* [Review] [Review on: feat(specs): schedule Mainnet Amsterdam fork](https://github.com/NethermindEth/nethermind/pull/17128#pullrequestreview-6447898221) - 2026-12-21
+* [Review] [Review on: feat(xdc): add XDPoS_getConfig and XDPoS_getSigningTxCountByEpoch, return 0 from eth_blobBaseFee](https://github.com/NethermindEth/nethermind/pull/17097#pullrequestreview-6447874194) - 2026-12-21
+* [Pull Request] [feat(eip8141): use SHAKE256/320 SSZ tree hashes on Hegotá devnet 1](https://github.com/NethermindEth/nethermind/pull/17125) - 2026-12-21
+* [Review] [Review on: EIP-8141: use the signature hash as the frame transaction hash, full hash on the wire](https://github.com/NethermindEth/nethermind/pull/17101#pullrequestreview-6436910997) - 2026-12-21
+* [Review] [Review on: Port fixes back to master](https://github.com/NethermindEth/nethermind/pull/17119#pullrequestreview-6436915893) - 2026-12-21
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

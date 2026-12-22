@@ -147,6 +147,11 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [perf(rpc): add JsonRpc.PreferInlineScheduling for public JSON-RPC endpoints](https://github.com/NethermindEth/nethermind/pull/17078) - 2026-12-18
 * [Review] [Review on: perf(rpc): add JsonRpc.PreferInlineScheduling for public JSON-RPC endpoints](https://github.com/NethermindEth/nethermind/pull/17078#pullrequestreview-6410728272) - 2026-12-18
 * [Pull Request] [perf(receipts): cache recent transaction locations and size the receipts cache by config](https://github.com/NethermindEth/nethermind/pull/17076) - 2026-12-18
+* [Commit] [perf(rpc): settle the eth_estimateGas search from the peak gas before running it (#17079)](https://github.com/NethermindEth/nethermind/commit/b593a9a84b1c7c4321a08d680784540e88859e79) - 2026-12-21
+* [Commit] [perf(rpc): add JsonRpc.PreferInlineScheduling for public JSON-RPC endpoints (#17078)](https://github.com/NethermindEth/nethermind/commit/f88f0a9505f5edefb2e2e8a6c0428f29fa2fe547) - 2026-12-21
+* [Commit] [perf(rpc): write block, transaction and receipt results straight from core objects (#17077)](https://github.com/NethermindEth/nethermind/commit/3689a7442bf5f3b4d21bd193ea0c50db7050240b) - 2026-12-21
+* [Commit] [perf(receipts): cache recent transaction locations and size the receipts cache by config (#17076)](https://github.com/NethermindEth/nethermind/commit/c2334a193e9228907723fd3fad593186b5fc9725) - 2026-12-21
+* [Commit] [refactor(consensus): remove Clique and the chains that run on it (Linea, JOC) (#14421)](https://github.com/NethermindEth/nethermind/commit/dc370e4edf7d417812e0c74b76dea9d964842d10) - 2026-12-21
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

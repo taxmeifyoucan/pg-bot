@@ -261,6 +261,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: refactor(network): move QUIC schedule policy into Engine](https://github.com/ChainSafe/lodestar/pull/11255#pullrequestreview-6407613636) - 2026-12-18
 * [Review] [Review on: refactor(network): poll-style transmit API between Transport and Engine](https://github.com/ChainSafe/lodestar/pull/11224#pullrequestreview-6404427660) - 2026-12-18
 * [Review] [Review on: fix: pq-devnet-5 follow-ups](https://github.com/ChainSafe/lodestar/pull/11285#pullrequestreview-6428771057) - 2026-12-20
+* [Pull Request] [refactor(network): drop test-only Transport.dial and memoryPlan](https://github.com/ChainSafe/lodestar/pull/11308) - 2026-12-21
+* [Review] [Review on: fix: apply attestations submitted via the api to fork choice](https://github.com/ChainSafe/lodestar/pull/11279#pullrequestreview-6452807172) - 2026-12-22
+* [Review] [Review on: refactor: rename orbit constants to Izar and drop the PQ fork aliases](https://github.com/ChainSafe/lodestar/pull/11322#pullrequestreview-6452770493) - 2026-12-22
+* [Review] [Review on: fix: verify Izar builder bid signatures with XMSS in block processing](https://github.com/ChainSafe/lodestar/pull/11323#pullrequestreview-6451780885) - 2026-12-22
+* [Review] [Review on: refactor(network): type index lists by row and link field](https://github.com/ChainSafe/lodestar/pull/11303#pullrequestreview-6438937418) - 2026-12-21
+* [Review] [Review on: fix: resolve dependent roots after starting from an unfinalized state](https://github.com/ChainSafe/lodestar/pull/11196#pullrequestreview-6437863508) - 2026-12-21
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

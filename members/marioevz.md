@@ -127,6 +127,9 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [chore(ci): Add Reth to outside contributor gate bypass list](https://github.com/ethereum/execution-specs/pull/4182) - 2026-12-12
 * [Commit] [chore(ci): extend outside contributor gate bypass list (#4182)](https://github.com/ethereum/execution-specs/commit/94b194e04b2913cc18bff8ad9ce2837a82c9d762) - 2026-12-12
 * [Pull Request] [feat(specs): EIP-8151 - implement VOUCH precompile](https://github.com/ethereum/execution-specs/pull/4203) - 2026-12-16
+* [Review] [Review on: feat(spec-specs,tests): EIP-8141 - the vouch operation of the default code](https://github.com/ethereum/execution-specs/pull/4231#pullrequestreview-6450386948) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,tests): EIP-8141 - total gas cap, fee caps and approval halts](https://github.com/ethereum/execution-specs/pull/4225#pullrequestreview-6448926684) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,test-types,test-vm,tests): EIP-8141 - update claims and hashes to latest](https://github.com/ethereum/execution-specs/pull/4209#pullrequestreview-6446751992) - 2026-12-21
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building](https://github.com/ethereum/hive/pull/1610#pullrequestreview-5435808997) - 2026-10-06
 

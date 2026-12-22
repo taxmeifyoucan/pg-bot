@@ -81,6 +81,9 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Preserve stored Gloas envelopes during single-envelope replay](https://github.com/OffchainLabs/prysm/pull/18108#pullrequestreview-6408973806) - 2026-12-18
 * [Commit] [Add hidden --reject-attester-slashings flag (#18004)](https://github.com/OffchainLabs/prysm/commit/b469a26e036224e96396f5ae40011898bfefac26) - 2026-12-19
 * [Pull Request] [Apply --reject-attester-slashings to submitted slashings and blocks](https://github.com/OffchainLabs/prysm/pull/18120) - 2026-12-20
+* [Review] [Review on: Schedule the Gloas fork on mainnet](https://github.com/OffchainLabs/prysm/pull/18084#pullrequestreview-6445038788) - 2026-12-21
+* [Pull Request] [Lower the default Gloas builder bid timeout to 500ms](https://github.com/OffchainLabs/prysm/pull/18121) - 2026-12-21
+* [Commit] [Lower the default Gloas builder bid timeout to 500ms (#18121)](https://github.com/OffchainLabs/prysm/commit/a3b1f1b14fdef3d5f98e265c95067f82cdac2aa5) - 2026-12-21
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20
@@ -96,6 +99,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Pull Request] [Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927) - 2026-12-14
 * [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6340253343) - 2026-12-14
 * [Commit] [Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/commit/f34250ba80bf6779e66a9784fde3b0782b5b5b31) - 2026-12-16
+* [Review] [Review on: Update EIP-8483: hegota-devnet-2 contract and spec fixes](https://github.com/ethereum/EIPs/pull/12998#pullrequestreview-6440911633) - 2026-12-21
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Separate builder and validator deposits at the Gloas fork](https://github.com/ethereum/consensus-specs/pull/5736#pullrequestreview-5631371289) - 2026-10-23
 * [Review] [Review on: Add optimistic sync spec for Gloas](https://github.com/ethereum/consensus-specs/pull/5781#pullrequestreview-5841222246) - 2026-11-10
@@ -108,6 +112,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Add support for PQ registration consolidations](https://github.com/ethereum/consensus-specs/pull/5987#pullrequestreview-6301578566) - 2026-12-11
 * [Pull Request] [Replace withdrawal credentials in the PQ `Validator`](https://github.com/ethereum/consensus-specs/pull/6008) - 2026-12-15
 * [Commit] [Add support for PQ registration consolidations (#5987)](https://github.com/ethereum/consensus-specs/commit/af30c331f9ce515a4b55092e6e57f7e053ddc823) - 2026-12-15
+* [Review] [Review on: Add EIP-8560 to Gloas](https://github.com/ethereum/consensus-specs/pull/6043#pullrequestreview-6445667514) - 2026-12-21
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12

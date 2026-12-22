@@ -129,6 +129,7 @@ Github: [@satushh](https://github.com/satushh)
 * [Pull Request] [Verify backfilled envelope block hashes without decoding transactions](https://github.com/OffchainLabs/prysm/pull/18116) - 2026-12-18
 * [Commit] [Check fork choice, not the DB, for processed blocks in initial sync (#17926)](https://github.com/OffchainLabs/prysm/commit/e9dd2adb3ebe4aaf15eadaef5cf6deefff57064f) - 2026-12-18
 * [Commit] [Treat over-long snappy data as invalid in gossip message IDs (#17928)](https://github.com/OffchainLabs/prysm/commit/e5113c47cf73d9bb37b3aeeb0e7821d2d17a6b36) - 2026-12-18
+* [Review] [Review on: Update libp2p, GossipSub, and quic-go](https://github.com/OffchainLabs/prysm/pull/18114#pullrequestreview-6440526755) - 2026-12-21
 ## Q3 2026
 
 

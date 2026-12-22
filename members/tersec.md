@@ -50,6 +50,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [check for Nim 2.4.4 (#5347)](https://github.com/status-im/nimbus-eth1/commit/56e890eed3c2c80e618748d1ccdd835367e458ad) - 2026-12-17
 * [Pull Request] [rm FOCIL remnants](https://github.com/status-im/nimbus-eth1/pull/5360) - 2026-12-18
 * [Commit] [rm FOCIL remnants (#5360)](https://github.com/status-im/nimbus-eth1/commit/6f3b33a934eea5a0df00d3e961a82d0760395c89) - 2026-12-19
+* [Pull Request] [stop testing Nim version-2-4](https://github.com/status-im/nimbus-eth1/pull/5378) - 2026-12-21
+* [Commit] [stop testing Nim version-2-4 (#5378)](https://github.com/status-im/nimbus-eth1/commit/09a289381474d019969788f20f16448b7ba7a595) - 2026-12-21
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -214,6 +216,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Check proposer preferences for builder API bids](https://github.com/status-im/nimbus-eth2/pull/9504#pullrequestreview-6431276168) - 2026-12-20
 * [Pull Request] [Revert "Fix wakeup sleeping peers on missing root event."](https://github.com/status-im/nimbus-eth2/pull/9664) - 2026-12-20
 * [Review] [Review on: require parent payload before importing a block on a full parent](https://github.com/status-im/nimbus-eth2/pull/9640#pullrequestreview-6430293677) - 2026-12-20
+* [Pull Request] [stop testing Nim version-2-4](https://github.com/status-im/nimbus-eth2/pull/9671) - 2026-12-21
+* [Pull Request] [re-enable execuction block number of the beacon head block metric post-Gloas](https://github.com/status-im/nimbus-eth2/pull/9668) - 2026-12-21
+* [Review] [Review on: Fix copy and directory helpers for paths containing spaces](https://github.com/status-im/nimbus-eth2/pull/9430#pullrequestreview-6435390805) - 2026-12-21
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

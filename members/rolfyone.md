@@ -413,6 +413,10 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Skip blob garbage collection for finalized blocks when all blocks are kept](https://github.com/Consensys-Incorporated/teku/pull/12023#pullrequestreview-6433274475) - 2026-12-20
 * [Review] [Review on: Enable opt-in state diff storage for prune and minimal nodes](https://github.com/Consensys-Incorporated/teku/pull/12038#pullrequestreview-6433208446) - 2026-12-20
 * [Review] [Review on: Return only the canonical block's data column sidecars by slot](https://github.com/Consensys-Incorporated/teku/pull/12021#pullrequestreview-6433159719) - 2026-12-20
+* [Pull Request] [Remove FOCIL (EIP-7805) from Heze](https://github.com/Consensys-Incorporated/teku/pull/12059) - 2026-12-21
+* [Review] [Review on: Remove FOCIL (EIP-7805) from Heze](https://github.com/Consensys-Incorporated/teku/pull/12059#pullrequestreview-6451257556) - 2026-12-22
+* [Review] [Review on: Disable attester slashings from Gloas (EIP-8560)](https://github.com/Consensys-Incorporated/teku/pull/12044#pullrequestreview-6448059104) - 2026-12-21
+* [Review] [Review on: Split DasCheckpointSyncAcceptanceTest so its two scenarios run on different CI shards](https://github.com/Consensys-Incorporated/teku/pull/12054#pullrequestreview-6437064388) - 2026-12-21
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

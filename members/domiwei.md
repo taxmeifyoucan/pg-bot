@@ -678,6 +678,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl, db: detect broken PQ registration diff chains](https://github.com/erigontech/erigon/pull/28139#pullrequestreview-6431129599) - 2026-12-20
 * [Review] [Review on: cl/antiquary: keep beacon blocks below the first segment in the db](https://github.com/erigontech/erigon/pull/28009#pullrequestreview-6431965405) - 2026-12-20
 * [Review] [Review on: cl/beacon/handler: broadcast valid slashings that are not stored in the pool](https://github.com/erigontech/erigon/pull/28105#pullrequestreview-6431956628) - 2026-12-20
+* [Commit] [go.mod: fix pubsub race that drops subscriptions sent on a new inbound stream (#28173)](https://github.com/erigontech/erigon/commit/87e083d33a7ebdf5c6dfdbb7131aed5c5ceafda7) - 2026-12-21
+* [Commit] [cl/persistence/state, cl/beacon/handler: read the epoch data of the first Fulu epoch (#27987)](https://github.com/erigontech/erigon/commit/cfd502c301c46d9452d05b491c5be9311284c1b7) - 2026-12-21
 ## Q3 2026
 
 

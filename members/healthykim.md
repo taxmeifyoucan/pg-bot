@@ -45,6 +45,9 @@ Github: [@healthykim](https://github.com/healthykim)
 * [Review] [Review on: trie: verify absence proofs against the empty root](https://github.com/ethereum/go-ethereum/pull/36322#pullrequestreview-6276951640) - 2026-12-10
 * [Review] [Review on: eth/fetcher: clean up blob fetches after partial and empty deliveries](https://github.com/ethereum/go-ethereum/pull/36417#pullrequestreview-6396983222) - 2026-12-17
 * [Review] [Review on: eth/fetcher: drop undecided blob txs announced without the full cell set](https://github.com/ethereum/go-ethereum/pull/36159#pullrequestreview-6396975503) - 2026-12-17
+* [Review] [Review on: core/txpool/blobpool: improve blob and cell resolution](https://github.com/ethereum/go-ethereum/pull/36432#pullrequestreview-6450313077) - 2026-12-21
+* [Review] [Review on: eth: add request-latency peer-drop protection](https://github.com/ethereum/go-ethereum/pull/34771#pullrequestreview-6449606132) - 2026-12-21
+* [Commit] [p2p: allow only one CONNECT request per quic connection, check inbound before TLS (#36317)](https://github.com/ethereum/go-ethereum/commit/f824eeb43a9e171da51e25a74ddbffaee842d930) - 2026-12-21
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Add EIP: Post-Quantum PeerDAS and Variable-Size Blobs](https://github.com/ethereum/EIPs/pull/12604#pullrequestreview-6022986580) - 2026-11-23
 * [Review] [Review on: Update EIP-8070: Align engine_getBlobsV4 with the Engine API](https://github.com/ethereum/EIPs/pull/12701#pullrequestreview-6019672538) - 2026-11-23

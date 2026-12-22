@@ -1916,6 +1916,33 @@ Team: Erigon
 * [Commit] [p2p/discover: unsubscribe in the waitForNodes forwarder (#28040)](https://github.com/erigontech/erigon/commit/7e5719d945656a09e74907cabf0b0c21d9d44a84) - 2026-12-20
 * [Commit] [execution/vm: skip the BN254 pairing for one non-identity pair (#28039)](https://github.com/erigontech/erigon/commit/e062697be77e2015e52f7ec284eceb7cd229a3d8) - 2026-12-20
 * [Commit] [common/crypto/bn254: invert with variable-time safegcd in AddG1 (#27661)](https://github.com/erigontech/erigon/commit/74eb9475bbe442411b21710d05e9738111c0239b) - 2026-12-20
+* [Review] [Review on: lint, execution/types: enable staticcheck SA1019 with a per-symbol baseline](https://github.com/erigontech/erigon/pull/28199#pullrequestreview-6452626807) - 2026-12-22
+* [Review] [Review on: db/kv/mdbx: per-P read txn limiter, parallel BeginRo ](https://github.com/erigontech/erigon/pull/28153#pullrequestreview-6439831910) - 2026-12-21
+* [Pull Request] [execution: ecrecover reads the signer's code size before its code](https://github.com/erigontech/erigon/pull/28164) - 2026-12-21
+* [Review] [Review on: cl: parallelize proposer selection and effective balance scans](https://github.com/erigontech/erigon/pull/28190#pullrequestreview-6452658402) - 2026-12-22
+* [Pull Request] [types: faster newPayload decode of a large BAL and large transactions](https://github.com/erigontech/erigon/pull/28167) - 2026-12-21
+* [Review] [Review on: types: faster newPayload decode of a large BAL and large transactions](https://github.com/erigontech/erigon/pull/28167#pullrequestreview-6439880776) - 2026-12-21
+* [Review] [Review on: execution/state: reuse log entries across txs](https://github.com/erigontech/erigon/pull/26953#pullrequestreview-6436592286) - 2026-12-21
+* [Review] [Review on: common/crypto/kzg: verify point evaluation with fixed G2 points](https://github.com/erigontech/erigon/pull/27725#pullrequestreview-6439873876) - 2026-12-21
+* [Review] [Review on: exec: flush a startup batch while it executes](https://github.com/erigontech/erigon/pull/28124#pullrequestreview-6452475076) - 2026-12-22
+* [Review] [Review on: execution: publish receipts by reference and pool the per-tx log copy](https://github.com/erigontech/erigon/pull/28130#pullrequestreview-6435309401) - 2026-12-21
+* [Review] [Review on: caplin: add per-name topic filter to gossip services](https://github.com/erigontech/erigon/pull/28038#pullrequestreview-6451952851) - 2026-12-22
+* [Review] [Review on: cmd/rpctest: fix ots_getBlockTransactions page loop and nil result](https://github.com/erigontech/erigon/pull/27859#pullrequestreview-6451568180) - 2026-12-22
+* [Pull Request] [txnprovider/shutter, txnprovider/txpool: fill the node sender cache from decrypted shutter txs](https://github.com/erigontech/erigon/pull/28198) - 2026-12-22
+* [Review] [Review on: rpc/jsonrpc, db/kv: answer latest-to-latest eth_getLogs without a read tx](https://github.com/erigontech/erigon/pull/28140#pullrequestreview-6451663362) - 2026-12-22
+* [Review] [Review on: execution/cache: newPayload reads do not fill the state cache](https://github.com/erigontech/erigon/pull/28151#pullrequestreview-6452415045) - 2026-12-22
+* [Review] [Review on: cl/cltypes: add common field schema across `ExecutionRequests` SSZ functions](https://github.com/erigontech/erigon/pull/28157#pullrequestreview-6451789085) - 2026-12-22
+* [Review] [Review on: rpc, node/cli, cmd/rpcdaemon: honor --gpo.blocks and --gpo.percentile](https://github.com/erigontech/erigon/pull/28194#pullrequestreview-6451715717) - 2026-12-22
+* [Review] [Review on: rpc/jsonrpc: make the block parameter of eth_simulateV1 optional](https://github.com/erigontech/erigon/pull/28144#pullrequestreview-6451706523) - 2026-12-22
+* [Review] [Review on: p2p/dnsdisc, db/downloader/downloadercfg: use the standard library DNS resolver](https://github.com/erigontech/erigon/pull/28137#pullrequestreview-6451921941) - 2026-12-22
+* [Commit] [execution: ecrecover reads the signer's code size before its code (#28164)](https://github.com/erigontech/erigon/commit/fdf4d19c3641ea708b27b691910ea480744bac90) - 2026-12-22
+* [Commit] [execution/stagedsync: reuse a verdict when its read target committed (#27400)](https://github.com/erigontech/erigon/commit/b8b96cb0973a08b0303126034c38a858c1dc95cc) - 2026-12-22
+* [Commit] [common/crypto/bls12381: faster BLS12-381 G1ADD and G2ADD (#27726)](https://github.com/erigontech/erigon/commit/63b66d82589fceca41a204d45a78294159d33fc8) - 2026-12-22
+* [Commit] [execution/commitment/v3: hash the feed keys in SumMany256 batches (#28161)](https://github.com/erigontech/erigon/commit/2244ffd9c8ef92ec9c2049a2e97ae5575f20bc4d) - 2026-12-22
+* [Commit] [common/crypto, execution/types: hash CreateBloom inputs in SumMany256 batches (#28160)](https://github.com/erigontech/erigon/commit/72e318017c8b88f738966ef4c83b1f39ad367dbe) - 2026-12-22
+* [Commit] [tests: shrink test fixtures that dominate CI RAM (#28163)](https://github.com/erigontech/erigon/commit/d6c737e830ba7144304f3278a803b632c9fff2ac) - 2026-12-21
+* [Commit] [go.mod: move to golang-set/v3, bump klauspost/compress and xsync (#28146)](https://github.com/erigontech/erigon/commit/6932ede222e3e64d83e98d772cfd4d0d7d42e5dc) - 2026-12-21
+* [Commit] [go.mod, Makefile: bump golang.org/x, grpc, mcp-go, protoc and other deps (#28145)](https://github.com/erigontech/erigon/commit/8e504bce906d38be35cd6024ee7fb62f3198e622) - 2026-12-21
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

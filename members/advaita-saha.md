@@ -43,6 +43,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/pulls?q=a
 * [Review] [Review on: nim leanSPHINCS](https://github.com/status-im/nimbus-eth1/pull/5272#pullrequestreview-6281372328) - 2026-12-10
 * [Commit] [nim leanSPHINCS (#5272)](https://github.com/status-im/nimbus-eth1/commit/9397a273d10ce321dd6b3e3de97f7d466d7ee655) - 2026-12-12
 * [Pull Request] [nimbus unified snap sync checks](https://github.com/status-im/nimbus-eth1/pull/5365) - 2026-12-20
+* [Commit] [nimbus unified snap sync checks (#5365)](https://github.com/status-im/nimbus-eth1/commit/2b320314580f8080701ad83cf517eff602b13760) - 2026-12-21
 ## Q3 2026
 
 

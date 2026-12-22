@@ -63,6 +63,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [eth: bump to nodekey-based ordered_trie](https://github.com/status-im/nimbus-eth1/pull/5333) - 2026-12-15
 * [Pull Request] [eth: HashKey -> NodeKey](https://github.com/status-im/nimbus-eth1/pull/5366) - 2026-12-20
 * [Commit] [eth: bump to nodekey-based ordered_trie (#5333)](https://github.com/status-im/nimbus-eth1/commit/4d2794f3dfd501012f9c1b9e211ab5e4cfcb41d2) - 2026-12-20
+* [Pull Request] [eth: migrate rlp writing to RlpBuf](https://github.com/status-im/nimbus-eth1/pull/5379) - 2026-12-21
+* [Pull Request] [eth: RlpBuf bump](https://github.com/status-im/nimbus-eth1/pull/5375) - 2026-12-21
+* [Commit] [eth: RlpBuf bump (#5375)](https://github.com/status-im/nimbus-eth1/commit/5d74d210344e204e9997e965ad5b1f9cdf4a4e9f) - 2026-12-21
+* [Commit] [eth: HashKey -> NodeKey (#5366)](https://github.com/status-im/nimbus-eth1/commit/102bfcd826c008968af4144c4c616af806d7287c) - 2026-12-21
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [fix regular payloads not being sent](https://github.com/status-im/nimbus-eth2/pull/9330) - 2026-10-20
 * [Pull Request] [unified client docs](https://github.com/status-im/nimbus-eth2/pull/9339) - 2026-10-22
@@ -72,6 +76,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [eth: use allocation-free `Header.extraData`](https://github.com/status-im/nimbus-eth2/pull/9493) - 2026-12-05
 * [Review] [Review on: Construct the upgraded state in place in upgrade_to_next](https://github.com/status-im/nimbus-eth2/pull/9608#pullrequestreview-6355644591) - 2026-12-15
 * [Pull Request] [eth: add RlpBufWriter support, use for ordered_trie](https://github.com/status-im/nimbus-eth2/pull/9631) - 2026-12-15
+* [Pull Request] [rlp: migrate to RlpBuf](https://github.com/status-im/nimbus-eth2/pull/9673) - 2026-12-21
+* [Pull Request] [eth: prepare for RlpBuf migration](https://github.com/status-im/nimbus-eth2/pull/9669) - 2026-12-21
 ## Q3 2026
 
 

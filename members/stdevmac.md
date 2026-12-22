@@ -962,6 +962,32 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: refactor(evm): record an accepted paymaster delegate once](https://github.com/NethermindEth/nethermind/pull/17090#pullrequestreview-6430654065) - 2026-12-20
 * [Review] [Review on: refactor(blockchain): compute total difficulty from a block info skip list](https://github.com/NethermindEth/nethermind/pull/16967#pullrequestreview-6430701927) - 2026-12-20
 * [Issue] [ReceiptTxHashesMigration: receipts DB grows ~2-3x the bytes it adds until compaction](https://github.com/NethermindEth/nethermind/issues/17112) - 2026-12-20
+* [Review] [Review on: fix(eip8141): reject frame txs with max_fee or max_priority_fee_per_gas at or above 2^128](https://github.com/NethermindEth/nethermind/pull/17141#pullrequestreview-6452444606) - 2026-12-22
+* [Review] [Review on: feat(history): add opt-in flat file storage for historical blocks, receipts and BALs](https://github.com/NethermindEth/nethermind/pull/17124#pullrequestreview-6440602664) - 2026-12-21
+* [Review] [Review on: refactor(blockchain): compute total difficulty from a block info skip list](https://github.com/NethermindEth/nethermind/pull/16967#pullrequestreview-6452387963) - 2026-12-22
+* [Pull Request] [fix(db): refuse to start on a block-tree DB that RocksDB auto-repair cut](https://github.com/NethermindEth/nethermind/pull/17144) - 2026-12-22
+* [Review] [Review on: fix(eip8141): reject a frame tx over MAX_FRAMES as undecodable](https://github.com/NethermindEth/nethermind/pull/17137#pullrequestreview-6452392230) - 2026-12-22
+* [Pull Request] [feat(specs): schedule Mainnet Amsterdam fork](https://github.com/NethermindEth/nethermind/pull/17128) - 2026-12-21
+* [Review] [Review on: feat(specs): schedule Mainnet Amsterdam fork](https://github.com/NethermindEth/nethermind/pull/17128#pullrequestreview-6452431893) - 2026-12-22
+* [Review] [Review on: refactor(rpc): enable nullable reference types in JsonRpc](https://github.com/NethermindEth/nethermind/pull/17140#pullrequestreview-6452371665) - 2026-12-22
+* [Review] [Review on: fix(txpool): rank a frame transaction by max_fee over its intrinsic-inclusive max_gas](https://github.com/NethermindEth/nethermind/pull/17134#pullrequestreview-6452342393) - 2026-12-22
+* [Pull Request] [fix(merge): count SSZ-REST engine requests atomically](https://github.com/NethermindEth/nethermind/pull/17143) - 2026-12-22
+* [Review] [Review on: fix(xdc): count each signed block once toward penalty parole](https://github.com/NethermindEth/nethermind/pull/16584#pullrequestreview-6452437569) - 2026-12-22
+* [Review] [Review on: feat(xdc): run the XDC archive on the flat backend](https://github.com/NethermindEth/nethermind/pull/17052#pullrequestreview-6452422513) - 2026-12-22
+* [Review] [Review on: feat(eip8141): use SHAKE256/320 SSZ tree hashes on Hegotá devnet 1](https://github.com/NethermindEth/nethermind/pull/17125#pullrequestreview-6452408840) - 2026-12-22
+* [Review] [Review on: feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126#pullrequestreview-6452407766) - 2026-12-22
+* [Review] [Review on: fix(txpool): rank a frame transaction by max_fee over its intrinsic-inclusive max_gas](https://github.com/NethermindEth/nethermind/pull/17130#pullrequestreview-6452393466) - 2026-12-22
+* [Review] [Review on: refactor(aura): enable nullable reference types in Consensus.AuRa](https://github.com/NethermindEth/nethermind/pull/17139#pullrequestreview-6452374026) - 2026-12-22
+* [Review] [Review on: feat(tracing): report EIP-8037 state gas fields in callTracer and struct logs](https://github.com/NethermindEth/nethermind/pull/16743#pullrequestreview-6452363444) - 2026-12-22
+* [Review] [Review on: fix(hivecompare): propagate command invocation exit codes](https://github.com/NethermindEth/nethermind/pull/16882#pullrequestreview-6452354101) - 2026-12-22
+* [Review] [Review on: feat: EIP-8565 VOUCH instruction](https://github.com/NethermindEth/nethermind/pull/17072#pullrequestreview-6452349241) - 2026-12-22
+* [Review] [Review on: fix(scripts): validate retrospective preview arguments](https://github.com/NethermindEth/nethermind/pull/16934#pullrequestreview-6452348065) - 2026-12-22
+* [Review] [Review on: test(txpool): evict on revalidation when a new pay-frame recovery is over the cap](https://github.com/NethermindEth/nethermind/pull/17115#pullrequestreview-6452343278) - 2026-12-22
+* [Review] [Review on: fix(benchmarks): reject negative block numbers in fixture export](https://github.com/NethermindEth/nethermind/pull/16940#pullrequestreview-6452314916) - 2026-12-22
+* [Review] [Review on: fix(rpc-tests): correct source line numbers in JsonlProcessor](https://github.com/NethermindEth/nethermind/pull/16976#pullrequestreview-6452301566) - 2026-12-22
+* [Review] [Review on: fix(beaconchain): reject a non-numeric slot in the headers query](https://github.com/NethermindEth/nethermind/pull/17098#pullrequestreview-6452299033) - 2026-12-22
+* [Review] [Review on: Port fixes back to master](https://github.com/NethermindEth/nethermind/pull/17119#pullrequestreview-6444810313) - 2026-12-21
+* [Issue] [RocksDB auto-repair of a corrupted headers/blocks DB silently drops a whole SST; the node keeps running with a permanent hole below head](https://github.com/NethermindEth/nethermind/issues/17142) - 2026-12-22
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

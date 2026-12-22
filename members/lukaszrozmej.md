@@ -1645,6 +1645,16 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Pull Request] [perf(flat): split snap SST files by account range (opt-in)](https://github.com/NethermindEth/nethermind/pull/17116) - 2026-12-20
 * [Review] [Review on: perf(flat): split snap SST files by account range (opt-in)](https://github.com/NethermindEth/nethermind/pull/17116#pullrequestreview-6432233200) - 2026-12-20
 * [Commit] [perf(prewarm): hint the writes of a mempool run when it is taken over (#17069)](https://github.com/NethermindEth/nethermind/commit/f1bcabb50ab5afed9e9855619cbf4da0c6687054) - 2026-12-20
+* [Pull Request] [perf(logindex): read the postings of a multi-key log filter with one RocksDB multi-range scan](https://github.com/NethermindEth/nethermind/pull/17131) - 2026-12-21
+* [Pull Request] [fix(txpool): rank a frame transaction by max_fee over its intrinsic-inclusive max_gas](https://github.com/NethermindEth/nethermind/pull/17134) - 2026-12-21
+* [Pull Request] [fix(txpool): rank a frame transaction by max_fee over its intrinsic-inclusive max_gas](https://github.com/NethermindEth/nethermind/pull/17130) - 2026-12-21
+* [Review] [Review on: fix(txpool): rank a frame transaction by max_fee over its intrinsic-inclusive max_gas](https://github.com/NethermindEth/nethermind/pull/17130#pullrequestreview-6449298495) - 2026-12-21
+* [Review] [Review on: Port fixes back to master](https://github.com/NethermindEth/nethermind/pull/17119#pullrequestreview-6435529543) - 2026-12-21
+* [Pull Request] [fix(eip8141): keep the frame transaction intrinsic cost at 12,000 for hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17135) - 2026-12-21
+* [Commit] [perf(flat): seed the in-memory slot filter from the previous head's filter (#17075)](https://github.com/NethermindEth/nethermind/commit/8158e24cb32abe34cc36d254def258f3512a6f4f) - 2026-12-21
+* [Commit] [fix(merge): treat an SSZ-REST body the client did not send as a client error (#17084)](https://github.com/NethermindEth/nethermind/commit/cd3a9745b5a23fbda2647a94e5d40169da2cc2c9) - 2026-12-21
+* [Commit] [perf(flat): verify the state by rebuilding its tries from flat in key order (#17067)](https://github.com/NethermindEth/nethermind/commit/8d8185f140a98a4a3dbb8792cb39306694c041e3) - 2026-12-21
+* [Commit] [perf(db): keep a whole snap response in one no-WAL write (#17102)](https://github.com/NethermindEth/nethermind/commit/13e98199f1db70aee43f63febc41699fa623faa7) - 2026-12-21
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

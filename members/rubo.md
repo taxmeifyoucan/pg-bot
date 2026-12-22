@@ -195,6 +195,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: build(zkevm): update the guest bflat images to 144e9282 (dotnet-riscv r444), libairbender 1.0.11 and the zkVM runtimes](https://github.com/NethermindEth/nethermind/pull/16649#pullrequestreview-6312453097) - 2026-12-12
 * [Review] [Review on: build(deps): upgrade NLog to 6.2.2](https://github.com/NethermindEth/nethermind/pull/16801#pullrequestreview-6352509122) - 2026-12-15
 * [Commit] [build(deps): upgrade NLog to 6.2.2 (#16801)](https://github.com/NethermindEth/nethermind/commit/7bfc8531a39af3012d9d8c8c1e1832a355524a41) - 2026-12-15
+* [Pull Request] [feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126) - 2026-12-21
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

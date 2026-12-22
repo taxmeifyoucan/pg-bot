@@ -199,6 +199,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Review] [Review on: Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311#pullrequestreview-6394775134) - 2026-12-17
 * [Issue] [Extend plugin ordering groups to the other kinds of events](https://github.com/besu-eth/besu/issues/12312) - 2026-12-17
 * [Review] [Review on: Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311#pullrequestreview-6413827450) - 2026-12-18
+* [Review] [Review on: fix(engine): require 0x QUANTITY for payloadAttributes.timestamp](https://github.com/besu-eth/besu/pull/12038#pullrequestreview-6446891187) - 2026-12-21
+* [Review] [Review on: EIP-8141: Move leanSPHINCS to 160-bit parameters](https://github.com/besu-eth/besu/pull/12345#pullrequestreview-6443639581) - 2026-12-21
+* [Review] [Review on: Merge hegota-devnet-0 into hegota-devnet-1](https://github.com/besu-eth/besu/pull/12360#pullrequestreview-6442103953) - 2026-12-21
+* [Commit] [Skip plugin registration for --print-paths-and-exit (#11387)](https://github.com/besu-eth/besu/commit/5a77842c6369f43dd81a43e21804b685f8463128) - 2026-12-21
+* [Commit] [Give each async transaction listener its own queue, with opt-in ordering groups (#12311)](https://github.com/besu-eth/besu/commit/75d8e43206ffaf82415db13e75ae92fd5398d5dd) - 2026-12-21
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

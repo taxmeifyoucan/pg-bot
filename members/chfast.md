@@ -501,6 +501,12 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [build: Remove the unused evmone-buildinfo library (#1940)](https://github.com/ipsilon/evmone/commit/037d940501364974275f981b4801c26d2301808d) - 2026-12-18
 * [Commit] [build: Remove stale main.cpp from unittests' version define (#1939)](https://github.com/ipsilon/evmone/commit/ab90e8fbf2c6c6bc9e3ae08550f8af9820e084d0) - 2026-12-18
 * [Commit] [evm: Add version() to the public API (#1938)](https://github.com/ipsilon/evmone/commit/88d9da7b563e3fb81cf34dd74a652c850fe14775) - 2026-12-18
+* [Pull Request] [ci: Run the modexp execution-specs tests without ADX](https://github.com/ipsilon/evmone/pull/1951) - 2026-12-21
+* [Pull Request] [evm: Cache the transaction context in the VM context](https://github.com/ipsilon/evmone/pull/1949) - 2026-12-21
+* [Pull Request] [test: Check the return data after a large memory expansion](https://github.com/ipsilon/evmone/pull/1948) - 2026-12-21
+* [Commit] [evm: Cache the transaction context in the VM context (#1949)](https://github.com/ipsilon/evmone/commit/a23f7e3147a2d292c99b906a0218b24b1feea0e6) - 2026-12-21
+* [Commit] [test: Check the return data after a large memory expansion (#1948)](https://github.com/ipsilon/evmone/commit/230fe15fc245aeffb4d6cd5861e79ce0f93e1720) - 2026-12-21
+* [Commit] [evm: Keep the execution state on the native stack (#1943)](https://github.com/ipsilon/evmone/commit/532bb18db6747c31372f0e537b5461283544c9fc) - 2026-12-21
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

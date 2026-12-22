@@ -485,6 +485,23 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Commit] [Reject an empty blockStateCalls in eth_simulateV1 (#12332)](https://github.com/besu-eth/besu/commit/202526beaa73199fe1b2ee5446434261f21cf4bd) - 2026-12-18
 * [Review] [Review on: Follow the e2store record header and skip unknown types in Era1Reader](https://github.com/besu-eth/besu/pull/12142#pullrequestreview-6434140930) - 2026-12-21
 * [Review] [Review on: Enable NullAway for ethereum/trie](https://github.com/besu-eth/besu/pull/12255#pullrequestreview-6434110112) - 2026-12-21
+* [Pull Request] [Deprecate IBFT 2.0 in favour of QBFT](https://github.com/besu-eth/besu/pull/12379) - 2026-12-22
+* [Review] [Review on: EIP-8565: Add VOUCH and read EIP-8151 vouches from it](https://github.com/besu-eth/besu/pull/12356#pullrequestreview-6453087194) - 2026-12-22
+* [Review] [Review on: EIP-8151: Lower the ecrecover base cost to 2,800 gas](https://github.com/besu-eth/besu/pull/12349#pullrequestreview-6450286229) - 2026-12-21
+* [Review] [Review on: Return INVALID for newPayload blockNumber, gasLimit or gasUsed ≥ 2^63](https://github.com/besu-eth/besu/pull/12369#pullrequestreview-6452466790) - 2026-12-22
+* [Review] [Review on: EIP-8141: Add default-code delegation and set-key](https://github.com/besu-eth/besu/pull/12355#pullrequestreview-6450790982) - 2026-12-22
+* [Review] [Review on: EIP-8141: Lower frame transaction gas for hegota-devnet-1](https://github.com/besu-eth/besu/pull/12354#pullrequestreview-6450754763) - 2026-12-22
+* [Pull Request] [changelog for 26.12.1 release on main](https://github.com/besu-eth/besu/pull/12378) - 2026-12-22
+* [Review] [Review on: EIP-8141: Drop the signature hash from TXPARAM](https://github.com/besu-eth/besu/pull/12347#pullrequestreview-6449665292) - 2026-12-21
+* [Review] [Review on: EIP-8483: Move to the devnet-1 predeploys and add the BAL allowance](https://github.com/besu-eth/besu/pull/12353#pullrequestreview-6450623934) - 2026-12-21
+* [Review] [Review on: EIP-7851: Allow SETSELFDELEGATE in initcode](https://github.com/besu-eth/besu/pull/12348#pullrequestreview-6450600252) - 2026-12-21
+* [Pull Request] [EIP-8151: Test ecRecover called with a fixed 3,000 gas](https://github.com/besu-eth/besu/pull/12377) - 2026-12-22
+* [Review] [Review on: Notify the JSON-RPC pending transaction listeners outside the pool lock](https://github.com/besu-eth/besu/pull/11689#pullrequestreview-6449517884) - 2026-12-21
+* [Review] [Review on: EIP-4758: Replace SELFDESTRUCT with SENDALL in Bogota](https://github.com/besu-eth/besu/pull/12371#pullrequestreview-6449473893) - 2026-12-21
+* [Review] [Review on: EIP-8141: Sign over SHAKE256 and take variable-length claims](https://github.com/besu-eth/besu/pull/12346#pullrequestreview-6448095787) - 2026-12-21
+* [Review] [Review on: Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311#pullrequestreview-6437479262) - 2026-12-21
+* [Pull Request] [Apply validator votes proposed after an IBFT 2.0 to QBFT migration](https://github.com/besu-eth/besu/pull/12368) - 2026-12-21
+* [Commit] [changelog for 26.12.1 release on main (#12378)](https://github.com/besu-eth/besu/commit/ac9dc51a6727eb874a368c404f1ea5e330fcde21) - 2026-12-22
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

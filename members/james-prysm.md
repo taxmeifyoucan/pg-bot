@@ -163,6 +163,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Review] [Review on: Add hidden --reject-attester-slashings flag](https://github.com/OffchainLabs/prysm/pull/18004#pullrequestreview-6416539568) - 2026-12-18
 * [Pull Request] [Update libp2p, GossipSub, and quic-go](https://github.com/OffchainLabs/prysm/pull/18114) - 2026-12-18
 * [Commit] [Preserve stored Gloas envelopes during single-envelope replay (#18108)](https://github.com/OffchainLabs/prysm/commit/2127ec9f9a77e8378751b8feb3fdfa578dfb3433) - 2026-12-18
+* [Review] [Review on: Align consensus spec tests with the spec config at v1.7.0](https://github.com/OffchainLabs/prysm/pull/18122#pullrequestreview-6448387153) - 2026-12-21
+* [Commit] [Update libp2p, GossipSub, and quic-go (#18114)](https://github.com/OffchainLabs/prysm/commit/c33366bd5eb76c121f3982f11346425c2a79285e) - 2026-12-21
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010#pullrequestreview-6395879825) - 2026-12-17
 ## Q3 2026

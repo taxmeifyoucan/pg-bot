@@ -211,6 +211,26 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Simplify `compute_subnet_for_attestation` docstring](https://github.com/ethereum/consensus-specs/pull/6041) - 2026-12-19
 * [Commit] [Generate collapsed diffs of modified items for Izar (#6036)](https://github.com/ethereum/consensus-specs/commit/518f3954360f78c6f9842d5d16169720aa3490fd) - 2026-12-18
 * [Review] [Review on: Preserve PQ registrations upon exiting](https://github.com/ethereum/consensus-specs/pull/6037#pullrequestreview-6424705884) - 2026-12-19
+* [Pull Request] [Add EIP-8558 to Izar](https://github.com/ethereum/consensus-specs/pull/6044) - 2026-12-21
+* [Pull Request] [List modified predicates before new ones](https://github.com/ethereum/consensus-specs/pull/6047) - 2026-12-22
+* [Pull Request] [Add EIP-8560 to Gloas](https://github.com/ethereum/consensus-specs/pull/6043) - 2026-12-21
+* [Review] [Review on: Add EIP-8560 to Gloas](https://github.com/ethereum/consensus-specs/pull/6043#pullrequestreview-6446227382) - 2026-12-21
+* [Pull Request] [Bump version to v1.7.1](https://github.com/ethereum/consensus-specs/pull/6046) - 2026-12-21
+* [Pull Request] [Add `get_checkpoint_state` to fork choice](https://github.com/ethereum/consensus-specs/pull/6045) - 2026-12-21
+* [Review] [Review on: Update all dependencies](https://github.com/ethereum/consensus-specs/pull/6042#pullrequestreview-6441290209) - 2026-12-21
+* [Commit] [List modified predicates before new ones (#6047)](https://github.com/ethereum/consensus-specs/commit/ebb848c1b329c51a8fc491fb3d64eafc37f088c7) - 2026-12-22
+* [Commit] [Bump version to v1.7.1 (#6046)](https://github.com/ethereum/consensus-specs/commit/e8e95b2ded174d154b7826a0663dd65ccc0c52dd) - 2026-12-21
+* [Commit] [Add `get_checkpoint_state` to fork choice (#6045)](https://github.com/ethereum/consensus-specs/commit/113f295a1e63dbb27d27f7665532fef1e1606ce0) - 2026-12-21
+* [Commit] [Add Heze fork tests with randomized and builder payment states (#6035)](https://github.com/ethereum/consensus-specs/commit/674f609ccdf9ebed99fa6d8d62d5c53e17b78adb) - 2026-12-21
+* [Commit] [Add PQ registration request edge case tests (#6034)](https://github.com/ethereum/consensus-specs/commit/1457c6fde10dd77f2d5bd6e74a088b523bb539e2) - 2026-12-21
+* [Commit] [Add tests for skipped BLS credential deposits in Heze (#6033)](https://github.com/ethereum/consensus-specs/commit/5a89abe38fa0fdbe27a7911d9bf4e850e590de00) - 2026-12-21
+* [Commit] [Add Heze transition tests for cross-fork signature domains (#6032)](https://github.com/ethereum/consensus-specs/commit/e04dfb2bad439e6c523d484f7f1a20936ad844f7) - 2026-12-21
+* [Commit] [Add tests for paths that remove or keep PQ registrations (#6030)](https://github.com/ethereum/consensus-specs/commit/ff5cd69e0ec4217acc0907a14e1cc840978476a7) - 2026-12-21
+* [Commit] [Add Heze gossip tests for PQ registration requests (#6031)](https://github.com/ethereum/consensus-specs/commit/3c11f8f585047bb03ddd0bd6d0cee87ae92da87d) - 2026-12-21
+* [Commit] [Make PQ registration tests check what they claim (#6029)](https://github.com/ethereum/consensus-specs/commit/dbe22945ccf13c8983662514b55bac177d8775ad) - 2026-12-21
+* [Commit] [Add parent payload tests for PQ request checks (#6028)](https://github.com/ethereum/consensus-specs/commit/950b0b5c33cda567ca63bdd9e5b8bbe58b1f1d62) - 2026-12-21
+* [Commit] [Add tests for PQ requests that depend on the same payload (#6027)](https://github.com/ethereum/consensus-specs/commit/9ca1ccddefac5b647deb587d01239b72a7d07dc3) - 2026-12-21
+* [Commit] [Simplify `compute_subnet_for_attestation` docstring (#6041)](https://github.com/ethereum/consensus-specs/commit/530d1ea03062b93bc72906299c0590e51c791fa3) - 2026-12-21
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

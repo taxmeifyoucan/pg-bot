@@ -203,6 +203,7 @@ Github: [@matkt](https://github.com/matkt)
 * [Pull Request] [Schedule Amsterdam on mainnet](https://github.com/besu-eth/besu/pull/12351) - 2026-12-18
 * [Commit] [SNAP2: Sync with SNAP2 when SNAP starts after Amsterdam on Bonsai (#12240)](https://github.com/besu-eth/besu/commit/88e7ea8f784b8ada5fe159cda21da9b5bd894ca8) - 2026-12-18
 * [Commit] [Schedule Amsterdam on mainnet (#12351)](https://github.com/besu-eth/besu/commit/4f806f9726790ea344d0066a4c94454ceb64f80a) - 2026-12-18
+* [Review] [Review on: Backward sync: header steps](https://github.com/besu-eth/besu/pull/12030#pullrequestreview-6435790815) - 2026-12-21
 ## Q3 2026
 
 

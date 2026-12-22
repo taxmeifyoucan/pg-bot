@@ -149,6 +149,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Return only the requested block's data column sidecars](https://github.com/Consensys-Incorporated/teku/pull/12020#pullrequestreview-6416549077) - 2026-12-18
 * [Review] [Review on: Fix canonical flag for non-canonical blocks at finalized slots](https://github.com/Consensys-Incorporated/teku/pull/12019#pullrequestreview-6412902778) - 2026-12-18
 * [Commit] [Fix finalization flags for non-canonical block headers (#11884)](https://github.com/Consensys-Incorporated/teku/commit/205ac30c1d5ac7224d2c30154311289da81974ea) - 2026-12-18
+* [Review] [Review on: Gossip Gloas data columns after the execution payload envelope](https://github.com/Consensys-Incorporated/teku/pull/12045#pullrequestreview-6445678551) - 2026-12-21
 ## Q3 2026
 
 

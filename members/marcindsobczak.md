@@ -642,6 +642,13 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: perf(newpayload): leave a core free while senders are recovered](https://github.com/NethermindEth/nethermind/pull/17057#pullrequestreview-6409733932) - 2026-12-18
 * [Review] [Review on: perf(receipts): cache recent transaction locations and size the receipts cache by config](https://github.com/NethermindEth/nethermind/pull/17076#pullrequestreview-6411207114) - 2026-12-18
 * [Commit] [test(eip8141): drop the P256 verifier floor case to fix the master build (#17080)](https://github.com/NethermindEth/nethermind/commit/e72b58ae6458efd9c85fdb36816f163c70c9c88d) - 2026-12-18
+* [Review] [Review on: perf(flat): split snap SST files by account range](https://github.com/NethermindEth/nethermind/pull/17116#pullrequestreview-6437452606) - 2026-12-21
+* [Review] [Review on: fix(merge): report SSZ-REST engine calls in the JSON RPC report and per-method metrics](https://github.com/NethermindEth/nethermind/pull/17113#pullrequestreview-6438339845) - 2026-12-21
+* [Review] [Review on: feat: EIP-8565 VOUCH instruction](https://github.com/NethermindEth/nethermind/pull/17072#pullrequestreview-6444288289) - 2026-12-21
+* [Review] [Review on: test(txpool): evict on revalidation when a new pay-frame recovery is over the cap](https://github.com/NethermindEth/nethermind/pull/17115#pullrequestreview-6438703428) - 2026-12-21
+* [Review] [Review on: fix(beaconchain): reject a non-numeric slot in the headers query](https://github.com/NethermindEth/nethermind/pull/17098#pullrequestreview-6439808386) - 2026-12-21
+* [Review] [Review on: EIP-8141: keep sponsored frame transactions out of the mempool](https://github.com/NethermindEth/nethermind/pull/17122#pullrequestreview-6439225814) - 2026-12-21
+* [Review] [Review on: feat: add EIP-8483's BAL_SYSTEM_ITEMS to the block access list item limit](https://github.com/NethermindEth/nethermind/pull/17107#pullrequestreview-6439891131) - 2026-12-21
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

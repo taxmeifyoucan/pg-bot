@@ -111,6 +111,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Add EIP: Limit Attester Slashing Size](https://github.com/ethereum/EIPs/pull/12941#pullrequestreview-6374025550) - 2026-12-16
 * [Review] [Review on: Update EIP-7851: allow SETSELFDELEGATE in initcode](https://github.com/ethereum/EIPs/pull/12947#pullrequestreview-6388885925) - 2026-12-17
 * [Pull Request] [Update EIP-8141: replace state gas with reservoir gas ](https://github.com/ethereum/EIPs/pull/12981) - 2026-12-18
+* [Commit] [Update EIP-4758: Move to Draft](https://github.com/ethereum/EIPs/commit/1465ee1f103cc00cf72896017ee3986598852044) - 2026-12-22
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

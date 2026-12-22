@@ -257,6 +257,15 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [refactor(sync): enable nullable reference types](https://github.com/NethermindEth/nethermind/pull/17118) - 2026-12-20
 * [Pull Request] [refactor: enable nullable in Consensus.Ethash, HealthChecks and Monitoring](https://github.com/NethermindEth/nethermind/pull/17114) - 2026-12-20
 * [Commit] [refactor: enable nullable in Consensus.Ethash, HealthChecks and Monitoring (#17114)](https://github.com/NethermindEth/nethermind/commit/4211644b74e62b1c8b290630bbd84bbc6900cf7d) - 2026-12-20
+* [Pull Request] [feat(history): add opt-in flat file storage for historical blocks, receipts and BALs](https://github.com/NethermindEth/nethermind/pull/17124) - 2026-12-21
+* [Review] [Review on: fix(db): refuse to start on a block-tree DB that RocksDB auto-repair cut](https://github.com/NethermindEth/nethermind/pull/17144#pullrequestreview-6452904384) - 2026-12-22
+* [Pull Request] [refactor(rpc): enable nullable reference types in JsonRpc](https://github.com/NethermindEth/nethermind/pull/17140) - 2026-12-22
+* [Pull Request] [refactor(aura): enable nullable reference types in Consensus.AuRa](https://github.com/NethermindEth/nethermind/pull/17139) - 2026-12-22
+* [Review] [Review on: refactor(aura): enable nullable reference types in Consensus.AuRa](https://github.com/NethermindEth/nethermind/pull/17139#pullrequestreview-6451579698) - 2026-12-22
+* [Commit] [refactor(network): enable nullable reference types in Facade and Network (#17123)](https://github.com/NethermindEth/nethermind/commit/664de97d3b791deb62dd501daf09f59fcc58e619) - 2026-12-21
+* [Commit] [refactor: remove redundant total difficulty lookups (#17121)](https://github.com/NethermindEth/nethermind/commit/07aa71b9c058ab4bc99ff1faa72af485163861e6) - 2026-12-21
+* [Commit] [refactor: drop byte[] overloads that duplicate span overloads (#17120)](https://github.com/NethermindEth/nethermind/commit/ddaf07f2e1e0111dfced4356ff350f4db666fd2a) - 2026-12-21
+* [Commit] [refactor(sync): enable nullable reference types (#17118)](https://github.com/NethermindEth/nethermind/commit/fefaecdb98baefef8024e3b66d8ce4c819e59fa4) - 2026-12-21
 ## Q3 2026
 
 

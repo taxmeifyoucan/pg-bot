@@ -153,6 +153,15 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: fix(test-consume,test-exceptions,test-client-clis,spec-tools,tests): label frame transactions with overwide integer fields so wirex skips them](https://github.com/ethereum/execution-specs/pull/4196#pullrequestreview-6374833285) - 2026-12-16
 * [Commit] [fix(test-consume,test-exceptions,test-client-clis,tests): label frame transactions with overwide integer fields so wirex skips them (#4196)](https://github.com/ethereum/execution-specs/commit/b7b0485cc853401645a61dc2331419fb201d7602) - 2026-12-16
 * [Review] [Review on: feat(spec-specs,test-forks,tests): lower EIP-8151's ecrecover base gas to 2800](https://github.com/ethereum/execution-specs/pull/4154#pullrequestreview-6395818351) - 2026-12-17
+* [Pull Request] [feat(spec-specs,test-forks,test-vm,tests): implement EIP-7851 code-controlled EOA delegation](https://github.com/ethereum/execution-specs/pull/4228) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks,test-vm,tests): EIP-7851 - SETSELFDELEGATE in initcode](https://github.com/ethereum/execution-specs/pull/4229) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,test-vm,tests): EIP-7851 - SETSELFDELEGATE in initcode](https://github.com/ethereum/execution-specs/pull/4229#pullrequestreview-6447174865) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,test-types,test-vm,tests): EIP-8141 - update claims and hashes to latest](https://github.com/ethereum/execution-specs/pull/4209#pullrequestreview-6444172192) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks,tests): implement EIP-8565 VOUCH instruction for ecrecover](https://github.com/ethereum/execution-specs/pull/4224) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,tests): implement EIP-8565 VOUCH instruction for ecrecover](https://github.com/ethereum/execution-specs/pull/4224#pullrequestreview-6442778574) - 2026-12-21
+* [Pull Request] [feat(spec-specs,tests): remove the transient storage vouch from EIP-8151 ecrecover](https://github.com/ethereum/execution-specs/pull/4223) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,tests): remove the transient storage vouch from EIP-8151 ecrecover](https://github.com/ethereum/execution-specs/pull/4223#pullrequestreview-6439209880) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks,tests): lower EIP-8151's ecrecover base gas to 2800](https://github.com/ethereum/execution-specs/pull/4154) - 2026-12-21
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/pull/12466) - 2026-10-09
 * [Commit] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/commit/fedcaf7ffbbcaa3e98326d3f9a3b2264e39e85f3) - 2026-10-09
@@ -216,6 +225,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Issue] [All Core Devs - Testing (ACDT) #103, November 16, 2026](https://github.com/ethereum/pm/issues/2299) - 2026-11-10
 * [Issue] [All Core Devs - Testing (ACDT) #105, November 30, 2026](https://github.com/ethereum/pm/issues/2320) - 2026-11-24
 * [Issue] [All Core Devs - Testing (ACDT) #107, December 14, 2026](https://github.com/ethereum/pm/issues/2342) - 2026-12-09
+* [Issue] [All Core Devs - Testing (ACDT) #109, Dec 28, 2026](https://github.com/ethereum/pm/issues/2354) - 2026-12-21
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Pull Request] [params: allow BPO forks to activate after Amsterdam](https://github.com/ethereum/go-ethereum/pull/35975) - 2026-10-19
 

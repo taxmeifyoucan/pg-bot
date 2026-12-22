@@ -35,6 +35,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Pull Request] [cmd, execution, node: add --override.bogota](https://github.com/erigontech/erigon/pull/27974) - 2026-12-17
+
+[Consensys/teku](https://github.com/Consensys/teku)
+* [Issue] [Support checkpoint sync on networks that start at PQ (orb-devnet-0)](https://github.com/Consensys-Incorporated/teku/issues/12058) - 2026-12-21
 ## Q3 2026
 
 

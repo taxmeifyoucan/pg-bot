@@ -213,6 +213,16 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Issue] [Metadata seq_number resets to 0 on restart and Prysm peers ban Teku](https://github.com/Consensys-Incorporated/teku/issues/12046) - 2026-12-19
 * [Review] [Review on: Persist metadata seq_number across restarts](https://github.com/Consensys-Incorporated/teku/pull/12048#pullrequestreview-6433356487) - 2026-12-21
 * [Commit] [Update 3rd party libraries (#12049)](https://github.com/Consensys-Incorporated/teku/commit/019ea0b16e5294335c1d36112e97505d96e83ef2) - 2026-12-20
+* [Pull Request] [Stop hashing deserializable type definitions twice per level](https://github.com/Consensys-Incorporated/teku/pull/12057) - 2026-12-21
+* [Pull Request] [Disable OpenAPI docs in REST API integration tests that don't check them](https://github.com/Consensys-Incorporated/teku/pull/12056) - 2026-12-21
+* [Pull Request] [Split DasCheckpointSyncAcceptanceTest so its two scenarios run on different CI shards](https://github.com/Consensys-Incorporated/teku/pull/12054) - 2026-12-21
+* [Pull Request] [Plan test shards alongside assemble](https://github.com/Consensys-Incorporated/teku/pull/12055) - 2026-12-21
+* [Pull Request] [Update jvm-libp2p to 1.4.2](https://github.com/Consensys-Incorporated/teku/pull/12053) - 2026-12-21
+* [Commit] [Stop hashing deserializable type definitions twice per level (#12057)](https://github.com/Consensys-Incorporated/teku/commit/07852a371e7363ba1d6b044f1b5a9f45d5775de8) - 2026-12-21
+* [Commit] [Disable OpenAPI docs in REST API integration tests that don't check them (#12056)](https://github.com/Consensys-Incorporated/teku/commit/5791e7fcc7d838108838e7333c52ef98d02d8535) - 2026-12-21
+* [Commit] [Split DasCheckpointSyncAcceptanceTest so its two scenarios run on different CI shards (#12054)](https://github.com/Consensys-Incorporated/teku/commit/5624b6000a801dad88606b6d8409667ee764dde6) - 2026-12-21
+* [Commit] [Update jvm-libp2p to 1.4.2 (#12053)](https://github.com/Consensys-Incorporated/teku/commit/d8d249b7932c26ca4ba9b9489d6d60c124a36eed) - 2026-12-21
+* [Commit] [Persist metadata seq_number across restarts (#12048)](https://github.com/Consensys-Incorporated/teku/commit/cedf2d93f8ce225e3fc4a8946a033ce4016ed82e) - 2026-12-21
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01
@@ -280,6 +290,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Reopen the gossip stream after the router drops it, with a backoff (#572)](https://github.com/libp2p/jvm-libp2p/commit/b60e987e9243f6b53bee90755a0c4b8df7cdc307) - 2026-12-17
 * [Pull Request] [Answer QUIC Initials carrying a foreign token with a Retry](https://github.com/libp2p/jvm-libp2p/pull/584) - 2026-12-19
 * [Commit] [Refuse outbound gossip streams Gossip didn't open itself (#583)](https://github.com/libp2p/jvm-libp2p/commit/228515b2a8902c0dd62e2958032b678b5540383b) - 2026-12-18
+* [Review] [Review on: Release 1.4.2](https://github.com/libp2p/jvm-libp2p/pull/585#pullrequestreview-6435722497) - 2026-12-21
+* [Commit] [Answer QUIC Initials carrying a foreign token with a Retry (#584)](https://github.com/libp2p/jvm-libp2p/commit/afcf8e3a273676dc8efca524452bf9c7dddd9b38) - 2026-12-21
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Teku incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2251) - 2026-10-04
 

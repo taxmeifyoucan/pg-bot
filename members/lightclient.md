@@ -74,6 +74,13 @@ Team: Geth
 * [Review] [Review on: Update EIP-8141: transaction hash without proofs](https://github.com/ethereum/EIPs/pull/12882#pullrequestreview-6426515712) - 2026-12-19
 * [Pull Request] [Update EIP-8141: restrict public propagation to self-paying senders](https://github.com/ethereum/EIPs/pull/12991) - 2026-12-19
 * [Review] [Review on: Update EIP-8141: price the default transaction like other types](https://github.com/ethereum/EIPs/pull/12919#pullrequestreview-6425383163) - 2026-12-19
+* [Review] [Review on: Update EIP-8141: drop the SELFDESTRUCT ban in frame transactions](https://github.com/ethereum/EIPs/pull/13001#pullrequestreview-6443260357) - 2026-12-21
+* [Review] [Review on: Update EIP-8141: Treat exceptional halts like reverts in rollback wording](https://github.com/ethereum/EIPs/pull/12776#pullrequestreview-6435352281) - 2026-12-21
+* [Review] [Review on: Update EIP-8141: use the defined APPROVE_NONE constant](https://github.com/ethereum/EIPs/pull/12821#pullrequestreview-6435405604) - 2026-12-21
+* [Review] [Review on: Update EIP-8141: allow approval scope on every mode but PROOF](https://github.com/ethereum/EIPs/pull/12839#pullrequestreview-6435417443) - 2026-12-21
+* [Review] [Review on: Update EIP-8141: Verify 40-byte leanSPHINCS messages without padding](https://github.com/ethereum/EIPs/pull/12932#pullrequestreview-6435365562) - 2026-12-21
+* [Review] [Review on: Update EIP-8141: halt APPROVE in a static context outside VERIFY frames](https://github.com/ethereum/EIPs/pull/12827#pullrequestreview-6435358942) - 2026-12-21
+* [Review] [Review on: Update EIP-8141: cap fee fields at 2**128](https://github.com/ethereum/EIPs/pull/12863#pullrequestreview-6435162368) - 2026-12-21
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 

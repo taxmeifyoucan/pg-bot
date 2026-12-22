@@ -23,6 +23,7 @@ Team: [ethereum/pm](https://github.com/ethereum/pm/pulls?q=is%3Apr+is%3Aclosed+p
 * [Issue] [EIP Editing Office Hour (EIP + ERC ) Meeting #121, December 1, 2026](https://github.com/ethereum/pm/issues/2325) - 2026-11-30
 * [Issue] [EIPIP Meeting #133, Dec 16, 2026](https://github.com/ethereum/pm/issues/2337) - 2026-12-07
 * [Issue] [EIP Editing Office Hour (EIP + ERC ) Meeting #122, December 15, 2026](https://github.com/ethereum/pm/issues/2350) - 2026-12-15
+* [Issue] [EIP Editing Office Hour (EIP + ERC ) Meeting #123, December 22, 2026](https://github.com/ethereum/pm/issues/2355) - 2026-12-22
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update CONTRIBUTING.md with new contributor guidelines](https://github.com/ethereum/EIPs/commit/cd7b26d2cf39d2eb071a26e1890e331f58767079) - 2026-10-20
 * [Pull Request] [Update EIP-1: Update EIP-1 with EIP Coordinator details](https://github.com/ethereum/EIPs/pull/12643) - 2026-11-10

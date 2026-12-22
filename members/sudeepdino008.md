@@ -36,6 +36,11 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Issue] [bsc: check system transactions against the expected Parlia calls](https://github.com/erigontech/erigon/issues/27608) - 2026-12-08
 * [Pull Request] [bsc: port the main perf PRs onto the cas20 stack](https://github.com/erigontech/erigon/pull/27917) - 2026-12-15
 * [Commit] [cl/cltypes: select gloas body schema fields with active fields (#28026)](https://github.com/erigontech/erigon/commit/803356cb0029f8ac519aa351a88b7a711caa68c3) - 2026-12-18
+* [Pull Request] [caplin: add per-name topic filter to gossip services](https://github.com/erigontech/erigon/pull/28038) - 2026-12-22
+* [Pull Request] [cl/cltypes: add common field schema across `ExecutionRequests` SSZ functions](https://github.com/erigontech/erigon/pull/28157) - 2026-12-21
+* [Review] [Review on: cl/cltypes: add common field schema across `ExecutionRequests` SSZ functions](https://github.com/erigontech/erigon/pull/28157#pullrequestreview-6438025625) - 2026-12-21
+* [Commit] [caplin: add per-name topic filter to gossip services (#28038)](https://github.com/erigontech/erigon/commit/8fb91538ef9dcae2b8d725af971f10534d8a6586) - 2026-12-22
+* [Commit] [cl/cltypes: add common field schema across `ExecutionRequests` SSZ functions (#28157)](https://github.com/erigontech/erigon/commit/9fa76996051a64d7d8f1e8f5967ea06baf29d350) - 2026-12-22
 ## Q3 2026
 
 

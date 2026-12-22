@@ -342,6 +342,9 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc/jsonrpc: check receipt cacheability once per block in getLogs (#28135)](https://github.com/erigontech/erigon/commit/47cadea91b748e09856ee21b849157422d583107) - 2026-12-20
 * [Commit] [ci: skip debug_getRawTransaction/test_06 in the mainnet RPC integration tests (#28127)](https://github.com/erigontech/erigon/commit/5e6a1bcce31c38d2fa066417c8abc4d822f02671) - 2026-12-20
 * [Commit] [rpc/jsonrpc: return invalid params for an empty eth_simulateV1 request (#27984)](https://github.com/erigontech/erigon/commit/21298974ba13c927e73d4d3446ec66c3465c7173) - 2026-12-20
+* [Pull Request] [rpc, node/cli, cmd/rpcdaemon: honor --gpo.blocks and --gpo.percentile](https://github.com/erigontech/erigon/pull/28194) - 2026-12-21
+* [Commit] [rpc, node/cli, cmd/rpcdaemon: honor --gpo.blocks and --gpo.percentile (#28194)](https://github.com/erigontech/erigon/commit/753d69f51c90fa6a20c96cfb219c8649d68b0713) - 2026-12-22
+* [Commit] [rpc/jsonrpc: make the block parameter of eth_simulateV1 optional (#28144)](https://github.com/erigontech/erigon/commit/e40a1efd1be0ea5744ca3744c0c0fe12c1f1add0) - 2026-12-22
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

@@ -89,6 +89,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aprestonvan
 * [Commit] [Update changelog for v7.4.0 (#18025)](https://github.com/OffchainLabs/prysm/commit/ed32c1809ee1c84d9c36aea75cfb79b5e2c593ec) - 2026-12-07
 * [Review] [Review on: updating blst](https://github.com/OffchainLabs/prysm/pull/18072#pullrequestreview-6356413412) - 2026-12-15
 * [Pull Request] [Update changelog for v7.4.1](https://github.com/OffchainLabs/prysm/pull/18060) - 2026-12-14
+* [Pull Request] [Align consensus spec tests with the spec config at v1.7.0](https://github.com/OffchainLabs/prysm/pull/18122) - 2026-12-21
+* [Review] [Review on: Align consensus spec tests with the spec config at v1.7.0](https://github.com/OffchainLabs/prysm/pull/18122#pullrequestreview-6449532020) - 2026-12-21
+* [Review] [Review on: Schedule the Gloas fork on mainnet](https://github.com/OffchainLabs/prysm/pull/18084#pullrequestreview-6449596083) - 2026-12-21
+* [Commit] [Align consensus spec tests with the spec config at v1.7.0 (#18122)](https://github.com/OffchainLabs/prysm/commit/5f8e22653d6e40850cab5296c7dd9a61248fbafc) - 2026-12-22
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: rm Kasey](https://github.com/protocolguild/documentation/pull/554#pullrequestreview-5461266019) - 2026-10-08
 ## Q3 2026

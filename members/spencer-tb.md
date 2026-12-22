@@ -169,6 +169,25 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: feat(tests): delegation to a precompile or verifier holding code](https://github.com/ethereum/execution-specs/pull/4194#pullrequestreview-6372590875) - 2026-12-16
 * [Pull Request] [feat(spec-specs,test-types,tests): EIP-8141 - variable-length claims and a 40-byte SHAKE256 signature hash](https://github.com/ethereum/execution-specs/pull/4209) - 2026-12-17
 * [Pull Request] [feat(test-benchmark): benchmark the frame transaction base cost](https://github.com/ethereum/execution-specs/pull/4207) - 2026-12-17
+* [Pull Request] [feat(spec-specs,test-forks,test-vm,tests): implement EIP-7851 code-controlled EOA delegation](https://github.com/ethereum/execution-specs/pull/4234) - 2026-12-21
+* [Review] [Review on: feat(tests): EIP-8141 - test EIP-7702 delegations to the default account](https://github.com/ethereum/execution-specs/pull/4232#pullrequestreview-6450543861) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks,tests): implement EIP-8565 VOUCH instruction for ecrecover](https://github.com/ethereum/execution-specs/pull/4233) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks,test-types,tests): implement EIP-8151 account code restricted ecrecover](https://github.com/ethereum/execution-specs/pull/4235) - 2026-12-21
+* [Pull Request] [feat(spec-specs,tests): EIP-8141 - the vouch operation of the default code](https://github.com/ethereum/execution-specs/pull/4231) - 2026-12-21
+* [Pull Request] [feat(spec-specs,tests): implement EIP-4758 SENDALL in Bogota](https://github.com/ethereum/execution-specs/pull/4237) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4236) - 2026-12-21
+* [Pull Request] [feat(spec-specs,tests): EIP-7851 - keyed accounts in the default code](https://github.com/ethereum/execution-specs/pull/4227) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks,tests): EIP-8141 - total gas cap, fee caps and approval halts](https://github.com/ethereum/execution-specs/pull/4225) - 2026-12-21
+* [Review] [Review on: feat(tests): EIP-8141 - test frame opcode operands beyond 64 bits](https://github.com/ethereum/execution-specs/pull/4220#pullrequestreview-6448244953) - 2026-12-21
+* [Review] [Review on: 🐞 fix(tests): EIP-7778 block header gas](https://github.com/ethereum/execution-specs/pull/4221#pullrequestreview-6448228015) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,test-types,tests): update EIP-8483 (hegota-devnet-1)](https://github.com/ethereum/execution-specs/pull/4183#pullrequestreview-6447574167) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,test-vm,tests): EIP-7851 - SETSELFDELEGATE in initcode](https://github.com/ethereum/execution-specs/pull/4229#pullrequestreview-6445853776) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 fixed BAL item allowance](https://github.com/ethereum/execution-specs/pull/4214#pullrequestreview-6447283237) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,test-types,test-vm,tests): EIP-8141 - update claims and hashes to latest](https://github.com/ethereum/execution-specs/pull/4209#pullrequestreview-6444396237) - 2026-12-21
+* [Review] [Review on: feat(spec-specs,test-forks,tests): implement EIP-8565 VOUCH instruction for ecrecover](https://github.com/ethereum/execution-specs/pull/4224#pullrequestreview-6445307852) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks): EIP-8141 - lower the frame transaction intrinsic cost to 9000](https://github.com/ethereum/execution-specs/pull/4226) - 2026-12-21
+* [Commit] [feat(spec-specs,test-forks,tests): EIP-8141 - total gas cap, fee caps and approval halts (#4225)](https://github.com/ethereum/execution-specs/commit/1730ac30bcb811a7ca765db096e8330e941ef708) - 2026-12-21
+* [Commit] [feat(spec-specs,test-forks,test-types,test-vm,tests): EIP-8141 - update claims and hashes to latest (#4209)](https://github.com/ethereum/execution-specs/commit/415d4399ff4cd36608561e0ad70875d07181d489) - 2026-12-21
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06
@@ -199,6 +218,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [Update EIP-8141: Take the signing hash with SHAKE256](https://github.com/ethereum/EIPs/pull/12954) - 2026-12-17
 * [Commit] [Update EIP-8141: Take the signing hash with SHAKE256](https://github.com/ethereum/EIPs/commit/c97a3d15c9bc08cfc01d02b2005c2e9b1f278895) - 2026-12-17
 * [Commit] [Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/commit/c15747283ca41de73e920cbf6bc04c9423d424b9) - 2026-12-17
+* [Pull Request] [Update EIP-8141: drop the SELFDESTRUCT ban in frame transactions](https://github.com/ethereum/EIPs/pull/13001) - 2026-12-21
+* [Commit] [Update EIP-8141: drop the SELFDESTRUCT ban in frame transactions (#13001)](https://github.com/ethereum/EIPs/commit/19ca3abf6cd6c1ded15cc53ac2dfc9f414987ab0) - 2026-12-21
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5462620440) - 2026-10-08
 

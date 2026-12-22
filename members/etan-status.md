@@ -83,6 +83,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Collect LC data backfill for finalized epochs](https://github.com/status-im/nimbus-eth2/pull/9553) - 2026-12-05
 * [Pull Request] [Avoid light client data copies](https://github.com/status-im/nimbus-eth2/pull/9581) - 2026-12-08
 * [Pull Request] [Construct the upgraded state in place in upgrade_to_next](https://github.com/status-im/nimbus-eth2/pull/9608) - 2026-12-11
+* [Pull Request] [Fix size of the header read from baked-in genesis states](https://github.com/status-im/nimbus-eth2/pull/9675) - 2026-12-21
+* [Pull Request] [Build deposit proofs in tests with `build_proof`](https://github.com/status-im/nimbus-eth2/pull/9672) - 2026-12-21
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -158,6 +160,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Build fork activation lists with staticFor (#5048)](https://github.com/status-im/nimbus-eth1/commit/13c105f635c640b6cc469eb0d2badc91c3e20ac7) - 2026-10-22
 * [Commit] [Fix comparison in verified proxy test backend (#5009)](https://github.com/status-im/nimbus-eth1/commit/5f29129e1f59e79b05babe128de5ee2778dd0299) - 2026-10-22
 
+* [Pull Request] [Fix size of the header read from baked-in genesis states](https://github.com/status-im/nimbus-eth1/pull/5382) - 2026-12-21
+* [Commit] [Fix size of the header read from baked-in genesis states (#5382)](https://github.com/status-im/nimbus-eth1/commit/9f01bc756b8d4d43dbf69ee291d77ad27f23e930) - 2026-12-22
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: engine: specify bit ordering for the 16-byte custody and cell bitarrays](https://github.com/ethereum/execution-apis/pull/856#pullrequestreview-6011766852) - 2026-11-22
 

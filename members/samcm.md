@@ -359,6 +359,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [discovery: advertise the discv5 UDP port in the local ENR](https://github.com/ethpandaops/xatu/pull/1183) - 2026-12-17
 * [Pull Request] [discovery: advertise the discv5 UDP port in the local ENR](https://github.com/ethpandaops/xatu/pull/1184) - 2026-12-17
 * [Pull Request] [Accept proposer duty keys of any length](https://github.com/ethpandaops/xatu/pull/1187) - 2026-12-19
+* [Pull Request] [Merge master into release/hegota-devnet-0](https://github.com/ethpandaops/xatu/pull/1189) - 2026-12-22
+* [Pull Request] [Merge master into release/orb-devnet-0](https://github.com/ethpandaops/xatu/pull/1188) - 2026-12-22
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -374,6 +376,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [xatu-sentry: drop dead group_vars/xatu.yaml sentry config (#209)](https://github.com/ethpandaops/template-devnets/commit/be5d6ef3462dfe1499158c5e3853c89b8e38a717) - 2026-11-26
 * [Pull Request] [encrypt ingress.sops.yaml to the devnet ingress key](https://github.com/ethpandaops/template-devnets/pull/210) - 2026-12-14
 * [Commit] [encrypt ingress.sops.yaml to the devnet ingress key (#210)](https://github.com/ethpandaops/template-devnets/commit/b03c19591b5b8b80fb8067ca1aea7cf16828108c) - 2026-12-14
+* [Pull Request] [ansible, sops: remove mattevans](https://github.com/ethpandaops/template-devnets/pull/212) - 2026-12-22
+* [Pull Request] [run.zsh: stop restarting dora after sync_mapping](https://github.com/ethpandaops/template-devnets/pull/211) - 2026-12-22
+* [Commit] [ansible, sops: remove mattevans (#212)](https://github.com/ethpandaops/template-devnets/commit/13752b72c43a9e3006b941cf8b8a64fd866f04b1) - 2026-12-22
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452308035) - 2026-10-08
 
@@ -696,6 +701,10 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(post-quantum): cut Bunker Mode down to the bunker question (#596)](https://github.com/ethpandaops/lab/commit/11311e8442b5edf62443794efe6f3884347deae3) - 2026-12-14
 * [Pull Request] [feat(post-quantum): split bunker outflows by first signing, and show what large moves explain](https://github.com/ethpandaops/lab/pull/612) - 2026-12-17
 * [Commit] [feat(post-quantum): split bunker outflows by first signing, and show what large moves explain (#612)](https://github.com/ethpandaops/lab/commit/1b26686b65fad4caa61cb9f8b248a6829034c713) - 2026-12-17
+* [Pull Request] [feat(pqai): rename the Post-quantum section to PQAI and PQ-Orbit to Orbit](https://github.com/ethpandaops/lab/pull/628) - 2026-12-21
+* [Pull Request] [feat(post-quantum): PQ-Orbit page](https://github.com/ethpandaops/lab/pull/627) - 2026-12-21
+* [Commit] [feat(pqai): rename the Post-quantum section to PQAI and PQ-Orbit to Orbit (#628)](https://github.com/ethpandaops/lab/commit/7859e9bc2ee2758d6d83edee3aaa2a2110dd5cb5) - 2026-12-21
+* [Commit] [feat(post-quantum): add PQ-Orbit page showing who holds the core that finalizes Ethereum (#627)](https://github.com/ethpandaops/lab/commit/ee7df84830fc8c85d2463ff4d074eabd71cd9d56) - 2026-12-21
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 
