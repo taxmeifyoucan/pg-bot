@@ -266,6 +266,12 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [refactor: remove redundant total difficulty lookups (#17121)](https://github.com/NethermindEth/nethermind/commit/07aa71b9c058ab4bc99ff1faa72af485163861e6) - 2026-12-21
 * [Commit] [refactor: drop byte[] overloads that duplicate span overloads (#17120)](https://github.com/NethermindEth/nethermind/commit/ddaf07f2e1e0111dfced4356ff350f4db666fd2a) - 2026-12-21
 * [Commit] [refactor(sync): enable nullable reference types (#17118)](https://github.com/NethermindEth/nethermind/commit/fefaecdb98baefef8024e3b66d8ce4c819e59fa4) - 2026-12-21
+* [Pull Request] [refactor: enable nullable reference types by default](https://github.com/NethermindEth/nethermind/pull/17165) - 2026-12-23
+* [Review] [Review on: refactor(sync): run fast sync from a single runner](https://github.com/NethermindEth/nethermind/pull/17007#pullrequestreview-6455886073) - 2026-12-22
+* [Review] [Review on: fix(evm): run empty code for EIP-7702 delegation to a precompile](https://github.com/NethermindEth/nethermind/pull/17145#pullrequestreview-6455653954) - 2026-12-22
+* [Commit] [refactor(aura): enable nullable reference types in Consensus.AuRa (#17139)](https://github.com/NethermindEth/nethermind/commit/efcdcb221284966349601042c4450c0dbd06fe03) - 2026-12-22
+* [Commit] [refactor(beacon): handle each gossip topic through IGossipMessageHandler (#17106)](https://github.com/NethermindEth/nethermind/commit/b6b74b2fdca0631ab6f4d7028c843ec32596ee25) - 2026-12-22
+* [Commit] [refactor(rpc): enable nullable reference types in JsonRpc (#17140)](https://github.com/NethermindEth/nethermind/commit/2ac0a2d4755c862b2e28acfcf7d5dc5df06b2bbf) - 2026-12-22
 ## Q3 2026
 
 

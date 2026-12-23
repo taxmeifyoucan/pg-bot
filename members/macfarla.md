@@ -502,6 +502,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ama
 * [Review] [Review on: Give each async transaction listener its own queue, with opt-in ordering groups](https://github.com/besu-eth/besu/pull/12311#pullrequestreview-6437479262) - 2026-12-21
 * [Pull Request] [Apply validator votes proposed after an IBFT 2.0 to QBFT migration](https://github.com/besu-eth/besu/pull/12368) - 2026-12-21
 * [Commit] [changelog for 26.12.1 release on main (#12378)](https://github.com/besu-eth/besu/commit/ac9dc51a6727eb874a368c404f1ea5e330fcde21) - 2026-12-22
+* [Pull Request] [Fix flaky PeerDiscoveryAgentV4Test.neighborsPacketLimited](https://github.com/besu-eth/besu/pull/12386) - 2026-12-22
+* [Review] [Review on: Evict parked ECDSA transactions for EIP-7851 (0xef0101) senders on block import](https://github.com/besu-eth/besu/pull/12359#pullrequestreview-6469540145) - 2026-12-22
+* [Pull Request] [Remove snapsync-synchronizer-pre-checkpoint-headers-only-enabled](https://github.com/besu-eth/besu/pull/12380) - 2026-12-22
+* [Commit] [Fix flaky PeerDiscoveryAgentV4Test.neighborsPacketLimited (#12386)](https://github.com/besu-eth/besu/commit/7c0b30589ebefb88d68cac2e5cb55a3bb1d20ca4) - 2026-12-23
+* [Commit] [Remove snapsync-synchronizer-pre-checkpoint-headers-only-enabled (#12380)](https://github.com/besu-eth/besu/commit/ac5f92d3070fe854711a293fcb87f37c744eb8a4) - 2026-12-22
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Bump net.ltgt.errorprone plugin to 4.4.0](https://github.com/Consensys-Incorporated/tuweni/pull/74) - 2026-10-01
 * [Review] [Review on: Update Gradle to v8.14.5](https://github.com/Consensys-Incorporated/tuweni/pull/70#pullrequestreview-5375357315) - 2026-10-01

@@ -52,6 +52,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [rm FOCIL remnants (#5360)](https://github.com/status-im/nimbus-eth1/commit/6f3b33a934eea5a0df00d3e961a82d0760395c89) - 2026-12-19
 * [Pull Request] [stop testing Nim version-2-4](https://github.com/status-im/nimbus-eth1/pull/5378) - 2026-12-21
 * [Commit] [stop testing Nim version-2-4 (#5378)](https://github.com/status-im/nimbus-eth1/commit/09a289381474d019969788f20f16448b7ba7a595) - 2026-12-21
+* [Pull Request] [Revert "stop testing Nim version-2-4"](https://github.com/status-im/nimbus-eth1/pull/5387) - 2026-12-22
+* [Commit] [Revert "stop testing Nim version-2-4" (#5387)](https://github.com/status-im/nimbus-eth1/commit/02335c0720499932ac6e9d68cdcffde2a8ad4331) - 2026-12-23
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -219,6 +221,11 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [stop testing Nim version-2-4](https://github.com/status-im/nimbus-eth2/pull/9671) - 2026-12-21
 * [Pull Request] [re-enable execuction block number of the beacon head block metric post-Gloas](https://github.com/status-im/nimbus-eth2/pull/9668) - 2026-12-21
 * [Review] [Review on: Fix copy and directory helpers for paths containing spaces](https://github.com/status-im/nimbus-eth2/pull/9430#pullrequestreview-6435390805) - 2026-12-21
+* [Pull Request] [work around Nim quasi-regression in cross-compilation with C++ files](https://github.com/status-im/nimbus-eth2/pull/9682) - 2026-12-23
+* [Pull Request] [Revert "stop testing Nim version-2-4"](https://github.com/status-im/nimbus-eth2/pull/9679) - 2026-12-22
+* [Pull Request] [don't pack disallowed slashings in Gloas/Heze](https://github.com/status-im/nimbus-eth2/pull/9681) - 2026-12-22
+* [Pull Request] [use v1.7.1 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9680) - 2026-12-22
+* [Pull Request] [avoid unnecessary epochRef lookups for proposers and PTCs](https://github.com/status-im/nimbus-eth2/pull/9678) - 2026-12-22
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

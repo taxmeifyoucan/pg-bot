@@ -75,6 +75,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [Capture trie node history on persist and write it (unified archive 3/6)](https://github.com/besu-eth/besu/pull/12363) - 2026-12-21
 * [Pull Request] [Serve past account and storage values from value history (unified archive 2/6)](https://github.com/besu-eth/besu/pull/12362) - 2026-12-21
 * [Pull Request] [Add archive value history writer (unified archive 1/6)](https://github.com/besu-eth/besu/pull/12361) - 2026-12-21
+* [Review] [Review on: Backward sync: header steps](https://github.com/besu-eth/besu/pull/12030#pullrequestreview-6471325496) - 2026-12-23
+* [Pull Request] [Don't save a trie log when rolling the world state](https://github.com/besu-eth/besu/pull/12381) - 2026-12-22
 ## Q3 2026
 
 

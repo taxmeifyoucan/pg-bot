@@ -1943,6 +1943,48 @@ Team: Erigon
 * [Commit] [tests: shrink test fixtures that dominate CI RAM (#28163)](https://github.com/erigontech/erigon/commit/d6c737e830ba7144304f3278a803b632c9fff2ac) - 2026-12-21
 * [Commit] [go.mod: move to golang-set/v3, bump klauspost/compress and xsync (#28146)](https://github.com/erigontech/erigon/commit/6932ede222e3e64d83e98d772cfd4d0d7d42e5dc) - 2026-12-21
 * [Commit] [go.mod, Makefile: bump golang.org/x, grpc, mcp-go, protoc and other deps (#28145)](https://github.com/erigontech/erigon/commit/8e504bce906d38be35cd6024ee7fb62f3198e622) - 2026-12-21
+* [Review] [Review on: types: faster newPayload decode of a large BAL and large transactions](https://github.com/erigontech/erigon/pull/28167#pullrequestreview-6473106472) - 2026-12-23
+* [Pull Request] [common/concurrent, db: read tx open and close write no shared counter](https://github.com/erigontech/erigon/pull/28202) - 2026-12-22
+* [Review] [Review on: common/concurrent, db: read tx open and close write no shared counter](https://github.com/erigontech/erigon/pull/28202#pullrequestreview-6454651359) - 2026-12-22
+* [Pull Request] [rpc: reuse the Engine API request body buffer](https://github.com/erigontech/erigon/pull/28208) - 2026-12-22
+* [Review] [Review on: rpc: reuse the Engine API request body buffer](https://github.com/erigontech/erigon/pull/28208#pullrequestreview-6471522443) - 2026-12-23
+* [Review] [Review on: node/components/sentry: respect an empty --discovery.dns](https://github.com/erigontech/erigon/pull/28176#pullrequestreview-6454664996) - 2026-12-22
+* [Review] [Review on: diagnostics/metrics: correctly decode escaped metric label values](https://github.com/erigontech/erigon/pull/27779#pullrequestreview-6473109075) - 2026-12-23
+* [Review] [Review on: cl: size the payload timeliness committee by fork](https://github.com/erigontech/erigon/pull/28220#pullrequestreview-6473046309) - 2026-12-23
+* [Review] [Review on: cl/utils/bls, cl/phase1/network/services: aggregate gossip aggregate keys with batched addition and pass them decompressed](https://github.com/erigontech/erigon/pull/28256#pullrequestreview-6472772020) - 2026-12-23
+* [Review] [Review on: build(deps): bump postcss-selector-parser from 7.1.6 to 7.2.1 in /docs/site](https://github.com/erigontech/erigon/pull/28268#pullrequestreview-6473052370) - 2026-12-23
+* [Review] [Review on: cl: handle CRLF in XMSS tests and set PQ epochs before RPC startup](https://github.com/erigontech/erigon/pull/28221#pullrequestreview-6473045885) - 2026-12-23
+* [Review] [Review on: cl: reject disabled sync requests before head and committee checks](https://github.com/erigontech/erigon/pull/28233#pullrequestreview-6473020705) - 2026-12-23
+* [Review] [Review on: p2p/discover: space lookups from their actual start](https://github.com/erigontech/erigon/pull/28224#pullrequestreview-6473033018) - 2026-12-23
+* [Review] [Review on: cl: validate slot rows and reset block bodies across forks](https://github.com/erigontech/erigon/pull/28230#pullrequestreview-6473031121) - 2026-12-23
+* [Review] [Review on: db/state: limit heap copies of standalone filters by start step](https://github.com/erigontech/erigon/pull/28232#pullrequestreview-6473021618) - 2026-12-23
+* [Review] [Review on: cmd/caplin: wake fork choice at consensus deadlines](https://github.com/erigontech/erigon/pull/28225#pullrequestreview-6473016948) - 2026-12-23
+* [Review] [Review on: db/datastruct/fusefilter: store binary filters directly in the shard table](https://github.com/erigontech/erigon/pull/28231#pullrequestreview-6472997200) - 2026-12-23
+* [Review] [Review on: execution/protocol: return the next block's blob base fee from eth_blobBaseFee and eth_feeHistory](https://github.com/erigontech/erigon/pull/27930#pullrequestreview-6472593293) - 2026-12-23
+* [Review] [Review on: .github/workflows: show the CPU and the max RSS of the clients in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/28261#pullrequestreview-6472474496) - 2026-12-23
+* [Review] [Review on: cl/spectest: fail mainnet runs with no passing spec cases](https://github.com/erigontech/erigon/pull/28243#pullrequestreview-6472925962) - 2026-12-23
+* [Review] [Review on: cl/phase1/network/services: stop idle signature queue wakeups](https://github.com/erigontech/erigon/pull/28250#pullrequestreview-6472924219) - 2026-12-23
+* [Pull Request] [[r3.8] p2p/discover: backport #28040](https://github.com/erigontech/erigon/pull/28158) - 2026-12-23
+* [Review] [Review on: cl/persistence: fetch the execution body once per beacon block read](https://github.com/erigontech/erigon/pull/28251#pullrequestreview-6472848436) - 2026-12-23
+* [Review] [Review on: cl/beacon/handler: read one state per validator request](https://github.com/erigontech/erigon/pull/28252#pullrequestreview-6472837400) - 2026-12-23
+* [Review] [Review on: cl/aggregation: check the aggregation bits after an infinite signature recovers](https://github.com/erigontech/erigon/pull/28267#pullrequestreview-6472832917) - 2026-12-23
+* [Review] [Review on: build(deps): bump es-toolkit from 1.47.0 to 1.54.0 in /docs/site](https://github.com/erigontech/erigon/pull/28262#pullrequestreview-6472489284) - 2026-12-23
+* [Review] [Review on: cl/phase1/core/state: validate list lengths when loading a state](https://github.com/erigontech/erigon/pull/28219#pullrequestreview-6472807869) - 2026-12-23
+* [Review] [Review on: cl, execution/stagedsync: address review notes on #27840, #27873 and #27797](https://github.com/erigontech/erigon/pull/28239#pullrequestreview-6472806255) - 2026-12-23
+* [Review] [Review on: cl/phase1/network/gossip: keep the old fork digest topics for two epochs after a fork](https://github.com/erigontech/erigon/pull/28248#pullrequestreview-6472803985) - 2026-12-23
+* [Review] [Review on: cl, cmd/caplin: use only custom checkpoint URLs for the HTTP fallback](https://github.com/erigontech/erigon/pull/28237#pullrequestreview-6472796634) - 2026-12-23
+* [Review] [Review on: cl/beacon/handler, cl/phase1/execution_client: report an optimistic head and an offline EL](https://github.com/erigontech/erigon/pull/28240#pullrequestreview-6472790173) - 2026-12-23
+* [Review] [Review on: cl/beacon/handler: publish a block and its column sidecars on the digest of the block slot](https://github.com/erigontech/erigon/pull/28235#pullrequestreview-6472786300) - 2026-12-23
+* [Review] [Review on: cl/phase1/network, cl/phase1/stages: run Gloas envelope recovery outside the chain-tip stage](https://github.com/erigontech/erigon/pull/28242#pullrequestreview-6472783645) - 2026-12-23
+* [Review] [Review on: cl/phase1/network/services: accept valid sync contributions without a local proposer](https://github.com/erigontech/erigon/pull/28234#pullrequestreview-6472774241) - 2026-12-23
+* [Review] [Review on: cl/phase1/core/state: error on an empty proposer index list](https://github.com/erigontech/erigon/pull/27471#pullrequestreview-6472616702) - 2026-12-23
+* [Issue] [ci: Windows test binaries crash in the Go runtime: "exception dispatched below goroutine stack bottom"](https://github.com/erigontech/erigon/issues/28266) - 2026-12-23
+* [Commit] [db/kv: lock-contention solving in BeginRo+Rollback  (#28150)](https://github.com/erigontech/erigon/commit/4cc489af016fcd15090053165a8b1a1ef7015ee4) - 2026-12-22
+* [Commit] [common/crypto/kzg: verify point evaluation with fixed G2 points (#27725)](https://github.com/erigontech/erigon/commit/c230a33a451d526c0aa38398a853fda93050a4d1) - 2026-12-22
+* [Commit] [execution/vm: precompiles append their output to external buf (#27739)](https://github.com/erigontech/erigon/commit/51e28f5e7d80143a82628f4ddf9a3065f56bef4a) - 2026-12-22
+* [Commit] [execution/cache: newPayload reads do not fill the state cache (#28151)](https://github.com/erigontech/erigon/commit/35a5ae50dfcd5007d2ad8d28d603d63fa6ec8d13) - 2026-12-22
+* [Commit] [txnprovider/shutter, txnprovider/txpool: fill the node sender cache from decrypted shutter txs (#28198)](https://github.com/erigontech/erigon/commit/58b6e207a362bb91fe382451008ec2dc57a53cff) - 2026-12-22
+* [Commit] [db/state: pool the children of an AggregatorRoTx (#28200)](https://github.com/erigontech/erigon/commit/1acf14225cb0acc02892e389dc182ad29a2c072b) - 2026-12-22
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

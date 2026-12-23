@@ -34,6 +34,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Pull Request] [Update EIP-8483: hegota-devnet-2 contract and spec fixes](https://github.com/ethereum/EIPs/pull/12998) - 2026-12-21
 * [Review] [Review on: Update EIP-8483: hegota-devnet-2 contract and spec fixes](https://github.com/ethereum/EIPs/pull/12998#pullrequestreview-6433719565) - 2026-12-21
 * [Review] [Review on: Update EIP-8483: hegota-devnet-2 contract and spec fixes](https://github.com/ethereum/EIPs/pull/12998#pullrequestreview-6440590367) - 2026-12-21
+* [Review] [Review on: Update EIP-8483: hegota-devnet-2 updates](https://github.com/ethereum/EIPs/pull/12998#pullrequestreview-6465143372) - 2026-12-22
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03
@@ -76,6 +77,8 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4084#pullrequestreview-6283289941) - 2026-12-10
 * [Pull Request] [feat(spec-specs,test-forks,test-types,tests): update EIP-8483 to constant fee and any-leaf proofs](https://github.com/ethereum/execution-specs/pull/4183) - 2026-12-13
 * [Review] [Review on: feat(spec-specs,test-forks,test-types,tests): update EIP-8483 (hegota-devnet-1)](https://github.com/ethereum/execution-specs/pull/4183#pullrequestreview-6400407430) - 2026-12-17
+* [Pull Request] [feat(spec-specs,test-forks,test-types,test-execute,tests): update EIP-8483 (hegota-devnet-2)](https://github.com/ethereum/execution-specs/pull/4256) - 2026-12-22
+* [Review] [Review on: feat(spec-specs,test-forks,test-types,test-execute,tests): update EIP-8483 (hegota-devnet-2)](https://github.com/ethereum/execution-specs/pull/4256#pullrequestreview-6466230895) - 2026-12-22
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add GET /payloads/{payloadId}/witness to REST + SSZ proposal](https://github.com/ethereum/execution-apis/pull/917) - 2026-10-05
 

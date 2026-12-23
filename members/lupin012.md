@@ -345,6 +345,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [rpc, node/cli, cmd/rpcdaemon: honor --gpo.blocks and --gpo.percentile](https://github.com/erigontech/erigon/pull/28194) - 2026-12-21
 * [Commit] [rpc, node/cli, cmd/rpcdaemon: honor --gpo.blocks and --gpo.percentile (#28194)](https://github.com/erigontech/erigon/commit/753d69f51c90fa6a20c96cfb219c8649d68b0713) - 2026-12-22
 * [Commit] [rpc/jsonrpc: make the block parameter of eth_simulateV1 optional (#28144)](https://github.com/erigontech/erigon/commit/e40a1efd1be0ea5744ca3744c0c0fe12c1f1add0) - 2026-12-22
+* [Pull Request] [.github/workflows: show the CPU and the max RSS of the clients in RPC Performance Tests Latest](https://github.com/erigontech/erigon/pull/28261) - 2026-12-22
+* [Commit] [.github/workflows: show the CPU and the max RSS of the clients in RPC Performance Tests Latest (#28261)](https://github.com/erigontech/erigon/commit/28d48c14218697ab12eaa1e1c769dd32979de3b6) - 2026-12-23
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -466,6 +468,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc_perf: take the timestamp of receipts without logs from their head (#680)](https://github.com/erigontech/rpc-tests/commit/ae2cb706ec47fc6d11e241f1170f9e2efc397218) - 2026-12-15
 * [Pull Request] [integration: add debug_traceBlock tests](https://github.com/erigontech/rpc-tests/pull/681) - 2026-12-20
 * [Commit] [integration: add debug_traceBlock tests (#681)](https://github.com/erigontech/rpc-tests/commit/028a9bd0a4112ee4fc90a86337a975ee45d4140f) - 2026-12-20
+* [Pull Request] [rpc_perf: report the anonymous, file and shared memory parts of the node RSS](https://github.com/erigontech/rpc-tests/pull/682) - 2026-12-22
 ## Q3 2026
 
 

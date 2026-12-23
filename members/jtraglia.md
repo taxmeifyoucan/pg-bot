@@ -231,6 +231,22 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Add parent payload tests for PQ request checks (#6028)](https://github.com/ethereum/consensus-specs/commit/950b0b5c33cda567ca63bdd9e5b8bbe58b1f1d62) - 2026-12-21
 * [Commit] [Add tests for PQ requests that depend on the same payload (#6027)](https://github.com/ethereum/consensus-specs/commit/9ca1ccddefac5b647deb587d01239b72a7d07dc3) - 2026-12-21
 * [Commit] [Simplify `compute_subnet_for_attestation` docstring (#6041)](https://github.com/ethereum/consensus-specs/commit/530d1ea03062b93bc72906299c0590e51c791fa3) - 2026-12-21
+* [Pull Request] [Bump version to v1.7.2](https://github.com/ethereum/consensus-specs/pull/6064) - 2026-12-23
+* [Pull Request] [Add Izar sanity, random and networking tests](https://github.com/ethereum/consensus-specs/pull/6062) - 2026-12-23
+* [Pull Request] [Add Izar fork, transition and fork choice tests](https://github.com/ethereum/consensus-specs/pull/6061) - 2026-12-23
+* [Pull Request] [Add Izar block and epoch processing tests](https://github.com/ethereum/consensus-specs/pull/6060) - 2026-12-23
+* [Pull Request] [Add Izar to the test framework](https://github.com/ethereum/consensus-specs/pull/6059) - 2026-12-23
+* [Review] [Review on: Revise the Izar fork transition](https://github.com/ethereum/consensus-specs/pull/6050#pullrequestreview-6464189496) - 2026-12-22
+* [Review] [Review on: Check attester slashings first in beacon block gossip](https://github.com/ethereum/consensus-specs/pull/6057#pullrequestreview-6468971118) - 2026-12-22
+* [Pull Request] [Remove EIP-8205 preregistrations](https://github.com/ethereum/consensus-specs/pull/6056) - 2026-12-22
+* [Commit] [Bump version to v1.7.2 (#6064)](https://github.com/ethereum/consensus-specs/commit/4ea152e4b6a4a4d1d3e5bcfc51796f38a10497b4) - 2026-12-23
+* [Commit] [Add Izar sanity, random and networking tests (#6062)](https://github.com/ethereum/consensus-specs/commit/81829c9afa9b267344d6e3f5edbf6e988b6ade16) - 2026-12-23
+* [Commit] [Add Izar fork, transition and fork choice tests (#6061)](https://github.com/ethereum/consensus-specs/commit/d08f8c8cf3f789a8bdb89febf0ba6edcd2029d97) - 2026-12-23
+* [Commit] [Add Izar block and epoch processing tests (#6060)](https://github.com/ethereum/consensus-specs/commit/13f34a19b8f3232bd9c75d4188db4a0cf840d8f5) - 2026-12-23
+* [Commit] [Add Izar to the test framework (#6059)](https://github.com/ethereum/consensus-specs/commit/e14e69086265a14e8a036a7da72d62fbaa3ec342) - 2026-12-23
+* [Commit] [Remove EIP-8205 preregistrations (#6056)](https://github.com/ethereum/consensus-specs/commit/5a6e0025e51f3d95d10ac6e4b65771af54437213) - 2026-12-22
+* [Commit] [Add EIP-8558 to Izar (#6044)](https://github.com/ethereum/consensus-specs/commit/506893535ecb17afed0ba9b19b25d37b5c39b064) - 2026-12-22
+* [Commit] [Add EIP-8560 to Gloas (#6043)](https://github.com/ethereum/consensus-specs/commit/80ea799efa9c20682cf47c36df3104cee65d1ef3) - 2026-12-22
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -257,6 +273,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Update EIP-8483: 80-byte PQ data and consolidations without PQ material](https://github.com/ethereum/EIPs/pull/12927#pullrequestreview-6337943873) - 2026-12-14
 * [Pull Request] [Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/pull/12943) - 2026-12-16
 * [Commit] [Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/commit/7dcb5d6f9035d9b0316f1c62680096a52b712fac) - 2026-12-16
+* [Pull Request] [Update EIP-8530: align with the Izar specification](https://github.com/ethereum/EIPs/pull/13019) - 2026-12-22
 ## Q3 2026
 
 

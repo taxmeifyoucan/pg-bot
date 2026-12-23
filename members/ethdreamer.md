@@ -34,6 +34,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Issue] [Investigate whether the early envelope reprocess queue is reachable](https://github.com/sigp/lighthouse/issues/10614) - 2026-11-18
 
 * [Pull Request] [Eip 8560 Attester Slashing Limit](https://github.com/sigp/lighthouse/pull/10851) - 2026-12-17
+* [Issue] [Prefer SSZ when forwarding signed beacon blocks to external builders](https://github.com/sigp/lighthouse/issues/10899) - 2026-12-22
+* [Issue] [Prioritize a high-bandwidth peer before fanning out locally proposed beacon blocks](https://github.com/sigp/lighthouse/issues/10898) - 2026-12-22
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 * [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02

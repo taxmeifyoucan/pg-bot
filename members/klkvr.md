@@ -51,6 +51,7 @@ Team: [Reth](https://github.com/paradigmxyz/reth/pulls?q=is%3Apr+author%3Aklkvr)
 * [Review] [Review on: feat: drain RPC on shutdown before stopping node tasks](https://github.com/paradigmxyz/reth/pull/29252#pullrequestreview-6392600381) - 2026-12-17
 * [Commit] [feat: drain RPC on shutdown before stopping node tasks (#29252)](https://github.com/paradigmxyz/reth/commit/68bff693a84f95b57159ba9f8a4e4e108e5f1aae) - 2026-12-18
 
+* [Review] [Review on: fix(txpool): drop unused sender ids](https://github.com/paradigmxyz/reth/pull/29347#pullrequestreview-6461250387) - 2026-12-22
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [remove Arsenii Kulikov](https://github.com/protocolguild/documentation/pull/593) - 2026-12-18
 ## Q3 2026

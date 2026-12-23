@@ -50,6 +50,9 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Commit] [perf(zkevm): native state and storage tries and the handler cache on ZisK (#16772)](https://github.com/NethermindEth/nethermind/commit/6b805bb189e678411c02b713026099da153281f6) - 2026-12-17
 * [Pull Request] [perf(zkevm): resolve tagged dispatch entries in their own handlers; inline the slot hash and dictionary lookup](https://github.com/NethermindEth/nethermind/pull/17085) - 2026-12-18
 * [Commit] [build(zkevm): update the ZisK runtime to 1.4.0-alpha.163 (#17048)](https://github.com/NethermindEth/nethermind/commit/71e19cdd05ff7c8e7be6e901d719bb5d9c3ca652) - 2026-12-18
+* [Pull Request] [build(zkevm): move the ZisK guest to ZisK 1.5.0-alpha](https://github.com/NethermindEth/nethermind/pull/17163) - 2026-12-23
+* [Pull Request] [build(zkevm): move the Airbender guest to libairbender 1.0.12 and bflat image 26073a5c](https://github.com/NethermindEth/nethermind/pull/17161) - 2026-12-22
+* [Commit] [build(zkevm): move the Airbender guest to libairbender 1.0.12 and bflat image 26073a5c (#17161)](https://github.com/NethermindEth/nethermind/commit/ed9aded163e9b94d8f0b587fa02dd9229c9f84a5) - 2026-12-23
 [nethermindeth/dotnet-riscv](https://github.com/nethermindeth/dotnet-riscv)
 * [Pull Request] [Various patches](https://github.com/NethermindEth/dotnet-riscv/pull/15) - 2026-10-01
 
@@ -198,6 +201,9 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Pull Request] [variant: Take both targets from the dotnet-riscv release 11.0.102-upstream-perf.r444](https://github.com/NethermindEth/bflat-riscv64/pull/88) - 2026-12-04
 * [Commit] [Merge pull request #88 from NethermindEth/variant/runtime-r444](https://github.com/NethermindEth/bflat-riscv64/commit/144e9282c2c08c98b2897b6a0ce1c5bf26d3bcaf) - 2026-12-04
 * [Commit] [variant: Take both targets from the dotnet-riscv release 11.0.102-upstream-perf.r444](https://github.com/NethermindEth/bflat-riscv64/commit/ad8bdd9e33827ae00d12449b568b9524c250beb7) - 2026-12-04
+* [Pull Request] [patch_elf: pack the unwind tables of an ELF32 image into the ROM (--pack-eh)](https://github.com/NethermindEth/bflat-riscv64/pull/89) - 2026-12-22
+* [Commit] [Merge pull request #89 from NethermindEth/feat/pack-eh](https://github.com/NethermindEth/bflat-riscv64/commit/26073a5c3a7f360a505e042743dc42d107d95509) - 2026-12-22
+* [Commit] [patch_elf: pack the unwind tables of an ELF32 image into the ROM (--pack-eh)](https://github.com/NethermindEth/bflat-riscv64/commit/f3ba242b69909a8d90aac26412560441d7109bd3) - 2026-12-22
 ## Q3 2026
 
 

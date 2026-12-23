@@ -649,6 +649,15 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: fix(beaconchain): reject a non-numeric slot in the headers query](https://github.com/NethermindEth/nethermind/pull/17098#pullrequestreview-6439808386) - 2026-12-21
 * [Review] [Review on: EIP-8141: keep sponsored frame transactions out of the mempool](https://github.com/NethermindEth/nethermind/pull/17122#pullrequestreview-6439225814) - 2026-12-21
 * [Review] [Review on: feat: add EIP-8483's BAL_SYSTEM_ITEMS to the block access list item limit](https://github.com/NethermindEth/nethermind/pull/17107#pullrequestreview-6439891131) - 2026-12-21
+* [Review] [Review on: perf(flat): storage trie buckets rebuilt from flat, on by default for new DBs](https://github.com/NethermindEth/nethermind/pull/17082#pullrequestreview-6459515236) - 2026-12-22
+* [Review] [Review on: fix(merge): count SSZ-REST engine requests atomically](https://github.com/NethermindEth/nethermind/pull/17143#pullrequestreview-6459745563) - 2026-12-22
+* [Review] [Review on: feat(specs): schedule Mainnet Amsterdam fork](https://github.com/NethermindEth/nethermind/pull/17128#pullrequestreview-6459844166) - 2026-12-22
+* [Review] [Review on: perf(engine): parallelize block access list imports from 16 KiB](https://github.com/NethermindEth/nethermind/pull/17152#pullrequestreview-6467833955) - 2026-12-22
+* [Review] [Review on: fix(db): refuse to start on a block-tree DB that RocksDB auto-repair cut](https://github.com/NethermindEth/nethermind/pull/17144#pullrequestreview-6458713588) - 2026-12-22
+* [Review] [Review on: refactor(sync): run fast sync from a single runner](https://github.com/NethermindEth/nethermind/pull/17007#pullrequestreview-6458970424) - 2026-12-22
+* [Review] [Review on: feat(tracing): report EIP-8037 state gas fields in callTracer and struct logs](https://github.com/NethermindEth/nethermind/pull/16743#pullrequestreview-6464856392) - 2026-12-22
+* [Review] [Review on: fix(evm): run empty code for EIP-7702 delegation to a precompile](https://github.com/NethermindEth/nethermind/pull/17145#pullrequestreview-6458730268) - 2026-12-22
+* [Review] [Review on: fix(eip8141): reject frame txs with max_fee or max_priority_fee_per_gas at or above 2^128](https://github.com/NethermindEth/nethermind/pull/17141#pullrequestreview-6461542814) - 2026-12-22
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

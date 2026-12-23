@@ -112,6 +112,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Review] [Review on: Disable OpenAPI docs in REST API integration tests that don't check them](https://github.com/Consensys-Incorporated/teku/pull/12056#pullrequestreview-6438360337) - 2026-12-21
 * [Review] [Review on: Update jvm-libp2p to 1.4.2](https://github.com/Consensys-Incorporated/teku/pull/12053#pullrequestreview-6436863332) - 2026-12-21
 * [Commit] [Lower the builder bid timeout to 500 ms in Gloas (#11977)](https://github.com/Consensys-Incorporated/teku/commit/4f6c2d434c7e6cac6cec92d6852f8eda69762338) - 2026-12-21
+* [Review] [Review on: Remove FOCIL (EIP-7805) from Heze](https://github.com/Consensys-Incorporated/teku/pull/12059#pullrequestreview-6458665650) - 2026-12-22
+* [Review] [Review on: Disable attester slashings from Gloas (EIP-8560)](https://github.com/Consensys-Incorporated/teku/pull/12044#pullrequestreview-6462431529) - 2026-12-22
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

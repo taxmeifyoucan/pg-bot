@@ -906,6 +906,35 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: recheck highest execution payload bid after signature verification (#11271)](https://github.com/ChainSafe/lodestar/commit/5fed845935cd1f9a18457fd0bc2cfed30619809e) - 2026-12-21
 * [Commit] [fix: record fork choice notReorgedReason metric for late heads (#11299)](https://github.com/ChainSafe/lodestar/commit/97533936db31485d704d179c2b82ae5a1210b183) - 2026-12-21
 * [Commit] [test: cap ops per input in nested opaque proof fuzz harness (#11287)](https://github.com/ChainSafe/lodestar/commit/60c3f65040f2e2be8dae4375ab908cd0b3653249) - 2026-12-21
+* [Pull Request] [fix: skip the pre-upgrade shuffling of the Izar upgrade epoch](https://github.com/ChainSafe/lodestar/pull/11347) - 2026-12-22
+* [Review] [Review on: fix: skip the pre-upgrade shuffling of the Izar upgrade epoch](https://github.com/ChainSafe/lodestar/pull/11347#pullrequestreview-6466325157) - 2026-12-22
+* [Review] [Review on: fix: serve validator duties while stalled after the node has been synced](https://github.com/ChainSafe/lodestar/pull/11327#pullrequestreview-6458066277) - 2026-12-22
+* [Pull Request] [chore: update consensus specs to v1.7.1](https://github.com/ChainSafe/lodestar/pull/11333) - 2026-12-22
+* [Review] [Review on: chore: update consensus specs to v1.7.1](https://github.com/ChainSafe/lodestar/pull/11333#pullrequestreview-6464034287) - 2026-12-22
+* [Pull Request] [fix: request the payload of the current slot by root only from the payload deadline](https://github.com/ChainSafe/lodestar/pull/11355) - 2026-12-23
+* [Review] [Review on: feat: ban builders that do not deliver their payload](https://github.com/ChainSafe/lodestar/pull/11276#pullrequestreview-6465542186) - 2026-12-22
+* [Pull Request] [fix: only track local proposals of pre-Izar blocks](https://github.com/ChainSafe/lodestar/pull/11348) - 2026-12-22
+* [Pull Request] [fix: do not scale the flag deltas of slashed orbit validators](https://github.com/ChainSafe/lodestar/pull/11352) - 2026-12-22
+* [Pull Request] [fix: compute Izar attestation rewards as the epoch transition does](https://github.com/ChainSafe/lodestar/pull/11351) - 2026-12-22
+* [Pull Request] [fix: resolve validator keys of the state API against the queried state](https://github.com/ChainSafe/lodestar/pull/11350) - 2026-12-22
+* [Pull Request] [fix: match builder duties to the Izar upgrade epoch dependent root](https://github.com/ChainSafe/lodestar/pull/11346) - 2026-12-22
+* [Review] [Review on: fix: match builder duties to the Izar upgrade epoch dependent root](https://github.com/ChainSafe/lodestar/pull/11346#pullrequestreview-6466253292) - 2026-12-22
+* [Pull Request] [fix: keep Izar upgrade epoch duties in sync with the last block before it](https://github.com/ChainSafe/lodestar/pull/11345) - 2026-12-22
+* [Review] [Review on: fix: keep Izar upgrade epoch duties in sync with the last block before it](https://github.com/ChainSafe/lodestar/pull/11345#pullrequestreview-6466213252) - 2026-12-22
+* [Pull Request] [test: run the Izar spec vectors in the native spec runner](https://github.com/ChainSafe/lodestar/pull/11349) - 2026-12-22
+* [Review] [Review on: fix: define score params for every gossip type](https://github.com/ChainSafe/lodestar/pull/11102#pullrequestreview-6463594796) - 2026-12-22
+* [Pull Request] [feat: stratify Izar committees by core rank](https://github.com/ChainSafe/lodestar/pull/11344) - 2026-12-22
+* [Pull Request] [perf: check attester slashings first in gossip block validation](https://github.com/ChainSafe/lodestar/pull/11343) - 2026-12-22
+* [Review] [Review on: perf: check attester slashings first in gossip block validation](https://github.com/ChainSafe/lodestar/pull/11343#pullrequestreview-6464411602) - 2026-12-22
+* [Pull Request] [fix: find validators by their XMSS public key in the attestation rewards filter](https://github.com/ChainSafe/lodestar/pull/11342) - 2026-12-22
+* [Review] [Review on: fix(release): ship the root license with Lodestar packages and binaries](https://github.com/ChainSafe/lodestar/pull/11298#pullrequestreview-6463682332) - 2026-12-22
+* [Review] [Review on: fix: report duplicate data column publishes as already published](https://github.com/ChainSafe/lodestar/pull/11265#pullrequestreview-6463642269) - 2026-12-22
+* [Pull Request] [fix: check pre-Izar sync committee messages against the pre-Izar state by their slot](https://github.com/ChainSafe/lodestar/pull/11337) - 2026-12-22
+* [Pull Request] [fix: keep the pre-Izar head state until the clock reaches the fork](https://github.com/ChainSafe/lodestar/pull/11336) - 2026-12-22
+* [Review] [Review on: fix: keep the pre-Izar head state until the clock reaches the fork](https://github.com/ChainSafe/lodestar/pull/11336#pullrequestreview-6460315814) - 2026-12-22
+* [Pull Request] [perf: hash lazy struct containers in the parallel root pre-pass](https://github.com/ChainSafe/lodestar/pull/11335) - 2026-12-22
+* [Pull Request] [fix: read Izar validator records from state bytes and skip upgrade epoch preferences](https://github.com/ChainSafe/lodestar/pull/11334) - 2026-12-22
+* [Commit] [docs: update beacon-APIs badge and fix reqresp spec references (#11268)](https://github.com/ChainSafe/lodestar/commit/751874c0a3875c4655452ce4c0a67355b52c07f4) - 2026-12-22
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -978,6 +1007,10 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Generate collapsed diffs of modified items for Izar](https://github.com/ethereum/consensus-specs/pull/6036#pullrequestreview-6405682645) - 2026-12-18
 * [Review] [Review on: Preserve PQ registrations upon exiting](https://github.com/ethereum/consensus-specs/pull/6037#pullrequestreview-6425433952) - 2026-12-19
 * [Review] [Review on: Add EIP-8560 to Gloas](https://github.com/ethereum/consensus-specs/pull/6043#pullrequestreview-6448302235) - 2026-12-21
+* [Pull Request] [Check attester slashings first in beacon block gossip](https://github.com/ethereum/consensus-specs/pull/6057) - 2026-12-22
+* [Pull Request] [Update release notes template for release-drafter v8](https://github.com/ethereum/consensus-specs/pull/6051) - 2026-12-22
+* [Commit] [Check attester slashings first in beacon block gossip (#6057)](https://github.com/ethereum/consensus-specs/commit/3b8777d2118f4561abc1c7d7796690e078ee843a) - 2026-12-22
+* [Commit] [Update release notes template for release-drafter v8 (#6051)](https://github.com/ethereum/consensus-specs/commit/3231cd0c2cd4837b377fd6dace9368c3fdcc4968) - 2026-12-22
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
@@ -996,6 +1029,11 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Update EIP-8560: Disable attester slashings until Izar](https://github.com/ethereum/EIPs/pull/12982) - 2026-12-18
 * [Commit] [Update EIP-8560: Reword description](https://github.com/ethereum/EIPs/commit/a70daaeae4ecb77d68a3643e2c8d1f2dc39a23e7) - 2026-12-18
 * [Commit] [Update EIP-8560: Disable attester slashings until Izar](https://github.com/ethereum/EIPs/commit/a9f199317725160219937b31337a8c4e28cbef62) - 2026-12-18
+* [Pull Request] [Update EIP-8560: Move to Last Call](https://github.com/ethereum/EIPs/pull/13006) - 2026-12-22
+* [Pull Request] [Update EIP-8560: Move to Standards Track Core](https://github.com/ethereum/EIPs/pull/13010) - 2026-12-22
+* [Pull Request] [Update EIP-8560: List the block rules like the other rules](https://github.com/ethereum/EIPs/pull/13008) - 2026-12-22
+* [Commit] [Update EIP-8560: Move to Standards Track Core](https://github.com/ethereum/EIPs/commit/6b55002e22016ff9519217efee695bba00a3a3c4) - 2026-12-22
+* [Commit] [Update EIP-8560: List the block rules like the other rules](https://github.com/ethereum/EIPs/commit/232765e9ee230946ee33560dbfa42b7c21f6770a) - 2026-12-22
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Review] [Review on: core: better caching for jumpdest analysis](https://github.com/ethereum/go-ethereum/pull/35881#pullrequestreview-5418545030) - 2026-10-05
 

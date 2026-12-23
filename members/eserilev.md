@@ -118,6 +118,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Fix stale PTC cache lookups during Gloas fork epoch gossip verification](https://github.com/sigp/lighthouse/pull/10876#pullrequestreview-6446291399) - 2026-12-21
 * [Review] [Review on: EIP-8560: temporarily disable attester slashings](https://github.com/sigp/lighthouse/pull/10851#pullrequestreview-6448683159) - 2026-12-21
 * [Pull Request] [Lower the builder bid timeout default to 500 ms](https://github.com/sigp/lighthouse/pull/10888) - 2026-12-21
+* [Review] [Review on: Add an endpoint for attestation weight per block](https://github.com/sigp/lighthouse/pull/10517#pullrequestreview-6467283563) - 2026-12-22
+* [Pull Request] [Reject Fulu data columns at Gloas slots over gossip](https://github.com/sigp/lighthouse/pull/10894) - 2026-12-22
+* [Review] [Review on: Don't block block notifications on next-epoch proposer duties](https://github.com/sigp/lighthouse/pull/9952#pullrequestreview-6467004700) - 2026-12-22
+* [Issue] [Clear the envelope seen mark when gossip envelope import fails](https://github.com/sigp/lighthouse/issues/10897) - 2026-12-22
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

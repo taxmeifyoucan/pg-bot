@@ -194,12 +194,23 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [EIP-4758: Replace SELFDESTRUCT with SENDALL in Bogota](https://github.com/besu-eth/besu/pull/12371) - 2026-12-21
 * [Pull Request] [Fix flaky AddressStorageSlotKeyHashingTest by choosing a well-conditioned solver lane](https://github.com/besu-eth/besu/pull/12372) - 2026-12-21
 * [Issue] [2026-12-22 Contributor Call](https://github.com/besu-eth/besu/issues/12370) - 2026-12-21
+* [Pull Request] [Clear the empty accounts a system call touches](https://github.com/besu-eth/besu/pull/12387) - 2026-12-23
+* [Review] [Review on: EIP-8151: Test ecRecover called with a fixed 3,000 gas](https://github.com/besu-eth/besu/pull/12377#pullrequestreview-6465966364) - 2026-12-22
+* [Pull Request] [EIP-8141: Update the frame transaction signing payload and transaction hash](https://github.com/besu-eth/besu/pull/12382) - 2026-12-22
+* [Review] [Review on: EIP-8141: Halt APPROVE in a static context outside a VERIFY frame](https://github.com/besu-eth/besu/pull/12374#pullrequestreview-6466301070) - 2026-12-22
+* [Review] [Review on: EIP-8141: include blob fees in frame transaction effective gas price](https://github.com/besu-eth/besu/pull/12330#pullrequestreview-6466551891) - 2026-12-22
+* [Review] [Review on: EIP-8141: Disconnect on a false proof claim and bound proof verification per peer](https://github.com/besu-eth/besu/pull/12288#pullrequestreview-6459675963) - 2026-12-22
+* [Review] [Review on: EIP-8141: Bound frame transaction fees below 2^128](https://github.com/besu-eth/besu/pull/12375#pullrequestreview-6466484667) - 2026-12-22
+* [Pull Request] [EIP-8141: Match the hegota-devnet-1 frame base cost and gas limit error](https://github.com/besu-eth/besu/pull/12383) - 2026-12-22
+* [Pull Request] [Limit contract code size at Spurious Dragon](https://github.com/besu-eth/besu/pull/12385) - 2026-12-22
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 
 * [Commit] [feat(client-clis): add besu frames exception mappings (#3682)](https://github.com/ethereum/execution-specs/commit/9500a5bedfaffc50017a22e0ecab02571b318297) - 2026-11-24
 * [Pull Request] [fix(test-client-clis): map besu EIP-8141 proof frame rejections](https://github.com/ethereum/execution-specs/pull/4162) - 2026-12-10
 * [Commit] [fix(test-client-clis): map besu EIP-8141 proof frame rejections (#4162)](https://github.com/ethereum/execution-specs/commit/a6571521577f4c14deb6d04be0c4977dd1ec9197) - 2026-12-10
+* [Pull Request] [fix(test-client-clis): map besu frame fee bound rejections](https://github.com/ethereum/execution-specs/pull/4253) - 2026-12-22
+* [Commit] [fix(test-client-clis): map besu frame fee bound rejections (#4253)](https://github.com/ethereum/execution-specs/commit/468aed2e7e5d04ee23afc8df9e6c814f1027651c) - 2026-12-22
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [Encrypt The Mempool #12, November 11, 2026](https://github.com/ethereum/pm/issues/2300) - 2026-11-10
 

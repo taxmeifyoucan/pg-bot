@@ -80,6 +80,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Apawa
 * [Review] [Review on: Handle duplicate payload import](https://github.com/sigp/lighthouse/pull/10697#pullrequestreview-6417349952) - 2026-12-18
 * [Review] [Review on: Fix stale PTC cache lookups during Gloas fork epoch gossip verification](https://github.com/sigp/lighthouse/pull/10876#pullrequestreview-6450832388) - 2026-12-22
 * [Review] [Review on: Lower the builder bid timeout default to 500 ms](https://github.com/sigp/lighthouse/pull/10888#pullrequestreview-6446484084) - 2026-12-21
+* [Review] [Review on: Add an endpoint for attestation weight per block](https://github.com/sigp/lighthouse/pull/10517#pullrequestreview-6472066882) - 2026-12-23
+* [Review] [Review on: Reject Gloas envelopes for invalidated payloads](https://github.com/sigp/lighthouse/pull/10194#pullrequestreview-6472103692) - 2026-12-23
+* [Review] [Review on: EIP-8560: temporarily disable attester slashings](https://github.com/sigp/lighthouse/pull/10851#pullrequestreview-6471787015) - 2026-12-23
+* [Review] [Review on: Reject Fulu data columns at Gloas slots over gossip](https://github.com/sigp/lighthouse/pull/10894#pullrequestreview-6465752094) - 2026-12-22
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5424113559) - 2026-10-06
 

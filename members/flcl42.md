@@ -180,6 +180,16 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: feat(processing): add commit-time trie counters to the slow-block log](https://github.com/NethermindEth/nethermind/pull/16828#pullrequestreview-6365093147) - 2026-12-16
 * [Commit] [fix(eip8141): correct PROOF execution, gas estimates and pending transaction restore (#17028)](https://github.com/NethermindEth/nethermind/commit/88f53a68c6a6825662a5fa9f60091d501d221d80) - 2026-12-17
 * [Review] [Review on: fix(rpc): apply trace_call state overrides after block system calls](https://github.com/NethermindEth/nethermind/pull/16937#pullrequestreview-6408625743) - 2026-12-18
+* [Review] [Review on: fix(evm): record the delegated precompile as an account read in the block access list](https://github.com/NethermindEth/nethermind/pull/17154#pullrequestreview-6473126093) - 2026-12-23
+* [Review] [Review on: feat(beaconchain): perform sync committee duties with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16308#pullrequestreview-6472598849) - 2026-12-23
+* [Review] [Review on: perf(flat): storage trie buckets rebuilt from flat, on by default for new DBs](https://github.com/NethermindEth/nethermind/pull/17082#pullrequestreview-6472593022) - 2026-12-23
+* [Review] [Review on: EIP-8141: keep sponsored frame transactions out of the mempool](https://github.com/NethermindEth/nethermind/pull/17122#pullrequestreview-6461717378) - 2026-12-22
+* [Review] [Review on: fix(merge): count SSZ-REST engine requests atomically](https://github.com/NethermindEth/nethermind/pull/17143#pullrequestreview-6458334423) - 2026-12-22
+* [Review] [Review on: feat(specs): schedule Mainnet Amsterdam fork](https://github.com/NethermindEth/nethermind/pull/17128#pullrequestreview-6461078829) - 2026-12-22
+* [Pull Request] [Add the post-quantum signature libraries](https://github.com/NethermindEth/nethermind/pull/17159) - 2026-12-22
+* [Review] [Review on: Add the post-quantum signature libraries](https://github.com/NethermindEth/nethermind/pull/17159#pullrequestreview-6470034623) - 2026-12-22
+* [Review] [Review on: feat(eez): split Rollup0 sequencer and composers over compose.v1](https://github.com/NethermindEth/nethermind/pull/17081#pullrequestreview-6469532418) - 2026-12-22
+* [Review] [Review on: fix(rpc-tests): prevent overwriting previously generated test files](https://github.com/NethermindEth/nethermind/pull/16768#pullrequestreview-6467825497) - 2026-12-22
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

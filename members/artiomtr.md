@@ -170,6 +170,9 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Preserve databases across runtime restarts](https://github.com/grandinetech/grandine/commit/b93de668cdac9dc54cdb2169b4f8cb9b11f51beb) - 2026-12-21
 * [Commit] [Deprecate forced checkpoint sync](https://github.com/grandinetech/grandine/commit/da61afb56fafc82b3eca52d929b373f3ba0c5eac) - 2026-12-21
 * [Commit] [Store payload-less finalized blocks as zstd](https://github.com/grandinetech/grandine/commit/be383142698bd69f782c03dc61ebf35970015eab) - 2026-12-21
+* [Commit] [Configure parallel ERA downloads](https://github.com/grandinetech/grandine/commit/bb4cec473afb2767c574b649ba780921a43bc5aa) - 2026-12-22
+* [Commit] [Report reclaimable database space](https://github.com/grandinetech/grandine/commit/d8ed0953bb7b572ae38c2f74457f427f9b208aca) - 2026-12-22
+* [Commit] [Add database compaction command](https://github.com/grandinetech/grandine/commit/6b4ed1ae686534188600e5251df51cbd2f926d00) - 2026-12-22
 ## Q3 2026
 
 

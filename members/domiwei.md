@@ -680,6 +680,25 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/beacon/handler: broadcast valid slashings that are not stored in the pool](https://github.com/erigontech/erigon/pull/28105#pullrequestreview-6431956628) - 2026-12-20
 * [Commit] [go.mod: fix pubsub race that drops subscriptions sent on a new inbound stream (#28173)](https://github.com/erigontech/erigon/commit/87e083d33a7ebdf5c6dfdbb7131aed5c5ceafda7) - 2026-12-21
 * [Commit] [cl/persistence/state, cl/beacon/handler: read the epoch data of the first Fulu epoch (#27987)](https://github.com/erigontech/erigon/commit/cfd502c301c46d9452d05b491c5be9311284c1b7) - 2026-12-21
+* [Pull Request] [execmodule: keep execution rejections after the forkchoice caller times out](https://github.com/erigontech/erigon/pull/28269) - 2026-12-23
+* [Pull Request] [cl/utils/bls, cl/phase1/network/services: aggregate gossip aggregate keys with batched addition and pass them decompressed](https://github.com/erigontech/erigon/pull/28256) - 2026-12-22
+* [Review] [Review on: [r3.9] cl, cmd, docs: reject attester slashings from Gloas until Izar (EIP-8560)](https://github.com/erigontech/erigon/pull/28171#pullrequestreview-6472949630) - 2026-12-23
+* [Pull Request] [cl/aggregation: check the aggregation bits after an infinite signature recovers](https://github.com/erigontech/erigon/pull/28267) - 2026-12-23
+* [Pull Request] [cl/phase1/core/state: validate list lengths when loading a state](https://github.com/erigontech/erigon/pull/28219) - 2026-12-22
+* [Pull Request] [cl, execution/stagedsync: address review notes on #27840, #27873 and #27797](https://github.com/erigontech/erigon/pull/28239) - 2026-12-22
+* [Pull Request] [cl/phase1/network/gossip: keep the old fork digest topics for two epochs after a fork](https://github.com/erigontech/erigon/pull/28248) - 2026-12-22
+* [Pull Request] [cl, cmd/caplin: use only custom checkpoint URLs for the HTTP fallback](https://github.com/erigontech/erigon/pull/28237) - 2026-12-22
+* [Pull Request] [cl/beacon/handler, cl/phase1/execution_client: report an optimistic head and an offline EL](https://github.com/erigontech/erigon/pull/28240) - 2026-12-22
+* [Review] [Review on: cl/beacon/handler, cl/phase1/execution_client: report an optimistic head and an offline EL](https://github.com/erigontech/erigon/pull/28240#pullrequestreview-6462620852) - 2026-12-22
+* [Pull Request] [cl/beacon/handler: publish a block and its column sidecars on the digest of the block slot](https://github.com/erigontech/erigon/pull/28235) - 2026-12-22
+* [Review] [Review on: cl/beacon/handler: publish a block and its column sidecars on the digest of the block slot](https://github.com/erigontech/erigon/pull/28235#pullrequestreview-6462621938) - 2026-12-22
+* [Pull Request] [cl/phase1/network, cl/phase1/stages: run Gloas envelope recovery outside the chain-tip stage](https://github.com/erigontech/erigon/pull/28242) - 2026-12-22
+* [Pull Request] [cl/phase1/network/services: accept valid sync contributions without a local proposer](https://github.com/erigontech/erigon/pull/28234) - 2026-12-22
+* [Review] [Review on: [r3.8] cl/utils/bls, cl/aggregation, cl/beacon/handler, cl/validator: skip aggregates whose signature is the point at infinity](https://github.com/erigontech/erigon/pull/28060#pullrequestreview-6472732594) - 2026-12-23
+* [Pull Request] [[r3.9] go.mod: fix pubsub race that drops subscriptions sent on a new inbound stream](https://github.com/erigontech/erigon/pull/28264) - 2026-12-23
+* [Issue] [execmodule: execution rejection is lost after the forkchoiceUpdated caller times out](https://github.com/erigontech/erigon/issues/28254) - 2026-12-22
+* [Commit] [cl/utils/bls, cl/phase1/network/services: aggregate gossip aggregate keys with batched addition and pass them decompressed (#28256)](https://github.com/erigontech/erigon/commit/6976ccf5cc6877adff88d3d9fb873ea7e1fbf686) - 2026-12-23
+* [Commit] [cl/phase1/network/services: keep a validated deferred Gloas sidecar when its write fails (#28209)](https://github.com/erigontech/erigon/commit/b221fc47aec2aff1c076f694024351f0cd0a97a4) - 2026-12-22
 ## Q3 2026
 
 

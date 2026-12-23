@@ -17,6 +17,7 @@ Team: Consensus R&D (EF)
 * [Pull Request] [PQ orbit: maxeb increase and mass consolidations](https://github.com/ethereum/consensus-specs/pull/6013) - 2026-12-16
 * [Review] [Review on: Fix sweep thresholds before upgrade consolidations](https://github.com/ethereum/consensus-specs/pull/6016#pullrequestreview-6388100356) - 2026-12-17
 * [Review] [Review on: Ignore upgrade consolidations from unactivated sources](https://github.com/ethereum/consensus-specs/pull/6017#pullrequestreview-6386856571) - 2026-12-17
+* [Review] [Review on: Revise the Izar fork transition](https://github.com/ethereum/consensus-specs/pull/6050#pullrequestreview-6458255696) - 2026-12-22
 ## Q2 2026
 
 

@@ -204,6 +204,11 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Afa
 * [Review] [Review on: Merge hegota-devnet-0 into hegota-devnet-1](https://github.com/besu-eth/besu/pull/12360#pullrequestreview-6442103953) - 2026-12-21
 * [Commit] [Skip plugin registration for --print-paths-and-exit (#11387)](https://github.com/besu-eth/besu/commit/5a77842c6369f43dd81a43e21804b685f8463128) - 2026-12-21
 * [Commit] [Give each async transaction listener its own queue, with opt-in ordering groups (#12311)](https://github.com/besu-eth/besu/commit/75d8e43206ffaf82415db13e75ae92fd5398d5dd) - 2026-12-21
+* [Review] [Review on: Evict parked ECDSA transactions for EIP-7851 (0xef0101) senders on block import](https://github.com/besu-eth/besu/pull/12359#pullrequestreview-6466656782) - 2026-12-22
+* [Review] [Review on: EIP-8141: Bound frame transaction fees below 2^128](https://github.com/besu-eth/besu/pull/12375#pullrequestreview-6466294945) - 2026-12-22
+* [Review] [Review on: EIP-8141: Match the hegota-devnet-1 frame base cost and gas limit error](https://github.com/besu-eth/besu/pull/12383#pullrequestreview-6466177787) - 2026-12-22
+* [Review] [Review on: Move the plugin lifecycle changelog entries to Unreleased and complet…](https://github.com/besu-eth/besu/pull/12384#pullrequestreview-6465145015) - 2026-12-22
+* [Review] [Review on: Limit contract code size at Spurious Dragon](https://github.com/besu-eth/besu/pull/12385#pullrequestreview-6464229327) - 2026-12-22
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: changelog and version bump post release 2.1.0](https://github.com/besu-eth/besu-native/pull/326#pullrequestreview-5571547768) - 2026-10-19
 

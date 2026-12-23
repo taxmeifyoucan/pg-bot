@@ -267,6 +267,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: verify Izar builder bid signatures with XMSS in block processing](https://github.com/ChainSafe/lodestar/pull/11323#pullrequestreview-6451780885) - 2026-12-22
 * [Review] [Review on: refactor(network): type index lists by row and link field](https://github.com/ChainSafe/lodestar/pull/11303#pullrequestreview-6438937418) - 2026-12-21
 * [Review] [Review on: fix: resolve dependent roots after starting from an unfinalized state](https://github.com/ChainSafe/lodestar/pull/11196#pullrequestreview-6437863508) - 2026-12-21
+* [Review] [Review on: fix: skip the pre-upgrade shuffling of the Izar upgrade epoch](https://github.com/ChainSafe/lodestar/pull/11347#pullrequestreview-6472725194) - 2026-12-23
+* [Pull Request] [fix: serve validator duties while stalled after the node has been synced](https://github.com/ChainSafe/lodestar/pull/11327) - 2026-12-22
+* [Review] [Review on: chore: update consensus specs to v1.7.1](https://github.com/ChainSafe/lodestar/pull/11333#pullrequestreview-6472039349) - 2026-12-23
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

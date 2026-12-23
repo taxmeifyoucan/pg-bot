@@ -113,6 +113,8 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Commit] [EEST benchmark slow tests report (#5344)](https://github.com/status-im/nimbus-eth1/commit/77b43442347afdeb76b45e859497023a3e1c9575) - 2026-12-17
 * [Pull Request] [Avoid bytecode copies and allocations](https://github.com/status-im/nimbus-eth1/pull/5377) - 2026-12-21
 * [Commit] [Avoid bytecode copies and allocations (#5377)](https://github.com/status-im/nimbus-eth1/commit/0362c2b75cf4522fb5fb0ae1d007cecd3035fc1b) - 2026-12-21
+* [Pull Request] [Use default jemalloc dirty decay and muzzy decay settings](https://github.com/status-im/nimbus-eth1/pull/5386) - 2026-12-22
+* [Commit] [Use default jemalloc dirty decay and muzzy decay settings (#5386)](https://github.com/status-im/nimbus-eth1/commit/2c340d267433a68661c955af646ecb6130e516d7) - 2026-12-22
 ## Q3 2026
 
 

@@ -93,6 +93,7 @@ Team: Erigon
 * [Commit] [qa-tests: fallback to default reference directories in workflows (#27273)](https://github.com/erigontech/erigon/commit/b3b0c667f3bc172f69ea7bc5cf4391f9c53581ff) - 2026-12-04
 * [Pull Request] [qa-tests: run RPC remote and performance tests on a mirrored datadir](https://github.com/erigontech/erigon/pull/27695) - 2026-12-10
 * [Commit] [qa-tests: run RPC remote and performance tests on a mirrored datadir (#27695)](https://github.com/erigontech/erigon/commit/08ad757aece7e29c3dae9fcbee4deb77c7916df0) - 2026-12-11
+* [Commit] [qa-tests: rpc integration test (latest) fast failure (#27270)](https://github.com/erigontech/erigon/commit/ac36889f396317689670f184dea9e6d7c7b1c981) - 2026-12-22
 ## Q3 2026
 
 

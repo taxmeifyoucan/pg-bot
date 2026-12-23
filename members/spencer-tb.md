@@ -188,6 +188,18 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [feat(spec-specs,test-forks): EIP-8141 - lower the frame transaction intrinsic cost to 9000](https://github.com/ethereum/execution-specs/pull/4226) - 2026-12-21
 * [Commit] [feat(spec-specs,test-forks,tests): EIP-8141 - total gas cap, fee caps and approval halts (#4225)](https://github.com/ethereum/execution-specs/commit/1730ac30bcb811a7ca765db096e8330e941ef708) - 2026-12-21
 * [Commit] [feat(spec-specs,test-forks,test-types,test-vm,tests): EIP-8141 - update claims and hashes to latest (#4209)](https://github.com/ethereum/execution-specs/commit/415d4399ff4cd36608561e0ad70875d07181d489) - 2026-12-21
+* [Pull Request] [feat(spec-specs,test-forks,test-types,tests): EIP-8141 - keep default code keys in the Keystore and answer calls](https://github.com/ethereum/execution-specs/pull/4252) - 2026-12-22
+* [Pull Request] [feat(spec-specs,test-forks,tests): EIP-8483 - update the registration contracts](https://github.com/ethereum/execution-specs/pull/4250) - 2026-12-22
+* [Pull Request] [feat(test-execute): cover Bogota system contracts in eth_config](https://github.com/ethereum/execution-specs/pull/4255) - 2026-12-22
+* [Pull Request] [fix(test-client-clis): map geth frame fee bound rejections](https://github.com/ethereum/execution-specs/pull/4254) - 2026-12-22
+* [Pull Request] [feat(spec-specs,test-forks,tests): implement EIP-8563 KECCAKF1600 opcode](https://github.com/ethereum/execution-specs/pull/4251) - 2026-12-22
+* [Pull Request] [feat(spec-specs,test-types,tests): EIP-8141 - meter frame state gas with the EIP-8037 reservoir](https://github.com/ethereum/execution-specs/pull/4249) - 2026-12-22
+* [Pull Request] [fix(ci): sweep pull requests into the default branch in the outside contributor gate](https://github.com/ethereum/execution-specs/pull/4248) - 2026-12-22
+* [Pull Request] [docs(spec-specs,test-client-clis): EIP-8141 - fix the fork docstring and two mapper comments](https://github.com/ethereum/execution-specs/pull/4243) - 2026-12-22
+* [Pull Request] [fix(test-client-clis): map frame and PQ registration rejection messages](https://github.com/ethereum/execution-specs/pull/4242) - 2026-12-22
+* [Issue] [Test Release Tracker: `hegota-devnet@v2.0.0`](https://github.com/ethereum/execution-specs/issues/4245) - 2026-12-22
+* [Commit] [docs(spec-specs,test-client-clis): EIP-8141 - fix the fork docstring and two mapper comments (#4243)](https://github.com/ethereum/execution-specs/commit/19214180889dcd0ad63661d6bd258d7c93e5fcd3) - 2026-12-22
+* [Commit] [fix(test-client-clis): map frame and PQ registration rejection messages (#4242)](https://github.com/ethereum/execution-specs/commit/6fa21e8ee1e71885ca919c2824e463af3f9a69c7) - 2026-12-22
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06
@@ -220,6 +232,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [Update EIP-8141: ban SELFDESTRUCT in frame transactions](https://github.com/ethereum/EIPs/commit/c15747283ca41de73e920cbf6bc04c9423d424b9) - 2026-12-17
 * [Pull Request] [Update EIP-8141: drop the SELFDESTRUCT ban in frame transactions](https://github.com/ethereum/EIPs/pull/13001) - 2026-12-21
 * [Commit] [Update EIP-8141: drop the SELFDESTRUCT ban in frame transactions (#13001)](https://github.com/ethereum/EIPs/commit/19ca3abf6cd6c1ded15cc53ac2dfc9f414987ab0) - 2026-12-21
+* [Pull Request] [Update EIP-8081: list the Hegotá system contracts](https://github.com/ethereum/EIPs/pull/13012) - 2026-12-22
+* [Review] [Review on: Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/pull/12823#pullrequestreview-6460700298) - 2026-12-22
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5462620440) - 2026-10-08
 

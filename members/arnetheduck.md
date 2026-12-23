@@ -67,6 +67,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [eth: RlpBuf bump](https://github.com/status-im/nimbus-eth1/pull/5375) - 2026-12-21
 * [Commit] [eth: RlpBuf bump (#5375)](https://github.com/status-im/nimbus-eth1/commit/5d74d210344e204e9997e965ad5b1f9cdf4a4e9f) - 2026-12-21
 * [Commit] [eth: HashKey -> NodeKey (#5366)](https://github.com/status-im/nimbus-eth1/commit/102bfcd826c008968af4144c4c616af806d7287c) - 2026-12-21
+* [Pull Request] [web3: bump for tx converter / rlpbuf](https://github.com/status-im/nimbus-eth1/pull/5391) - 2026-12-22
+* [Commit] [web3: bump for tx converter / rlpbuf (#5391)](https://github.com/status-im/nimbus-eth1/commit/572118651ba2b1a89ae9ad2611d8e5017b793ec4) - 2026-12-23
+* [Commit] [eth: migrate rlp writing to RlpBuf (#5379)](https://github.com/status-im/nimbus-eth1/commit/82b5749aaebbaee280352dcbd6c665887e0f8e1a) - 2026-12-22
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [fix regular payloads not being sent](https://github.com/status-im/nimbus-eth2/pull/9330) - 2026-10-20
 * [Pull Request] [unified client docs](https://github.com/status-im/nimbus-eth2/pull/9339) - 2026-10-22
@@ -78,6 +81,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [eth: add RlpBufWriter support, use for ordered_trie](https://github.com/status-im/nimbus-eth2/pull/9631) - 2026-12-15
 * [Pull Request] [rlp: migrate to RlpBuf](https://github.com/status-im/nimbus-eth2/pull/9673) - 2026-12-21
 * [Pull Request] [eth: prepare for RlpBuf migration](https://github.com/status-im/nimbus-eth2/pull/9669) - 2026-12-21
+* [Pull Request] [make buildinfo work with `nim check`](https://github.com/status-im/nimbus-eth2/pull/9676) - 2026-12-22
 ## Q3 2026
 
 

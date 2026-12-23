@@ -988,6 +988,20 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(beaconchain): reject a non-numeric slot in the headers query](https://github.com/NethermindEth/nethermind/pull/17098#pullrequestreview-6452299033) - 2026-12-22
 * [Review] [Review on: Port fixes back to master](https://github.com/NethermindEth/nethermind/pull/17119#pullrequestreview-6444810313) - 2026-12-21
 * [Issue] [RocksDB auto-repair of a corrupted headers/blocks DB silently drops a whole SST; the node keeps running with a permanent hole below head](https://github.com/NethermindEth/nethermind/issues/17142) - 2026-12-22
+* [Pull Request] [fix(beacon): disable attester slashings from the Gloas fork (EIP-8560)](https://github.com/NethermindEth/nethermind/pull/17164) - 2026-12-23
+* [Review] [Review on: EIP-8141: default account at 0x8141 with keyed accounts and set-key](https://github.com/NethermindEth/nethermind/pull/17025#pullrequestreview-6469742653) - 2026-12-22
+* [Review] [Review on: feat(specs): schedule Mainnet Amsterdam fork](https://github.com/NethermindEth/nethermind/pull/17128#pullrequestreview-6464864090) - 2026-12-22
+* [Review] [Review on: fix(db): refuse to start on a block-tree DB that RocksDB auto-repair cut](https://github.com/NethermindEth/nethermind/pull/17144#pullrequestreview-6463194473) - 2026-12-22
+* [Pull Request] [test(erae): pick the first exported era file by name, not by directory order](https://github.com/NethermindEth/nethermind/pull/17155) - 2026-12-22
+* [Pull Request] [fix(ci): fail packaging when listing files fails](https://github.com/NethermindEth/nethermind/pull/17156) - 2026-12-22
+* [Pull Request] [test(sync): keep the manual clock firing timers until the snap feed wakes](https://github.com/NethermindEth/nethermind/pull/17157) - 2026-12-22
+* [Review] [Review on: test(sync): keep the manual clock firing timers until the snap feed wakes](https://github.com/NethermindEth/nethermind/pull/17157#pullrequestreview-6469920197) - 2026-12-22
+* [Review] [Review on: verification: prove memory growth and the 63/64 call gas rule against EthLib](https://github.com/NethermindEth/nethermind/pull/16852#pullrequestreview-6469735605) - 2026-12-22
+* [Review] [Review on: fix(tracing): correct proof-frame traces](https://github.com/NethermindEth/nethermind/pull/17020#pullrequestreview-6469718976) - 2026-12-22
+* [Review] [Review on: refactor(sync): run fast sync from a single runner](https://github.com/NethermindEth/nethermind/pull/17007#pullrequestreview-6469712041) - 2026-12-22
+* [Review] [Review on: fix(evm): run empty code for EIP-7702 delegation to a precompile](https://github.com/NethermindEth/nethermind/pull/17145#pullrequestreview-6460323413) - 2026-12-22
+* [Review] [Review on: fix(eip8141): reject frame txs with max_fee or max_priority_fee_per_gas at or above 2^128](https://github.com/NethermindEth/nethermind/pull/17141#pullrequestreview-6460183673) - 2026-12-22
+* [Commit] [Port fixes back to master (#17119)](https://github.com/NethermindEth/nethermind/commit/f77c7f7b26cfaacb38ef323dc123af651afe36e8) - 2026-12-22
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

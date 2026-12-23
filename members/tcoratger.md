@@ -432,6 +432,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Update EIP-8141: use the defined APPROVE_NONE constant (#12821)](https://github.com/ethereum/EIPs/commit/9d3f9505124460a9c2bfe1b5e3a78b052c1b16c1) - 2026-12-21
 * [Commit] [Update EIP-8141: allow approval scope on every mode but PROOF (#12839)](https://github.com/ethereum/EIPs/commit/8ba1260da0b22966227f0a71456d36a6fbcf4fa4) - 2026-12-21
 * [Commit] [Update EIP-8141: halt APPROVE in a static context outside VERIFY frames (#12827)](https://github.com/ethereum/EIPs/commit/1b3cfa3cafe50951fe03165a60aafb87542a345a) - 2026-12-21
+* [Review] [Review on: Update EIP-8394: Prevent Validator Deposit Front-Running](https://github.com/ethereum/EIPs/pull/12968#pullrequestreview-6468263968) - 2026-12-22
+* [Commit] [Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/commit/255a0b123e449404e1fa8c732cd14a5afda3ca2b) - 2026-12-22
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Add Formal Verification (EF) team](https://github.com/protocolguild/documentation/pull/573#pullrequestreview-5461324537) - 2026-10-08
 
@@ -654,6 +656,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [execution/engineapi: return null from engine_getBlobsV2-V4 while syncing (#27269)](https://github.com/erigontech/erigon/commit/e5db1f4a1d21bf098ced952b8ed3b8bd1975f0ff) - 2026-12-10
 * [Review] [Review on: rpc/jsonrpc: zero the blob base fee in eth_simulateV1 without validation](https://github.com/erigontech/erigon/pull/27238#pullrequestreview-6318152541) - 2026-12-13
 * [Commit] [rpc/jsonrpc: zero the blob base fee in eth_simulateV1 without validation (#27238)](https://github.com/erigontech/erigon/commit/acefe880d5dead6c5b12f6be3bc66f5f7c7d2672) - 2026-12-13
+* [Commit] [execution/state: stop self-looping on code reads around a pre-Cancun recreate (#28181)](https://github.com/erigontech/erigon/commit/1ed501156da4c7ee13b24e9682b1606bc59e7916) - 2026-12-22
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 

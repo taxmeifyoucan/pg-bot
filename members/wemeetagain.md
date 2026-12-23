@@ -349,6 +349,20 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: feat: add slot and consolidations to PQ registrations](https://github.com/ChainSafe/lodestar/pull/11131#pullrequestreview-6412637128) - 2026-12-18
 * [Review] [Review on: refactor(zig): use BoundedArray for fixed-capacity lists and stacks](https://github.com/ChainSafe/lodestar/pull/11306#pullrequestreview-6451229203) - 2026-12-22
 * [Review] [Review on: chore: replace deprecated Zig 0.17.1 standard library APIs](https://github.com/ChainSafe/lodestar/pull/11314#pullrequestreview-6450730299) - 2026-12-22
+* [Review] [Review on: fix: define score params for every gossip type](https://github.com/ChainSafe/lodestar/pull/11102#pullrequestreview-6463382137) - 2026-12-22
+* [Review] [Review on: fix(release): ship the root license with Lodestar packages and binaries](https://github.com/ChainSafe/lodestar/pull/11298#pullrequestreview-6463557062) - 2026-12-22
+* [Review] [Review on: refactor(ssz): split container getValue into getValue and getValueAlloc](https://github.com/ChainSafe/lodestar/pull/11219#pullrequestreview-6463753949) - 2026-12-22
+* [Review] [Review on: refactor(network): simplify stream negotiation and narrow disconnect scans](https://github.com/ChainSafe/lodestar/pull/11338#pullrequestreview-6463689452) - 2026-12-22
+* [Review] [Review on: refactor(network): report a full inbox from fill](https://github.com/ChainSafe/lodestar/pull/11312#pullrequestreview-6463668186) - 2026-12-22
+* [Review] [Review on: refactor(network): simplify stream router initialization and selection](https://github.com/ChainSafe/lodestar/pull/11332#pullrequestreview-6463653448) - 2026-12-22
+* [Review] [Review on: refactor(network): separate local state validation from copying](https://github.com/ChainSafe/lodestar/pull/11329#pullrequestreview-6463648162) - 2026-12-22
+* [Review] [Review on: fix: report duplicate data column publishes as already published](https://github.com/ChainSafe/lodestar/pull/11265#pullrequestreview-6463517382) - 2026-12-22
+* [Review] [Review on: fix(sync): count the node as synced at the network head when no blocks are produced](https://github.com/ChainSafe/lodestar/pull/11267#pullrequestreview-6463542193) - 2026-12-22
+* [Review] [Review on: fix(forkchoice): keep native FCR balances for evicted checkpoint states](https://github.com/ChainSafe/lodestar/pull/11177#pullrequestreview-6463076251) - 2026-12-22
+* [Review] [Review on: test(discv5): pause revalidation in transport source address tests](https://github.com/ChainSafe/lodestar/pull/11340#pullrequestreview-6462840927) - 2026-12-22
+* [Review] [Review on: ci: build only x86_64 Linux native bindings on pull requests](https://github.com/ChainSafe/lodestar/pull/11260#pullrequestreview-6461331953) - 2026-12-22
+* [Review] [Review on: refactor(network): use std and existing helpers in the stream layer](https://github.com/ChainSafe/lodestar/pull/11272#pullrequestreview-6461207573) - 2026-12-22
+* [Review] [Review on: docs: update beacon-APIs badge and fix reqresp spec references](https://github.com/ChainSafe/lodestar/pull/11268#pullrequestreview-6461218332) - 2026-12-22
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

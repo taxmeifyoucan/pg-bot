@@ -156,6 +156,13 @@ Github: [@louistsai-csie](https://github.com/louistsai-csie)
 * [Review] [Review on: feat(tests): EIP-8141 - replay a self-paid sender that self-destructs](https://github.com/ethereum/execution-specs/pull/4200#pullrequestreview-6435544986) - 2026-12-21
 * [Review] [Review on: feat(test-benchmark): cover the EIP-8141 opcode pricing benchmarks](https://github.com/ethereum/execution-specs/pull/4206#pullrequestreview-6437055319) - 2026-12-21
 * [Review] [Review on: feat(test-forks,tests): EIP-8141 - test request predeploys reached from frames](https://github.com/ethereum/execution-specs/pull/4205#pullrequestreview-6436689088) - 2026-12-21
+* [Review] [Review on: fix(test-client-clis): map besu frame fee bound rejections](https://github.com/ethereum/execution-specs/pull/4253#pullrequestreview-6464592006) - 2026-12-22
+* [Review] [Review on: docs(spec-specs,test-client-clis): EIP-8141 - fix the fork docstring and two mapper comments](https://github.com/ethereum/execution-specs/pull/4243#pullrequestreview-6461105756) - 2026-12-22
+* [Review] [Review on: fix(test-client-clis): map frame and PQ registration rejection messages](https://github.com/ethereum/execution-specs/pull/4242#pullrequestreview-6460700911) - 2026-12-22
+* [Review] [Review on: feat(test-benchmark): benchmark EIP-8141 protocol verifier prices](https://github.com/ethereum/execution-specs/pull/4210#pullrequestreview-6454331204) - 2026-12-22
+* [Review] [Review on: feat(tests): EIP-8037 - test a restoration refill spent in the same basic block](https://github.com/ethereum/execution-specs/pull/4238#pullrequestreview-6454259944) - 2026-12-22
+* [Review] [Review on: fix(test-benchmark): drop dead call context benchmark cases](https://github.com/ethereum/execution-specs/pull/4217#pullrequestreview-6454236166) - 2026-12-22
+* [Review] [Review on: feat(tests): add a modexp case with a carry into a nonzero word](https://github.com/ethereum/execution-specs/pull/4218#pullrequestreview-6453606245) - 2026-12-22
 ## Q3 2026
 
 

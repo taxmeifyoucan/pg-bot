@@ -93,6 +93,22 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [clickhouse: add head_execution tables and events for execution blocks at chain head (#1179)](https://github.com/ethpandaops/xatu/commit/c23da49670a7321ee693d2b818260afef6deab05) - 2026-12-17
 * [Commit] [clickhouse: one fork choice summary row per dump, live and backfilled from Forky (#1176)](https://github.com/ethpandaops/xatu/commit/4b1a8b3fc71fe2f2c37e882b2b32e36bd5f83b29) - 2026-12-17
 * [Commit] [cannon: pick up finality within 3 s instead of once per epoch (#1173)](https://github.com/ethpandaops/xatu/commit/b56ff200f58d676af609f6133785ef3e5e27d129) - 2026-12-17
+* [Pull Request] [clickhouse: add state_gas to canonical_execution_transaction_structlog_agg](https://github.com/ethpandaops/xatu/pull/1195) - 2026-12-22
+* [Pull Request] [sentry: record the payload built for a prepared Gloas block](https://github.com/ethpandaops/xatu/pull/1196) - 2026-12-22
+* [Pull Request] [sentry: retry a head block whose header a walk could not get, and walk back from it](https://github.com/ethpandaops/xatu/pull/1193) - 2026-12-22
+* [Pull Request] [server: bump maxminddb to 0.31 for RUSTSEC-2026-0712](https://github.com/ethpandaops/xatu/pull/1194) - 2026-12-22
+* [Pull Request] [sentry: test head redelivery of blocks not served in full and the s3blobstore exemption](https://github.com/ethpandaops/xatu/pull/1192) - 2026-12-22
+* [Pull Request] [sentry: head redelivery follow-ups from the #1190 review](https://github.com/ethpandaops/xatu/pull/1191) - 2026-12-22
+* [Review] [Review on: sentry: head redelivery follow-ups from the #1190 review](https://github.com/ethpandaops/xatu/pull/1191#pullrequestreview-6454580276) - 2026-12-22
+* [Pull Request] [sentry: send a head block again until every output accepts it](https://github.com/ethpandaops/xatu/pull/1190) - 2026-12-22
+* [Review] [Review on: sentry: send a head block again until every output accepts it](https://github.com/ethpandaops/xatu/pull/1190#pullrequestreview-6454214083) - 2026-12-22
+* [Commit] [clickhouse: add state_gas to canonical_execution_transaction_structlog_agg (#1195)](https://github.com/ethpandaops/xatu/commit/bfe1090256b47a6fda980d43f59208635b475efd) - 2026-12-22
+* [Commit] [sentry: record the payload built for a prepared Gloas block (#1196)](https://github.com/ethpandaops/xatu/commit/8e965aab80bb64108a1902bbc4050d90b7167a05) - 2026-12-22
+* [Commit] [sentry: retry a head block whose header a walk could not get, and walk back from it (#1193)](https://github.com/ethpandaops/xatu/commit/b63701294b719636c169e81bd03ce53db5a18f57) - 2026-12-22
+* [Commit] [server: bump maxminddb to 0.31 for RUSTSEC-2026-0712 (#1194)](https://github.com/ethpandaops/xatu/commit/38ec4a9ca16244225ca87d778803340c34a4c896) - 2026-12-22
+* [Commit] [sentry: test head redelivery of blocks not served in full and the s3blobstore exemption (#1192)](https://github.com/ethpandaops/xatu/commit/0fceae1e3ad3df1dab5c4952a44f3820f7118da0) - 2026-12-22
+* [Commit] [sentry: head redelivery follow-ups from the #1190 review (#1191)](https://github.com/ethpandaops/xatu/commit/b0875d941735670b527a06c25e9c4668a42354f7) - 2026-12-22
+* [Commit] [sentry: send a head block again until every output accepts it (#1190)](https://github.com/ethpandaops/xatu/commit/71b8ac12ba29f7a5f3826c37d6569980e45390b1) - 2026-12-22
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08
@@ -199,6 +215,70 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(staking): warn when Restaking's daily totals fall behind (#630)](https://github.com/ethpandaops/lab/commit/3ddab46a927b4422a11f6490eace95158b912c2f) - 2026-12-22
 * [Commit] [feat(consensus): slot-0 timing and approximate by-client cards on Epoch Boundary (#629)](https://github.com/ethpandaops/lab/commit/bd020cf6bf04fd22ab02a2a6d88307ded39ee151) - 2026-12-21
 * [Commit] [feat(consensus): Epoch Boundary page (#626)](https://github.com/ethpandaops/lab/commit/efad910861eb00e81a29d32d10910669b29d8b14) - 2026-12-21
+* [Pull Request] [feat(gas-profiler)!: retire Simulate](https://github.com/ethpandaops/lab/pull/655) - 2026-12-23
+* [Pull Request] [feat(pqai): rebuild the Orbit simulator around who owns the ETH](https://github.com/ethpandaops/lab/pull/656) - 2026-12-23
+* [Pull Request] [feat: put back the balance, credential split and state gas charts #634 dropped](https://github.com/ethpandaops/lab/pull/654) - 2026-12-22
+* [Review] [Review on: feat: put back the balance, credential split and state gas charts #634 dropped](https://github.com/ethpandaops/lab/pull/654#pullrequestreview-6470236510) - 2026-12-22
+* [Pull Request] [fix: clear the last leftovers after a network switch, and a chart error](https://github.com/ethpandaops/lab/pull/652) - 2026-12-22
+* [Review] [Review on: fix: clear the last leftovers after a network switch, and a chart error](https://github.com/ethpandaops/lab/pull/652#pullrequestreview-6470078658) - 2026-12-22
+* [Pull Request] [fix: put back what #634 took off Timings and Performance](https://github.com/ethpandaops/lab/pull/653) - 2026-12-22
+* [Pull Request] [fix: never show one network's data under another](https://github.com/ethpandaops/lab/pull/651) - 2026-12-22
+* [Pull Request] [fix(gas-profiler): full Resources totals, help boxes on screen, and a clear Simulate outage](https://github.com/ethpandaops/lab/pull/650) - 2026-12-22
+* [Review] [Review on: fix(gas-profiler): full Resources totals, help boxes on screen, and a clear Simulate outage](https://github.com/ethpandaops/lab/pull/650#pullrequestreview-6469216917) - 2026-12-22
+* [Pull Request] [fix: use each network's own gas limit, and show load errors on Performance](https://github.com/ethpandaops/lab/pull/649) - 2026-12-22
+* [Review] [Review on: fix: use each network's own gas limit, and show load errors on Performance](https://github.com/ethpandaops/lab/pull/649#pullrequestreview-6468651465) - 2026-12-22
+* [Pull Request] [fix(gas-profiler): follow Glamsterdam's gas prices from its fork](https://github.com/ethpandaops/lab/pull/646) - 2026-12-22
+* [Review] [Review on: fix(gas-profiler): follow Glamsterdam's gas prices from its fork](https://github.com/ethpandaops/lab/pull/646#pullrequestreview-6465839535) - 2026-12-22
+* [Pull Request] [fix: hide an empty Performance card, and stop missed slots reading Pending](https://github.com/ethpandaops/lab/pull/648) - 2026-12-22
+* [Review] [Review on: fix: hide an empty Performance card, and stop missed slots reading Pending](https://github.com/ethpandaops/lab/pull/648#pullrequestreview-6467992948) - 2026-12-22
+* [Pull Request] [fix(gas-profiler): give the visible block cards the hidden ones' room](https://github.com/ethpandaops/lab/pull/647) - 2026-12-22
+* [Pull Request] [feat(pqai): add the Orbit simulator, and use a core of 7,168](https://github.com/ethpandaops/lab/pull/645) - 2026-12-22
+* [Review] [Review on: feat(pqai): add the Orbit simulator, and use a core of 7,168](https://github.com/ethpandaops/lab/pull/645#pullrequestreview-6466142222) - 2026-12-22
+* [Pull Request] [feat(slots): accept blocks without a payload from the API](https://github.com/ethpandaops/lab/pull/642) - 2026-12-22
+* [Pull Request] [perf(consensus): load blob costs and senders with the page](https://github.com/ethpandaops/lab/pull/640) - 2026-12-22
+* [Review] [Review on: perf(consensus): load blob costs and senders with the page](https://github.com/ethpandaops/lab/pull/640#pullrequestreview-6464993058) - 2026-12-22
+* [Pull Request] [fix(execution): explain the jumping median, and keep plain-transfer blocks in Gas Profiler](https://github.com/ethpandaops/lab/pull/643) - 2026-12-22
+* [Pull Request] [fix(charts): hide bar chart axis labels that overlap](https://github.com/ethpandaops/lab/pull/644) - 2026-12-22
+* [Pull Request] [fix(slots): compare prepared blocks with Gloas bids, and show missing payload values as N/A](https://github.com/ethpandaops/lab/pull/641) - 2026-12-22
+* [Pull Request] [fix(charts): keep a fork label off the right axis](https://github.com/ethpandaops/lab/pull/639) - 2026-12-22
+* [Pull Request] [feat: hosting networks, contract callers and blob costs, and fill Hoodi's blanks](https://github.com/ethpandaops/lab/pull/636) - 2026-12-22
+* [Review] [Review on: feat: hosting networks, contract callers and blob costs, and fill Hoodi's blanks](https://github.com/ethpandaops/lab/pull/636#pullrequestreview-6462724644) - 2026-12-22
+* [Pull Request] [fix(execution): steady block sample, failed client timings, and the gas card's height](https://github.com/ethpandaops/lab/pull/638) - 2026-12-22
+* [Review] [Review on: fix(execution): steady block sample, failed client timings, and the gas card's height](https://github.com/ethpandaops/lab/pull/638#pullrequestreview-6463293375) - 2026-12-22
+* [Pull Request] [feat(nav): shorter menu, Validators tabs, and three pages folded into the ones they repeated](https://github.com/ethpandaops/lab/pull/634) - 2026-12-22
+* [Review] [Review on: feat(nav): shorter menu, Validators tabs, and three pages folded into the ones they repeated](https://github.com/ethpandaops/lab/pull/634#pullrequestreview-6463222711) - 2026-12-22
+* [Pull Request] [feat(nav): custom icons for Builders, Forks, Epoch Boundary, access lists and state](https://github.com/ethpandaops/lab/pull/637) - 2026-12-22
+* [Pull Request] [feat(execution): Block Access Lists page, and what one block did on the slot's Execution tab](https://github.com/ethpandaops/lab/pull/635) - 2026-12-22
+* [Review] [Review on: feat(execution): Block Access Lists page, and what one block did on the slot's Execution tab](https://github.com/ethpandaops/lab/pull/635#pullrequestreview-6462208174) - 2026-12-22
+* [Pull Request] [fix(consensus): put back Epoch Boundary numbers the redesign dropped](https://github.com/ethpandaops/lab/pull/633) - 2026-12-22
+* [Pull Request] [fix(consensus): polish leftovers on Epoch Boundary and Builders](https://github.com/ethpandaops/lab/pull/632) - 2026-12-22
+* [Pull Request] [feat(consensus): rebuild Epoch Boundary and chart when slot-0 blocks and payloads arrive](https://github.com/ethpandaops/lab/pull/631) - 2026-12-22
+* [Review] [Review on: feat(consensus): rebuild Epoch Boundary and chart when slot-0 blocks and payloads arrive](https://github.com/ethpandaops/lab/pull/631#pullrequestreview-6457275368) - 2026-12-22
+* [Commit] [feat(pqai): rebuild the Orbit simulator around who owns the ETH (#656)](https://github.com/ethpandaops/lab/commit/125c87d22482de220ebdb6dd289224a55b9a6cd4) - 2026-12-23
+* [Commit] [feat: put back the balance, credential split and state gas charts #634 dropped (#654)](https://github.com/ethpandaops/lab/commit/8a876e1b29fd2218ff8c13700865a76dfe02c107) - 2026-12-22
+* [Commit] [fix: clear the last leftovers after a network switch, and a chart error (#652)](https://github.com/ethpandaops/lab/commit/42dfadd4a09ba0cfd90c9a4369ebc6f706d07ce1) - 2026-12-22
+* [Commit] [fix: put back what #634 took off Timings and Performance (#653)](https://github.com/ethpandaops/lab/commit/ad0ff384ad656808085662839c5d1e05bd8c5152) - 2026-12-22
+* [Commit] [fix(network): never show one network's data under another (#651)](https://github.com/ethpandaops/lab/commit/c5d6dc9152a13988023ec87dbb9b9384bd80f69a) - 2026-12-22
+* [Commit] [fix(gas-profiler): full Resources totals, help boxes on screen, and a clear Simulate outage (#650)](https://github.com/ethpandaops/lab/commit/3eb9a6a91c51eaa5585a8537b7cfa67f08e51043) - 2026-12-22
+* [Commit] [fix: use each network's own gas limit, and show load errors on Performance (#649)](https://github.com/ethpandaops/lab/commit/ca6971d4cb540beabf2b2993ecd6534b457ab0cc) - 2026-12-22
+* [Commit] [fix(gas-profiler): follow Glamsterdam's gas prices from its fork (#646)](https://github.com/ethpandaops/lab/commit/81536a03146dbd4c6e6a0715f126c4aba7336249) - 2026-12-22
+* [Commit] [fix: hide an empty Performance card, and stop missed slots reading Pending (#648)](https://github.com/ethpandaops/lab/commit/90a45f75e94476bc981e9f061f8e1ee7fc22f859) - 2026-12-22
+* [Commit] [fix(gas-profiler): give the visible block cards the hidden ones' room (#647)](https://github.com/ethpandaops/lab/commit/0ee74a81c7bfa245111097806053481024407960) - 2026-12-22
+* [Commit] [feat(pqai): add the Orbit simulator, and use a core of 7,168 (#645)](https://github.com/ethpandaops/lab/commit/02b8db238e9beca6fadf24ca5d128d402b12bb21) - 2026-12-22
+* [Commit] [feat(slots): accept blocks without a payload from the API (#642)](https://github.com/ethpandaops/lab/commit/bb9d6d4d36f1c4a910246e3d3ccc81418630f9f3) - 2026-12-22
+* [Commit] [perf(consensus): load blob costs and senders with the page (#640)](https://github.com/ethpandaops/lab/commit/0a82d9ba7d70e80e89021a61fc66dce2e6816353) - 2026-12-22
+* [Commit] [fix(execution): explain the jumping median, and keep plain-transfer blocks in Gas Profiler (#643)](https://github.com/ethpandaops/lab/commit/24e910aeb7971863019b160d31e781368f0cfd01) - 2026-12-22
+* [Commit] [fix(charts): hide bar chart axis labels that overlap (#644)](https://github.com/ethpandaops/lab/commit/57b2bfd15ee103d15f7eaaabf8fc83709b95c337) - 2026-12-22
+* [Commit] [fix(slots): compare prepared blocks with Gloas bids, and show missing payload values as N/A (#641)](https://github.com/ethpandaops/lab/commit/430c0b914632f050c86fc783a6cc739825f8d99e) - 2026-12-22
+* [Commit] [fix(charts): keep a fork label off the right axis (#639)](https://github.com/ethpandaops/lab/commit/4db2f28a006b06026b1340322368971838902104) - 2026-12-22
+* [Commit] [feat: hosting networks, contract callers and blob costs, and fill Hoodi's blanks (#636)](https://github.com/ethpandaops/lab/commit/1bee81f6523c7dc824b0646a79d996100c4cd82f) - 2026-12-22
+* [Commit] [fix(execution): steady block sample, failed client timings, and the gas card's height (#638)](https://github.com/ethpandaops/lab/commit/905262908e3fcf0d7decb8855a6cb00782a6c950) - 2026-12-22
+* [Commit] [feat(nav): shorter menu, Validators tabs, and three pages folded into the ones they repeated (#634)](https://github.com/ethpandaops/lab/commit/270569ec9f85188ab00a5c7d0ec267b9e2b287ca) - 2026-12-22
+* [Commit] [feat(nav): custom icons for Builders, Forks, Epoch Boundary, access lists and state (#637)](https://github.com/ethpandaops/lab/commit/1989ebeb4e81ed04a8ce674a7436a103f5ef0933) - 2026-12-22
+* [Commit] [feat(execution): Block Access Lists page, and what one block did on the slot's Execution tab (#635)](https://github.com/ethpandaops/lab/commit/cf8e9520bb1747ef415fdb2ee50a318a472f6c65) - 2026-12-22
+* [Commit] [fix(consensus): put back Block to head's difference and sample counts (#633)](https://github.com/ethpandaops/lab/commit/fca68a9cdba9c14d6f16f3b46a733eb532ccf58a) - 2026-12-22
+* [Commit] [fix(consensus): polish leftovers on Epoch Boundary and Builders (#632)](https://github.com/ethpandaops/lab/commit/bebb3ad6d6f23ae0861d49422b3b3a3c18f2a6f0) - 2026-12-22
+* [Commit] [feat(consensus): rebuild Epoch Boundary and chart when slot-0 blocks and payloads arrive (#631)](https://github.com/ethpandaops/lab/commit/4764a15edbc9b6300a907b01d347d17e39da5f2c) - 2026-12-22
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

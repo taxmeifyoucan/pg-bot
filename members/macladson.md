@@ -32,6 +32,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Amacl
 * [Pull Request] [Select network preset at compile time](https://github.com/sigp/lighthouse/pull/10648) - 2026-11-24
 * [Review] [Review on: Select network preset at compile time](https://github.com/sigp/lighthouse/pull/10648#pullrequestreview-6065426482) - 2026-11-25
 * [Pull Request] [Set `Spec` as a default type parameter in `types` and `eth2`](https://github.com/sigp/lighthouse/pull/10668) - 2026-11-25
+* [Review] [Review on: Fix beta compiler CI error](https://github.com/sigp/lighthouse/pull/10892#pullrequestreview-6454363468) - 2026-12-22
 ## Q3 2026
 
 

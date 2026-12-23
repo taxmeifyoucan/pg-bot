@@ -417,6 +417,13 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Remove FOCIL (EIP-7805) from Heze](https://github.com/Consensys-Incorporated/teku/pull/12059#pullrequestreview-6451257556) - 2026-12-22
 * [Review] [Review on: Disable attester slashings from Gloas (EIP-8560)](https://github.com/Consensys-Incorporated/teku/pull/12044#pullrequestreview-6448059104) - 2026-12-21
 * [Review] [Review on: Split DasCheckpointSyncAcceptanceTest so its two scenarios run on different CI shards](https://github.com/Consensys-Incorporated/teku/pull/12054#pullrequestreview-6437064388) - 2026-12-21
+* [Pull Request] [Remove eth1 data and deposits from Heze (EIP-8015)](https://github.com/Consensys-Incorporated/teku/pull/12065) - 2026-12-22
+* [Review] [Review on: Apply mixed-depth state diff updates in one traversal](https://github.com/Consensys-Incorporated/teku/pull/12040#pullrequestreview-6466709012) - 2026-12-22
+* [Review] [Review on: Reject non-canonical state diff varints and simplify decoding](https://github.com/Consensys-Incorporated/teku/pull/12039#pullrequestreview-6466712212) - 2026-12-22
+* [Review] [Review on: Enable opt-in state diff storage for prune and minimal nodes](https://github.com/Consensys-Incorporated/teku/pull/12038#pullrequestreview-6466713150) - 2026-12-22
+* [Review] [Review on: Ignore attester slashings within clock disparity of Gloas](https://github.com/Consensys-Incorporated/teku/pull/12061#pullrequestreview-6468132710) - 2026-12-22
+* [Review] [Review on: 1.7.1 spec release](https://github.com/Consensys-Incorporated/teku/pull/12060#pullrequestreview-6467673815) - 2026-12-22
+* [Commit] [Remove FOCIL (EIP-7805) from Heze (#12059)](https://github.com/Consensys-Incorporated/teku/commit/0a2b3fe95f9badf4e6fbe1d52b10b5dbcbf3c101) - 2026-12-22
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

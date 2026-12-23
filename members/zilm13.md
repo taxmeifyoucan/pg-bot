@@ -150,6 +150,14 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Review] [Review on: Fix canonical flag for non-canonical blocks at finalized slots](https://github.com/Consensys-Incorporated/teku/pull/12019#pullrequestreview-6412902778) - 2026-12-18
 * [Commit] [Fix finalization flags for non-canonical block headers (#11884)](https://github.com/Consensys-Incorporated/teku/commit/205ac30c1d5ac7224d2c30154311289da81974ea) - 2026-12-18
 * [Review] [Review on: Gossip Gloas data columns after the execution payload envelope](https://github.com/Consensys-Incorporated/teku/pull/12045#pullrequestreview-6445678551) - 2026-12-21
+* [Pull Request] [Ignore attester slashings within clock disparity of Gloas](https://github.com/Consensys-Incorporated/teku/pull/12061) - 2026-12-22
+* [Pull Request] [1.7.1 spec release](https://github.com/Consensys-Incorporated/teku/pull/12060) - 2026-12-22
+* [Commit] [Ignore attester slashings within clock disparity of Gloas (#12061)](https://github.com/Consensys-Incorporated/teku/commit/a325c606a7d4ed4dc08b3841ffd12d84bc372376) - 2026-12-22
+* [Commit] [1.7.1 spec release (#12060)](https://github.com/Consensys-Incorporated/teku/commit/9eb8b15a258b9ed6a365572556323e213a56760b) - 2026-12-22
+* [Commit] [Disable attester slashings from Gloas (EIP-8560) (#12044)](https://github.com/Consensys-Incorporated/teku/commit/99115fa591d51b4693ace1ffdac61659680e2543) - 2026-12-22
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Review] [Review on: Update EIP-8560: List the block rules like the other rules](https://github.com/ethereum/EIPs/pull/13008#pullrequestreview-6461502695) - 2026-12-22
 ## Q3 2026
 
 

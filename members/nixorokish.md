@@ -53,6 +53,7 @@ Github: [@nixorokish](https://github.com/nixorokish)
 * [Commit] [Add Alex Stokes to past facilitators list](https://github.com/ethereum/pm/commit/616534b4dd52822450bc2f47bc178e7e5b75467d) - 2026-12-07
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Add Butta (EthCoordinate)](https://github.com/protocolguild/documentation/pull/579) - 2026-10-14
+* [Pull Request] [Remove Nixo](https://github.com/protocolguild/documentation/pull/594) - 2026-12-22
 ## Q3 2026
 
 

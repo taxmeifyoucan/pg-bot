@@ -15,6 +15,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [core: build the bad block report with a strings.Builder](https://github.com/ethereum/go-ethereum/pull/35952) - 2026-10-15
 * [Commit] [core: build the bad block report with a strings.Builder (#35952)](https://github.com/ethereum/go-ethereum/commit/5558e05d92985d5a1c81e46b5bce50ab19ba1b25) - 2026-10-16
 
+* [Pull Request] [cmd/geth, core, eth: add --override.bogota](https://github.com/ethereum/go-ethereum/pull/36441) - 2026-12-23
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Review] [Review on: python/ansible: uv + pyproject.toml venv, ansible-core with pinned collections](https://github.com/ethpandaops/template-devnets/pull/205#pullrequestreview-6059275678) - 2026-11-25
 

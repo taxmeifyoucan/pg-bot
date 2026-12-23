@@ -40,6 +40,7 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Aga
 * [Review] [Review on: Compute only the low 256 bits of a MUL product](https://github.com/besu-eth/besu/pull/12296#pullrequestreview-6357451090) - 2026-12-15
 * [Commit] [fix-in-besu the case missed in besu-native-ec that allows invalid recovery (s334)](https://github.com/besu-eth/besu/commit/9eeab0f68b3741eb4c289adf5f515962bcbdfe07) - 2026-12-15
 * [Review] [Review on: Rotate CHANGELOG after 26.12.0 release](https://github.com/besu-eth/besu/pull/12307#pullrequestreview-6383367383) - 2026-12-17
+* [Review] [Review on: EIP-8141: Update the frame transaction signing payload and transaction hash](https://github.com/besu-eth/besu/pull/12382#pullrequestreview-6467077406) - 2026-12-22
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Change my weight from 1 to 0.5 (partial)](https://github.com/protocolguild/documentation/pull/558#pullrequestreview-5432630857) - 2026-10-06
 

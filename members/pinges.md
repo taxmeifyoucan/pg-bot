@@ -46,6 +46,9 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Api
 * [Commit] [Validate block access list hashes before decoding](https://github.com/besu-eth/besu/commit/7096bffddf986467cd46e26107c885421318be81) - 2026-11-24
 * [Review] [Review on: Read unquoted TOML values for Optional<T> options](https://github.com/besu-eth/besu/pull/12221#pullrequestreview-6252775109) - 2026-12-09
 * [Review] [Review on: changelog for 26.12.1 release on main](https://github.com/besu-eth/besu/pull/12378#pullrequestreview-6451696108) - 2026-12-22
+* [Review] [Review on: fix(eth): route ETH/SNAP replies on arrival connection](https://github.com/besu-eth/besu/pull/12060#pullrequestreview-6472046469) - 2026-12-23
+* [Review] [Review on: Remove snapsync-synchronizer-pre-checkpoint-headers-only-enabled](https://github.com/besu-eth/besu/pull/12380#pullrequestreview-6454083131) - 2026-12-22
+* [Review] [Review on: Deprecate IBFT 2.0 in favour of QBFT](https://github.com/besu-eth/besu/pull/12379#pullrequestreview-6453747615) - 2026-12-22
 [hyperledger/besu-native](https://github.com/hyperledger/besu-native)
 * [Review] [Review on: Recover secp256k1 public keys for recovery ids 2 and 3](https://github.com/besu-eth/besu-native/pull/327#pullrequestreview-5883892054) - 2026-11-12
 ## Q3 2026

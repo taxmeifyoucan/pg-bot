@@ -507,6 +507,19 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [evm: Cache the transaction context in the VM context (#1949)](https://github.com/ipsilon/evmone/commit/a23f7e3147a2d292c99b906a0218b24b1feea0e6) - 2026-12-21
 * [Commit] [test: Check the return data after a large memory expansion (#1948)](https://github.com/ipsilon/evmone/commit/230fe15fc245aeffb4d6cd5861e79ce0f93e1720) - 2026-12-21
 * [Commit] [evm: Keep the execution state on the native stack (#1943)](https://github.com/ipsilon/evmone/commit/532bb18db6747c31372f0e537b5461283544c9fc) - 2026-12-21
+* [Review] [Review on: evm: Place the EVM stacks and memories in segments of the VM context](https://github.com/ipsilon/evmone/pull/1878#pullrequestreview-6462506607) - 2026-12-22
+* [Pull Request] [crypto: Use the intx shr() to load the modulus of modexp](https://github.com/ipsilon/evmone/pull/1960) - 2026-12-22
+* [Pull Request] [crypto: Correct the input size limits of modexp](https://github.com/ipsilon/evmone/pull/1959) - 2026-12-22
+* [Pull Request] [state: Return the top-level call output in the transaction receipt](https://github.com/ipsilon/evmone/pull/1958) - 2026-12-22
+* [Pull Request] [crypto: Speed up modexp for even moduli](https://github.com/ipsilon/evmone/pull/1952) - 2026-12-22
+* [Pull Request] [crypto: Remove invalid assertion from ecc::add()](https://github.com/ipsilon/evmone/pull/1957) - 2026-12-22
+* [Pull Request] [build: Disable scanning for C++ modules](https://github.com/ipsilon/evmone/pull/1956) - 2026-12-22
+* [Review] [Review on: build: Require CMake 3.28](https://github.com/ipsilon/evmone/pull/1954#pullrequestreview-6463030151) - 2026-12-22
+* [Pull Request] [ci: Report the execution-specs tests coverage of all VM files](https://github.com/ipsilon/evmone/pull/1953) - 2026-12-22
+* [Commit] [crypto: Correct the input size limits of modexp (#1959)](https://github.com/ipsilon/evmone/commit/2666ad322f4cc331034e636a4d38a5035f1d706c) - 2026-12-22
+* [Commit] [crypto: Remove invalid assertion from ecc::add() (#1957)](https://github.com/ipsilon/evmone/commit/b5260d1c7527541af1bd476c549c1f0409682794) - 2026-12-22
+* [Commit] [build: Disable scanning for C++ modules (#1956)](https://github.com/ipsilon/evmone/commit/f757dbd1ef402cf8e95d32f94e646157b0b4dd06) - 2026-12-22
+* [Commit] [ci: Report the execution-specs tests coverage of all VM files (#1953)](https://github.com/ipsilon/evmone/commit/534c51003e7f4f1950a46f9f90177ab7934b421f) - 2026-12-22
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -571,6 +584,12 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [feat(tests): add a modexp case with a carry into a nonzero word](https://github.com/ethereum/execution-specs/pull/4218) - 2026-12-18
 * [Pull Request] [fix(test-benchmark): drop dead call context benchmark cases](https://github.com/ethereum/execution-specs/pull/4217) - 2026-12-18
 * [Commit] [fix(test-benchmark): drop zero-value ether transfers to precompiles (#4212)](https://github.com/ethereum/execution-specs/commit/10b6ce9c664e44099bca63387faf88504fa68e1f) - 2026-12-18
+* [Pull Request] [feat(tests): add an ecpairing case with a G2 point of order 10069](https://github.com/ethereum/execution-specs/pull/4258) - 2026-12-22
+* [Pull Request] [fix(test-benchmark): merge SHA256, RIPEMD-160, identity and BLAKE2F benchmarks](https://github.com/ethereum/execution-specs/pull/4244) - 2026-12-22
+* [Pull Request] [fix(test-benchmark): merge BN254 benchmarks and change the input per call](https://github.com/ethereum/execution-specs/pull/4241) - 2026-12-22
+* [Commit] [fix(test-benchmark): drop dead call context benchmark cases (#4217)](https://github.com/ethereum/execution-specs/commit/656e7373a3817cf75f2cd25ff412ded67d43631a) - 2026-12-22
+* [Commit] [feat(tests): add a modexp case with a carry into a nonzero word (#4218)](https://github.com/ethereum/execution-specs/commit/ac1a7215ee13e7d22bfa8e388aea2ed39b712dcf) - 2026-12-22
+* [Commit] [fix(test-benchmark): drop duplicate ether transfer benchmark cases (#4215)](https://github.com/ethereum/execution-specs/commit/7028f590be5d949a3d404f5576fbe0e232d1ed7e) - 2026-12-22
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

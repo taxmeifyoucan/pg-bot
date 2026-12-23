@@ -1026,6 +1026,20 @@ Team: Reth
 * [Review] [Review on: refactor(txpool): simplify frame reservation code](https://github.com/paradigmxyz/reth/pull/29297#pullrequestreview-6448991281) - 2026-12-21
 * [Review] [Review on: fix(txpool): evict local parked txs last](https://github.com/paradigmxyz/reth/pull/29322#pullrequestreview-6439368424) - 2026-12-21
 * [Commit] [feat: schedule mainnet Amsterdam activation (#29330)](https://github.com/paradigmxyz/reth/commit/962f8d043dbb8e289faccf0f004c0309f21b6d45) - 2026-12-21
+* [Pull Request] [fix(rpc): limit system call gas in eth_simulateV1](https://github.com/paradigmxyz/reth/pull/29354) - 2026-12-22
+* [Review] [Review on: fix(rpc): limit system call gas in eth_simulateV1](https://github.com/paradigmxyz/reth/pull/29354#pullrequestreview-6468197208) - 2026-12-22
+* [Review] [Review on: fix(txpool): keep sidecars of re-added blob txs](https://github.com/paradigmxyz/reth/pull/29352#pullrequestreview-6466974478) - 2026-12-22
+* [Review] [Review on: fix(rpc): keep failed call logs in simulateV1](https://github.com/paradigmxyz/reth/pull/29348#pullrequestreview-6464161562) - 2026-12-22
+* [Pull Request] [fix(txpool): drop unused sender ids](https://github.com/paradigmxyz/reth/pull/29347) - 2026-12-22
+* [Review] [Review on: fix(txpool): drop unused sender ids](https://github.com/paradigmxyz/reth/pull/29347#pullrequestreview-6461117614) - 2026-12-22
+* [Review] [Review on: chore(deps): bump alloy to 2.9.1](https://github.com/paradigmxyz/reth/pull/29343#pullrequestreview-6460747026) - 2026-12-22
+* [Pull Request] [fix(txpool)!: ignore spent 7702 authorizations](https://github.com/paradigmxyz/reth/pull/29349) - 2026-12-22
+* [Review] [Review on: fix(txpool)!: ignore spent 7702 authorizations](https://github.com/paradigmxyz/reth/pull/29349#pullrequestreview-6461116201) - 2026-12-22
+* [Review] [Review on: fix(rpc): accept whitespace in empty params](https://github.com/paradigmxyz/reth/pull/28835#pullrequestreview-6460016604) - 2026-12-22
+* [Pull Request] [fix(rpc): limit concurrent blocking calls](https://github.com/paradigmxyz/reth/pull/29345) - 2026-12-22
+* [Pull Request] [fix(rpc): don't report client faults as errors](https://github.com/paradigmxyz/reth/pull/29344) - 2026-12-22
+* [Commit] [fix(txpool): drop unused sender ids (#29347)](https://github.com/paradigmxyz/reth/commit/6a06626a8a6f3fe25b2fb350b8968c357efcbf0c) - 2026-12-22
+* [Commit] [fix(rpc): don't report client faults as errors (#29344)](https://github.com/paradigmxyz/reth/commit/10a2eae15bfc9bdf6dd3506813cb08ddb36ec0de) - 2026-12-22
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

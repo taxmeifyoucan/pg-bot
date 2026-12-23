@@ -62,6 +62,7 @@ Github: [@chong-he](https://github.com/chong-he)
 * [Pull Request] [Update serde yanked dependencies](https://github.com/sigp/lighthouse/pull/10831) - 2026-12-16
 * [Pull Request] [Fix beta compiler CI error](https://github.com/sigp/lighthouse/pull/10892) - 2026-12-22
 * [Review] [Review on: Reuse EL cell proofs for envelope-only submissions](https://github.com/sigp/lighthouse/pull/10885#pullrequestreview-6452579960) - 2026-12-22
+* [Review] [Review on: Register validator custody from beacon committee subscriptions](https://github.com/sigp/lighthouse/pull/10878#pullrequestreview-6454418212) - 2026-12-22
 ## Q3 2026
 
 

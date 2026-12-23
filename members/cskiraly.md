@@ -90,6 +90,7 @@ Team: Codex DAS
 * [Commit] [eth: add request-latency peer-drop protection (#34771)](https://github.com/ethereum/go-ethereum/commit/af885e2afaedabdf999cef98b8482d4c126f7bdb) - 2026-12-21
 * [Commit] [triedb/pathdb: merge state histories in deep rollbacks (#36068)](https://github.com/ethereum/go-ethereum/commit/57aac8350488d5a908bf51232356e9c74832689f) - 2026-12-21
 * [Commit] [triedb/pathdb: fix the unindexing of reverted histories (#36085)](https://github.com/ethereum/go-ethereum/commit/af02a08678fbf75c0c2fa599bcc5b5da758e3786) - 2026-12-21
+* [Pull Request] [miner: reuse the build ahead's state cache in payload builds](https://github.com/ethereum/go-ethereum/pull/36494) - 2026-12-22
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8077: define source and nonce for frame transactions](https://github.com/ethereum/EIPs/pull/12139#pullrequestreview-5457690315) - 2026-10-08
 * [Pull Request] [Update EIP-8077: typo fixes](https://github.com/ethereum/EIPs/pull/12459) - 2026-10-08

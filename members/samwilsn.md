@@ -25,6 +25,7 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: Config: add execution-apis as allowed URLs](https://github.com/ethereum/EIPs/pull/12808#pullrequestreview-6244224035) - 2026-12-08
 * [Review] [Review on: Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/pull/12823#pullrequestreview-6355168555) - 2026-12-15
 * [Review] [Review on: Update EIP-1930: Move to Draft](https://github.com/ethereum/EIPs/pull/12791#pullrequestreview-6355085145) - 2026-12-15
+* [Review] [Review on: Update EIP-1: Update EIP-1 with EIP Coordinator details](https://github.com/ethereum/EIPs/pull/12643#pullrequestreview-6464178967) - 2026-12-22
 ## Q3 2026
 
 

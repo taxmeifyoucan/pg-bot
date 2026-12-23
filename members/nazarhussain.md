@@ -182,6 +182,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [refactor(network): use std and existing helpers in the stream layer](https://github.com/ChainSafe/lodestar/pull/11272) - 2026-12-18
 * [Pull Request] [test(fork-choice): cover native fork choice test gaps](https://github.com/ChainSafe/lodestar/pull/11033) - 2026-12-18
 * [Commit] [test(fork-choice): cover native fork choice test gaps (#11033)](https://github.com/ChainSafe/lodestar/commit/c40284b755327384733af610175e68a8e699f4d1) - 2026-12-18
+* [Pull Request] [docs(network): say the reqresp quota wait is bounded](https://github.com/ChainSafe/lodestar/pull/11339) - 2026-12-22
+* [Commit] [fix(forkchoice): keep native FCR balances for evicted checkpoint states (#11177)](https://github.com/ChainSafe/lodestar/commit/1854a25150bd8129279ca82a314d17157190284d) - 2026-12-22
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: perf: stream progressive tree reads](https://github.com/ChainSafe/lodestar-z/pull/745#pullrequestreview-5393219120) - 2026-10-02
 * [Review] [Review on: perf: stream progressive hashing](https://github.com/ChainSafe/lodestar-z/pull/744#pullrequestreview-5393108737) - 2026-10-02

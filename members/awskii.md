@@ -1241,8 +1241,42 @@ Team: Erigon
 * [Commit] [cmd/capcli: add blob-snapshots-repair for broken frozen blob segments (#28077)](https://github.com/erigontech/erigon/commit/f2ee9865f50ddd089d6182e899282c60dcbb7123) - 2026-12-22
 * [Commit] [docs: prune my implementation plans from docs/plans (#28182)](https://github.com/erigontech/erigon/commit/ba6d67e95d8ff2716f0d90e6e176108ec4513ed1) - 2026-12-22
 * [Commit] [cl: collect eligible validators and participation in one epoch scan (#28189)](https://github.com/erigontech/erigon/commit/a13a6d1c91f1010bd1969b746d4b2d75dec85a94) - 2026-12-22
+* [Pull Request] [cl/spectest: run PQ epoch and reward cases with the fixture preset](https://github.com/erigontech/erigon/pull/28246) - 2026-12-22
+* [Review] [Review on: types: faster newPayload decode of a large BAL and large transactions](https://github.com/erigontech/erigon/pull/28167#pullrequestreview-6472892679) - 2026-12-23
+* [Review] [Review on: common/concurrent, db: read tx open and close write no shared counter](https://github.com/erigontech/erigon/pull/28202#pullrequestreview-6456271441) - 2026-12-22
+* [Review] [Review on: rpc: reuse the Engine API request body buffer](https://github.com/erigontech/erigon/pull/28208#pullrequestreview-6456198068) - 2026-12-22
+* [Review] [Review on: Erigon 3.9.0](https://github.com/erigontech/erigon/pull/28259#pullrequestreview-6472996535) - 2026-12-23
+* [Pull Request] [cl: size the payload timeliness committee by fork](https://github.com/erigontech/erigon/pull/28220) - 2026-12-22
+* [Pull Request] [cl: handle CRLF in XMSS tests and set PQ epochs before RPC startup](https://github.com/erigontech/erigon/pull/28221) - 2026-12-22
+* [Pull Request] [cl: reject disabled sync requests before head and committee checks](https://github.com/erigontech/erigon/pull/28233) - 2026-12-22
+* [Pull Request] [p2p/discover: space lookups from their actual start](https://github.com/erigontech/erigon/pull/28224) - 2026-12-22
+* [Pull Request] [cl: validate slot rows and reset block bodies across forks](https://github.com/erigontech/erigon/pull/28230) - 2026-12-22
+* [Review] [Review on: cl: validate slot rows and reset block bodies across forks](https://github.com/erigontech/erigon/pull/28230#pullrequestreview-6460882974) - 2026-12-22
+* [Pull Request] [db/state: limit heap copies of standalone filters by start step](https://github.com/erigontech/erigon/pull/28232) - 2026-12-22
+* [Pull Request] [cmd/caplin: wake fork choice at consensus deadlines](https://github.com/erigontech/erigon/pull/28225) - 2026-12-22
+* [Pull Request] [db/datastruct/fusefilter: store binary filters directly in the shard table](https://github.com/erigontech/erigon/pull/28231) - 2026-12-22
+* [Pull Request] [cl/spectest: fail mainnet runs with no passing spec cases](https://github.com/erigontech/erigon/pull/28243) - 2026-12-22
+* [Pull Request] [cl/phase1/network/services: stop idle signature queue wakeups](https://github.com/erigontech/erigon/pull/28250) - 2026-12-22
+* [Pull Request] [cl/persistence: fetch the execution body once per beacon block read](https://github.com/erigontech/erigon/pull/28251) - 2026-12-22
+* [Pull Request] [cl/beacon/handler: read one state per validator request](https://github.com/erigontech/erigon/pull/28252) - 2026-12-22
+* [Pull Request] [cl/transition: check a Heze parent against its bid at the PQ fork](https://github.com/erigontech/erigon/pull/28207) - 2026-12-22
+* [Commit] [cl/phase1/stages: check engine readiness before waiting (#28214)](https://github.com/erigontech/erigon/commit/008d37fd885883ef848a982f733ce84071e7478c) - 2026-12-22
+* [Commit] [cl: exercise epoch candidates in registry and slashing spec tests (#28206)](https://github.com/erigontech/erigon/commit/12b790cfe98f1387e41bd256993e7654b1d51871) - 2026-12-22
+* [Commit] [cmd/capcli: compare Beacon API state roots at the same slots (#28212)](https://github.com/erigontech/erigon/commit/11995aec60a3070ba682df60adfb68669a5a966c) - 2026-12-22
+* [Commit] [cmd/sentinel: honor explicit Caplin console log levels (#28211)](https://github.com/erigontech/erigon/commit/f82ca274a4b329805a6d5454fe0f889091db0fd5) - 2026-12-22
+* [Commit] [cmd/caplin: stop startup when Engine API setup fails (#28210)](https://github.com/erigontech/erigon/commit/020c35907ed1343b15960b2aa317e95824c82b4f) - 2026-12-22
+* [Commit] [cl: shuffle validator pairs and select Gloas committees in parallel (#28196)](https://github.com/erigontech/erigon/commit/01e6c1f1b4b3ad92b71f79c3b63bdbc60e4d43d5) - 2026-12-22
+* [Commit] [cl: share a validator scan across registry updates and slashings (#28195)](https://github.com/erigontech/erigon/commit/88a8637b3f98ed2eea99a4f7ee86a2aa91d7d869) - 2026-12-22
+* [Commit] [execution/commitment: bound warmup field lengths before int conversion (#27855)](https://github.com/erigontech/erigon/commit/7a62901ae2803d263dc68620eed19f342c13ca36) - 2026-12-22
+* [Commit] [db/state: close collation when collate fails to open values (#27856)](https://github.com/erigontech/erigon/commit/5e805d678ae78fc1118415cf79029f041571e769) - 2026-12-22
+* [Commit] [cl/phase1/network: retry gloas sidecar relays rejected by a full queue (#27864)](https://github.com/erigontech/erigon/commit/20607211b6bdf2d8a5ab250561900934c04057b9) - 2026-12-22
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
+
+[ethereum/execution-specs](https://github.com/ethereum/execution-specs)
+* [Pull Request] [feat(tests): cover identity before Byzantium and EIP-198 long operand gas](https://github.com/ethereum/execution-specs/pull/4247) - 2026-12-22
+* [Review] [Review on: feat(tests): cover identity before Byzantium and EIP-198 long operand gas](https://github.com/ethereum/execution-specs/pull/4247#pullrequestreview-6472781444) - 2026-12-23
+* [Issue] [Missing gas cases: identity before Byzantium, EIP-198 MODEXP over 1,024 bytes](https://github.com/ethereum/execution-specs/issues/4246) - 2026-12-22
 ## Q3 2026
 
 
