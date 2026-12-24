@@ -1658,6 +1658,7 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Review] [Review on: perf(flat): storage trie buckets rebuilt from flat, on by default for new DBs](https://github.com/NethermindEth/nethermind/pull/17082#pullrequestreview-6471196616) - 2026-12-23
 * [Pull Request] [perf(engine): parallelize block access list imports from 16 KiB](https://github.com/NethermindEth/nethermind/pull/17152) - 2026-12-22
 * [Pull Request] [perf(engine): overlap the V4 transaction trie with transaction decoding](https://github.com/NethermindEth/nethermind/pull/17153) - 2026-12-22
+* [Review] [Review on: perf(flat): storage trie buckets rebuilt from flat, on by default for new DBs](https://github.com/NethermindEth/nethermind/pull/17082#pullrequestreview-6479194172) - 2026-12-23
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

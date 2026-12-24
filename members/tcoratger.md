@@ -625,6 +625,10 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [feat(tests): EIP-8141 - test EIP-7702 delegations to the default account](https://github.com/ethereum/execution-specs/pull/4232) - 2026-12-21
 * [Commit] [feat(tests): EIP-8141 - test EIP-7702 delegations to the default account (#4232)](https://github.com/ethereum/execution-specs/commit/a13d37df358fb2ebc79b0ef9200b4a0f40a604cc) - 2026-12-21
 * [Commit] [feat(tests): EIP-8141 - test frame opcode operands beyond 64 bits (#4220)](https://github.com/ethereum/execution-specs/commit/02d0f406618ae7265ab1abcc6f15628df4f7bd5a) - 2026-12-21
+* [Pull Request] [feat(tests): EIP-8037 - take the CALL child share after the new-account charge](https://github.com/ethereum/execution-specs/pull/4266) - 2026-12-23
+* [Review] [Review on: feat(tests): EIP-8037 - take the CALL child share after the new-account charge](https://github.com/ethereum/execution-specs/pull/4266#pullrequestreview-6486537884) - 2026-12-23
+* [Issue] [Trie, proof and snap-range test cases that no shared test covers](https://github.com/ethereum/execution-specs/issues/4263) - 2026-12-23
+* [Commit] [feat(tests): EIP-8037 - test a restoration refill spent in the same basic block (#4238)](https://github.com/ethereum/execution-specs/commit/a7c0f8f66608c9c4d0f0a77a03abfdb3754adb58) - 2026-12-23
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 
@@ -657,6 +661,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: rpc/jsonrpc: zero the blob base fee in eth_simulateV1 without validation](https://github.com/erigontech/erigon/pull/27238#pullrequestreview-6318152541) - 2026-12-13
 * [Commit] [rpc/jsonrpc: zero the blob base fee in eth_simulateV1 without validation (#27238)](https://github.com/erigontech/erigon/commit/acefe880d5dead6c5b12f6be3bc66f5f7c7d2672) - 2026-12-13
 * [Commit] [execution/state: stop self-looping on code reads around a pre-Cancun recreate (#28181)](https://github.com/erigontech/erigon/commit/1ed501156da4c7ee13b24e9682b1606bc59e7916) - 2026-12-22
+* [Pull Request] [execution/commitment/trie: stop proof verifiers from panicking on malformed input](https://github.com/erigontech/erigon/pull/28304) - 2026-12-23
+* [Review] [Review on: execution/commitment/trie: stop proof verifiers from panicking on malformed input](https://github.com/erigontech/erigon/pull/28304#pullrequestreview-6490268814) - 2026-12-24
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
@@ -703,6 +709,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [fix(erae): find receipts and total difficulty by entry type in the index (#16608)](https://github.com/NethermindEth/nethermind/commit/77dddfcd25ec21d6e144eeb38d19dd75e7aa3503) - 2026-12-18
 * [Pull Request] [fix(eip8141): halt APPROVE in a static context outside a VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17133) - 2026-12-21
 * [Pull Request] [fix(eip8141): follow an EIP-7702 delegation to DEFAULT_ACCOUNT instead of running the default code](https://github.com/NethermindEth/nethermind/pull/17132) - 2026-12-21
+* [Pull Request] [fix(trie): keep a reorg's unpersisted nodes below the last persisted block](https://github.com/NethermindEth/nethermind/pull/17180) - 2026-12-23
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 
@@ -714,6 +721,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [Truncated PUSH at the end of code pushes its value without the zero padding](https://github.com/status-im/nimbus-eth1/issues/5362) - 2026-12-19
 * [Issue] [EIP-8141: frame transaction fees must be below 2**128](https://github.com/status-im/nimbus-eth1/issues/5381) - 2026-12-21
 * [Issue] [EIP-8141: APPROVE must halt in a static context outside a VERIFY frame](https://github.com/status-im/nimbus-eth1/issues/5380) - 2026-12-21
+* [Issue] [A crash during the first start leaves header 0 and the head without the genesis state](https://github.com/status-im/nimbus-eth1/issues/5397) - 2026-12-23
+* [Issue] [snap: a storage record survives a re-fetch that empties the account's storage, and snap sync stalls](https://github.com/status-im/nimbus-eth1/issues/5396) - 2026-12-23
+* [Issue] [snap: range check ignores proof leaves, so a peer can drop keys or end a range early](https://github.com/status-im/nimbus-eth1/issues/5395) - 2026-12-23
 [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
 * [Issue] [Builder bid signature and parent hash are not verified](https://github.com/ChainSafe/lodestar/issues/10709) - 2026-11-22
 
@@ -1089,6 +1099,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [e2store: count era1 block index offsets from the index entry (#4464)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/f75e49cd8e7584e467443a2cce86e8ad57c2bc9f) - 2026-12-09
 * [Commit] [e2store: reject an entry whose data ends before its length (#4465)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/e7e9954452c7c5dbb8e1d41cb7eedfa740a316b9) - 2026-12-09
 * [Pull Request] [evm: check BLS12-381 points without matching noble's error text](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4523) - 2026-12-19
+* [Pull Request] [mpt: verify proofs against the empty trie root](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4532) - 2026-12-23
+* [Pull Request] [statemanager: check proof storage hashes against the proven account](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4531) - 2026-12-23
 [ethereum/portal-network-specs](https://github.com/ethereum/portal-network-specs)
 * [Pull Request] [Add the Gloas proof of HistoricalSummariesWithProof](https://github.com/ethereum/portal-network-specs/pull/420) - 2026-12-03
 

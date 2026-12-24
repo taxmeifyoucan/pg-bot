@@ -272,6 +272,11 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [refactor(aura): enable nullable reference types in Consensus.AuRa (#17139)](https://github.com/NethermindEth/nethermind/commit/efcdcb221284966349601042c4450c0dbd06fe03) - 2026-12-22
 * [Commit] [refactor(beacon): handle each gossip topic through IGossipMessageHandler (#17106)](https://github.com/NethermindEth/nethermind/commit/b6b74b2fdca0631ab6f4d7028c843ec32596ee25) - 2026-12-22
 * [Commit] [refactor(rpc): enable nullable reference types in JsonRpc (#17140)](https://github.com/NethermindEth/nethermind/commit/2ac0a2d4755c862b2e28acfcf7d5dc5df06b2bbf) - 2026-12-22
+* [Pull Request] [refactor: address review follow-ups from the nullable default](https://github.com/NethermindEth/nethermind/pull/17188) - 2026-12-24
+* [Review] [Review on: feat(beaconchain): perform sync committee duties with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16308#pullrequestreview-6473719523) - 2026-12-23
+* [Review] [Review on: fix(beacon): align the embedded driver with consensus-specs v1.7.1](https://github.com/NethermindEth/nethermind/pull/17166#pullrequestreview-6475874752) - 2026-12-23
+* [Commit] [refactor: enable nullable reference types by default (#17165)](https://github.com/NethermindEth/nethermind/commit/f0406856532233df30a4c550df739522e8c2e982) - 2026-12-23
+* [Commit] [fix(xdc): reject votes and timeouts that decode to null (#17169)](https://github.com/NethermindEth/nethermind/commit/5dfce200f367b940576a4780df10c568b48df5b7) - 2026-12-23
 ## Q3 2026
 
 

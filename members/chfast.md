@@ -520,6 +520,16 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [crypto: Remove invalid assertion from ecc::add() (#1957)](https://github.com/ipsilon/evmone/commit/b5260d1c7527541af1bd476c549c1f0409682794) - 2026-12-22
 * [Commit] [build: Disable scanning for C++ modules (#1956)](https://github.com/ipsilon/evmone/commit/f757dbd1ef402cf8e95d32f94e646157b0b4dd06) - 2026-12-22
 * [Commit] [ci: Report the execution-specs tests coverage of all VM files (#1953)](https://github.com/ipsilon/evmone/commit/534c51003e7f4f1950a46f9f90177ab7934b421f) - 2026-12-22
+* [Pull Request] [crypto: Swap the operands in the upper chunks of modexp](https://github.com/ipsilon/evmone/pull/1963) - 2026-12-23
+* [Review] [Review on: build: Add the EVMONE_TOOLING_LIBS option](https://github.com/ipsilon/evmone/pull/1955#pullrequestreview-6479191790) - 2026-12-23
+* [Pull Request] [build: Upgrade intx to 0.16.1](https://github.com/ipsilon/evmone/pull/1962) - 2026-12-23
+* [Pull Request] [bench: Remove the standalone realloc() benchmark](https://github.com/ipsilon/evmone/pull/1961) - 2026-12-23
+* [Commit] [state: Return the top-level call output in the transaction receipt (#1958)](https://github.com/ipsilon/evmone/commit/be2bba83c76e1caabbdbfa239e2c5580e06be60a) - 2026-12-23
+* [Commit] [crypto: Speed up modexp for even moduli (#1952)](https://github.com/ipsilon/evmone/commit/d78522b552ab84fbaee8c572b8d926f805637264) - 2026-12-23
+* [Commit] [build: Upgrade intx to 0.16.1 (#1962)](https://github.com/ipsilon/evmone/commit/aeac8c3ff3755665fc40ff2d4e01d30b4b1e29c8) - 2026-12-23
+* [Commit] [bench: Remove the standalone realloc() benchmark (#1961)](https://github.com/ipsilon/evmone/commit/38eeaed0613eea46f7236528137b8f72d0d39264) - 2026-12-23
+* [Commit] [crypto: Use the intx shr() to load the modulus of modexp (#1960)](https://github.com/ipsilon/evmone/commit/ab6e10a705623d956469db538bb16bc67a6c5f18) - 2026-12-23
+* [Commit] [evm: Place the EVM stacks and memories in segments of the VM context (#1878)](https://github.com/ipsilon/evmone/commit/2eb34abfcc3fa431b4727a6c6c2bd09f6dc0a199) - 2026-12-23
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 
@@ -590,6 +600,9 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [fix(test-benchmark): drop dead call context benchmark cases (#4217)](https://github.com/ethereum/execution-specs/commit/656e7373a3817cf75f2cd25ff412ded67d43631a) - 2026-12-22
 * [Commit] [feat(tests): add a modexp case with a carry into a nonzero word (#4218)](https://github.com/ethereum/execution-specs/commit/ac1a7215ee13e7d22bfa8e388aea2ed39b712dcf) - 2026-12-22
 * [Commit] [fix(test-benchmark): drop duplicate ether transfer benchmark cases (#4215)](https://github.com/ethereum/execution-specs/commit/7028f590be5d949a3d404f5576fbe0e232d1ed7e) - 2026-12-22
+* [Pull Request] [fix(test-benchmark): merge point evaluation benchmarks and chain the input](https://github.com/ethereum/execution-specs/pull/4265) - 2026-12-23
+* [Pull Request] [fix(test-benchmark): merge BLS12-381 benchmarks and change the input per call](https://github.com/ethereum/execution-specs/pull/4260) - 2026-12-23
+* [Pull Request] [fix(test-benchmark): merge CREATE benchmarks and avoid the state gas limit](https://github.com/ethereum/execution-specs/pull/4259) - 2026-12-23
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

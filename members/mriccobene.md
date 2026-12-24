@@ -69,6 +69,7 @@ Team: Erigon
 * [Review] [Review on: rpc_perf: describe the blocks of the eth_subscribe errors](https://github.com/erigontech/rpc-tests/pull/677#pullrequestreview-6298314668) - 2026-12-11
 * [Review] [Review on: rpc_perf: take the timestamp of receipts without logs from their head](https://github.com/erigontech/rpc-tests/pull/680#pullrequestreview-6347423743) - 2026-12-15
 * [Review] [Review on: integration: add debug_traceBlock tests](https://github.com/erigontech/rpc-tests/pull/681#pullrequestreview-6432449781) - 2026-12-20
+* [Review] [Review on: rpc_perf: report the anonymous, file and shared memory parts of the node RSS](https://github.com/erigontech/rpc-tests/pull/682#pullrequestreview-6475679589) - 2026-12-23
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Review] [Review on: QA: read the rpc-tests version from rpc_version.env in the RPC perf workflows; run the latest perf test with rpc_perf](https://github.com/erigontech/erigon/pull/24539#pullrequestreview-5426655801) - 2026-10-06
 * [Review] [Review on: QA: read the rpc-tests version from rpc_version.env in the RPC perf workflows; run the latest perf test with rpc_perf](https://github.com/erigontech/erigon/pull/24539#pullrequestreview-5440541702) - 2026-10-07

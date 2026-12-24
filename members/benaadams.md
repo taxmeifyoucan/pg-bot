@@ -817,6 +817,30 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [feat(eip8141): use SHAKE256/320 SSZ tree hashes on Hegotá devnet 1](https://github.com/NethermindEth/nethermind/pull/17125) - 2026-12-21
 * [Review] [Review on: EIP-8141: use the signature hash as the frame transaction hash, full hash on the wire](https://github.com/NethermindEth/nethermind/pull/17101#pullrequestreview-6436910997) - 2026-12-21
 * [Review] [Review on: Port fixes back to master](https://github.com/NethermindEth/nethermind/pull/17119#pullrequestreview-6436915893) - 2026-12-21
+* [Review] [Review on: fix(eip8483): resolve the Heze fork and move the PQ registration predeploys](https://github.com/NethermindEth/nethermind/pull/17192#pullrequestreview-6490482737) - 2026-12-24
+* [Review] [Review on: fix(erae): export blocks older than the beacon chain genesis](https://github.com/NethermindEth/nethermind/pull/17194#pullrequestreview-6490434137) - 2026-12-24
+* [Review] [Review on: fix(merge): report SSZ-REST engine calls in the JSON RPC report and per-method metrics](https://github.com/NethermindEth/nethermind/pull/17113#pullrequestreview-6490424235) - 2026-12-24
+* [Review] [Review on: fix(erae): do not take the total difficulty from the archive](https://github.com/NethermindEth/nethermind/pull/17190#pullrequestreview-6490424253) - 2026-12-24
+* [Review] [Review on: fix(sync): keep the peer when a block is ahead of the local clock](https://github.com/NethermindEth/nethermind/pull/17189#pullrequestreview-6490424277) - 2026-12-24
+* [Review] [Review on: refactor: address review follow-ups from the nullable default](https://github.com/NethermindEth/nethermind/pull/17188#pullrequestreview-6490424328) - 2026-12-24
+* [Review] [Review on: chore: pin .NET SDK 11.0.101](https://github.com/NethermindEth/nethermind/pull/17187#pullrequestreview-6490424252) - 2026-12-24
+* [Review] [Review on: docs: add REVIEW.md with code review instructions](https://github.com/NethermindEth/nethermind/pull/17191#pullrequestreview-6490424201) - 2026-12-24
+* [Review] [Review on: fix(eip8141): set MAX_VERIFY_GAS back to 100_000 on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17186#pullrequestreview-6489371641) - 2026-12-24
+* [Review] [Review on: perf(flat): storage trie buckets rebuilt from flat, on by default for new DBs](https://github.com/NethermindEth/nethermind/pull/17082#pullrequestreview-6475233942) - 2026-12-23
+* [Review] [Review on: feat(xdc): run the XDC archive on the flat backend](https://github.com/NethermindEth/nethermind/pull/17052#pullrequestreview-6484704091) - 2026-12-23
+* [Review] [Review on: fix(eip8141): set MAX_VERIFY_GAS back to 100_000](https://github.com/NethermindEth/nethermind/pull/17183#pullrequestreview-6489388597) - 2026-12-24
+* [Review] [Review on: build(zkevm): move the ZisK guest to ZisK 1.5.0-alpha](https://github.com/NethermindEth/nethermind/pull/17163#pullrequestreview-6475201139) - 2026-12-23
+* [Review] [Review on: fix(db): refuse to repair a corrupted database that keeps values in blob files](https://github.com/NethermindEth/nethermind/pull/17111#pullrequestreview-6475200354) - 2026-12-23
+* [Review] [Review on: EIP-8141: run SELFDESTRUCT normally in frame transactions](https://github.com/NethermindEth/nethermind/pull/17179#pullrequestreview-6487609503) - 2026-12-23
+* [Review] [Review on: feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126#pullrequestreview-6487609575) - 2026-12-23
+* [Review] [Review on: fix(sync): mark an invalid block whose required access list is not served](https://github.com/NethermindEth/nethermind/pull/17178#pullrequestreview-6485853393) - 2026-12-23
+* [Review] [Review on: Add the post-quantum signature libraries](https://github.com/NethermindEth/nethermind/pull/17159#pullrequestreview-6475200449) - 2026-12-23
+* [Review] [Review on: fix(rpc): treat every nonpositive trace timeout as already expired](https://github.com/NethermindEth/nethermind/pull/17174#pullrequestreview-6481746587) - 2026-12-23
+* [Review] [Review on: fix(sync): read the bodies of a receipts batch concurrently](https://github.com/NethermindEth/nethermind/pull/17177#pullrequestreview-6484704037) - 2026-12-23
+* [Review] [Review on: fix(sync): mark an invalid block whose required access list is withheld on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17176#pullrequestreview-6485853246) - 2026-12-23
+* [Review] [Review on: fix(ci): fail packaging when listing files fails](https://github.com/NethermindEth/nethermind/pull/17156#pullrequestreview-6475176287) - 2026-12-23
+* [Review] [Review on: fix(eip8141): halt APPROVE in a static context outside a VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17167#pullrequestreview-6476187074) - 2026-12-23
+* [Review] [Review on: fix(beacon): align the embedded driver with consensus-specs v1.7.1](https://github.com/NethermindEth/nethermind/pull/17166#pullrequestreview-6476426263) - 2026-12-23
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

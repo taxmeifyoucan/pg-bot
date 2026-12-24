@@ -1002,6 +1002,44 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(evm): run empty code for EIP-7702 delegation to a precompile](https://github.com/NethermindEth/nethermind/pull/17145#pullrequestreview-6460323413) - 2026-12-22
 * [Review] [Review on: fix(eip8141): reject frame txs with max_fee or max_priority_fee_per_gas at or above 2^128](https://github.com/NethermindEth/nethermind/pull/17141#pullrequestreview-6460183673) - 2026-12-22
 * [Commit] [Port fixes back to master (#17119)](https://github.com/NethermindEth/nethermind/commit/f77c7f7b26cfaacb38ef323dc123af651afe36e8) - 2026-12-22
+* [Pull Request] [fix(merge): wait for running payload builds on shutdown](https://github.com/NethermindEth/nethermind/pull/17197) - 2026-12-24
+* [Review] [Review on: fix(merge): wait for running payload builds on shutdown](https://github.com/NethermindEth/nethermind/pull/17197#pullrequestreview-6490870552) - 2026-12-24
+* [Review] [Review on: fix(merge): count SSZ-REST engine requests atomically](https://github.com/NethermindEth/nethermind/pull/17143#pullrequestreview-6485614310) - 2026-12-23
+* [Pull Request] [fix(config): honor false for the obsolete Init.UseMemDb setting](https://github.com/NethermindEth/nethermind/pull/17193) - 2026-12-24
+* [Review] [Review on: fix(config): honor false for the obsolete Init.UseMemDb setting](https://github.com/NethermindEth/nethermind/pull/17193#pullrequestreview-6490752061) - 2026-12-24
+* [Pull Request] [fix(flat): sync snapshot row removals before their space is reclaimed](https://github.com/NethermindEth/nethermind/pull/17198) - 2026-12-24
+* [Pull Request] [fix(merge): do not log an error when the client leaves before an SSZ-REST response](https://github.com/NethermindEth/nethermind/pull/17196) - 2026-12-24
+* [Pull Request] [fix(erae): export blocks older than the beacon chain genesis](https://github.com/NethermindEth/nethermind/pull/17194) - 2026-12-24
+* [Pull Request] [fix(merge): report SSZ-REST engine calls in the JSON RPC report and per-method metrics](https://github.com/NethermindEth/nethermind/pull/17113) - 2026-12-24
+* [Review] [Review on: fix(merge): report SSZ-REST engine calls in the JSON RPC report and per-method metrics](https://github.com/NethermindEth/nethermind/pull/17113#pullrequestreview-6488451016) - 2026-12-23
+* [Pull Request] [fix(erae): do not take the total difficulty from the archive](https://github.com/NethermindEth/nethermind/pull/17190) - 2026-12-24
+* [Review] [Review on: fix(erae): do not take the total difficulty from the archive](https://github.com/NethermindEth/nethermind/pull/17190#pullrequestreview-6490091920) - 2026-12-24
+* [Pull Request] [fix(sync): keep the peer when a block is ahead of the local clock](https://github.com/NethermindEth/nethermind/pull/17189) - 2026-12-24
+* [Review] [Review on: fix(sync): keep the peer when a block is ahead of the local clock](https://github.com/NethermindEth/nethermind/pull/17189#pullrequestreview-6489823971) - 2026-12-24
+* [Pull Request] [chore: pin .NET SDK 11.0.101](https://github.com/NethermindEth/nethermind/pull/17187) - 2026-12-24
+* [Pull Request] [fix(consensus): keep the processing timeout backoff of each block](https://github.com/NethermindEth/nethermind/pull/17195) - 2026-12-24
+* [Pull Request] [fix(erae): accept the merge epoch of the public mainnet archive](https://github.com/NethermindEth/nethermind/pull/17185) - 2026-12-24
+* [Review] [Review on: fix(erae): accept the merge epoch of the public mainnet archive](https://github.com/NethermindEth/nethermind/pull/17185#pullrequestreview-6489191156) - 2026-12-24
+* [Review] [Review on: feat(xdc): run the XDC archive on the flat backend](https://github.com/NethermindEth/nethermind/pull/17052#pullrequestreview-6481049316) - 2026-12-23
+* [Pull Request] [fix(db): refuse to repair a corrupted database that keeps values in blob files](https://github.com/NethermindEth/nethermind/pull/17111) - 2026-12-24
+* [Review] [Review on: fix(db): refuse to repair a corrupted database that keeps values in blob files](https://github.com/NethermindEth/nethermind/pull/17111#pullrequestreview-6488610986) - 2026-12-23
+* [Review] [Review on: fix: stabilize Trace_filter_OnAnIndexedBlock_WhoseClientStopsReading_HoldsNoProcessingPermit](https://github.com/NethermindEth/nethermind/pull/17175#pullrequestreview-6481421483) - 2026-12-23
+* [Review] [Review on: EIP-8141: bound a frame transaction's max_gas by TX_MAX_TOTAL_GAS_LIMIT](https://github.com/NethermindEth/nethermind/pull/17170#pullrequestreview-6480875618) - 2026-12-23
+* [Review] [Review on: fix(rpc): treat every nonpositive trace timeout as already expired](https://github.com/NethermindEth/nethermind/pull/17174#pullrequestreview-6481396721) - 2026-12-23
+* [Pull Request] [fix(sync): read the bodies of a receipts batch concurrently](https://github.com/NethermindEth/nethermind/pull/17177) - 2026-12-23
+* [Review] [Review on: fix(sync): read the bodies of a receipts batch concurrently](https://github.com/NethermindEth/nethermind/pull/17177#pullrequestreview-6482896833) - 2026-12-23
+* [Pull Request] [fix(beacon): align the embedded driver with consensus-specs v1.7.1](https://github.com/NethermindEth/nethermind/pull/17166) - 2026-12-23
+* [Review] [Review on: fix(beacon): align the embedded driver with consensus-specs v1.7.1](https://github.com/NethermindEth/nethermind/pull/17166#pullrequestreview-6482469895) - 2026-12-23
+* [Commit] [fix(merge): report SSZ-REST engine calls in the JSON RPC report and per-method metrics (#17113)](https://github.com/NethermindEth/nethermind/commit/5b9bf46e7fcc549bafbc3dbd0574cd69b60172fb) - 2026-12-24
+* [Commit] [fix(db): refuse to repair a corrupted database that keeps values in blob files (#17111)](https://github.com/NethermindEth/nethermind/commit/12ceef94ff501a20df741dcf0b6dff08db0985e8) - 2026-12-24
+* [Commit] [fix(sync): read the bodies of a receipts batch concurrently (#17177)](https://github.com/NethermindEth/nethermind/commit/a4d022531c1b72a1ca4cfd0263eb1a5752f444f7) - 2026-12-23
+* [Commit] [fix(ci): fail packaging when listing files fails (#17156)](https://github.com/NethermindEth/nethermind/commit/99d14361f2c01dfd7305c35be468eee9552218a8) - 2026-12-23
+* [Commit] [fix(beacon): align the embedded driver with consensus-specs v1.7.1 (#17166)](https://github.com/NethermindEth/nethermind/commit/6055a50f9ce7ccdd1323b799f1bf7f7ec242c31c) - 2026-12-23
+* [Commit] [fix(beacon): disable attester slashings from the Gloas fork (EIP-8560) (#17164)](https://github.com/NethermindEth/nethermind/commit/cc2764f664f90c58b63afc23dfe21b42f3cc04dc) - 2026-12-23
+* [Commit] [feat(specs): schedule Mainnet Amsterdam fork (#17128)](https://github.com/NethermindEth/nethermind/commit/d35f2a5484c9fc20139c0dbdb58c75362aef8475) - 2026-12-23
+* [Commit] [fix(db): refuse to start on a block-tree DB that RocksDB auto-repair cut (#17144)](https://github.com/NethermindEth/nethermind/commit/39c13804180c204e9f6d646b9e6b5469bf6f1f7b) - 2026-12-23
+* [Commit] [test(erae): pick the first exported era file by name, not by directory order (#17155)](https://github.com/NethermindEth/nethermind/commit/25cf0435db7d96b7e8d32a636c28a65a095d221e) - 2026-12-23
+* [Commit] [test(sync): keep the manual clock firing timers until the snap feed wakes (#17157)](https://github.com/NethermindEth/nethermind/commit/d35d7ff2ae7eff7fb83a5ac790ce49505d7df60e) - 2026-12-23
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

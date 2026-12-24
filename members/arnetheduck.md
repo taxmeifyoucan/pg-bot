@@ -70,6 +70,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [web3: bump for tx converter / rlpbuf](https://github.com/status-im/nimbus-eth1/pull/5391) - 2026-12-22
 * [Commit] [web3: bump for tx converter / rlpbuf (#5391)](https://github.com/status-im/nimbus-eth1/commit/572118651ba2b1a89ae9ad2611d8e5017b793ec4) - 2026-12-23
 * [Commit] [eth: migrate rlp writing to RlpBuf (#5379)](https://github.com/status-im/nimbus-eth1/commit/82b5749aaebbaee280352dcbd6c665887e0f8e1a) - 2026-12-22
+* [Pull Request] [tests: remove unused aristo sample data](https://github.com/status-im/nimbus-eth1/pull/5398) - 2026-12-23
+* [Pull Request] [clean up makefile](https://github.com/status-im/nimbus-eth1/pull/5399) - 2026-12-23
+* [Commit] [tests: remove unused aristo sample data (#5398)](https://github.com/status-im/nimbus-eth1/commit/779c6aa956cc25c4dff941d5d85d6db409fa262b) - 2026-12-23
+* [Commit] [clean up makefile (#5399)](https://github.com/status-im/nimbus-eth1/commit/70575ef0218aa425e3af22df9191a5ab188ffbda) - 2026-12-23
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [fix regular payloads not being sent](https://github.com/status-im/nimbus-eth2/pull/9330) - 2026-10-20
 * [Pull Request] [unified client docs](https://github.com/status-im/nimbus-eth2/pull/9339) - 2026-10-22
@@ -82,6 +86,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [rlp: migrate to RlpBuf](https://github.com/status-im/nimbus-eth2/pull/9673) - 2026-12-21
 * [Pull Request] [eth: prepare for RlpBuf migration](https://github.com/status-im/nimbus-eth2/pull/9669) - 2026-12-21
 * [Pull Request] [make buildinfo work with `nim check`](https://github.com/status-im/nimbus-eth2/pull/9676) - 2026-12-22
+* [Pull Request] [clean up makefile](https://github.com/status-im/nimbus-eth2/pull/9683) - 2026-12-23
+* [Review] [Review on: clean up makefile](https://github.com/status-im/nimbus-eth2/pull/9683#pullrequestreview-6478559138) - 2026-12-23
 ## Q3 2026
 
 

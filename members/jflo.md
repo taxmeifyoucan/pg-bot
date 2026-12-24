@@ -203,6 +203,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Review] [Review on: EIP-8141: Bound frame transaction fees below 2^128](https://github.com/besu-eth/besu/pull/12375#pullrequestreview-6466484667) - 2026-12-22
 * [Pull Request] [EIP-8141: Match the hegota-devnet-1 frame base cost and gas limit error](https://github.com/besu-eth/besu/pull/12383) - 2026-12-22
 * [Pull Request] [Limit contract code size at Spurious Dragon](https://github.com/besu-eth/besu/pull/12385) - 2026-12-22
+* [Pull Request] [Report a downloaded block that cannot be decoded as invalid](https://github.com/besu-eth/besu/pull/12391) - 2026-12-23
+* [Pull Request] [Allow BPO forks after Bogota](https://github.com/besu-eth/besu/pull/12390) - 2026-12-23
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

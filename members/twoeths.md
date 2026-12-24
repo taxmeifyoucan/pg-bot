@@ -270,6 +270,20 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: skip the pre-upgrade shuffling of the Izar upgrade epoch](https://github.com/ChainSafe/lodestar/pull/11347#pullrequestreview-6472725194) - 2026-12-23
 * [Pull Request] [fix: serve validator duties while stalled after the node has been synced](https://github.com/ChainSafe/lodestar/pull/11327) - 2026-12-22
 * [Review] [Review on: chore: update consensus specs to v1.7.1](https://github.com/ChainSafe/lodestar/pull/11333#pullrequestreview-6472039349) - 2026-12-23
+* [Pull Request] [fix: do not downscore range sync peers for payloads rejected by the EL](https://github.com/ChainSafe/lodestar/pull/11385) - 2026-12-24
+* [Review] [Review on: chore: v2.1.0 release](https://github.com/ChainSafe/lodestar/pull/11270#pullrequestreview-6489285750) - 2026-12-24
+* [Pull Request] [fix: skip persisted epochs before reading block roots in processPastEpoch](https://github.com/ChainSafe/lodestar/pull/11381) - 2026-12-24
+* [Pull Request] [refactor(beacon-node): use regen for next-epoch proposer duties](https://github.com/ChainSafe/lodestar/pull/11358) - 2026-12-23
+* [Review] [Review on: fix: do not downscore gossip peers for payloads rejected by the EL](https://github.com/ChainSafe/lodestar/pull/11379#pullrequestreview-6489917816) - 2026-12-24
+* [Review] [Review on: refactor(ssz): split container getValue into getValue and getValueAlloc](https://github.com/ChainSafe/lodestar/pull/11219#pullrequestreview-6476148914) - 2026-12-23
+* [Pull Request] [fix: key seenBlockAttesters by attestation target epoch](https://github.com/ChainSafe/lodestar/pull/11364) - 2026-12-23
+* [Pull Request] [fix: retry api attestations on unseen execution payload](https://github.com/ChainSafe/lodestar/pull/11366) - 2026-12-23
+* [Pull Request] [chore(cli): remove unused getEthersSigner and ethers dependency](https://github.com/ChainSafe/lodestar/pull/11359) - 2026-12-23
+* [Commit] [fix: serve validator duties while stalled after the node has been synced (#11327)](https://github.com/ChainSafe/lodestar/commit/d9ce7fb270a7a8c6fd70f69a9d5ea4e708c09c4c) - 2026-12-23
+* [Commit] [refactor(ssz): split container getValue into getValue and getValueAlloc (#11219)](https://github.com/ChainSafe/lodestar/commit/d7c77e1c30aaf5a73579da4e2884f0a69ee4830f) - 2026-12-23
+* [Commit] [fix: resolve dependent roots after starting from an unfinalized state (#11196)](https://github.com/ChainSafe/lodestar/commit/5fc0537b8f3848d1ab72ffe103387d683c73475f) - 2026-12-23
+* [Commit] [fix: key seenBlockAttesters by attestation target epoch (#11364)](https://github.com/ChainSafe/lodestar/commit/42589785722fc55474b9e0e26065580f445b3934) - 2026-12-23
+* [Commit] [chore(cli): remove unused getEthersSigner and ethers dependency (#11359)](https://github.com/ChainSafe/lodestar/commit/3fba91fb8209efedb38936c366aca43dcdf412b8) - 2026-12-23
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

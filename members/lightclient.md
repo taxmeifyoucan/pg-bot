@@ -88,6 +88,8 @@ Team: Geth
 * [Review] [Review on: Add EIP: leanSPHINCS Protocol Verifier](https://github.com/ethereum/EIPs/pull/13013#pullrequestreview-6470628891) - 2026-12-22
 * [Review] [Review on: Add EIP: Minimal Ethereum Keystore](https://github.com/ethereum/EIPs/pull/13015#pullrequestreview-6470528497) - 2026-12-22
 * [Review] [Review on: Update EIP-8141: add forward compatibility section](https://github.com/ethereum/EIPs/pull/12984#pullrequestreview-6462158696) - 2026-12-22
+* [Pull Request] [Update EIP-8141: use the Keystore for the default account](https://github.com/ethereum/EIPs/pull/13025) - 2026-12-24
+* [Review] [Review on: Add EIP: Minimal Ethereum Keystore](https://github.com/ethereum/EIPs/pull/13015#pullrequestreview-6483007822) - 2026-12-23
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 
@@ -116,6 +118,7 @@ Team: Geth
 * [Pull Request] [core, eth, tests: implement EIP-8141 frame transactions](https://github.com/ethereum/go-ethereum/pull/36446) - 2026-12-17
 * [Pull Request] [hegota-devnet-1 tracker](https://github.com/ethereum/go-ethereum/pull/36493) - 2026-12-22
 * [Pull Request] [core/txpool/framepool: add the frame transaction pool](https://github.com/ethereum/go-ethereum/pull/36495) - 2026-12-22
+* [Review] [Review on: core, params: update 8151, lowering the base cost of ecrecover](https://github.com/ethereum/go-ethereum/pull/36436#pullrequestreview-6483693964) - 2026-12-23
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/pull/2260) - 2026-10-05
 * [Commit] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/commit/04a85746fad0f2d694d73126c476ceaf80fc05fd) - 2026-10-05

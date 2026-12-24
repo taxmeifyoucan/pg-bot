@@ -239,6 +239,13 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: refactor(zig): use BoundedArray for fixed-capacity lists and stacks](https://github.com/ChainSafe/lodestar/pull/11306#pullrequestreview-6441697652) - 2026-12-21
 * [Review] [Review on: fix: verify xmss signatures with the key of the verifying branch](https://github.com/ChainSafe/lodestar/pull/11304#pullrequestreview-6439095492) - 2026-12-21
 * [Review] [Review on: fix: recheck highest execution payload bid after signature verification](https://github.com/ChainSafe/lodestar/pull/11271#pullrequestreview-6439205761) - 2026-12-21
+* [Review] [Review on: ci: check arm64 native bindings for unguarded crypto extensions](https://github.com/ChainSafe/lodestar/pull/11367#pullrequestreview-6480046196) - 2026-12-23
+* [Review] [Review on: fix: never sign at the proof of possession leaf of an XMSS key](https://github.com/ChainSafe/lodestar/pull/11378#pullrequestreview-6489412752) - 2026-12-24
+* [Review] [Review on: refactor(zig): narrow BoundedArray counts and make append capacity checks explicit](https://github.com/ChainSafe/lodestar/pull/11360#pullrequestreview-6475398939) - 2026-12-23
+* [Review] [Review on: ci: build only x86_64 Linux native bindings on pull requests](https://github.com/ChainSafe/lodestar/pull/11260#pullrequestreview-6478876592) - 2026-12-23
+* [Review] [Review on: refactor(zig): name the parallel root pre-pass after the lazy leaves it hashes](https://github.com/ChainSafe/lodestar/pull/11361#pullrequestreview-6475491056) - 2026-12-23
+* [Review] [Review on: ci: drop the lighthouse late data columns known issue from the nightly interop](https://github.com/ChainSafe/lodestar/pull/11357#pullrequestreview-6475032674) - 2026-12-23
+* [Review] [Review on: perf: hash lazy struct containers in the parallel root pre-pass](https://github.com/ChainSafe/lodestar/pull/11335#pullrequestreview-6475279485) - 2026-12-23
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

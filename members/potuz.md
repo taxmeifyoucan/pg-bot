@@ -84,6 +84,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Schedule the Gloas fork on mainnet](https://github.com/OffchainLabs/prysm/pull/18084#pullrequestreview-6445038788) - 2026-12-21
 * [Pull Request] [Lower the default Gloas builder bid timeout to 500ms](https://github.com/OffchainLabs/prysm/pull/18121) - 2026-12-21
 * [Commit] [Lower the default Gloas builder bid timeout to 500ms (#18121)](https://github.com/OffchainLabs/prysm/commit/a3b1f1b14fdef3d5f98e265c95067f82cdac2aa5) - 2026-12-21
+* [Pull Request] [Apply `--reject-attester-slashings` from a per-network epoch](https://github.com/OffchainLabs/prysm/pull/18127) - 2026-12-23
+* [Review] [Review on: Apply `--reject-attester-slashings` from a per-network epoch](https://github.com/OffchainLabs/prysm/pull/18127#pullrequestreview-6486815573) - 2026-12-23
+* [Review] [Review on: Remove the slot processing fallback from `PtcLookupState`](https://github.com/OffchainLabs/prysm/pull/18126#pullrequestreview-6479223718) - 2026-12-23
+* [Commit] [Apply `--reject-attester-slashings` from a per-network epoch (#18127)](https://github.com/OffchainLabs/prysm/commit/536398569e03cf34f2cfd6d171ff0c47690d3e18) - 2026-12-23
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20
@@ -113,6 +117,14 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Pull Request] [Replace withdrawal credentials in the PQ `Validator`](https://github.com/ethereum/consensus-specs/pull/6008) - 2026-12-15
 * [Commit] [Add support for PQ registration consolidations (#5987)](https://github.com/ethereum/consensus-specs/commit/af30c331f9ce515a4b55092e6e57f7e053ddc823) - 2026-12-15
 * [Review] [Review on: Add EIP-8560 to Gloas](https://github.com/ethereum/consensus-specs/pull/6043#pullrequestreview-6445667514) - 2026-12-21
+* [Review] [Review on: Make EIP-8560 activation epoch configurable](https://github.com/ethereum/consensus-specs/pull/6072#pullrequestreview-6487512536) - 2026-12-23
+* [Pull Request] [Check attestation data in `is_valid_single_attestation_for_block`](https://github.com/ethereum/consensus-specs/pull/6077) - 2026-12-23
+* [Pull Request] [Reject gossip blocks with mismatched signature counts](https://github.com/ethereum/consensus-specs/pull/6076) - 2026-12-23
+* [Review] [Review on: Reject gossip blocks with mismatched signature counts](https://github.com/ethereum/consensus-specs/pull/6076#pullrequestreview-6487500688) - 2026-12-23
+* [Pull Request] [Avoid quadratic list lookups in the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6066) - 2026-12-23
+* [Issue] [Check correct source on attestations over gossip](https://github.com/ethereum/consensus-specs/issues/6078) - 2026-12-23
+* [Commit] [Check attestation data in `is_valid_single_attestation_for_block` (#6077)](https://github.com/ethereum/consensus-specs/commit/51803c2f41f84883a442a33faa5cd90dbee8bcbf) - 2026-12-23
+* [Commit] [Reject gossip blocks with mismatched signature counts (#6076)](https://github.com/ethereum/consensus-specs/commit/3c2f7efb5de3e00f6c00c40f7c2c56336aa5dfff) - 2026-12-23
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12

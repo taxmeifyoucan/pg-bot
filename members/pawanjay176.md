@@ -84,6 +84,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Apawa
 * [Review] [Review on: Reject Gloas envelopes for invalidated payloads](https://github.com/sigp/lighthouse/pull/10194#pullrequestreview-6472103692) - 2026-12-23
 * [Review] [Review on: EIP-8560: temporarily disable attester slashings](https://github.com/sigp/lighthouse/pull/10851#pullrequestreview-6471787015) - 2026-12-23
 * [Review] [Review on: Reject Fulu data columns at Gloas slots over gossip](https://github.com/sigp/lighthouse/pull/10894#pullrequestreview-6465752094) - 2026-12-22
+* [Review] [Review on: EIP-8560: temporarily disable attester slashings](https://github.com/sigp/lighthouse/pull/10851#pullrequestreview-6486203385) - 2026-12-23
+* [Review] [Review on: Schedule Gloas on mainnet](https://github.com/sigp/lighthouse/pull/10908#pullrequestreview-6486121435) - 2026-12-23
+* [Review] [Review on: Bump Lighthouse's MSRV to Rust 1.95.0](https://github.com/sigp/lighthouse/pull/10910#pullrequestreview-6486111429) - 2026-12-23
+* [Review] [Review on: Add an endpoint for attestation weight per block](https://github.com/sigp/lighthouse/pull/10517#pullrequestreview-6484653176) - 2026-12-23
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5424113559) - 2026-10-06
 

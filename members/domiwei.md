@@ -699,6 +699,23 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Issue] [execmodule: execution rejection is lost after the forkchoiceUpdated caller times out](https://github.com/erigontech/erigon/issues/28254) - 2026-12-22
 * [Commit] [cl/utils/bls, cl/phase1/network/services: aggregate gossip aggregate keys with batched addition and pass them decompressed (#28256)](https://github.com/erigontech/erigon/commit/6976ccf5cc6877adff88d3d9fb873ea7e1fbf686) - 2026-12-23
 * [Commit] [cl/phase1/network/services: keep a validated deferred Gloas sidecar when its write fails (#28209)](https://github.com/erigontech/erigon/commit/b221fc47aec2aff1c076f694024351f0cd0a97a4) - 2026-12-22
+* [Pull Request] [[r3.9] cl/das, cl/persistence/blob_storage: advertise the exact earliest stored column slot from startup](https://github.com/erigontech/erigon/pull/28166) - 2026-12-24
+* [Pull Request] [[r3.9] cl/phase1/network/services: read archive column storage only for validated Gloas sidecars](https://github.com/erigontech/erigon/pull/28326) - 2026-12-24
+* [Pull Request] [cl/phase1/network/services: read archive column storage only for validated Gloas sidecars](https://github.com/erigontech/erigon/pull/28312) - 2026-12-23
+* [Review] [Review on: cl/phase1/network/services: read archive column storage only for validated Gloas sidecars](https://github.com/erigontech/erigon/pull/28312#pullrequestreview-6490170208) - 2026-12-24
+* [Pull Request] [cmd/capcli: don't count retried requests in the bad endpoint test](https://github.com/erigontech/erigon/pull/28320) - 2026-12-24
+* [Pull Request] [execution/builder: fetch transactions once even when the build starts late](https://github.com/erigontech/erigon/pull/28323) - 2026-12-24
+* [Pull Request] [cl: validate partial data column sidecars for Fulu and Gloas](https://github.com/erigontech/erigon/pull/28317) - 2026-12-23
+* [Review] [Review on: cl: validate partial data column sidecars for Fulu and Gloas](https://github.com/erigontech/erigon/pull/28317#pullrequestreview-6490021120) - 2026-12-24
+* [Review] [Review on: execmodule: keep execution rejections after the forkchoice caller times out](https://github.com/erigontech/erigon/pull/28269#pullrequestreview-6475881714) - 2026-12-23
+* [Review] [Review on: go.mod: move go-libp2p-pubsub to v0.20.0 and rebase the fork on upstream master](https://github.com/erigontech/erigon/pull/28255#pullrequestreview-6490167755) - 2026-12-24
+* [Pull Request] [cl: run the remaining gossip spec vectors against the Caplin services, fix wrong verdicts](https://github.com/erigontech/erigon/pull/28307) - 2026-12-23
+* [Review] [Review on: cl: run the remaining gossip spec vectors against the Caplin services, fix wrong verdicts](https://github.com/erigontech/erigon/pull/28307#pullrequestreview-6486034312) - 2026-12-23
+* [Issue] [tests: track remaining Hegotá devnet-1 fixture and Hive failures](https://github.com/erigontech/erigon/issues/28281) - 2026-12-23
+* [Commit] [cl/phase1/network/services: read archive column storage only for validated Gloas sidecars (#28312)](https://github.com/erigontech/erigon/commit/acbaadad4efc4a9b1c63982e4b9a47a5ca636cc3) - 2026-12-24
+* [Commit] [execution, cl: align EIP-8483 with hegota-devnet-1 (#28129)](https://github.com/erigontech/erigon/commit/71a81c3f5880c7c697848de780dd61079b2bcafa) - 2026-12-23
+* [Commit] [cl: ban peers that serve peer-invalid execution payload envelopes (#27696)](https://github.com/erigontech/erigon/commit/c5b90f30d90d4be7f7e74752cc44ec22cbb55801) - 2026-12-23
+* [Commit] [cl/phase1/network/services: reject a gossip block with attester slashings before the other checks (EIP-8560) (#28272)](https://github.com/erigontech/erigon/commit/08e2b6597047215218aa962e819e31436d3a52c4) - 2026-12-23
 ## Q3 2026
 
 

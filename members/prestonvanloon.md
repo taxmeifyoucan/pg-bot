@@ -93,6 +93,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aprestonvan
 * [Review] [Review on: Align consensus spec tests with the spec config at v1.7.0](https://github.com/OffchainLabs/prysm/pull/18122#pullrequestreview-6449532020) - 2026-12-21
 * [Review] [Review on: Schedule the Gloas fork on mainnet](https://github.com/OffchainLabs/prysm/pull/18084#pullrequestreview-6449596083) - 2026-12-21
 * [Commit] [Align consensus spec tests with the spec config at v1.7.0 (#18122)](https://github.com/OffchainLabs/prysm/commit/5f8e22653d6e40850cab5296c7dd9a61248fbafc) - 2026-12-22
+* [Review] [Review on: Apply `--reject-attester-slashings` from a per-network epoch](https://github.com/OffchainLabs/prysm/pull/18127#pullrequestreview-6485325131) - 2026-12-23
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: rm Kasey](https://github.com/protocolguild/documentation/pull/554#pullrequestreview-5461266019) - 2026-10-08
 ## Q3 2026

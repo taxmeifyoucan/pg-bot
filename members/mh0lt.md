@@ -64,6 +64,7 @@ Team: Erigon
 
 * [Issue] [execution/state: unify kindSelfdestruct revert to a single contentless-aware restore (remove the committed==!prev invariant)](https://github.com/erigontech/erigon/issues/27967) - 2026-12-16
 * [Review] [Review on: execution/state: formally-backed consolidation of the parallel-executor cell store](https://github.com/erigontech/erigon/pull/27618#pullrequestreview-6422744872) - 2026-12-19
+* [Review] [Review on: execution: relative-balance model for parallel execution (abs/rel)](https://github.com/erigontech/erigon/pull/28175#pullrequestreview-6487668119) - 2026-12-23
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names)](https://github.com/erigontech/rpc-tests/pull/675) - 2026-12-09
 * [Commit] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names) (#675)](https://github.com/erigontech/rpc-tests/commit/d134748112b2300231974173b8da78586c0dd6d8) - 2026-12-09

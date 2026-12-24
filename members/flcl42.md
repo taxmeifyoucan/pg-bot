@@ -190,6 +190,10 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: Add the post-quantum signature libraries](https://github.com/NethermindEth/nethermind/pull/17159#pullrequestreview-6470034623) - 2026-12-22
 * [Review] [Review on: feat(eez): split Rollup0 sequencer and composers over compose.v1](https://github.com/NethermindEth/nethermind/pull/17081#pullrequestreview-6469532418) - 2026-12-22
 * [Review] [Review on: fix(rpc-tests): prevent overwriting previously generated test files](https://github.com/NethermindEth/nethermind/pull/16768#pullrequestreview-6467825497) - 2026-12-22
+* [Review] [Review on: feat(xdc): run the XDC archive on the flat backend](https://github.com/NethermindEth/nethermind/pull/17052#pullrequestreview-6487094960) - 2026-12-23
+* [Review] [Review on: build(zkevm): move the ZisK guest to ZisK 1.5.0-alpha](https://github.com/NethermindEth/nethermind/pull/17163#pullrequestreview-6478997220) - 2026-12-23
+* [Review] [Review on: Add the post-quantum signature libraries](https://github.com/NethermindEth/nethermind/pull/17159#pullrequestreview-6475391855) - 2026-12-23
+* [Review] [Review on: fix(ci): fail packaging when listing files fails](https://github.com/NethermindEth/nethermind/pull/17156#pullrequestreview-6473457179) - 2026-12-23
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

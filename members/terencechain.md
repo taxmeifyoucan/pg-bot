@@ -98,6 +98,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Bind legacy deposit keys to their withdrawal credentials](https://github.com/ethereum/consensus-specs/pull/5996) - 2026-12-13
 * [Pull Request] [Set CORE_SIZE to 7,168 and ORBIT_SIZE to 1,024](https://github.com/ethereum/consensus-specs/pull/6007) - 2026-12-15
 * [Pull Request] [PQ Orbit: Allow a one-time validator XMSS signing key rotation](https://github.com/ethereum/consensus-specs/pull/6040) - 2026-12-19
+* [Review] [Review on: Make EIP-8560 activation epoch configurable](https://github.com/ethereum/consensus-specs/pull/6072#pullrequestreview-6488350559) - 2026-12-23
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
 * [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11

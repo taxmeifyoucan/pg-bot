@@ -658,6 +658,15 @@ Team: [NethermindEth contributions](https://github.com/marcindsobczak?org=Nether
 * [Review] [Review on: feat(tracing): report EIP-8037 state gas fields in callTracer and struct logs](https://github.com/NethermindEth/nethermind/pull/16743#pullrequestreview-6464856392) - 2026-12-22
 * [Review] [Review on: fix(evm): run empty code for EIP-7702 delegation to a precompile](https://github.com/NethermindEth/nethermind/pull/17145#pullrequestreview-6458730268) - 2026-12-22
 * [Review] [Review on: fix(eip8141): reject frame txs with max_fee or max_priority_fee_per_gas at or above 2^128](https://github.com/NethermindEth/nethermind/pull/17141#pullrequestreview-6461542814) - 2026-12-22
+* [Review] [Review on: build(zkevm): move the ZisK guest to ZisK 1.5.0-alpha](https://github.com/NethermindEth/nethermind/pull/17163#pullrequestreview-6478813956) - 2026-12-23
+* [Review] [Review on: fix: stabilize Trace_filter_OnAnIndexedBlock_WhoseClientStopsReading_HoldsNoProcessingPermit](https://github.com/NethermindEth/nethermind/pull/17175#pullrequestreview-6486018356) - 2026-12-23
+* [Review] [Review on: EIP-8141: bound a frame transaction's max_gas by TX_MAX_TOTAL_GAS_LIMIT](https://github.com/NethermindEth/nethermind/pull/17170#pullrequestreview-6480095146) - 2026-12-23
+* [Review] [Review on: fix(eip8141): check the frame fee cap before the frame loop and keep RPC budgets under 2^128](https://github.com/NethermindEth/nethermind/pull/17168#pullrequestreview-6478775235) - 2026-12-23
+* [Review] [Review on: fix(sync): read the bodies of a receipts batch concurrently](https://github.com/NethermindEth/nethermind/pull/17177#pullrequestreview-6486008799) - 2026-12-23
+* [Review] [Review on: fix(sync): mark an invalid block whose required access list is withheld on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17176#pullrequestreview-6486001971) - 2026-12-23
+* [Review] [Review on: fix(ci): fail packaging when listing files fails](https://github.com/NethermindEth/nethermind/pull/17156#pullrequestreview-6477613042) - 2026-12-23
+* [Review] [Review on: fix(eip8141): halt APPROVE in a static context outside a VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17167#pullrequestreview-6478725459) - 2026-12-23
+* [Review] [Review on: fix(beacon): align the embedded driver with consensus-specs v1.7.1](https://github.com/NethermindEth/nethermind/pull/17166#pullrequestreview-6478731015) - 2026-12-23
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584#pullrequestreview-5540159463) - 2026-10-15
 

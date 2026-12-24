@@ -63,6 +63,9 @@ Github: [@chong-he](https://github.com/chong-he)
 * [Pull Request] [Fix beta compiler CI error](https://github.com/sigp/lighthouse/pull/10892) - 2026-12-22
 * [Review] [Review on: Reuse EL cell proofs for envelope-only submissions](https://github.com/sigp/lighthouse/pull/10885#pullrequestreview-6452579960) - 2026-12-22
 * [Review] [Review on: Register validator custody from beacon committee subscriptions](https://github.com/sigp/lighthouse/pull/10878#pullrequestreview-6454418212) - 2026-12-22
+* [Pull Request] [Check current slot when sending proposer preferences](https://github.com/sigp/lighthouse/pull/10907) - 2026-12-23
+* [Review] [Review on: Check current slot when sending proposer preferences](https://github.com/sigp/lighthouse/pull/10907#pullrequestreview-6489382820) - 2026-12-24
+* [Review] [Review on: Register validator custody from beacon committee subscriptions](https://github.com/sigp/lighthouse/pull/10878#pullrequestreview-6475600310) - 2026-12-23
 ## Q3 2026
 
 

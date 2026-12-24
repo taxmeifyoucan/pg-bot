@@ -52,6 +52,7 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Wire protocol spec move to network-specs repository](https://github.com/ethereum/consensus-specs/pull/6000#pullrequestreview-6354103081) - 2026-12-15
 * [Review] [Review on: Add `always_bls` to invalid signature tests](https://github.com/ethereum/consensus-specs/pull/6012#pullrequestreview-6369363247) - 2026-12-16
 * [Review] [Review on: Clarify `eth1_data` and `deposits` for Fulu proposers](https://github.com/ethereum/consensus-specs/pull/6011#pullrequestreview-6368627986) - 2026-12-16
+* [Review] [Review on: Avoid quadratic list lookups in the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6066#pullrequestreview-6480521924) - 2026-12-23
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: feat: add Bogota to the REST + SSZ engine spec](https://github.com/ethereum/execution-apis/pull/920#pullrequestreview-5441369877) - 2026-10-07
 
@@ -64,6 +65,7 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/pull/12470#pullrequestreview-5992463980) - 2026-11-20
 * [Commit] [Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/commit/fbc43ec3a187f0b3dd448e995a041227f4baa7b1) - 2026-11-27
 * [Review] [Review on: Update EIP-7805: Skip IL transactions that don't fit by size](https://github.com/ethereum/EIPs/pull/12723#pullrequestreview-6128585891) - 2026-12-01
+* [Review] [Review on: Update EIP-8394: Prevent Validator Deposit Front-Running](https://github.com/ethereum/EIPs/pull/12968#pullrequestreview-6480543831) - 2026-12-23
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [FOCIL Breakout #44, October 13, 2026](https://github.com/ethereum/pm/issues/2268) - 2026-10-12
 * [Issue] [FOCIL Breakout #47, November 24, 2026](https://github.com/ethereum/pm/issues/2308) - 2026-11-17

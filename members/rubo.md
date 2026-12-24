@@ -197,6 +197,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [build(deps): upgrade NLog to 6.2.2 (#16801)](https://github.com/NethermindEth/nethermind/commit/7bfc8531a39af3012d9d8c8c1e1832a355524a41) - 2026-12-15
 * [Pull Request] [feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126) - 2026-12-21
 * [Review] [Review on: build(zkevm): move the Airbender guest to libairbender 1.0.12 and bflat image 26073a5c](https://github.com/NethermindEth/nethermind/pull/17161#pullrequestreview-6470342880) - 2026-12-22
+* [Review] [Review on: feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126#pullrequestreview-6488578138) - 2026-12-23
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

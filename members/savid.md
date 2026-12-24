@@ -279,6 +279,13 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(consensus): put back Block to head's difference and sample counts (#633)](https://github.com/ethpandaops/lab/commit/fca68a9cdba9c14d6f16f3b46a733eb532ccf58a) - 2026-12-22
 * [Commit] [fix(consensus): polish leftovers on Epoch Boundary and Builders (#632)](https://github.com/ethpandaops/lab/commit/bebb3ad6d6f23ae0861d49422b3b3a3c18f2a6f0) - 2026-12-22
 * [Commit] [feat(consensus): rebuild Epoch Boundary and chart when slot-0 blocks and payloads arrive (#631)](https://github.com/ethpandaops/lab/commit/4764a15edbc9b6300a907b01d347d17e39da5f2c) - 2026-12-22
+* [Pull Request] [feat(pqai): run the Orbit simulator on what stakers did in the past](https://github.com/ethpandaops/lab/pull/659) - 2026-12-24
+* [Review] [Review on: feat(pqai): run the Orbit simulator on what stakers did in the past](https://github.com/ethpandaops/lab/pull/659#pullrequestreview-6490329039) - 2026-12-24
+* [Pull Request] [ci(pqai): check the Orbit spec values against consensus-specs daily](https://github.com/ethpandaops/lab/pull/658) - 2026-12-24
+* [Pull Request] [feat(pqai): link Orbit to its simulator and back](https://github.com/ethpandaops/lab/pull/657) - 2026-12-24
+* [Commit] [ci(pqai): check the Orbit spec values against consensus-specs daily (#658)](https://github.com/ethpandaops/lab/commit/7368cc618ed3912100ef68470f5afd7572f76158) - 2026-12-24
+* [Commit] [feat(pqai): link Orbit to its simulator and back (#657)](https://github.com/ethpandaops/lab/commit/073b36cd08d7d847dde5a6a42172510b9b227fa2) - 2026-12-24
+* [Commit] [feat(gas-profiler)!: retire Simulate (#655)](https://github.com/ethpandaops/lab/commit/3ad93a33ed90b4be3cc79483d20c77a6f8e62508) - 2026-12-23
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

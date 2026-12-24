@@ -247,6 +247,20 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Remove EIP-8205 preregistrations (#6056)](https://github.com/ethereum/consensus-specs/commit/5a6e0025e51f3d95d10ac6e4b65771af54437213) - 2026-12-22
 * [Commit] [Add EIP-8558 to Izar (#6044)](https://github.com/ethereum/consensus-specs/commit/506893535ecb17afed0ba9b19b25d37b5c39b064) - 2026-12-22
 * [Commit] [Add EIP-8560 to Gloas (#6043)](https://github.com/ethereum/consensus-specs/commit/80ea799efa9c20682cf47c36df3104cee65d1ef3) - 2026-12-22
+* [Pull Request] [Bump version to v1.7.3](https://github.com/ethereum/consensus-specs/pull/6079) - 2026-12-24
+* [Review] [Review on: Make EIP-8560 activation epoch configurable](https://github.com/ethereum/consensus-specs/pull/6072#pullrequestreview-6486292985) - 2026-12-23
+* [Review] [Review on: Pick the leaver from the core in test_leak_refills_emptied_core](https://github.com/ethereum/consensus-specs/pull/6073#pullrequestreview-6486253445) - 2026-12-23
+* [Pull Request] [Allow unregistered validators to register late](https://github.com/ethereum/consensus-specs/pull/6075) - 2026-12-23
+* [Review] [Review on: Check attestation data in `is_valid_single_attestation_for_block`](https://github.com/ethereum/consensus-specs/pull/6077#pullrequestreview-6488408752) - 2026-12-23
+* [Review] [Review on: Reject gossip blocks with mismatched signature counts](https://github.com/ethereum/consensus-specs/pull/6076#pullrequestreview-6487440290) - 2026-12-23
+* [Pull Request] [Disable validator and builder deposits](https://github.com/ethereum/consensus-specs/pull/6074) - 2026-12-23
+* [Pull Request] [Remove voluntary exit requests](https://github.com/ethereum/consensus-specs/pull/6068) - 2026-12-23
+* [Pull Request] [Remove voluntary exit and sweep threshold requests](https://github.com/ethereum/consensus-specs/pull/6069) - 2026-12-23
+* [Review] [Review on: Avoid quadratic list lookups in the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6066#pullrequestreview-6480395276) - 2026-12-23
+* [Pull Request] [Add consolidation tests for the upgrade to Izar](https://github.com/ethereum/consensus-specs/pull/6065) - 2026-12-23
+* [Commit] [Bump version to v1.7.3 (#6079)](https://github.com/ethereum/consensus-specs/commit/f6c5571616b2e22b1975a7da6757a026f909c49b) - 2026-12-24
+* [Commit] [Remove voluntary exit and sweep threshold requests (#6069)](https://github.com/ethereum/consensus-specs/commit/0a523c914337c6d275fbac8fed61fecace6a1ff3) - 2026-12-23
+* [Commit] [Add consolidation tests for the upgrade to Izar (#6065)](https://github.com/ethereum/consensus-specs/commit/b0ed6f5e2ab2394043b97d2c45f70fc1d4f79dc5) - 2026-12-23
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

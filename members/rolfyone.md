@@ -424,6 +424,14 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Review] [Review on: Ignore attester slashings within clock disparity of Gloas](https://github.com/Consensys-Incorporated/teku/pull/12061#pullrequestreview-6468132710) - 2026-12-22
 * [Review] [Review on: 1.7.1 spec release](https://github.com/Consensys-Incorporated/teku/pull/12060#pullrequestreview-6467673815) - 2026-12-22
 * [Commit] [Remove FOCIL (EIP-7805) from Heze (#12059)](https://github.com/Consensys-Incorporated/teku/commit/0a2b3fe95f9badf4e6fbe1d52b10b5dbcbf3c101) - 2026-12-22
+* [Pull Request] [Add PQ registrations to Heze (EIP-8483)](https://github.com/Consensys-Incorporated/teku/pull/12067) - 2026-12-23
+* [Review] [Review on: Add PQ registrations to Heze (EIP-8483)](https://github.com/Consensys-Incorporated/teku/pull/12067#pullrequestreview-6477775377) - 2026-12-23
+* [Review] [Review on: Skip blob garbage collection for finalized blocks when all blocks are kept](https://github.com/Consensys-Incorporated/teku/pull/12023#pullrequestreview-6485753835) - 2026-12-23
+* [Review] [Review on: Remove eth1 data and deposits from Heze (EIP-8015)](https://github.com/Consensys-Incorporated/teku/pull/12065#pullrequestreview-6478224524) - 2026-12-23
+* [Review] [Review on: Upgrade to consensus-specs v1.7.2](https://github.com/Consensys-Incorporated/teku/pull/12066#pullrequestreview-6478816831) - 2026-12-23
+* [Review] [Review on: Enable archive state diff retention and offline pruning](https://github.com/Consensys-Incorporated/teku/pull/12064#pullrequestreview-6477797896) - 2026-12-23
+* [Review] [Review on: Delta-encode copied entries in state diff payloads](https://github.com/Consensys-Incorporated/teku/pull/12063#pullrequestreview-6477791247) - 2026-12-23
+* [Commit] [Remove eth1 data and deposits from Heze (EIP-8015) (#12065)](https://github.com/Consensys-Incorporated/teku/commit/a98c40205b46f167b107623cea3f1f6852014a7d) - 2026-12-23
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

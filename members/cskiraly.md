@@ -107,6 +107,7 @@ Team: Codex DAS
 * [Pull Request] [Add EIP: eth/XX - Relay Frame Validity Conditions](https://github.com/ethereum/EIPs/pull/12952) - 2026-12-17
 * [Commit] [Update EIP-8449: correct EIP-8198's slot duration](https://github.com/ethereum/EIPs/commit/2c4c78068000180f87fcad32d7f9b79b5a797669) - 2026-12-17
 
+* [Pull Request] [Add EIP: Bitmap-Based Chunk Broadcast](https://github.com/ethereum/EIPs/pull/13020) - 2026-12-23
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [txpool: add txpool_transactionStatus](https://github.com/ethereum/execution-apis/pull/1081) - 2026-12-21
 ## Q3 2026

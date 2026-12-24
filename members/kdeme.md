@@ -247,6 +247,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Hegota devnet 0 merge fixes](https://github.com/status-im/nimbus-eth1/pull/5369) - 2026-12-20
 * [Pull Request] [Hegota devnet 0 merge master](https://github.com/status-im/nimbus-eth1/pull/5368) - 2026-12-20
 * [Commit] [Hegota devnet 0 (#5370)](https://github.com/status-im/nimbus-eth1/commit/b6e55277a8b24c45f550904ca4b95b5b79b045db) - 2026-12-20
+* [Commit] [fc: set the head after RLP imports and pending fork choice updates (#5343)](https://github.com/status-im/nimbus-eth1/commit/0ccd02188885d94329db3469631ce79ac66600d8) - 2026-12-23
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22

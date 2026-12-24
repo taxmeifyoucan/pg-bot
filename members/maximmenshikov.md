@@ -53,6 +53,8 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Pull Request] [build(zkevm): move the ZisK guest to ZisK 1.5.0-alpha](https://github.com/NethermindEth/nethermind/pull/17163) - 2026-12-23
 * [Pull Request] [build(zkevm): move the Airbender guest to libairbender 1.0.12 and bflat image 26073a5c](https://github.com/NethermindEth/nethermind/pull/17161) - 2026-12-22
 * [Commit] [build(zkevm): move the Airbender guest to libairbender 1.0.12 and bflat image 26073a5c (#17161)](https://github.com/NethermindEth/nethermind/commit/ed9aded163e9b94d8f0b587fa02dd9229c9f84a5) - 2026-12-23
+* [Review] [Review on: build(zkevm): move the ZisK guest to ZisK 1.5.0-alpha](https://github.com/NethermindEth/nethermind/pull/17163#pullrequestreview-6475284825) - 2026-12-23
+* [Commit] [perf(zkevm): resolve tagged dispatch entries in their own handlers; inline the slot hash and dictionary lookup (#17085)](https://github.com/NethermindEth/nethermind/commit/22a2a74ac0828216514dd52ab2cd74e435d12108) - 2026-12-23
 [nethermindeth/dotnet-riscv](https://github.com/nethermindeth/dotnet-riscv)
 * [Pull Request] [Various patches](https://github.com/NethermindEth/dotnet-riscv/pull/15) - 2026-10-01
 

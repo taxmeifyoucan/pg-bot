@@ -293,6 +293,18 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Commit] [Apply mixed-depth state diff updates in one traversal (#12040)](https://github.com/Consensys-Incorporated/teku/commit/7550a74c4831ab924836ef2ca339ed78f403a0a5) - 2026-12-22
 * [Commit] [Reject non-canonical state diff varints and simplify decoding (#12039)](https://github.com/Consensys-Incorporated/teku/commit/dfe7108d36678d27a210d225853dc5d479da7b36) - 2026-12-22
 * [Commit] [Enable opt-in state diff storage for prune and minimal nodes (#12038)](https://github.com/Consensys-Incorporated/teku/commit/f60415ad6780f6e982cce2282d8193fa7292d20b) - 2026-12-22
+* [Review] [Review on: Add PQ registrations to Heze (EIP-8483)](https://github.com/Consensys-Incorporated/teku/pull/12067#pullrequestreview-6486770587) - 2026-12-23
+* [Review] [Review on: Skip blob garbage collection for finalized blocks when all blocks are kept](https://github.com/Consensys-Incorporated/teku/pull/12023#pullrequestreview-6480171593) - 2026-12-23
+* [Review] [Review on: Remove eth1 data and deposits from Heze (EIP-8015)](https://github.com/Consensys-Incorporated/teku/pull/12065#pullrequestreview-6478128121) - 2026-12-23
+* [Review] [Review on: Fix canonical flag for non-canonical blocks at finalized slots](https://github.com/Consensys-Incorporated/teku/pull/12019#pullrequestreview-6479923394) - 2026-12-23
+* [Review] [Review on: Enable archive state diff retention and offline pruning](https://github.com/Consensys-Incorporated/teku/pull/12064#pullrequestreview-6478218112) - 2026-12-23
+* [Review] [Review on: Delta-encode copied entries in state diff payloads](https://github.com/Consensys-Incorporated/teku/pull/12063#pullrequestreview-6477927608) - 2026-12-23
+* [Commit] [Look up finalized states by slot when the block is already loaded (#11796)](https://github.com/Consensys-Incorporated/teku/commit/417d0911e322e82670176907a15766c9d2d3731b) - 2026-12-23
+* [Commit] [Skip blob garbage collection for finalized blocks when all blocks are kept (#12023)](https://github.com/Consensys-Incorporated/teku/commit/bc84e067d66b9ff22dbfec29bf2409c9eab25e19) - 2026-12-23
+* [Commit] [Fix canonical flag for non-canonical blocks at finalized slots (#12019)](https://github.com/Consensys-Incorporated/teku/commit/3d5724f6a7630374c9f92055512246821b009592) - 2026-12-23
+* [Commit] [Return only the requested block's data column sidecars (#12020)](https://github.com/Consensys-Incorporated/teku/commit/c2ce3f09f5d375d8579864ee24ddfb443052dcc7) - 2026-12-23
+* [Commit] [Enable archive state diff retention and offline pruning (#12064)](https://github.com/Consensys-Incorporated/teku/commit/befbed15ba0a22942383b21bcdc4a02e7e6ed772) - 2026-12-23
+* [Commit] [Delta-encode copied entries in state diff payloads (#12063)](https://github.com/Consensys-Incorporated/teku/commit/46aa3118cc6891ab4d74f756bcdd920c6d8075d5) - 2026-12-23
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

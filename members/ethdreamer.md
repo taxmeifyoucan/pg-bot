@@ -36,6 +36,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [Eip 8560 Attester Slashing Limit](https://github.com/sigp/lighthouse/pull/10851) - 2026-12-17
 * [Issue] [Prefer SSZ when forwarding signed beacon blocks to external builders](https://github.com/sigp/lighthouse/issues/10899) - 2026-12-22
 * [Issue] [Prioritize a high-bandwidth peer before fanning out locally proposed beacon blocks](https://github.com/sigp/lighthouse/issues/10898) - 2026-12-22
+* [Pull Request] [[leanXMSS 3/3] Benchmark key generation, signing and verification](https://github.com/sigp/lighthouse/pull/10916) - 2026-12-23
+* [Pull Request] [[leanXMSS 2/3] Add key generation, signing and tree cache support](https://github.com/sigp/lighthouse/pull/10915) - 2026-12-23
+* [Pull Request] [[leanXMSS 1/3] Add public key and signature types and verification](https://github.com/sigp/lighthouse/pull/10914) - 2026-12-23
+* [Pull Request] [Bump Lighthouse's MSRV to Rust 1.95.0](https://github.com/sigp/lighthouse/pull/10910) - 2026-12-23
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 * [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02

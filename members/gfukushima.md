@@ -83,6 +83,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Agfukus
 * [Commit] [Compute the Gloas execution block hash over the whole uint64 range (#11996)](https://github.com/Consensys-Incorporated/teku/commit/5bc0b07db9eea032fe63051819e6b3cb8ce49430) - 2026-12-17
 * [Review] [Review on: Fix finalization flags for non-canonical block headers](https://github.com/Consensys-Incorporated/teku/pull/11884#pullrequestreview-6407107644) - 2026-12-18
 * [Review] [Review on: Export gossipsub slow-peer and misbehaviour counters by default](https://github.com/Consensys-Incorporated/teku/pull/12035#pullrequestreview-6404870628) - 2026-12-18
+* [Review] [Review on: Look up finalized states by slot when the block is already loaded](https://github.com/Consensys-Incorporated/teku/pull/11796#pullrequestreview-6487894182) - 2026-12-23
 ## Q3 2026
 
 

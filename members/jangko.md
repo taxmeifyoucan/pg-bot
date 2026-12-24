@@ -109,6 +109,11 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Pull Request] [hegota-devnet-0: Check for Frame Transaction gas sums overflow](https://github.com/status-im/nimbus-eth1/pull/5358) - 2026-12-18
 * [Pull Request] [Frame Transaction use rlp hash from nim-eth](https://github.com/status-im/nimbus-eth1/pull/5367) - 2026-12-20
 * [Commit] [Frame Transaction use rlp hash from nim-eth (#5367)](https://github.com/status-im/nimbus-eth1/commit/4ffc4fdc42d817bb5f508410218184be56ea2504) - 2026-12-21
+* [Pull Request] [Schedule Glamsterdam on Mainnet](https://github.com/status-im/nimbus-eth1/pull/5403) - 2026-12-24
+* [Pull Request] [Clamp getPayloadBodiesV1/V2 to headNumber rather than latestNumber](https://github.com/status-im/nimbus-eth1/pull/5394) - 2026-12-23
+* [Issue] [Journalize access list and self destruct list](https://github.com/status-im/nimbus-eth1/issues/5401) - 2026-12-24
+* [Issue] [The syncer blocked when engine api receives a lot of requests](https://github.com/status-im/nimbus-eth1/issues/5400) - 2026-12-24
+* [Commit] [Clamp getPayloadBodiesV1/V2 to headNumber rather than latestNumber (#5394)](https://github.com/status-im/nimbus-eth1/commit/fdbbca35a7bb09c90f7c5473c3315c6f0f5a680d) - 2026-12-24
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

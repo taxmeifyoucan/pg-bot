@@ -226,6 +226,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [don't pack disallowed slashings in Gloas/Heze](https://github.com/status-im/nimbus-eth2/pull/9681) - 2026-12-22
 * [Pull Request] [use v1.7.1 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9680) - 2026-12-22
 * [Pull Request] [avoid unnecessary epochRef lookups for proposers and PTCs](https://github.com/status-im/nimbus-eth2/pull/9678) - 2026-12-22
+* [Pull Request] [update nim-ssz-serialization to fix 32-bit compilation](https://github.com/status-im/nimbus-eth2/pull/9689) - 2026-12-23
+* [Pull Request] [use v1.7.2 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9688) - 2026-12-23
+* [Review] [Review on: clean up makefile](https://github.com/status-im/nimbus-eth2/pull/9683#pullrequestreview-6478253226) - 2026-12-23
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

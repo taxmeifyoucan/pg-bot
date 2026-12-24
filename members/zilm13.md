@@ -156,6 +156,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Commit] [1.7.1 spec release (#12060)](https://github.com/Consensys-Incorporated/teku/commit/9eb8b15a258b9ed6a365572556323e213a56760b) - 2026-12-22
 * [Commit] [Disable attester slashings from Gloas (EIP-8560) (#12044)](https://github.com/Consensys-Incorporated/teku/commit/99115fa591d51b4693ace1ffdac61659680e2543) - 2026-12-22
 
+* [Review] [Review on: Fix canonical flag for non-canonical blocks at finalized slots](https://github.com/Consensys-Incorporated/teku/pull/12019#pullrequestreview-6480922480) - 2026-12-23
+* [Review] [Review on: Verify backfilled Gloas execution payload envelope signatures](https://github.com/Consensys-Incorporated/teku/pull/12062#pullrequestreview-6481200110) - 2026-12-23
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8560: List the block rules like the other rules](https://github.com/ethereum/EIPs/pull/13008#pullrequestreview-6461502695) - 2026-12-22
 ## Q3 2026

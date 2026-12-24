@@ -1040,6 +1040,18 @@ Team: Reth
 * [Pull Request] [fix(rpc): don't report client faults as errors](https://github.com/paradigmxyz/reth/pull/29344) - 2026-12-22
 * [Commit] [fix(txpool): drop unused sender ids (#29347)](https://github.com/paradigmxyz/reth/commit/6a06626a8a6f3fe25b2fb350b8968c357efcbf0c) - 2026-12-22
 * [Commit] [fix(rpc): don't report client faults as errors (#29344)](https://github.com/paradigmxyz/reth/commit/10a2eae15bfc9bdf6dd3506813cb08ddb36ec0de) - 2026-12-22
+* [Review] [Review on: test(e2e): stop testsuite nodes before exit](https://github.com/paradigmxyz/reth/pull/29372#pullrequestreview-6484582084) - 2026-12-23
+* [Review] [Review on: fix(net): keep delta columns that pass the proof check](https://github.com/paradigmxyz/reth/pull/29359#pullrequestreview-6478234334) - 2026-12-23
+* [Pull Request] [fix(stages): allow safe unwinds across Cancun](https://github.com/paradigmxyz/reth/pull/29367) - 2026-12-23
+* [Review] [Review on: fix(txpool): mark failed frame proofs as bad transactions](https://github.com/paradigmxyz/reth/pull/29360#pullrequestreview-6478239597) - 2026-12-23
+* [Review] [Review on: fix(rpc): take the proof permit in eth_getAccount](https://github.com/paradigmxyz/reth/pull/29326#pullrequestreview-6477971707) - 2026-12-23
+* [Pull Request] [fix(rpc): limit reth_getBalanceChangesInBlock](https://github.com/paradigmxyz/reth/pull/29363) - 2026-12-23
+* [Review] [Review on: fix(net): back off after persistent listener accept errors](https://github.com/paradigmxyz/reth/pull/29356#pullrequestreview-6478237269) - 2026-12-23
+* [Review] [Review on: fix(discv5): drop a challenge after failed handshakes](https://github.com/paradigmxyz/reth/pull/29346#pullrequestreview-6478011544) - 2026-12-23
+* [Review] [Review on: fix(txpool): delete sidecars of removed blob txs](https://github.com/paradigmxyz/reth/pull/29353#pullrequestreview-6477919744) - 2026-12-23
+* [Commit] [fix(rpc): limit reth_getBalanceChangesInBlock (#29363)](https://github.com/paradigmxyz/reth/commit/077879d9ae982ec9e9dbea8294de5c0362ef7712) - 2026-12-23
+* [Commit] [fix(rpc): limit concurrent blocking calls (#29345)](https://github.com/paradigmxyz/reth/commit/f0458504427b55e3020bcf4dd2c98522e0c0f656) - 2026-12-23
+* [Commit] [fix(rpc): accept whitespace in empty params (#28835)](https://github.com/paradigmxyz/reth/commit/2ba4931bf102bf63036e3ff2d8db947238ecd387) - 2026-12-23
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

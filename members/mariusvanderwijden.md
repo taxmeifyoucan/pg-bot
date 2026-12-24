@@ -86,6 +86,8 @@ Team: Geth
 * [Review] [Review on: core, miner: do not populate receipts field during mining](https://github.com/ethereum/go-ethereum/pull/31813#pullrequestreview-6438078369) - 2026-12-21
 * [Review] [Review on: core/state: deep-copy the original value of mutated nodes](https://github.com/ethereum/go-ethereum/pull/36472#pullrequestreview-6437305945) - 2026-12-21
 * [Commit] [core, miner: do not populate receipts field during mining (#31813)](https://github.com/ethereum/go-ethereum/commit/545b87ccad73e1dbc8e65fc626bd46203e8d7069) - 2026-12-21
+* [Pull Request] [Heze devnet 0](https://github.com/ethereum/go-ethereum/pull/36504) - 2026-12-23
+* [Pull Request] [izar-devnet-0](https://github.com/ethereum/go-ethereum/pull/36502) - 2026-12-23
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5376973346) - 2026-10-01
 ## Q3 2026

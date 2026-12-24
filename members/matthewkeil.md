@@ -41,6 +41,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(cli): reject duplicate validator keys across signer sources](https://github.com/ChainSafe/lodestar/pull/11209#pullrequestreview-6431867660) - 2026-12-20
 * [Pull Request] [fix(release): ship the root license with Lodestar packages and binaries](https://github.com/ChainSafe/lodestar/pull/11298) - 2026-12-20
 * [Commit] [fix(release): ship the root license with Lodestar packages and binaries (#11298)](https://github.com/ChainSafe/lodestar/commit/30efeaf800484555ae100e0133cb04db83fa93eb) - 2026-12-22
+* [Review] [Review on: chore: v2.1.0 release](https://github.com/ChainSafe/lodestar/pull/11270#pullrequestreview-6488866477) - 2026-12-24
 ## Q3 2026
 
 

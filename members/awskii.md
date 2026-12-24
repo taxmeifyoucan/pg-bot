@@ -1270,6 +1270,46 @@ Team: Erigon
 * [Commit] [execution/commitment: bound warmup field lengths before int conversion (#27855)](https://github.com/erigontech/erigon/commit/7a62901ae2803d263dc68620eed19f342c13ca36) - 2026-12-22
 * [Commit] [db/state: close collation when collate fails to open values (#27856)](https://github.com/erigontech/erigon/commit/5e805d678ae78fc1118415cf79029f041571e769) - 2026-12-22
 * [Commit] [cl/phase1/network: retry gloas sidecar relays rejected by a full queue (#27864)](https://github.com/erigontech/erigon/commit/20607211b6bdf2d8a5ab250561900934c04057b9) - 2026-12-22
+* [Pull Request] [execution/chain, txnprovider/txpool: read the chain config with rawdb, delete chain_db.go](https://github.com/erigontech/erigon/pull/28332) - 2026-12-24
+* [Pull Request] [p2p/nat: look for the router again after a failure](https://github.com/erigontech/erigon/pull/28329) - 2026-12-24
+* [Review] [Review on: execution, common/crypto: EIP-8141 devnet-1 claims, SHAKE256 signature hash and 160-bit leanSPHINCS](https://github.com/erigontech/erigon/pull/28183#pullrequestreview-6490553193) - 2026-12-24
+* [Pull Request] [txnprovider/txpool: stop waiting for the chain config when the context ends](https://github.com/erigontech/erigon/pull/28331) - 2026-12-24
+* [Pull Request] [cl: share the JSON encoder for validators and the Beacon API](https://github.com/erigontech/erigon/pull/28293) - 2026-12-23
+* [Pull Request] [cl: serve the spec values in /eth/v1/config/spec](https://github.com/erigontech/erigon/pull/28330) - 2026-12-24
+* [Pull Request] [p2p: look up the DNS name of a static peer before each dial](https://github.com/erigontech/erigon/pull/28327) - 2026-12-24
+* [Pull Request] [cmd/rpcdaemon: build the remote rules engine before the txpool check](https://github.com/erigontech/erigon/pull/28324) - 2026-12-24
+* [Pull Request] [p2p: refresh the external IP for every NAT mode](https://github.com/erigontech/erigon/pull/28328) - 2026-12-24
+* [Pull Request] [execution/stagedsync: retry sender touches before predecessor commit](https://github.com/erigontech/erigon/pull/28302) - 2026-12-23
+* [Pull Request] [cl/beacon: stream validator balance responses](https://github.com/erigontech/erigon/pull/28295) - 2026-12-23
+* [Review] [Review on: cl/phase1/network/services: read archive column storage only for validated Gloas sidecars](https://github.com/erigontech/erigon/pull/28312#pullrequestreview-6490166778) - 2026-12-24
+* [Pull Request] [cl/beacon/handler: return every block of a slot from /eth/v1/beacon/headers](https://github.com/erigontech/erigon/pull/28325) - 2026-12-24
+* [Review] [Review on: execution/commitment/trie: stop proof verifiers from panicking on malformed input](https://github.com/erigontech/erigon/pull/28304#pullrequestreview-6490181903) - 2026-12-24
+* [Pull Request] [p2p/discover: refresh a replacement entry when its record changes](https://github.com/erigontech/erigon/pull/28321) - 2026-12-24
+* [Pull Request] [node/app: remove the UnmarshalText and ErrToDo stubs](https://github.com/erigontech/erigon/pull/28319) - 2026-12-24
+* [Review] [Review on: cl: validate partial data column sidecars for Fulu and Gloas](https://github.com/erigontech/erigon/pull/28317#pullrequestreview-6490337903) - 2026-12-24
+* [Pull Request] [cl/cltypes/solid: marshal hash list and vector JSON directly](https://github.com/erigontech/erigon/pull/28291) - 2026-12-23
+* [Review] [Review on: execmodule: keep execution rejections after the forkchoice caller times out](https://github.com/erigontech/erigon/pull/28269#pullrequestreview-6474268147) - 2026-12-23
+* [Review] [Review on: go.mod: move go-libp2p-pubsub to v0.20.0 and rebase the fork on upstream master](https://github.com/erigontech/erigon/pull/28255#pullrequestreview-6490136400) - 2026-12-24
+* [Review] [Review on: cl: run the remaining gossip spec vectors against the Caplin services, fix wrong verdicts](https://github.com/erigontech/erigon/pull/28307#pullrequestreview-6490303596) - 2026-12-24
+* [Review] [Review on: execution: relative-balance model for parallel execution (abs/rel)](https://github.com/erigontech/erigon/pull/28175#pullrequestreview-6476248542) - 2026-12-23
+* [Review] [Review on: execution/engineapi: do not build payload when head is below finalized block](https://github.com/erigontech/erigon/pull/26663#pullrequestreview-6490297487) - 2026-12-24
+* [Review] [Review on: cl/beacon/handler: return 503 for attestation data, aggregates and contributions of an optimistic block](https://github.com/erigontech/erigon/pull/27664#pullrequestreview-6490292711) - 2026-12-24
+* [Review] [Review on: cl/phase1/core/state: error on an empty proposer index list](https://github.com/erigontech/erigon/pull/27471#pullrequestreview-6490251301) - 2026-12-24
+* [Issue] [txpool: EIP-8141 public mempool admits only frame transactions with a self-paying sender](https://github.com/erigontech/erigon/issues/28322) - 2026-12-24
+* [Issue] [execmodule: forkchoiceUpdated returns -38002 when the safe or finalized block has no total difficulty row](https://github.com/erigontech/erigon/issues/28318) - 2026-12-24
+* [Issue] [execution/stagedsync: the V3 prefetch queue crosses synctest bubbles](https://github.com/erigontech/erigon/issues/28280) - 2026-12-23
+* [Issue] [cl/cltypes: define SetVersion for blinded bodies with attestations across Electra](https://github.com/erigontech/erigon/issues/28278) - 2026-12-23
+* [Commit] [cl: share the JSON encoder for validators and the Beacon API (#28293)](https://github.com/erigontech/erigon/commit/0d50947b825770c03dcabed4ef432e1336845dbe) - 2026-12-24
+* [Commit] [execution/stagedsync: retry sender touches before predecessor commit (#28302)](https://github.com/erigontech/erigon/commit/2763b6474b6ab446af1e9e107f51639dfa825079) - 2026-12-24
+* [Commit] [cl/beacon: stream validator balance responses (#28295)](https://github.com/erigontech/erigon/commit/5654fe877c2f6d0474f59431329b3965fa7bc55a) - 2026-12-24
+* [Commit] [cl/cltypes/solid: encode uint64 lists and vectors directly as JSON (#28292)](https://github.com/erigontech/erigon/commit/28e9a28b3b76919a0cd2bb1dc53e738af99263a4) - 2026-12-24
+* [Commit] [cl/beacon/beaconhttp: encode Beacon response fields once (#28294)](https://github.com/erigontech/erigon/commit/31409b8d843dfc3df97f35121c64230595706d56) - 2026-12-24
+* [Commit] [cl/beacon/handler: check the full Phase0 sync rewards error with JSONEq (#28288)](https://github.com/erigontech/erigon/commit/e08570e4e8c5f4722d15c2358836b66e8c6d6939) - 2026-12-24
+* [Commit] [cl/beacon/handler: check the epoch in the Phase0 sync rewards error (#28282)](https://github.com/erigontech/erigon/commit/2451f0278c9e199da4bd3daf8f10962dc9731ae5) - 2026-12-23
+* [Commit] [cl: validate slot rows and reset block bodies across forks (#28230)](https://github.com/erigontech/erigon/commit/a50af986624f8b3bd23a7243ce8399752f1092ec) - 2026-12-23
+* [Commit] [cl/beacon/handler: test sync rewards at the next Phase0 slot (#28277)](https://github.com/erigontech/erigon/commit/3649be53f636d8a13eab3ae0536144b208e029e6) - 2026-12-23
+* [Commit] [cl/phase1/network/services: stop idle signature queue wakeups (#28250)](https://github.com/erigontech/erigon/commit/cee55f0a3772355f175277182e9af398222ca614) - 2026-12-23
+* [Commit] [cl/persistence: read the execution body once in embedded Caplin (#28271)](https://github.com/erigontech/erigon/commit/1dfd92bd4ebd47fcd081a0368fce93889007040a) - 2026-12-23
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 

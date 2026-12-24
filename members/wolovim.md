@@ -24,6 +24,7 @@ Github: [@wolovim](https://github.com/wolovim)
 * [Issue] [PQ-EL Breakout #1, December 8, 2026](https://github.com/ethereum/pm/issues/2334) - 2026-12-04
 * [Commit] [acdbot: introduce pqel breakout](https://github.com/ethereum/pm/commit/7ae715e8897d8b824ba9d945de41c490b2335e51) - 2026-12-04
 * [Issue] [PQAI Community Call: App and Wallet Impact, December 15, 2026](https://github.com/ethereum/pm/issues/2343) - 2026-12-10
+* [Commit] [acdbot: postpone pqcl 12](https://github.com/ethereum/pm/commit/8278d95d7c35146ece09e4897c01251fc75d9bb3) - 2026-12-23
 ## Q3 2026
 
 

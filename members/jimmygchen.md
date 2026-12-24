@@ -50,6 +50,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Ajimm
 * [Pull Request] [Update payload attributes when the PTC votes against the head's payload](https://github.com/sigp/lighthouse/pull/10528) - 2026-12-15
 * [Pull Request] [Allow limiting builder bid streams to listed builders](https://github.com/sigp/lighthouse/pull/10863) - 2026-12-18
 * [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6424080514) - 2026-12-19
+* [Review] [Review on: Add an endpoint for attestation weight per block](https://github.com/sigp/lighthouse/pull/10517#pullrequestreview-6475999883) - 2026-12-23
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Remove Jimmy](https://github.com/protocolguild/documentation/pull/560) - 2026-10-06
 

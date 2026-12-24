@@ -116,6 +116,7 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Update EIP-4758: send to the beneficiary and halt](https://github.com/ethereum/EIPs/pull/12823#pullrequestreview-6462586895) - 2026-12-22
 * [Pull Request] [Update EIP-4758: clarify description](https://github.com/ethereum/EIPs/pull/13009) - 2026-12-22
 * [Commit] [Update EIP-4758: clarify description](https://github.com/ethereum/EIPs/commit/c1c88bc1fde8271b498843a6fc76b14d4694559e) - 2026-12-22
+* [Review] [Review on: Update EIP-8560: Move to Last Call](https://github.com/ethereum/EIPs/pull/13006#pullrequestreview-6479930682) - 2026-12-23
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

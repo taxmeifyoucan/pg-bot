@@ -85,6 +85,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Construct the upgraded state in place in upgrade_to_next](https://github.com/status-im/nimbus-eth2/pull/9608) - 2026-12-11
 * [Pull Request] [Fix size of the header read from baked-in genesis states](https://github.com/status-im/nimbus-eth2/pull/9675) - 2026-12-21
 * [Pull Request] [Build deposit proofs in tests with `build_proof`](https://github.com/status-im/nimbus-eth2/pull/9672) - 2026-12-21
+* [Pull Request] [Use ssz's hex writer and read REST integers without copies](https://github.com/status-im/nimbus-eth2/pull/9687) - 2026-12-23
+* [Review] [Review on: Use ssz's hex writer and read REST integers without copies](https://github.com/status-im/nimbus-eth2/pull/9687#pullrequestreview-6483249528) - 2026-12-23
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 

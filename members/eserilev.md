@@ -122,6 +122,12 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Pull Request] [Reject Fulu data columns at Gloas slots over gossip](https://github.com/sigp/lighthouse/pull/10894) - 2026-12-22
 * [Review] [Review on: Don't block block notifications on next-epoch proposer duties](https://github.com/sigp/lighthouse/pull/9952#pullrequestreview-6467004700) - 2026-12-22
 * [Issue] [Clear the envelope seen mark when gossip envelope import fails](https://github.com/sigp/lighthouse/issues/10897) - 2026-12-22
+* [Review] [Review on: Check current slot when sending proposer preferences](https://github.com/sigp/lighthouse/pull/10907#pullrequestreview-6482903621) - 2026-12-23
+* [Pull Request] [Izar fork boilerplate](https://github.com/sigp/lighthouse/pull/10917) - 2026-12-24
+* [Review] [Review on: EIP-8560: temporarily disable attester slashings](https://github.com/sigp/lighthouse/pull/10851#pullrequestreview-6484020282) - 2026-12-23
+* [Pull Request] [Schedule Gloas on mainnet](https://github.com/sigp/lighthouse/pull/10908) - 2026-12-23
+* [Review] [Review on: Release deferred envelopes when BlockImported races registration](https://github.com/sigp/lighthouse/pull/10520#pullrequestreview-6486900610) - 2026-12-23
+* [Review] [Review on: Bump Lighthouse's MSRV to Rust 1.95.0](https://github.com/sigp/lighthouse/pull/10910#pullrequestreview-6486209560) - 2026-12-23
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30
