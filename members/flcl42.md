@@ -194,6 +194,10 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: build(zkevm): move the ZisK guest to ZisK 1.5.0-alpha](https://github.com/NethermindEth/nethermind/pull/17163#pullrequestreview-6478997220) - 2026-12-23
 * [Review] [Review on: Add the post-quantum signature libraries](https://github.com/NethermindEth/nethermind/pull/17159#pullrequestreview-6475391855) - 2026-12-23
 * [Review] [Review on: fix(ci): fail packaging when listing files fails](https://github.com/NethermindEth/nethermind/pull/17156#pullrequestreview-6473457179) - 2026-12-23
+* [Review] [Review on: feat: EIP-8565 VOUCH instruction](https://github.com/NethermindEth/nethermind/pull/17072#pullrequestreview-6494524604) - 2026-12-24
+* [Review] [Review on: fix(sync): mark an invalid block whose required access list is not served](https://github.com/NethermindEth/nethermind/pull/17178#pullrequestreview-6494535096) - 2026-12-24
+* [Review] [Review on: fix(sync): mark an invalid block whose required access list is withheld on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17176#pullrequestreview-6494536630) - 2026-12-24
+* [Commit] [Add the post-quantum signature libraries (#17159)](https://github.com/NethermindEth/nethermind/commit/0920197ec154b33446902ca083c1ddc0a480c3a0) - 2026-12-24
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

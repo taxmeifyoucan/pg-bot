@@ -349,6 +349,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [.github/workflows: show the CPU and the max RSS of the clients in RPC Performance Tests Latest (#28261)](https://github.com/erigontech/erigon/commit/28d48c14218697ab12eaa1e1c769dd32979de3b6) - 2026-12-23
 * [Pull Request] [rpc/jsonrpc, docs: report pruned history in eth_* as 4444](https://github.com/erigontech/erigon/pull/28303) - 2026-12-23
 * [Pull Request] [[r3.9] rpc/jsonrpc: check receipt cacheability once per block in getLogs](https://github.com/erigontech/erigon/pull/28305) - 2026-12-23
+* [Commit] [github/workflows: enable the RPC tests on latest fixed by geth v1.17.12 (#28379)](https://github.com/erigontech/erigon/commit/99db796b6eb1a88cb7323daa73cb92eff5cb6f7f) - 2026-12-25
+* [Commit] [rpc/rpchelper: send only the new logs inside a filter's block range (#28260)](https://github.com/erigontech/erigon/commit/e73765ba6ca5905dde797df113fed55f98a1a6f4) - 2026-12-24
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

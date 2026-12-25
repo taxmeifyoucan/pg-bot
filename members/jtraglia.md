@@ -261,6 +261,10 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Bump version to v1.7.3 (#6079)](https://github.com/ethereum/consensus-specs/commit/f6c5571616b2e22b1975a7da6757a026f909c49b) - 2026-12-24
 * [Commit] [Remove voluntary exit and sweep threshold requests (#6069)](https://github.com/ethereum/consensus-specs/commit/0a523c914337c6d275fbac8fed61fecace6a1ff3) - 2026-12-23
 * [Commit] [Add consolidation tests for the upgrade to Izar (#6065)](https://github.com/ethereum/consensus-specs/commit/b0ed6f5e2ab2394043b97d2c45f70fc1d4f79dc5) - 2026-12-23
+* [Pull Request] [Deprecate more unused functions and a preset](https://github.com/ethereum/consensus-specs/pull/6093) - 2026-12-25
+* [Pull Request] [Fix key order in `XMSSPubkey` docstring](https://github.com/ethereum/consensus-specs/pull/6092) - 2026-12-25
+* [Pull Request] [Remove reference to nonexistent `compute_pending_deposits`](https://github.com/ethereum/consensus-specs/pull/6091) - 2026-12-25
+* [Commit] [Bump version to v1.7.4 (#6089)](https://github.com/ethereum/consensus-specs/commit/e9ff03ac36e5e4fe834503e790dad511368c69a6) - 2026-12-24
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

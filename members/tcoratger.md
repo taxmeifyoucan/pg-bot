@@ -663,6 +663,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [execution/state: stop self-looping on code reads around a pre-Cancun recreate (#28181)](https://github.com/erigontech/erigon/commit/1ed501156da4c7ee13b24e9682b1606bc59e7916) - 2026-12-22
 * [Pull Request] [execution/commitment/trie: stop proof verifiers from panicking on malformed input](https://github.com/erigontech/erigon/pull/28304) - 2026-12-23
 * [Review] [Review on: execution/commitment/trie: stop proof verifiers from panicking on malformed input](https://github.com/erigontech/erigon/pull/28304#pullrequestreview-6490268814) - 2026-12-24
+* [Commit] [execution/commitment/trie: stop proof verifiers from panicking on malformed input (#28304)](https://github.com/erigontech/erigon/commit/feaf24d06263dd4ccf9be744634658a362c500de) - 2026-12-24
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
@@ -682,6 +683,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [eth/catalyst: reject payload attributes v4 without a target gas limit (#36257)](https://github.com/ethereum/go-ethereum/commit/8a9c73ab0844dce3f9e268b023e5e95fbe9101d6) - 2026-12-04
 * [Pull Request] [core: reject keyed frame transactions without the nonce manager code](https://github.com/ethereum/go-ethereum/pull/36329) - 2026-12-05
 * [Commit] [trie: verify absence proofs against the empty root (#36322)](https://github.com/ethereum/go-ethereum/commit/6b70de98c33ea0091806697e296b74899648dbcf) - 2026-12-10
+* [Issue] [p2p/enr: records with non-canonical RLP values are accepted and relayed unchanged](https://github.com/ethereum/go-ethereum/issues/36510) - 2026-12-24
+* [Issue] [p2p/discover/v5wire: pending handshake map is unbounded and scanned on every packet](https://github.com/ethereum/go-ethereum/issues/36508) - 2026-12-24
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/NethermindEth/nethermind/issues/16255) - 2026-11-21
 
@@ -1101,6 +1104,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [evm: check BLS12-381 points without matching noble's error text](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4523) - 2026-12-19
 * [Pull Request] [mpt: verify proofs against the empty trie root](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4532) - 2026-12-23
 * [Pull Request] [statemanager: check proof storage hashes against the proven account](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4531) - 2026-12-23
+* [Pull Request] [devp2p: sign discv4 ENR records with a 64-byte EIP-778 signature](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4533) - 2026-12-24
 [ethereum/portal-network-specs](https://github.com/ethereum/portal-network-specs)
 * [Pull Request] [Add the Gloas proof of HistoricalSummariesWithProof](https://github.com/ethereum/portal-network-specs/pull/420) - 2026-12-03
 
@@ -1129,6 +1133,18 @@ Github: [@tcoratger](https://github.com/tcoratger)
 
 [ethereum/evmone](https://github.com/ethereum/evmone)
 * [Pull Request] [advanced: End the basic block after an instruction that refills state gas](https://github.com/ipsilon/evmone/pull/1946) - 2026-12-21
+
+[Consensys/discovery](https://github.com/Consensys/discovery)
+* [Issue] [Authenticated sessions have no count limit](https://github.com/Consensys-Incorporated/discovery/issues/264) - 2026-12-24
+* [Issue] [A response of the wrong type completes a pending request with the same request ID](https://github.com/Consensys-Incorporated/discovery/issues/263) - 2026-12-24
+* [Issue] [An unsolicited PONG counts as a vote for the node's external address](https://github.com/Consensys-Incorporated/discovery/issues/262) - 2026-12-24
+
+[sigp/enr](https://github.com/sigp/enr)
+* [Issue] [Enr::from_str ignores bytes after the record](https://github.com/sigp/enr/issues/101) - 2026-12-24
+* [Issue] [Builder::build refuses records of 296 to 300 bytes](https://github.com/sigp/enr/issues/100) - 2026-12-24
+* [Issue] [set_seq accepts a key that is not the record's and leaves an invalid signature](https://github.com/sigp/enr/issues/99) - 2026-12-24
+* [Issue] [insert_raw_rlp keeps a re-signed record that exceeds 300 bytes](https://github.com/sigp/enr/issues/98) - 2026-12-24
+* [Issue] [check_spec_reserved_keys decodes a secp256k1 value as a whole record](https://github.com/sigp/enr/issues/97) - 2026-12-24
 ## Q3 2026
 
 

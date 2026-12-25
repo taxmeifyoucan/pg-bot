@@ -19,6 +19,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aanto
 * [Review] [Review on: Fix commit hash not showing in release build](https://github.com/sigp/lighthouse/pull/10406#pullrequestreview-5595181125) - 2026-10-21
 * [Review] [Review on: Back merge v8.3.3 into unstable](https://github.com/sigp/lighthouse/pull/10553#pullrequestreview-5823019914) - 2026-11-09
 * [Issue] [VC computes sync selection proofs 2 epochs ahead and never retries failures](https://github.com/sigp/lighthouse/issues/10864) - 2026-12-18
+* [Issue] [FCR replays all missed slots under the fork choice lock, node gets stuck ~250 slots behind](https://github.com/sigp/lighthouse/issues/10918) - 2026-12-24
 ## Q3 2026
 
 

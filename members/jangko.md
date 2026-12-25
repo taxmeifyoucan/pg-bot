@@ -114,6 +114,13 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Issue] [Journalize access list and self destruct list](https://github.com/status-im/nimbus-eth1/issues/5401) - 2026-12-24
 * [Issue] [The syncer blocked when engine api receives a lot of requests](https://github.com/status-im/nimbus-eth1/issues/5400) - 2026-12-24
 * [Commit] [Clamp getPayloadBodiesV1/V2 to headNumber rather than latestNumber (#5394)](https://github.com/status-im/nimbus-eth1/commit/fdbbca35a7bb09c90f7c5473c3315c6f0f5a680d) - 2026-12-24
+* [Review] [Review on: rpc: return 4444 for blocks and transactions that are pruned](https://github.com/status-im/nimbus-eth1/pull/5407#pullrequestreview-6493649699) - 2026-12-24
+* [Pull Request] [Add eth_getHeaderByHash and eth_getHeaderByNumber](https://github.com/status-im/nimbus-eth1/pull/5410) - 2026-12-24
+* [Pull Request] [Add ethereum/execution-apis test using eest framework](https://github.com/status-im/nimbus-eth1/pull/5406) - 2026-12-24
+* [Commit] [enable debug_getRaw* test in execution_api_test](https://github.com/status-im/nimbus-eth1/commit/996aae0cd8862daee6cc5d28532922bee46ec9f4) - 2026-12-24
+* [Commit] [Add eth_getHeaderByHash and eth_getHeaderByNumber (#5410)](https://github.com/status-im/nimbus-eth1/commit/094bc40e92489b19a41b807b3d825bb8a6b334f3) - 2026-12-24
+* [Commit] [Add ethereum/execution-apis test using eest framework (#5406)](https://github.com/status-im/nimbus-eth1/commit/46b9938cca944b0b1a7d22098917e9c130d4b0e7) - 2026-12-24
+* [Commit] [Schedule Glamsterdam on Mainnet (#5403)](https://github.com/status-im/nimbus-eth1/commit/ee2b00ac253bcb1deac7041191a0ebbbbc7022c1) - 2026-12-24
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

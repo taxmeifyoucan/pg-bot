@@ -23,6 +23,7 @@ Team: [NethermindEth contributions](https://github.com/MarekM25?org=NethermindEt
 * [Commit] [chore(agents): add EIP implementation, review, and fork-creation skills (#10709)](https://github.com/NethermindEth/nethermind/commit/31279eef4835a0fd35c9e880645956acea862c9e) - 2026-10-21
 * [Commit] [feat(evm): EIP-4758 deactivate SELFDESTRUCT (SENDALL) (#12231)](https://github.com/NethermindEth/nethermind/commit/1eff445f2b98c22a8649c04e3ceb1c882b706645) - 2026-10-21
 * [Commit] [feat(evm): EIP-7851 code-controlled EOA delegation (SETSELFDELEGATE) (#12239)](https://github.com/NethermindEth/nethermind/commit/1ef9f7680423407e44da5e0b9ee47a0dd662f1f2) - 2026-12-15
+* [Pull Request] [feat(specs)!: scope Bogota to EIP-8483 and add Bogota2 for EIP-7851 and EIP-8151](https://github.com/NethermindEth/nethermind/pull/17208) - 2026-12-24
 ## Q3 2026
 
 

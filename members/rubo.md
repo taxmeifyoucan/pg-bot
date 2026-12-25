@@ -198,6 +198,10 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126) - 2026-12-21
 * [Review] [Review on: build(zkevm): move the Airbender guest to libairbender 1.0.12 and bflat image 26073a5c](https://github.com/NethermindEth/nethermind/pull/17161#pullrequestreview-6470342880) - 2026-12-22
 * [Review] [Review on: feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126#pullrequestreview-6488578138) - 2026-12-23
+* [Review] [Review on: fix(runner): start without a default data directory when no data depends on it](https://github.com/NethermindEth/nethermind/pull/17217#pullrequestreview-6500213915) - 2026-12-24
+* [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/17224#pullrequestreview-6502300563) - 2026-12-25
+* [Review] [Review on: feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126#pullrequestreview-6497305518) - 2026-12-24
+* [Commit] [feat(runner)!: default the data directory to the per-user data directory of the OS (#17126)](https://github.com/NethermindEth/nethermind/commit/0cc4c35421727467c1c3a72baed90330eea72915) - 2026-12-24
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

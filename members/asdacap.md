@@ -277,6 +277,14 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(beacon): align the embedded driver with consensus-specs v1.7.1](https://github.com/NethermindEth/nethermind/pull/17166#pullrequestreview-6475874752) - 2026-12-23
 * [Commit] [refactor: enable nullable reference types by default (#17165)](https://github.com/NethermindEth/nethermind/commit/f0406856532233df30a4c550df739522e8c2e982) - 2026-12-23
 * [Commit] [fix(xdc): reject votes and timeouts that decode to null (#17169)](https://github.com/NethermindEth/nethermind/commit/5dfce200f367b940576a4780df10c568b48df5b7) - 2026-12-23
+* [Pull Request] [refactor(blockchain): remove IBlockStore.GetRlp in favor of GetOwnedRlp](https://github.com/NethermindEth/nethermind/pull/17203) - 2026-12-24
+* [Review] [Review on: refactor(blockchain): remove IBlockStore.GetRlp in favor of GetOwnedRlp](https://github.com/NethermindEth/nethermind/pull/17203#pullrequestreview-6495383175) - 2026-12-24
+* [Pull Request] [fix(simulate): look up overlay blocks by hash instead of by number](https://github.com/NethermindEth/nethermind/pull/17212) - 2026-12-24
+* [Review] [Review on: fix(flat): sync snapshot row removals before their space is reclaimed](https://github.com/NethermindEth/nethermind/pull/17198#pullrequestreview-6491832193) - 2026-12-24
+* [Pull Request] [perf(blockchain): avoid extra block copies in BlockStore.GetRlps](https://github.com/NethermindEth/nethermind/pull/17211) - 2026-12-24
+* [Review] [Review on: test(network): stop the real maintenance timer from running in eth/72 registry tests](https://github.com/NethermindEth/nethermind/pull/17209#pullrequestreview-6495300901) - 2026-12-24
+* [Review] [Review on: fix(merge): do not log an error when the client leaves before an SSZ-REST response](https://github.com/NethermindEth/nethermind/pull/17196#pullrequestreview-6491764888) - 2026-12-24
+* [Commit] [fix(simulate): look up overlay blocks by hash instead of by number (#17212)](https://github.com/NethermindEth/nethermind/commit/8a4e0693f75a87908abdead855b8f41b31f05ce1) - 2026-12-24
 ## Q3 2026
 
 

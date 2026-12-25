@@ -365,6 +365,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: docs: update beacon-APIs badge and fix reqresp spec references](https://github.com/ChainSafe/lodestar/pull/11268#pullrequestreview-6461218332) - 2026-12-22
 * [Review] [Review on: ci: check arm64 native bindings for unguarded crypto extensions](https://github.com/ChainSafe/lodestar/pull/11367#pullrequestreview-6481203600) - 2026-12-23
 * [Review] [Review on: feat: add ATTESTER_SLASHINGS_DISABLED_EPOCH for EIP-8560](https://github.com/ChainSafe/lodestar/pull/11370#pullrequestreview-6484223000) - 2026-12-23
+* [Review] [Review on: fix: do not download invalid blocks by root again](https://github.com/ChainSafe/lodestar/pull/11421#pullrequestreview-6497172813) - 2026-12-24
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

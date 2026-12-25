@@ -2002,6 +2002,34 @@ Team: Erigon
 * [Review] [Review on: [r3.9] rpc/jsonrpc: check receipt cacheability once per block in getLogs](https://github.com/erigontech/erigon/pull/28305#pullrequestreview-6489757200) - 2026-12-24
 * [Commit] [types: faster newPayload decode of a large BAL and large transactions (#28167)](https://github.com/erigontech/erigon/commit/7f2ec1bd3d6ea4bb15878bf7505868da7fc64128) - 2026-12-24
 * [Commit] [common/concurrent, db: read tx open and close write no shared counter (#28202)](https://github.com/erigontech/erigon/commit/e4a4d087d82221f6fbcb83d9d4d23865127636ad) - 2026-12-23
+* [Pull Request] [execution/state: return own writes before the version-map lookup](https://github.com/erigontech/erigon/pull/28433) - 2026-12-25
+* [Review] [Review on: execution/state: return own writes before the version-map lookup](https://github.com/erigontech/erigon/pull/28433#pullrequestreview-6503974207) - 2026-12-25
+* [Pull Request] [execution/protocol: build the BLOCKHASH cache only on first use](https://github.com/erigontech/erigon/pull/28406) - 2026-12-24
+* [Review] [Review on: execution/protocol: build the BLOCKHASH cache only on first use](https://github.com/erigontech/erigon/pull/28406#pullrequestreview-6503975415) - 2026-12-25
+* [Pull Request] [cmd/evm: prefault the keccak and sender caches before running block tests](https://github.com/erigontech/erigon/pull/28411) - 2026-12-24
+* [Review] [Review on: cmd/evm: prefault the keccak and sender caches before running block tests](https://github.com/erigontech/erigon/pull/28411#pullrequestreview-6503974976) - 2026-12-25
+* [Pull Request] [execution/vm: operand stack memory follows stack items, not call depth](https://github.com/erigontech/erigon/pull/28382) - 2026-12-24
+* [Pull Request] [cmd/evm: parse each block-test fixture once, not three times](https://github.com/erigontech/erigon/pull/28402) - 2026-12-24
+* [Review] [Review on: cmd/evm: parse each block-test fixture once, not three times](https://github.com/erigontech/erigon/pull/28402#pullrequestreview-6503568154) - 2026-12-25
+* [Review] [Review on: cmd/caplin: open the Caplin snapshot folder at start](https://github.com/erigontech/erigon/pull/28435#pullrequestreview-6503931134) - 2026-12-25
+* [Pull Request] [execution/vm: step over JUMPDEST runs, in-place SIGNEXTEND and shifts](https://github.com/erigontech/erigon/pull/28334) - 2026-12-24
+* [Review] [Review on: execution/vm: step over JUMPDEST runs, in-place SIGNEXTEND and shifts](https://github.com/erigontech/erigon/pull/28334#pullrequestreview-6492006268) - 2026-12-24
+* [Pull Request] [rpc, trie, state: replace the last big.Int conversions of uint256s](https://github.com/erigontech/erigon/pull/28354) - 2026-12-24
+* [Pull Request] [execution/vm: hash code for the jumpdest cache only on a second miss](https://github.com/erigontech/erigon/pull/28359) - 2026-12-24
+* [Review] [Review on: execution/vm: hash code for the jumpdest cache only on a second miss](https://github.com/erigontech/erigon/pull/28359#pullrequestreview-6494228018) - 2026-12-24
+* [Pull Request] [execution/vm: drop the DIV power-of-two shortcut that uint256.Div has](https://github.com/erigontech/erigon/pull/28361) - 2026-12-24
+* [Pull Request] [execution/vm: cheaper MULMOD by 2^256-1, as in Solidity's mulDiv](https://github.com/erigontech/erigon/pull/28388) - 2026-12-24
+* [Review] [Review on: rpc: bound memory of large ws and ipc answers by spooling them to disk](https://github.com/erigontech/erigon/pull/28132#pullrequestreview-6502779241) - 2026-12-25
+* [Review] [Review on: cl/beacon/builder: decode Bellatrix and Capella relay payloads](https://github.com/erigontech/erigon/pull/28389#pullrequestreview-6503632318) - 2026-12-25
+* [Review] [Review on: p2p/discover: hold the table lock while revalidation uses the table](https://github.com/erigontech/erigon/pull/28373#pullrequestreview-6503565637) - 2026-12-25
+* [Review] [Review on: p2p, p2p/discover: skip the addresses that netrestrict forbids before a hostname gets its address](https://github.com/erigontech/erigon/pull/28377#pullrequestreview-6503564356) - 2026-12-25
+* [Review] [Review on: p2p/discover: wait longer for the table initialization in the v4 network test](https://github.com/erigontech/erigon/pull/28390#pullrequestreview-6503561752) - 2026-12-25
+* [Review] [Review on: cl/beacon/handler: test each vote field and low inactivity scores in attestation rewards](https://github.com/erigontech/erigon/pull/28401#pullrequestreview-6503561051) - 2026-12-25
+* [Review] [Review on: db/snapshotsync/freezeblocks: unpack txn hashes with SetBytes, move a shared test helper](https://github.com/erigontech/erigon/pull/28399#pullrequestreview-6503206916) - 2026-12-25
+* [Commit] [execution/vm: skip repeated trace-index writes in proxy call loops (#28344)](https://github.com/erigontech/erigon/commit/9d9425029aa194cb8b5d856ad1e40cd27c873449) - 2026-12-25
+* [Commit] [execution/vm: speed up zero-length copies and KECCAK256 of memory (#28136)](https://github.com/erigontech/erigon/commit/efcb143194254abde0dd07bee67221ffbb44c9a6) - 2026-12-25
+* [Commit] [execution/vm: clear a frame's memory at reset, not at each grow (#28337)](https://github.com/erigontech/erigon/commit/c51d1559a673ee954e37e8ac83d7e5ae913cdf44) - 2026-12-24
+* [Commit] [execution/types, trie: cheaper receipts root for large receipts (#28279)](https://github.com/erigontech/erigon/commit/39081a8af30e6f98d376a5e1c00b247d02aa7c27) - 2026-12-24
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

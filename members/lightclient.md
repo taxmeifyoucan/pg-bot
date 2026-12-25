@@ -90,6 +90,12 @@ Team: Geth
 * [Review] [Review on: Update EIP-8141: add forward compatibility section](https://github.com/ethereum/EIPs/pull/12984#pullrequestreview-6462158696) - 2026-12-22
 * [Pull Request] [Update EIP-8141: use the Keystore for the default account](https://github.com/ethereum/EIPs/pull/13025) - 2026-12-24
 * [Review] [Review on: Add EIP: Minimal Ethereum Keystore](https://github.com/ethereum/EIPs/pull/13015#pullrequestreview-6483007822) - 2026-12-23
+* [Pull Request] [Update EIP-8141: define the deploy frame and make it independent of the proposer](https://github.com/ethereum/EIPs/pull/13035) - 2026-12-24
+* [Pull Request] [Update EIP-8141: allow Keystore calls in the public mempool](https://github.com/ethereum/EIPs/pull/13031) - 2026-12-24
+* [Pull Request] [Update EIP-8565: vouch for a hash without a signature](https://github.com/ethereum/EIPs/pull/13032) - 2026-12-24
+* [Pull Request] [Update EIP-8141: allow a sender to deploy itself in the public mempool](https://github.com/ethereum/EIPs/pull/13028) - 2026-12-24
+* [Pull Request] [Update EIP-8571: remove setDelegate](https://github.com/ethereum/EIPs/pull/13029) - 2026-12-24
+* [Commit] [Update EIP-8141: allow a sender to deploy itself in the public mempool](https://github.com/ethereum/EIPs/commit/ab15ef231550cb202792fa99e16e821ba10fbc7b) - 2026-12-24
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 

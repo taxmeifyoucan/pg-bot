@@ -41,6 +41,7 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/cltypes: add common field schema across `ExecutionRequests` SSZ functions](https://github.com/erigontech/erigon/pull/28157#pullrequestreview-6438025625) - 2026-12-21
 * [Commit] [caplin: add per-name topic filter to gossip services (#28038)](https://github.com/erigontech/erigon/commit/8fb91538ef9dcae2b8d725af971f10534d8a6586) - 2026-12-22
 * [Commit] [cl/cltypes: add common field schema across `ExecutionRequests` SSZ functions (#28157)](https://github.com/erigontech/erigon/commit/9fa76996051a64d7d8f1e8f5967ea06baf29d350) - 2026-12-22
+* [Commit] [cl: ignore attester slashings outside blocks with the gossip clock disparity (#28274)](https://github.com/erigontech/erigon/commit/9efcf6334dbec6c97c8bb7aa85f47ca7c875f271) - 2026-12-24
 ## Q3 2026
 
 

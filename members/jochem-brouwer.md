@@ -117,6 +117,8 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Pull Request] [Update EIP-4758: clarify description](https://github.com/ethereum/EIPs/pull/13009) - 2026-12-22
 * [Commit] [Update EIP-4758: clarify description](https://github.com/ethereum/EIPs/commit/c1c88bc1fde8271b498843a6fc76b14d4694559e) - 2026-12-22
 * [Review] [Review on: Update EIP-8560: Move to Last Call](https://github.com/ethereum/EIPs/pull/13006#pullrequestreview-6479930682) - 2026-12-23
+* [Review] [Review on: Update EIP-8141: allow a sender to deploy itself in the public mempool](https://github.com/ethereum/EIPs/pull/13028#pullrequestreview-6500601508) - 2026-12-24
+* [Pull Request] [Update EIP-8141: clarify behavior on emptied payer accounts](https://github.com/ethereum/EIPs/pull/13033) - 2026-12-24
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

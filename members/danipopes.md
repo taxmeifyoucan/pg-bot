@@ -124,6 +124,7 @@ Team: Reth
 * [Pull Request] [feat: make c-kzg optional](https://github.com/paradigmxyz/reth/pull/29162) - 2026-12-10
 * [Pull Request] [chore(cli): default thread stacks to 8 MiB](https://github.com/paradigmxyz/reth/pull/29213) - 2026-12-18
 * [Commit] [chore(cli): default thread stacks to 8 MiB (#29213)](https://github.com/paradigmxyz/reth/commit/50761eeb4f041c09df926e5de3c7f8a41124d3f9) - 2026-12-18
+* [Review] [Review on: test: speed up slow tests and two CI jobs](https://github.com/paradigmxyz/reth/pull/29395#pullrequestreview-6498644767) - 2026-12-24
 [bluealloy/revm](https://github.com/bluealloy/revm)
 * [Review] [Review on: refactor(bytecode): avoid refcounting empty bytecode](https://github.com/bluealloy/revm/pull/3963#pullrequestreview-5444951270) - 2026-10-07
 

@@ -68,6 +68,9 @@ Team: Erigon
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names)](https://github.com/erigontech/rpc-tests/pull/675) - 2026-12-09
 * [Commit] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names) (#675)](https://github.com/erigontech/rpc-tests/commit/d134748112b2300231974173b8da78586c0dd6d8) - 2026-12-09
+
+[ethereum/execution-specs](https://github.com/ethereum/execution-specs)
+* [Pull Request] [fix(test-client-clis): map erigon's 128-bit frame fee overflow rejections](https://github.com/ethereum/execution-specs/pull/4269) - 2026-12-24
 ## Q3 2026
 
 

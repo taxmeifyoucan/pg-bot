@@ -41,6 +41,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Commit] [fix(tests): EIP-7778 transaction admission check (#4142)](https://github.com/ethereum/execution-specs/commit/8c92e62306b11c02fbb31c09cd5ca5f9188f274f) - 2026-12-16
 * [Pull Request] [🐞 fix(tests): EIP-7778 block header gas](https://github.com/ethereum/execution-specs/pull/4221) - 2026-12-19
 * [Commit] [fix(tests): EIP-7778 block header gas (#4221)](https://github.com/ethereum/execution-specs/commit/6760700806bd2c3c5fc4de6397d3bd6b9fe49986) - 2026-12-21
+* [Pull Request] [✨ feat(consume): A compact summary of results](https://github.com/ethereum/execution-specs/pull/4268) - 2026-12-24
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8141: Move mode section under Frame definition](https://github.com/ethereum/EIPs/commit/d02998e877c6589597f887df324d550a8e07389a) - 2026-10-22
 
@@ -50,6 +51,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Pull Request] [Update EIP-7976: Update parameter names](https://github.com/ethereum/EIPs/pull/12639) - 2026-11-09
 * [Review] [Review on: Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/pull/12470#pullrequestreview-5994888076) - 2026-11-20
 * [Pull Request] [🧹 chore: sweep threshold request type](https://github.com/ethereum/EIPs/pull/13021) - 2026-12-23
+* [Pull Request] [🧹 chore(EIP-8560): Account for gossip clock disparity](https://github.com/ethereum/EIPs/pull/13030) - 2026-12-24
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956) - 2026-10-23
 
@@ -68,6 +70,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Commit] [Fix test to catch an inactive builder (#5839)](https://github.com/ethereum/consensus-specs/commit/031a603a48e4efaf5e52bab38c473d8b7161f6ef) - 2026-11-20
 * [Pull Request] [✨ feat(tests,pq): Rotating committee tests](https://github.com/ethereum/consensus-specs/pull/5934) - 2026-12-05
 * [Pull Request] [🧪 test(Gloas): Gossip rejects invalid attestations](https://github.com/ethereum/consensus-specs/pull/6058) - 2026-12-22
+* [Commit] [Add EIP-8560 test for block import at activation boundary (#6090)](https://github.com/ethereum/consensus-specs/commit/df787fc2e6dd3d4d7ee11612c9204b76f5da542f) - 2026-12-24
 ## Q3 2026
 
 

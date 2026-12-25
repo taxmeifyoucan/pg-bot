@@ -841,6 +841,28 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(ci): fail packaging when listing files fails](https://github.com/NethermindEth/nethermind/pull/17156#pullrequestreview-6475176287) - 2026-12-23
 * [Review] [Review on: fix(eip8141): halt APPROVE in a static context outside a VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17167#pullrequestreview-6476187074) - 2026-12-23
 * [Review] [Review on: fix(beacon): align the embedded driver with consensus-specs v1.7.1](https://github.com/NethermindEth/nethermind/pull/17166#pullrequestreview-6476426263) - 2026-12-23
+* [Review] [Review on: fix(plugins): start when a removed plugin is left in the plugins directory](https://github.com/NethermindEth/nethermind/pull/17218#pullrequestreview-6500183786) - 2026-12-24
+* [Review] [Review on: fix(xdc): stop a delayed vote from lowering the stored voted round](https://github.com/NethermindEth/nethermind/pull/17200#pullrequestreview-6495910848) - 2026-12-24
+* [Review] [Review on: fix(runner): start without a default data directory when no data depends on it](https://github.com/NethermindEth/nethermind/pull/17217#pullrequestreview-6500182904) - 2026-12-24
+* [Review] [Review on: test(eip8141): repair the frame tx measurements and add cold storage](https://github.com/NethermindEth/nethermind/pull/17210#pullrequestreview-6495908958) - 2026-12-24
+* [Review] [Review on: fix(blockchain): sync block tables before the state is persisted](https://github.com/NethermindEth/nethermind/pull/17215#pullrequestreview-6498755125) - 2026-12-24
+* [Review] [Review on: fix(simulate): look up overlay blocks by hash instead of by number](https://github.com/NethermindEth/nethermind/pull/17212#pullrequestreview-6497278259) - 2026-12-24
+* [Review] [Review on: fix(consensus): keep the processing timeout backoff of each block](https://github.com/NethermindEth/nethermind/pull/17195#pullrequestreview-6495910811) - 2026-12-24
+* [Review] [Review on: fix(merge): wait for running payload builds on shutdown](https://github.com/NethermindEth/nethermind/pull/17197#pullrequestreview-6495910934) - 2026-12-24
+* [Review] [Review on: fix(sync): answer INVALID after a beacon reorg or a lost peer on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17213#pullrequestreview-6497603918) - 2026-12-24
+* [Review] [Review on: fix(flat): sync snapshot row removals before their space is reclaimed](https://github.com/NethermindEth/nethermind/pull/17198#pullrequestreview-6497278304) - 2026-12-24
+* [Review] [Review on: perf(blockchain): avoid extra block copies in BlockStore.GetRlps](https://github.com/NethermindEth/nethermind/pull/17211#pullrequestreview-6495910898) - 2026-12-24
+* [Review] [Review on: fix(sync): keep the cached forward headers on the branch that is synced](https://github.com/NethermindEth/nethermind/pull/17216#pullrequestreview-6500182083) - 2026-12-24
+* [Review] [Review on: fix(sync): mark an invalid block whose required access list is not served](https://github.com/NethermindEth/nethermind/pull/17178#pullrequestreview-6498399416) - 2026-12-24
+* [Review] [Review on: fix(sync): mark an invalid block whose required access list is withheld on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17176#pullrequestreview-6500180459) - 2026-12-24
+* [Review] [Review on: feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126#pullrequestreview-6497749010) - 2026-12-24
+* [Review] [Review on: test(sync): check that receipt body reads do not depend on the core count](https://github.com/NethermindEth/nethermind/pull/17204#pullrequestreview-6495910860) - 2026-12-24
+* [Review] [Review on: fix(network): count messages dropped by the sockets transport](https://github.com/NethermindEth/nethermind/pull/17201#pullrequestreview-6495910813) - 2026-12-24
+* [Review] [Review on: test(network): stop the real maintenance timer from running in eth/72 registry tests](https://github.com/NethermindEth/nethermind/pull/17209#pullrequestreview-6495910900) - 2026-12-24
+* [Review] [Review on: fix(merge): count SSZ-REST client disconnects atomically](https://github.com/NethermindEth/nethermind/pull/17214#pullrequestreview-6497785260) - 2026-12-24
+* [Review] [Review on: feat(specs)!: scope Bogota to EIP-8483 and add Bogota2 for EIP-7851 and EIP-8151](https://github.com/NethermindEth/nethermind/pull/17208#pullrequestreview-6495939276) - 2026-12-24
+* [Review] [Review on: fix(config): honor false for the obsolete Init.UseMemDb setting](https://github.com/NethermindEth/nethermind/pull/17193#pullrequestreview-6495910927) - 2026-12-24
+* [Review] [Review on: fix(merge): do not log an error when the client leaves before an SSZ-REST response](https://github.com/NethermindEth/nethermind/pull/17196#pullrequestreview-6495910928) - 2026-12-24
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

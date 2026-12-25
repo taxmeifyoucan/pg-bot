@@ -101,6 +101,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Amehdi-
 * [Pull Request] [Update Heze PQ registrations](https://github.com/Consensys-Incorporated/teku/pull/12043) - 2026-12-18
 * [Review] [Review on: Report and filter RocksDB column usage](https://github.com/Consensys-Incorporated/teku/pull/12025#pullrequestreview-6407392031) - 2026-12-18
 * [Commit] [Bound PeerDAS sampler block retention (#11928)](https://github.com/Consensys-Incorporated/teku/commit/eb69e9af2330c64f9e5f9338ea0d53bc6da75ffe) - 2026-12-18
+* [Issue] [Update Hegota Devnet 1](https://github.com/Consensys-Incorporated/teku/issues/12072) - 2026-12-24
 ## Q3 2026
 
 

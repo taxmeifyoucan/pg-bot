@@ -128,6 +128,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Pull Request] [Schedule Gloas on mainnet](https://github.com/sigp/lighthouse/pull/10908) - 2026-12-23
 * [Review] [Review on: Release deferred envelopes when BlockImported races registration](https://github.com/sigp/lighthouse/pull/10520#pullrequestreview-6486900610) - 2026-12-23
 * [Review] [Review on: Bump Lighthouse's MSRV to Rust 1.95.0](https://github.com/sigp/lighthouse/pull/10910#pullrequestreview-6486209560) - 2026-12-23
+* [Pull Request] [Release v9.0.0](https://github.com/sigp/lighthouse/pull/10933) - 2026-12-25
+* [Review] [Review on: Schedule Gloas on mainnet](https://github.com/sigp/lighthouse/pull/10908#pullrequestreview-6501076980) - 2026-12-24
+* [Pull Request] [Vendor deposit contract files instead of downloading them at build time](https://github.com/sigp/lighthouse/pull/10928) - 2026-12-25
+* [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6503321820) - 2026-12-25
+* [Pull Request] [Rust 1.101 lints](https://github.com/sigp/lighthouse/pull/10921) - 2026-12-24
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

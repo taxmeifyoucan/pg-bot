@@ -305,6 +305,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Commit] [Return only the requested block's data column sidecars (#12020)](https://github.com/Consensys-Incorporated/teku/commit/c2ce3f09f5d375d8579864ee24ddfb443052dcc7) - 2026-12-23
 * [Commit] [Enable archive state diff retention and offline pruning (#12064)](https://github.com/Consensys-Incorporated/teku/commit/befbed15ba0a22942383b21bcdc4a02e7e6ed772) - 2026-12-23
 * [Commit] [Delta-encode copied entries in state diff payloads (#12063)](https://github.com/Consensys-Incorporated/teku/commit/46aa3118cc6891ab4d74f756bcdd920c6d8075d5) - 2026-12-23
+* [Review] [Review on: Upgrade to consensus-specs v1.7.3 with configurable EIP-8560 epoch](https://github.com/Consensys-Incorporated/teku/pull/12070#pullrequestreview-6495389388) - 2026-12-24
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

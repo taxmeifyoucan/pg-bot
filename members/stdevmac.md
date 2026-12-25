@@ -1040,6 +1040,39 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(db): refuse to start on a block-tree DB that RocksDB auto-repair cut (#17144)](https://github.com/NethermindEth/nethermind/commit/39c13804180c204e9f6d646b9e6b5469bf6f1f7b) - 2026-12-23
 * [Commit] [test(erae): pick the first exported era file by name, not by directory order (#17155)](https://github.com/NethermindEth/nethermind/commit/25cf0435db7d96b7e8d32a636c28a65a095d221e) - 2026-12-23
 * [Commit] [test(sync): keep the manual clock firing timers until the snap feed wakes (#17157)](https://github.com/NethermindEth/nethermind/commit/d35d7ff2ae7eff7fb83a5ac790ce49505d7df60e) - 2026-12-23
+* [Pull Request] [fix(plugins): start when a removed plugin is left in the plugins directory](https://github.com/NethermindEth/nethermind/pull/17218) - 2026-12-24
+* [Review] [Review on: fix(plugins): start when a removed plugin is left in the plugins directory](https://github.com/NethermindEth/nethermind/pull/17218#pullrequestreview-6504033676) - 2026-12-25
+* [Pull Request] [fix: rebuild the lost chain level of the saved state block at start](https://github.com/NethermindEth/nethermind/pull/17226) - 2026-12-25
+* [Pull Request] [fix(sync): finish fast blocks feeds when the sync mode ends first](https://github.com/NethermindEth/nethermind/pull/17205) - 2026-12-24
+* [Review] [Review on: fix(sync): finish fast blocks feeds when the sync mode ends first](https://github.com/NethermindEth/nethermind/pull/17205#pullrequestreview-6492812743) - 2026-12-24
+* [Pull Request] [fix(discovery): stop lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17227) - 2026-12-25
+* [Pull Request] [fix(opcode-tracing): start in real-time mode with fast sync](https://github.com/NethermindEth/nethermind/pull/17221) - 2026-12-24
+* [Pull Request] [fix(xdc): stop a delayed vote from lowering the stored voted round](https://github.com/NethermindEth/nethermind/pull/17200) - 2026-12-24
+* [Pull Request] [fix(runner): start without a default data directory when no data depends on it](https://github.com/NethermindEth/nethermind/pull/17217) - 2026-12-24
+* [Review] [Review on: fix(runner): start without a default data directory when no data depends on it](https://github.com/NethermindEth/nethermind/pull/17217#pullrequestreview-6501766869) - 2026-12-24
+* [Pull Request] [fix(blockchain): sync block tables before the state is persisted](https://github.com/NethermindEth/nethermind/pull/17215) - 2026-12-24
+* [Review] [Review on: fix(blockchain): sync block tables before the state is persisted](https://github.com/NethermindEth/nethermind/pull/17215#pullrequestreview-6498996945) - 2026-12-24
+* [Review] [Review on: fix(flat): sync snapshot row removals before their space is reclaimed](https://github.com/NethermindEth/nethermind/pull/17198#pullrequestreview-6496725041) - 2026-12-24
+* [Pull Request] [fix(sync): keep the cached forward headers on the branch that is synced](https://github.com/NethermindEth/nethermind/pull/17216) - 2026-12-24
+* [Pull Request] [fix(sync): download beacon headers down to the split of a deep reorg](https://github.com/NethermindEth/nethermind/pull/17202) - 2026-12-24
+* [Review] [Review on: fix(sync): download beacon headers down to the split of a deep reorg](https://github.com/NethermindEth/nethermind/pull/17202#pullrequestreview-6493550648) - 2026-12-24
+* [Pull Request] [test(sync): check that receipt body reads do not depend on the core count](https://github.com/NethermindEth/nethermind/pull/17204) - 2026-12-24
+* [Pull Request] [fix(network): count messages dropped by the sockets transport](https://github.com/NethermindEth/nethermind/pull/17201) - 2026-12-24
+* [Pull Request] [test(network): stop the real maintenance timer from running in eth/72 registry tests](https://github.com/NethermindEth/nethermind/pull/17209) - 2026-12-24
+* [Pull Request] [fix(merge): count SSZ-REST client disconnects atomically](https://github.com/NethermindEth/nethermind/pull/17214) - 2026-12-24
+* [Commit] [fix(runner): start without a default data directory when no data depends on it (#17217)](https://github.com/NethermindEth/nethermind/commit/85c64a81a3dd1974dc62e17c6060d008bf1eb62e) - 2026-12-25
+* [Commit] [fix(consensus): keep the processing timeout backoff of each block (#17195)](https://github.com/NethermindEth/nethermind/commit/6a1fb304fce9d2cc3b150a1fcd915a0d75bf0132) - 2026-12-24
+* [Commit] [fix(erae): export blocks older than the beacon chain genesis (#17194)](https://github.com/NethermindEth/nethermind/commit/199f9d5824c5b3cfc8eec9c051fdeede80855bac) - 2026-12-24
+* [Commit] [fix(merge): wait for running payload builds on shutdown (#17197)](https://github.com/NethermindEth/nethermind/commit/29453529653370e285cf7229fb06d2df12ba8cf2) - 2026-12-24
+* [Commit] [fix(flat): sync snapshot row removals before their space is reclaimed (#17198)](https://github.com/NethermindEth/nethermind/commit/48c19ba10cb6cc8f09674aaa09a26174572ae297) - 2026-12-24
+* [Commit] [test(sync): check that receipt body reads do not depend on the core count (#17204)](https://github.com/NethermindEth/nethermind/commit/2fe6559ca36a1d9123febb436d7428e346e39b87) - 2026-12-24
+* [Commit] [fix(network): count messages dropped by the sockets transport (#17201)](https://github.com/NethermindEth/nethermind/commit/f85da2fe2d8928c4d383ed81f4fec366a89a7136) - 2026-12-24
+* [Commit] [test(network): stop the real maintenance timer from running in eth/72 registry tests (#17209)](https://github.com/NethermindEth/nethermind/commit/7c61417c35d9693dce721da0ecf9a98c075498ee) - 2026-12-24
+* [Commit] [fix(config): honor false for the obsolete Init.UseMemDb setting (#17193)](https://github.com/NethermindEth/nethermind/commit/07be43fe986babfb347119ce7ef97c7007c1accc) - 2026-12-24
+* [Commit] [fix(sync): keep the peer when a block is ahead of the local clock (#17189)](https://github.com/NethermindEth/nethermind/commit/6b140d06c59e888776e47afe07de2373d59b22aa) - 2026-12-24
+* [Commit] [fix(merge): do not log an error when the client leaves before an SSZ-REST response (#17196)](https://github.com/NethermindEth/nethermind/commit/7fbc60c213c40a3d9aa1d0208d8f2a01af01595a) - 2026-12-24
+* [Commit] [fix(merge): count SSZ-REST engine requests atomically (#17143)](https://github.com/NethermindEth/nethermind/commit/b745ff82e81c3516a35ec4a6dbd17db6cc92d42f) - 2026-12-24
+* [Commit] [chore: pin .NET SDK 11.0.101 (#17187)](https://github.com/NethermindEth/nethermind/commit/76f4682f046f54d7a21213d00a4c96ddbd094bcd) - 2026-12-24
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

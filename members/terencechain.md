@@ -83,6 +83,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Orb devnet 1](https://github.com/OffchainLabs/prysm/pull/18115) - 2026-12-18
 * [Review] [Review on: Lower the default Gloas builder bid timeout to 500ms](https://github.com/OffchainLabs/prysm/pull/18121#pullrequestreview-6440004061) - 2026-12-21
 * [Commit] [Schedule the Gloas fork on mainnet (#18084)](https://github.com/OffchainLabs/prysm/commit/961c8e3d59c085038beb9c924f69784d25eef4ed) - 2026-12-21
+* [Review] [Review on: Key the PQ fork epoch committee cache by the last pre-fork block root](https://github.com/OffchainLabs/prysm/pull/18132#pullrequestreview-6496429437) - 2026-12-24
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 

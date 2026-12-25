@@ -284,6 +284,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: resolve dependent roots after starting from an unfinalized state (#11196)](https://github.com/ChainSafe/lodestar/commit/5fc0537b8f3848d1ab72ffe103387d683c73475f) - 2026-12-23
 * [Commit] [fix: key seenBlockAttesters by attestation target epoch (#11364)](https://github.com/ChainSafe/lodestar/commit/42589785722fc55474b9e0e26065580f445b3934) - 2026-12-23
 * [Commit] [chore(cli): remove unused getEthersSigner and ethers dependency (#11359)](https://github.com/ChainSafe/lodestar/commit/3fba91fb8209efedb38936c366aca43dcdf412b8) - 2026-12-23
+* [Review] [Review on: fix: do not download invalid blocks by root again](https://github.com/ChainSafe/lodestar/pull/11421#pullrequestreview-6503758643) - 2026-12-25
+* [Pull Request] [fix(fork-choice): read FCR committees two epochs back from ShufflingCache](https://github.com/ChainSafe/lodestar/pull/11420) - 2026-12-24
+* [Review] [Review on: chore: v2.1.0 release](https://github.com/ChainSafe/lodestar/pull/11270#pullrequestreview-6503041348) - 2026-12-25
+* [Review] [Review on: fix: process queued gossip attestations without waiting for the next message](https://github.com/ChainSafe/lodestar/pull/11391#pullrequestreview-6492416992) - 2026-12-24
+* [Review] [Review on: chore: add Gloas Builder API row to block production dashboard](https://github.com/ChainSafe/lodestar/pull/11297#pullrequestreview-6496405370) - 2026-12-24
+* [Review] [Review on: fix: crash and rejected slashing in the first izar epoch](https://github.com/ChainSafe/lodestar/pull/11382#pullrequestreview-6494066613) - 2026-12-24
+* [Commit] [fix: do not downscore range sync peers for payloads rejected by the EL (#11385)](https://github.com/ChainSafe/lodestar/commit/d5d74f7f32a06b1c98d11ce26a193990d834603a) - 2026-12-24
+* [Commit] [fix: skip persisted epochs before reading block roots in processPastEpoch (#11381)](https://github.com/ChainSafe/lodestar/commit/2673ddfd1216216b00ac0b26c171827be052060d) - 2026-12-24
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

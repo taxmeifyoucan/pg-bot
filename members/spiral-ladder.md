@@ -246,6 +246,18 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: refactor(zig): name the parallel root pre-pass after the lazy leaves it hashes](https://github.com/ChainSafe/lodestar/pull/11361#pullrequestreview-6475491056) - 2026-12-23
 * [Review] [Review on: ci: drop the lighthouse late data columns known issue from the nightly interop](https://github.com/ChainSafe/lodestar/pull/11357#pullrequestreview-6475032674) - 2026-12-23
 * [Review] [Review on: perf: hash lazy struct containers in the parallel root pre-pass](https://github.com/ChainSafe/lodestar/pull/11335#pullrequestreview-6475279485) - 2026-12-23
+* [Pull Request] [chore: bump hashtree-z and snappy.zig to drop translate-c](https://github.com/ChainSafe/lodestar/pull/11436) - 2026-12-24
+* [Review] [Review on: feat: bump leanVM to bindings-v0.26.0](https://github.com/ChainSafe/lodestar/pull/11434#pullrequestreview-6498495680) - 2026-12-24
+* [Review] [Review on: fix: serve epoch committees of older states](https://github.com/ChainSafe/lodestar/pull/11430#pullrequestreview-6498072317) - 2026-12-24
+* [Review] [Review on: fix: do not pack izar votes that earn no flag](https://github.com/ChainSafe/lodestar/pull/11427#pullrequestreview-6498146041) - 2026-12-24
+* [Review] [Review on: chore: drop spec tags outside the ssz containers](https://github.com/ChainSafe/lodestar/pull/11428#pullrequestreview-6497792476) - 2026-12-24
+* [Review] [Review on: ci: smoke test the arm64 bindings on an emulated Cortex-A76](https://github.com/ChainSafe/lodestar/pull/11432#pullrequestreview-6498078726) - 2026-12-24
+* [Review] [Review on: docs: document experimental builder bid streaming](https://github.com/ChainSafe/lodestar/pull/11425#pullrequestreview-6498099595) - 2026-12-24
+* [Pull Request] [chore: bump zapi to f7b65402](https://github.com/ChainSafe/lodestar/pull/11429) - 2026-12-24
+* [Review] [Review on: fix: process queued gossip attestations without waiting for the next message](https://github.com/ChainSafe/lodestar/pull/11391#pullrequestreview-6493174966) - 2026-12-24
+* [Commit] [chore: bump hashtree-z and snappy.zig to drop translate-c (#11436)](https://github.com/ChainSafe/lodestar/commit/ddc7395dd0cf4d5fbfdd85be8ec1bb4f0496197b) - 2026-12-24
+* [Commit] [chore: bump zapi to f7b65402 (#11429)](https://github.com/ChainSafe/lodestar/commit/257587567032296c0adf066e63542d0da82e5c32) - 2026-12-24
+* [Commit] [docs: fix the head sync start epoch in the RangeSync comment (#11396)](https://github.com/ChainSafe/lodestar/commit/f67052033958f97ec0bd4f66702e7f970a5560d8) - 2026-12-24
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

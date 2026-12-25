@@ -88,6 +88,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Review] [Review on: Apply `--reject-attester-slashings` from a per-network epoch](https://github.com/OffchainLabs/prysm/pull/18127#pullrequestreview-6486815573) - 2026-12-23
 * [Review] [Review on: Remove the slot processing fallback from `PtcLookupState`](https://github.com/OffchainLabs/prysm/pull/18126#pullrequestreview-6479223718) - 2026-12-23
 * [Commit] [Apply `--reject-attester-slashings` from a per-network epoch (#18127)](https://github.com/OffchainLabs/prysm/commit/536398569e03cf34f2cfd6d171ff0c47690d3e18) - 2026-12-23
+* [Pull Request] [Update spec references to v1.7.2 on hegota-devnet-1](https://github.com/OffchainLabs/prysm/pull/18133) - 2026-12-24
+* [Pull Request] [Key the PQ fork epoch committee cache by the last pre-fork block root](https://github.com/OffchainLabs/prysm/pull/18132) - 2026-12-24
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20
@@ -125,6 +127,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Issue] [Check correct source on attestations over gossip](https://github.com/ethereum/consensus-specs/issues/6078) - 2026-12-23
 * [Commit] [Check attestation data in `is_valid_single_attestation_for_block` (#6077)](https://github.com/ethereum/consensus-specs/commit/51803c2f41f84883a442a33faa5cd90dbee8bcbf) - 2026-12-23
 * [Commit] [Reject gossip blocks with mismatched signature counts (#6076)](https://github.com/ethereum/consensus-specs/commit/3c2f7efb5de3e00f6c00c40f7c2c56336aa5dfff) - 2026-12-23
+* [Commit] [Avoid quadratic list lookups in the Izar upgrade (#6066)](https://github.com/ethereum/consensus-specs/commit/3da9fb84223ae0a756a2255be96e75e563195bc2) - 2026-12-24
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12

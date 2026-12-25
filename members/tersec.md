@@ -229,6 +229,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [update nim-ssz-serialization to fix 32-bit compilation](https://github.com/status-im/nimbus-eth2/pull/9689) - 2026-12-23
 * [Pull Request] [use v1.7.2 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9688) - 2026-12-23
 * [Review] [Review on: clean up makefile](https://github.com/status-im/nimbus-eth2/pull/9683#pullrequestreview-6478253226) - 2026-12-23
+* [Pull Request] [add gloas, heze, and izar networking tests](https://github.com/status-im/nimbus-eth2/pull/9701) - 2026-12-24
+* [Pull Request] [add Izar SSZ spec object tests](https://github.com/status-im/nimbus-eth2/pull/9700) - 2026-12-24
+* [Pull Request] [move spec types changed in Izar from base to phase0](https://github.com/status-im/nimbus-eth2/pull/9699) - 2026-12-24
+* [Pull Request] [align gossip validation with EIP-8560](https://github.com/status-im/nimbus-eth2/pull/9698) - 2026-12-24
+* [Pull Request] [use v1.7.3 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9693) - 2026-12-24
+* [Pull Request] [add ATTESTER_SLASHINGS_DISABLED_EPOCH for EIP-8560](https://github.com/status-im/nimbus-eth2/pull/9692) - 2026-12-24
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

@@ -109,6 +109,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [sentry: test head redelivery of blocks not served in full and the s3blobstore exemption (#1192)](https://github.com/ethpandaops/xatu/commit/0fceae1e3ad3df1dab5c4952a44f3820f7118da0) - 2026-12-22
 * [Commit] [sentry: head redelivery follow-ups from the #1190 review (#1191)](https://github.com/ethpandaops/xatu/commit/b0875d941735670b527a06c25e9c4668a42354f7) - 2026-12-22
 * [Commit] [sentry: send a head block again until every output accepts it (#1190)](https://github.com/ethpandaops/xatu/commit/71b8ac12ba29f7a5f3826c37d6569980e45390b1) - 2026-12-22
+* [Pull Request] [cannon, s3blobstore: record a blob's SHA-256 and never replace a stored blob](https://github.com/ethpandaops/xatu/pull/1198) - 2026-12-25
+* [Pull Request] [relay-monitor: record the signature of validator registrations](https://github.com/ethpandaops/xatu/pull/1197) - 2026-12-25
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08
@@ -286,6 +288,14 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [ci(pqai): check the Orbit spec values against consensus-specs daily (#658)](https://github.com/ethpandaops/lab/commit/7368cc618ed3912100ef68470f5afd7572f76158) - 2026-12-24
 * [Commit] [feat(pqai): link Orbit to its simulator and back (#657)](https://github.com/ethpandaops/lab/commit/073b36cd08d7d847dde5a6a42172510b9b227fa2) - 2026-12-24
 * [Commit] [feat(gas-profiler)!: retire Simulate (#655)](https://github.com/ethpandaops/lab/commit/3ad93a33ed90b4be3cc79483d20c77a6f8e62508) - 2026-12-23
+* [Pull Request] [feat(pqai): read what stakers did from tables, not a file](https://github.com/ethpandaops/lab/pull/662) - 2026-12-24
+* [Pull Request] [fix(pqai): keep the simulator's run charts readable for wide ranges, and drop the monthly job](https://github.com/ethpandaops/lab/pull/661) - 2026-12-24
+* [Review] [Review on: fix(pqai): keep the simulator's run charts readable for wide ranges, and drop the monthly job](https://github.com/ethpandaops/lab/pull/661#pullrequestreview-6493201231) - 2026-12-24
+* [Pull Request] [fix(pqai): check the simulator's range ends, and count odd stake better](https://github.com/ethpandaops/lab/pull/660) - 2026-12-24
+* [Review] [Review on: feat(pqai): run the Orbit simulator on what stakers did in the past](https://github.com/ethpandaops/lab/pull/659#pullrequestreview-6491151148) - 2026-12-24
+* [Commit] [fix(pqai): keep the simulator's run charts readable for wide ranges, and drop the monthly job (#661)](https://github.com/ethpandaops/lab/commit/4e91417e3464d4076d142260738878bcf995bddb) - 2026-12-24
+* [Commit] [fix(pqai): check the simulator's range ends, and count odd stake better (#660)](https://github.com/ethpandaops/lab/commit/6c55a9861d92d721601fd6683a429961ade364f3) - 2026-12-24
+* [Commit] [feat(pqai): run the Orbit simulator on what stakers did in the past (#659)](https://github.com/ethpandaops/lab/commit/133035d41cfc44a7abe51fef1e013d7e2b644104) - 2026-12-24
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

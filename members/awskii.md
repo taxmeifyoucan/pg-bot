@@ -1310,6 +1310,59 @@ Team: Erigon
 * [Commit] [cl/beacon/handler: test sync rewards at the next Phase0 slot (#28277)](https://github.com/erigontech/erigon/commit/3649be53f636d8a13eab3ae0536144b208e029e6) - 2026-12-23
 * [Commit] [cl/phase1/network/services: stop idle signature queue wakeups (#28250)](https://github.com/erigontech/erigon/commit/cee55f0a3772355f175277182e9af398222ca614) - 2026-12-23
 * [Commit] [cl/persistence: read the execution body once in embedded Caplin (#28271)](https://github.com/erigontech/erigon/commit/1dfd92bd4ebd47fcd081a0368fce93889007040a) - 2026-12-23
+* [Review] [Review on: execution/state: return own writes before the version-map lookup](https://github.com/erigontech/erigon/pull/28433#pullrequestreview-6503821412) - 2026-12-25
+* [Pull Request] [cl/beacon: answer 404 when the execution layer has no body for a block](https://github.com/erigontech/erigon/pull/28431) - 2026-12-24
+* [Review] [Review on: execution/protocol: build the BLOCKHASH cache only on first use](https://github.com/erigontech/erigon/pull/28406#pullrequestreview-6503797023) - 2026-12-25
+* [Review] [Review on: cmd/evm: prefault the keccak and sender caches before running block tests](https://github.com/erigontech/erigon/pull/28411#pullrequestreview-6503791835) - 2026-12-25
+* [Review] [Review on: cmd/evm: parse each block-test fixture once, not three times](https://github.com/erigontech/erigon/pull/28402#pullrequestreview-6503815572) - 2026-12-25
+* [Pull Request] [cl/phase1/stages: dump the forward sync state when its file is missing](https://github.com/erigontech/erigon/pull/28426) - 2026-12-24
+* [Pull Request] [db/snapshotsync, execution/stagedsync: pass Caplin retention to the snapshot stage](https://github.com/erigontech/erigon/pull/28400) - 2026-12-24
+* [Pull Request] [cmd/caplin: open the Caplin snapshot folder at start](https://github.com/erigontech/erigon/pull/28435) - 2026-12-25
+* [Review] [Review on: cl, Makefile: align Heze PQ registrations with consensus-specs v1.7.2](https://github.com/erigontech/erigon/pull/28425#pullrequestreview-6503901590) - 2026-12-25
+* [Review] [Review on: cl, cmd/utils, docs: disable attester slashings by ATTESTER_SLASHINGS_DISABLED_EPOCH (EIP-8560)](https://github.com/erigontech/erigon/pull/28422#pullrequestreview-6503873090) - 2026-12-25
+* [Review] [Review on: execution/vm: step over JUMPDEST runs, in-place SIGNEXTEND and shifts](https://github.com/erigontech/erigon/pull/28334#pullrequestreview-6492068119) - 2026-12-24
+* [Review] [Review on: [r3.8] docs, tracing: update vulnerable npm dependencies](https://github.com/erigontech/erigon/pull/28415#pullrequestreview-6503841173) - 2026-12-25
+* [Review] [Review on: ci: fix run links in release security scan notifications](https://github.com/erigontech/erigon/pull/28310#pullrequestreview-6503839056) - 2026-12-25
+* [Review] [Review on: rpc, trie, state: replace the last big.Int conversions of uint256s](https://github.com/erigontech/erigon/pull/28354#pullrequestreview-6503834940) - 2026-12-25
+* [Pull Request] [cl/phase1/network: do not skip a backfill block whose body is not stored](https://github.com/erigontech/erigon/pull/28357) - 2026-12-24
+* [Pull Request] [cl, cmd, node, execution: read Caplin retention from one value](https://github.com/erigontech/erigon/pull/28370) - 2026-12-24
+* [Pull Request] [cl/persistence/blob_storage, cl/phase1/stages: keep stored blob history](https://github.com/erigontech/erigon/pull/28364) - 2026-12-24
+* [Pull Request] [cl, db/snapshotsync: read frozen blobs first, then the blob store](https://github.com/erigontech/erigon/pull/28362) - 2026-12-24
+* [Pull Request] [cl/phase1, cl/beacon/handler: write finalized slot only in fork choice](https://github.com/erigontech/erigon/pull/28355) - 2026-12-24
+* [Pull Request] [db/integrity, cmd/utils/app: check rebuilt caplin state roots](https://github.com/erigontech/erigon/pull/28349) - 2026-12-24
+* [Pull Request] [cl, node: refuse a foreign beacon state, exit when Caplin fails](https://github.com/erigontech/erigon/pull/28348) - 2026-12-24
+* [Pull Request] [db/snapshotsync: keep state dumps on the file grid](https://github.com/erigontech/erigon/pull/28347) - 2026-12-24
+* [Pull Request] [cmd/utils/app, db/snapshotsync: remove Caplin overlaps in seg retire](https://github.com/erigontech/erigon/pull/28345) - 2026-12-24
+* [Pull Request] [cl/antiquary: keep beacon blocks below the first segment in the db](https://github.com/erigontech/erigon/pull/28343) - 2026-12-24
+* [Pull Request] [db/snapshotsync: merge only ranges that the segments tile](https://github.com/erigontech/erigon/pull/28342) - 2026-12-24
+* [Review] [Review on: execution/vm: hash code for the jumpdest cache only on a second miss](https://github.com/erigontech/erigon/pull/28359#pullrequestreview-6503809100) - 2026-12-25
+* [Review] [Review on: execution/vm: drop the DIV power-of-two shortcut that uint256.Div has](https://github.com/erigontech/erigon/pull/28361#pullrequestreview-6503789732) - 2026-12-25
+* [Review] [Review on: cl/beacon/handler: return every block of a slot from /eth/v1/beacon/headers](https://github.com/erigontech/erigon/pull/28325#pullrequestreview-6490966079) - 2026-12-24
+* [Pull Request] [p2p/discover: hold the table lock while revalidation uses the table](https://github.com/erigontech/erigon/pull/28373) - 2026-12-24
+* [Pull Request] [p2p, p2p/discover: skip the addresses that netrestrict forbids before a hostname gets its address](https://github.com/erigontech/erigon/pull/28377) - 2026-12-24
+* [Pull Request] [p2p/discover: wait longer for the table initialization in the v4 network test](https://github.com/erigontech/erigon/pull/28390) - 2026-12-24
+* [Pull Request] [cl/beacon/handler: test each vote field and low inactivity scores in attestation rewards](https://github.com/erigontech/erigon/pull/28401) - 2026-12-24
+* [Pull Request] [db/snapshotsync/freezeblocks: unpack txn hashes with SetBytes, move a shared test helper](https://github.com/erigontech/erigon/pull/28399) - 2026-12-24
+* [Issue] [debug_accountRange returns the current code for a historical block](https://github.com/erigontech/erigon/issues/28438) - 2026-12-25
+* [Commit] [db/snapshotsync/freezeblocks: unpack txn hashes with SetBytes, move a shared test helper (#28399)](https://github.com/erigontech/erigon/commit/aceab9194b1a4193ad9a93bc7a55e63b9bab1fb8) - 2026-12-25
+* [Commit] [common/dbg: allow for the skew of runtime/metrics in TestMemUsageMatchesMemStats (#28387)](https://github.com/erigontech/erigon/commit/d7810c71172d65c4183d47bd33880b5b0309743b) - 2026-12-24
+* [Commit] [cl/persistence: read the head root of a slot once in ReadPreviousMatchingAttesters (#28376)](https://github.com/erigontech/erigon/commit/2d0b2c691332a080f014ac8d118a7d8067e2196f) - 2026-12-24
+* [Commit] [cmd/rpcdaemon/cli: share the panic on an unready remote rules engine (#28374)](https://github.com/erigontech/erigon/commit/1b4af5fd7893c1b328c41515313aa39af77e1010) - 2026-12-24
+* [Commit] [db/seg: return the error of a failed write and of a cancelled PagedWriter.Flush (#28380)](https://github.com/erigontech/erigon/commit/8dc9ca434933b78115f9c6649f68657f2ba9b13b) - 2026-12-24
+* [Commit] [rpc, node: send only txn hashes to a remote rpcdaemon for light block reads (#28340)](https://github.com/erigontech/erigon/commit/aeb5676e94a4cc2293d5f0e924e2af3f1a38570c) - 2026-12-24
+* [Commit] [cl/beacon/handler: use the finality and inactivity scores of the epoch transition in attestation rewards (#28369)](https://github.com/erigontech/erigon/commit/f63275df982cc51f6e8ce4c99a2c987af21f18b7) - 2026-12-24
+* [Commit] [execution: defer unread ETH credits in parallel execution (#27051)](https://github.com/erigontech/erigon/commit/c5f0e35b01a45e624013cd93bd1ee69a1d14e366) - 2026-12-24
+* [Commit] [execution/chain, txnprovider/txpool: read the chain config with rawdb, delete chain_db.go (#28332)](https://github.com/erigontech/erigon/commit/43fd6445ccc6795c6732347f3aaa6e303636f728) - 2026-12-24
+* [Commit] [db/kv/remotedbserver: do not skip a row when the read transaction is renewed (#28335)](https://github.com/erigontech/erigon/commit/f6ff8fc6a235763a2aef17f0611c153beec93ad1) - 2026-12-24
+* [Commit] [p2p: refresh the external IP for every NAT mode (#28328)](https://github.com/erigontech/erigon/commit/3c9f42c7f08a2fe044ca858982e41b081bc9134c) - 2026-12-24
+* [Commit] [p2p: look up the DNS name of a static peer before each dial (#28327)](https://github.com/erigontech/erigon/commit/7e1eb8a200eab1974bb512a16f555557681bd910) - 2026-12-24
+* [Commit] [cmd/rpcdaemon/cli: load the remote rules engine once per call (#28341)](https://github.com/erigontech/erigon/commit/c7e058e9d32658e781f4ef432b6607fa1286dfc6) - 2026-12-24
+* [Commit] [cl/beacon/handler: apply the Phase0 rules in the attestation rewards endpoint (#28333)](https://github.com/erigontech/erigon/commit/4f0b90675d90623e69b8cc944bf299d6b13f9de8) - 2026-12-24
+* [Commit] [p2p/discover: refresh a replacement entry when its record changes (#28321)](https://github.com/erigontech/erigon/commit/ff5c8c90628bf1df6cf24b0924b893ed086f02a3) - 2026-12-24
+* [Commit] [cl: serve the spec values in /eth/v1/config/spec (#28330)](https://github.com/erigontech/erigon/commit/f0efc0e2cd8396bae1ffcc7d754ca254b81c5708) - 2026-12-24
+* [Commit] [p2p/nat: look for the router again after a failure (#28329)](https://github.com/erigontech/erigon/commit/94a07f3cb619b619c09c5a7ba0bc142c102b8c5c) - 2026-12-24
+* [Commit] [txnprovider/txpool: stop waiting for the chain config when the context ends (#28331)](https://github.com/erigontech/erigon/commit/cfe163a9e7e9f2b85ca0d877cc466836b43f3221) - 2026-12-24
+* [Commit] [cmd/rpcdaemon: build the remote rules engine before the txpool check (#28324)](https://github.com/erigontech/erigon/commit/3d81d08f10931a73d63ef605536bd05adf08faba) - 2026-12-24
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 

@@ -1052,6 +1052,20 @@ Team: Reth
 * [Commit] [fix(rpc): limit reth_getBalanceChangesInBlock (#29363)](https://github.com/paradigmxyz/reth/commit/077879d9ae982ec9e9dbea8294de5c0362ef7712) - 2026-12-23
 * [Commit] [fix(rpc): limit concurrent blocking calls (#29345)](https://github.com/paradigmxyz/reth/commit/f0458504427b55e3020bcf4dd2c98522e0c0f656) - 2026-12-23
 * [Commit] [fix(rpc): accept whitespace in empty params (#28835)](https://github.com/paradigmxyz/reth/commit/2ba4931bf102bf63036e3ff2d8db947238ecd387) - 2026-12-23
+* [Pull Request] [perf(chainspec): load known specs on demand](https://github.com/paradigmxyz/reth/pull/29400) - 2026-12-24
+* [Pull Request] [fix: use POSIX redirects in Makefile](https://github.com/paradigmxyz/reth/pull/29399) - 2026-12-24
+* [Pull Request] [chore(deps): require roaring 0.11.4](https://github.com/paradigmxyz/reth/pull/29398) - 2026-12-24
+* [Pull Request] [test: speed up slow tests and two CI jobs](https://github.com/paradigmxyz/reth/pull/29395) - 2026-12-24
+* [Review] [Review on: test: speed up slow tests and two CI jobs](https://github.com/paradigmxyz/reth/pull/29395#pullrequestreview-6498706546) - 2026-12-24
+* [Pull Request] [ci: pin sccache to 0.21.0](https://github.com/paradigmxyz/reth/pull/29396) - 2026-12-24
+* [Review] [Review on: test(rpc): fix flaky server shutdown tests](https://github.com/paradigmxyz/reth/pull/29387#pullrequestreview-6498350478) - 2026-12-24
+* [Review] [Review on: fix(rpc): skip blank leading body chunks](https://github.com/paradigmxyz/reth/pull/29386#pullrequestreview-6498262935) - 2026-12-24
+* [Review] [Review on: perf(snap-sync): download code in parallel](https://github.com/paradigmxyz/reth/pull/29380#pullrequestreview-6498263241) - 2026-12-24
+* [Review] [Review on: fix(rpc): start block searches after genesis](https://github.com/paradigmxyz/reth/pull/29355#pullrequestreview-6494054431) - 2026-12-24
+* [Review] [Review on: fix(rpc): bound flashbots validation concurrency](https://github.com/paradigmxyz/reth/pull/28822#pullrequestreview-6493347414) - 2026-12-24
+* [Pull Request] [chore: test PR from cloud env](https://github.com/paradigmxyz/reth/pull/29389) - 2026-12-24
+* [Commit] [chore(deps): require roaring 0.11.4 (#29398)](https://github.com/paradigmxyz/reth/commit/36251f07ffa1253119ae3b98748c3eb198811af1) - 2026-12-24
+* [Commit] [ci: pin sccache to 0.21.0 (#29396)](https://github.com/paradigmxyz/reth/commit/2eb3bffdc23ac8d5e7bd03cefd4a9eeac9696257) - 2026-12-24
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03
