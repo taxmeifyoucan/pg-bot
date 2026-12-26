@@ -42,6 +42,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [fix(release): ship the root license with Lodestar packages and binaries](https://github.com/ChainSafe/lodestar/pull/11298) - 2026-12-20
 * [Commit] [fix(release): ship the root license with Lodestar packages and binaries (#11298)](https://github.com/ChainSafe/lodestar/commit/30efeaf800484555ae100e0133cb04db83fa93eb) - 2026-12-22
 * [Review] [Review on: chore: v2.1.0 release](https://github.com/ChainSafe/lodestar/pull/11270#pullrequestreview-6488866477) - 2026-12-24
+* [Review] [Review on: chore: v2.1.1 release](https://github.com/ChainSafe/lodestar/pull/11481#pullrequestreview-6509840271) - 2026-12-25
+* [Review] [Review on: chore: merge v2.1.1 back to unstable](https://github.com/ChainSafe/lodestar/pull/11482#pullrequestreview-6509962907) - 2026-12-25
 ## Q3 2026
 
 

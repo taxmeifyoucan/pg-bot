@@ -90,6 +90,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Keep finalized slot of checkpoint when restarting](https://github.com/status-im/nimbus-eth2/pull/9696) - 2026-12-24
 * [Pull Request] [Detect missing finality update during trusted node sync](https://github.com/status-im/nimbus-eth2/pull/9695) - 2026-12-24
 * [Pull Request] [Assemble light client epoch data from backfill](https://github.com/status-im/nimbus-eth2/pull/9691) - 2026-12-24
+* [Pull Request] [Support checkpoints that follow multiple empty epochs](https://github.com/status-im/nimbus-eth2/pull/9727) - 2026-12-26
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 

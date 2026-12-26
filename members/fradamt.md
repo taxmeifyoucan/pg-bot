@@ -19,6 +19,7 @@ Team: Consensus R&D (EF)
 * [Review] [Review on: Ignore upgrade consolidations from unactivated sources](https://github.com/ethereum/consensus-specs/pull/6017#pullrequestreview-6386856571) - 2026-12-17
 * [Review] [Review on: Revise the Izar fork transition](https://github.com/ethereum/consensus-specs/pull/6050#pullrequestreview-6458255696) - 2026-12-22
 * [Pull Request] [Fix the handling of late deposits at the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6071) - 2026-12-23
+* [Pull Request] [Disable deposits and allow late registrations in Izar](https://github.com/ethereum/consensus-specs/pull/6104) - 2026-12-25
 ## Q2 2026
 
 

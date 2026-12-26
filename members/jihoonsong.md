@@ -53,6 +53,7 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Add `always_bls` to invalid signature tests](https://github.com/ethereum/consensus-specs/pull/6012#pullrequestreview-6369363247) - 2026-12-16
 * [Review] [Review on: Clarify `eth1_data` and `deposits` for Fulu proposers](https://github.com/ethereum/consensus-specs/pull/6011#pullrequestreview-6368627986) - 2026-12-16
 * [Review] [Review on: Avoid quadratic list lookups in the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6066#pullrequestreview-6480521924) - 2026-12-23
+* [Review] [Review on: Fix key order in `XMSSPubkey` docstring](https://github.com/ethereum/consensus-specs/pull/6092#pullrequestreview-6506763757) - 2026-12-25
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: feat: add Bogota to the REST + SSZ engine spec](https://github.com/ethereum/execution-apis/pull/920#pullrequestreview-5441369877) - 2026-10-07
 

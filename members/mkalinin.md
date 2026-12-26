@@ -37,6 +37,7 @@ Team: [ethresearch](https://ethresear.ch/u/mkalinin), [hackmd](https://hackmd.io
 * [Review] [Review on: Update release notes template for release-drafter v8](https://github.com/ethereum/consensus-specs/pull/6051#pullrequestreview-6457767694) - 2026-12-22
 * [Review] [Review on: Preserve PQ registrations upon exiting](https://github.com/ethereum/consensus-specs/pull/6037#pullrequestreview-6457207000) - 2026-12-22
 * [Commit] [Revise the Izar fork transition (#6050)](https://github.com/ethereum/consensus-specs/commit/a2e9a12251796d8574ed1fbd95be02409147cbd0) - 2026-12-22
+* [Review] [Review on: Remove reference to nonexistent `compute_pending_deposits`](https://github.com/ethereum/consensus-specs/pull/6091#pullrequestreview-6505179963) - 2026-12-25
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: ✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956#pullrequestreview-5828960336) - 2026-11-09
 * [Review] [Review on: ✨ feat(engine): engine_updatePaylaodV1](https://github.com/ethereum/execution-apis/pull/985#pullrequestreview-5991460802) - 2026-11-20

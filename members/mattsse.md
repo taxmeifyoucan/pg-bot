@@ -1066,6 +1066,9 @@ Team: Reth
 * [Pull Request] [chore: test PR from cloud env](https://github.com/paradigmxyz/reth/pull/29389) - 2026-12-24
 * [Commit] [chore(deps): require roaring 0.11.4 (#29398)](https://github.com/paradigmxyz/reth/commit/36251f07ffa1253119ae3b98748c3eb198811af1) - 2026-12-24
 * [Commit] [ci: pin sccache to 0.21.0 (#29396)](https://github.com/paradigmxyz/reth/commit/2eb3bffdc23ac8d5e7bd03cefd4a9eeac9696257) - 2026-12-24
+* [Pull Request] [fix(net): retry snap requests on other peers](https://github.com/paradigmxyz/reth/pull/29406) - 2026-12-25
+* [Pull Request] [perf(storage): reuse state reverts for snap roots](https://github.com/paradigmxyz/reth/pull/29407) - 2026-12-25
+* [Review] [Review on: perf(snap-sync): split large contract storage](https://github.com/paradigmxyz/reth/pull/29385#pullrequestreview-6506197700) - 2026-12-25
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

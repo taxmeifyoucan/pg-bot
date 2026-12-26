@@ -727,6 +727,18 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/phase1/network/services: accept a pre-Gloas gossip block after gossip validation and import it in the background (#26665)](https://github.com/erigontech/erigon/commit/5cdc5fe4bac23cf04032e1df5d27d9314c788188) - 2026-12-24
 * [Commit] [execution/builder: fetch transactions once even when the build starts late (#28323)](https://github.com/erigontech/erigon/commit/0159d51f31059f2bd77f4836c0f4d4db5d7a7a43) - 2026-12-24
 * [Commit] [cmd/capcli: don't count retried requests in the bad endpoint test (#28320)](https://github.com/erigontech/erigon/commit/607386ac046069e879c0cd32581684e4a042fa7f) - 2026-12-24
+* [Review] [Review on: cl/phase1/network: do not skip a backfill block whose body is not stored](https://github.com/erigontech/erigon/pull/28357#pullrequestreview-6506390130) - 2026-12-25
+* [Review] [Review on: cl/spectest: apply the attester slashings of a block in the fork choice runner](https://github.com/erigontech/erigon/pull/28458#pullrequestreview-6506175799) - 2026-12-25
+* [Review] [Review on: cl/phase1, cl/beacon/handler: write finalized slot only in fork choice](https://github.com/erigontech/erigon/pull/28355#pullrequestreview-6506223397) - 2026-12-25
+* [Review] [Review on: cl/persistence/blob_storage, cl/phase1/stages: keep stored blob history](https://github.com/erigontech/erigon/pull/28364#pullrequestreview-6506070902) - 2026-12-25
+* [Review] [Review on: db/snapshotsync, cl/antiquary: merge Caplin state segments in tiers](https://github.com/erigontech/erigon/pull/28381#pullrequestreview-6506127271) - 2026-12-25
+* [Review] [Review on: cl/antiquary: keep beacon blocks below the first segment in the db](https://github.com/erigontech/erigon/pull/28343#pullrequestreview-6506166292) - 2026-12-25
+* [Review] [Review on: db/integrity, cmd/utils/app: check rebuilt caplin state roots](https://github.com/erigontech/erigon/pull/28349#pullrequestreview-6506268892) - 2026-12-25
+* [Review] [Review on: cl/beacon/handler: serve proposer lookahead SSZ](https://github.com/erigontech/erigon/pull/28445#pullrequestreview-6506322226) - 2026-12-25
+* [Pull Request] [cl/phase1: apply forward-sync forkchoiceUpdated verdicts in Gloas](https://github.com/erigontech/erigon/pull/28469) - 2026-12-25
+* [Review] [Review on: cl/cltypes/solid: refuse an incomplete attesting set in JSON](https://github.com/erigontech/erigon/pull/28453#pullrequestreview-6506124703) - 2026-12-25
+* [Commit] [cl, Makefile: align Heze PQ registrations with consensus-specs v1.7.2 (#28425)](https://github.com/erigontech/erigon/commit/c46b53571f9169bf109c0685b92258f46e62dce4) - 2026-12-25
+* [Commit] [cl/persistence, cl/beacon/handler: report missing active validator indices (#28461)](https://github.com/erigontech/erigon/commit/b81acdcbf2a27ce2a35615725b91b9ff3f762759) - 2026-12-25
 ## Q3 2026
 
 

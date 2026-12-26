@@ -235,6 +235,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [align gossip validation with EIP-8560](https://github.com/status-im/nimbus-eth2/pull/9698) - 2026-12-24
 * [Pull Request] [use v1.7.3 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9693) - 2026-12-24
 * [Pull Request] [add ATTESTER_SLASHINGS_DISABLED_EPOCH for EIP-8560](https://github.com/status-im/nimbus-eth2/pull/9692) - 2026-12-24
+* [Review] [Review on: fix(vc): publish batched attestations and record activity metrics](https://github.com/status-im/nimbus-eth2/pull/9611#pullrequestreview-6509992390) - 2026-12-25
+* [Review] [Review on: Keep storing orphans in the quarantine after a reorg](https://github.com/status-im/nimbus-eth2/pull/9720#pullrequestreview-6508323306) - 2026-12-25
+* [Review] [Review on: docs: correct Hoodi Besu flags and add faucet directory](https://github.com/status-im/nimbus-eth2/pull/9717#pullrequestreview-6508426593) - 2026-12-25
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

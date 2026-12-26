@@ -265,6 +265,19 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Fix key order in `XMSSPubkey` docstring](https://github.com/ethereum/consensus-specs/pull/6092) - 2026-12-25
 * [Pull Request] [Remove reference to nonexistent `compute_pending_deposits`](https://github.com/ethereum/consensus-specs/pull/6091) - 2026-12-25
 * [Commit] [Bump version to v1.7.4 (#6089)](https://github.com/ethereum/consensus-specs/commit/e9ff03ac36e5e4fe834503e790dad511368c69a6) - 2026-12-24
+* [Review] [Review on: Finalize the chain in gossip tests instead of overriding it](https://github.com/ethereum/consensus-specs/pull/6099#pullrequestreview-6510595277) - 2026-12-25
+* [Review] [Review on: Make blocks marked as failed invalid in gossip tests](https://github.com/ethereum/consensus-specs/pull/6097#pullrequestreview-6510117925) - 2026-12-25
+* [Review] [Review on: Look up the parent payload of a bid in the fork choice store](https://github.com/ethereum/consensus-specs/pull/6103#pullrequestreview-6510111190) - 2026-12-25
+* [Pull Request] [Reduce attesting set sizes in the minimal config](https://github.com/ethereum/consensus-specs/pull/6094) - 2026-12-25
+* [Pull Request] [Mention PQ registration in the leaf reuse guidance](https://github.com/ethereum/consensus-specs/pull/6100) - 2026-12-25
+* [Pull Request] [Clarify what to do when an XMSS key runs out of leaves](https://github.com/ethereum/consensus-specs/pull/6095) - 2026-12-25
+* [Review] [Review on: Use correct block hashes for payloads in gossip tests](https://github.com/ethereum/consensus-specs/pull/6096#pullrequestreview-6504630502) - 2026-12-25
+* [Commit] [Reduce attesting set sizes in the minimal config (#6094)](https://github.com/ethereum/consensus-specs/commit/f01f20046ebee9803b9bdbbdb79b3b323854a358) - 2026-12-25
+* [Commit] [Remove reference to nonexistent `compute_pending_deposits` (#6091)](https://github.com/ethereum/consensus-specs/commit/3ac2565943d472865c67943a92996beaa639f7e5) - 2026-12-25
+* [Commit] [Mention PQ registration in the leaf reuse guidance (#6100)](https://github.com/ethereum/consensus-specs/commit/78a0928f1e2cedbcebcf720cff58ea7ba711170a) - 2026-12-25
+* [Commit] [Clarify what to do when an XMSS key runs out of leaves (#6095)](https://github.com/ethereum/consensus-specs/commit/f9429800aea3620a0fd10aed9a5cac10b3b10598) - 2026-12-25
+* [Commit] [Deprecate more unused functions and a preset (#6093)](https://github.com/ethereum/consensus-specs/commit/19ed5cd89fa678637d2851efb77340b8804ef593) - 2026-12-25
+* [Commit] [Fix key order in `XMSSPubkey` docstring (#6092)](https://github.com/ethereum/consensus-specs/commit/3a25c7cafbea4f9a574a1b4b5e97e5f6289ecd33) - 2026-12-25
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -292,6 +305,8 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/pull/12943) - 2026-12-16
 * [Commit] [Add EIP: Raise Maximum Effective Balance to 8192 ETH](https://github.com/ethereum/EIPs/commit/7dcb5d6f9035d9b0316f1c62680096a52b712fac) - 2026-12-16
 * [Pull Request] [Update EIP-8530: align with the Izar specification](https://github.com/ethereum/EIPs/pull/13019) - 2026-12-22
+* [Pull Request] [Update EIP-8558: remove preregistrations and voluntary exits](https://github.com/ethereum/EIPs/pull/13038) - 2026-12-25
+* [Pull Request] [Update EIP-8390: redistribute the sync committee reward](https://github.com/ethereum/EIPs/pull/13037) - 2026-12-25
 ## Q3 2026
 
 

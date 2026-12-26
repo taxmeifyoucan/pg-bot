@@ -1363,6 +1363,72 @@ Team: Erigon
 * [Commit] [p2p/nat: look for the router again after a failure (#28329)](https://github.com/erigontech/erigon/commit/94a07f3cb619b619c09c5a7ba0bc142c102b8c5c) - 2026-12-24
 * [Commit] [txnprovider/txpool: stop waiting for the chain config when the context ends (#28331)](https://github.com/erigontech/erigon/commit/cfe163a9e7e9f2b85ca0d877cc466836b43f3221) - 2026-12-24
 * [Commit] [cmd/rpcdaemon: build the remote rules engine before the txpool check (#28324)](https://github.com/erigontech/erigon/commit/3d81d08f10931a73d63ef605536bd05adf08faba) - 2026-12-24
+* [Review] [Review on: execution/vm: operand stack memory follows stack items, not call depth](https://github.com/erigontech/erigon/pull/28382#pullrequestreview-6509352225) - 2026-12-25
+* [Pull Request] [cl/beacon: answer a successful publish with an empty 200 for any Accept](https://github.com/erigontech/erigon/pull/28478) - 2026-12-25
+* [Review] [Review on: execution/state: debug_accountRange returns the code as of the block](https://github.com/erigontech/erigon/pull/28472#pullrequestreview-6509313270) - 2026-12-25
+* [Review] [Review on: execution/state: collect tx origins in slices instead of maps](https://github.com/erigontech/erigon/pull/28485#pullrequestreview-6509338127) - 2026-12-25
+* [Review] [Review on: execution/tracing: legacy prestate tracer keeps the sender's code](https://github.com/erigontech/erigon/pull/28483#pullrequestreview-6509321698) - 2026-12-25
+* [Review] [Review on: db: growing chaindata file - to fallocate only its tail](https://github.com/erigontech/erigon/pull/28398#pullrequestreview-6509288141) - 2026-12-25
+* [Review] [Review on: execution/state: return own writes before the version-map lookup](https://github.com/erigontech/erigon/pull/28433#pullrequestreview-6509293004) - 2026-12-25
+* [Review] [Review on: db/snapshotsync: keep state dumps on the file grid](https://github.com/erigontech/erigon/pull/28347#pullrequestreview-6509120979) - 2026-12-25
+* [Review] [Review on: cl: verify and assemble partial data columns](https://github.com/erigontech/erigon/pull/28408#pullrequestreview-6504053905) - 2026-12-25
+* [Pull Request] [cl/spectest: read the slot of Izar blocks and respect bls_setting in the transition runner](https://github.com/erigontech/erigon/pull/28460) - 2026-12-25
+* [Review] [Review on: cl/spectest: read the slot of Izar blocks and respect bls_setting in the transition runner](https://github.com/erigontech/erigon/pull/28460#pullrequestreview-6505549913) - 2026-12-25
+* [Pull Request] [cl/spectest: apply the attester slashings of a block in the fork choice runner](https://github.com/erigontech/erigon/pull/28458) - 2026-12-25
+* [Review] [Review on: cl/spectest: apply the attester slashings of a block in the fork choice runner](https://github.com/erigontech/erigon/pull/28458#pullrequestreview-6506236035) - 2026-12-25
+* [Pull Request] [[orb-devnet-1] cl: run the remaining gossip spec vectors against the Caplin services, fix wrong verdicts](https://github.com/erigontech/erigon/pull/28464) - 2026-12-25
+* [Review] [Review on: [orb-devnet-1] cl: run the remaining gossip spec vectors against the Caplin services, fix wrong verdicts](https://github.com/erigontech/erigon/pull/28464#pullrequestreview-6506687103) - 2026-12-25
+* [Pull Request] [cl/phase1/core/state: follow consensus-specs v1.7.3 in the Izar upgrade](https://github.com/erigontech/erigon/pull/28462) - 2026-12-25
+* [Review] [Review on: cl/phase1/core/state: follow consensus-specs v1.7.3 in the Izar upgrade](https://github.com/erigontech/erigon/pull/28462#pullrequestreview-6505549437) - 2026-12-25
+* [Review] [Review on: db/snapshotsync, cl/antiquary: merge Caplin state segments in tiers](https://github.com/erigontech/erigon/pull/28381#pullrequestreview-6509120642) - 2026-12-25
+* [Pull Request] [[r3.8] cl/phase1/forkchoice: keep the children of the finalized block](https://github.com/erigontech/erigon/pull/28499) - 2026-12-26
+* [Pull Request] [[r3.9] cl/phase1/forkchoice: keep the children of the finalized block](https://github.com/erigontech/erigon/pull/28498) - 2026-12-26
+* [Pull Request] [[orb-devnet-1] cl/phase1/forkchoice: keep the children of the finalized block](https://github.com/erigontech/erigon/pull/28497) - 2026-12-26
+* [Pull Request] [cl/phase1/network: run the preferred HTTP fallback test in synctest](https://github.com/erigontech/erigon/pull/28496) - 2026-12-26
+* [Pull Request] [[orb-devnet-1] cl/phase1/network/services: accept a pre-Gloas gossip block after gossip validation and import it in the background](https://github.com/erigontech/erigon/pull/28465) - 2026-12-25
+* [Review] [Review on: [orb-devnet-1] cl/phase1/network/services: accept a pre-Gloas gossip block after gossip validation and import it in the background](https://github.com/erigontech/erigon/pull/28465#pullrequestreview-6505556935) - 2026-12-25
+* [Pull Request] [cl/sentinel: search only for the attestation subnets of the current fork](https://github.com/erigontech/erigon/pull/28463) - 2026-12-25
+* [Pull Request] [cl/phase1/forkchoice, cl/beacon/handler: key the proposer lookahead cache by block root](https://github.com/erigontech/erigon/pull/28495) - 2026-12-26
+* [Pull Request] [cl/beacon/handler: serve proposer lookahead SSZ](https://github.com/erigontech/erigon/pull/28445) - 2026-12-25
+* [Review] [Review on: cl/beacon/handler: serve proposer lookahead SSZ](https://github.com/erigontech/erigon/pull/28445#pullrequestreview-6504576339) - 2026-12-25
+* [Review] [Review on: db/snapshotsync, execution/stagedsync: pass Caplin retention to the snapshot stage](https://github.com/erigontech/erigon/pull/28400#pullrequestreview-6504660779) - 2026-12-25
+* [Pull Request] [cl/phase1/network/gossip: wait for the mesh link in TestRelayBackground_ForwardsAfterIgnore](https://github.com/erigontech/erigon/pull/28494) - 2026-12-26
+* [Review] [Review on: cl, cmd/utils, docs: disable attester slashings by ATTESTER_SLASHINGS_DISABLED_EPOCH (EIP-8560)](https://github.com/erigontech/erigon/pull/28422#pullrequestreview-6511828853) - 2026-12-26
+* [Review] [Review on: cl/phase1/stages, rpc/jsonrpc: real clock for the HTTP envelope case, simulate limit tests in short mode](https://github.com/erigontech/erigon/pull/28492#pullrequestreview-6511773044) - 2026-12-26
+* [Review] [Review on: cl/phase1: apply forward-sync forkchoiceUpdated verdicts in Gloas](https://github.com/erigontech/erigon/pull/28469#pullrequestreview-6511798372) - 2026-12-26
+* [Pull Request] [cl/cltypes/solid: refuse an incomplete attesting set in JSON](https://github.com/erigontech/erigon/pull/28453) - 2026-12-25
+* [Review] [Review on: cl/cltypes/solid: refuse an incomplete attesting set in JSON](https://github.com/erigontech/erigon/pull/28453#pullrequestreview-6506166331) - 2026-12-25
+* [Review] [Review on: execution/vm: reuse the jumpdest analysis of an earlier nested frame](https://github.com/erigontech/erigon/pull/28493#pullrequestreview-6511785945) - 2026-12-26
+* [Issue] [execution/engineapi: TestEngineApiReorgSchedules/prune_invalid timed out with no domain files built](https://github.com/erigontech/erigon/issues/28481) - 2026-12-25
+* [Commit] [cl/beacon: answer a successful publish with an empty 200 for any Accept (#28478)](https://github.com/erigontech/erigon/commit/26d9064c1e948302aa303e2f6c17d9550587dd9d) - 2026-12-26
+* [Commit] [db/snapshotsync: keep state dumps on the file grid (#28347)](https://github.com/erigontech/erigon/commit/0f626ed6db4106b01a8889d9512741e6f0a653aa) - 2026-12-26
+* [Commit] [cl/antiquary: keep beacon blocks below the first segment in the db (#28343)](https://github.com/erigontech/erigon/commit/67a69d61db8e4483a037a44fcb0871122c10cb39) - 2026-12-26
+* [Commit] [db/integrity, cmd/utils/app: check rebuilt caplin state roots (#28349)](https://github.com/erigontech/erigon/commit/79b2aeef6abf81aec0ed1f4274c571aabff11ffc) - 2026-12-26
+* [Commit] [db/snapshotsync, execution/stagedsync: pass Caplin retention to the snapshot stage (#28400)](https://github.com/erigontech/erigon/commit/7d50b968f2ca9676da125c4a7aa11e0f708dbe1a) - 2026-12-26
+* [Commit] [cl/beacon/handler: read consensus data without the execution body (#28432)](https://github.com/erigontech/erigon/commit/4add59cd0ce8ea0497cd9b601a89bf57f3bc0222) - 2026-12-26
+* [Commit] [cl/beacon: send JSON media types and JSON 406 errors (#28443)](https://github.com/erigontech/erigon/commit/b3ae6a9c5ab975d0727583047afb95460fc49fe4) - 2026-12-26
+* [Commit] [cl/beacon/handler: serve proposer lookahead SSZ (#28445)](https://github.com/erigontech/erigon/commit/d6e5354ea58a87d49493586b3b120c262f3e0628) - 2026-12-26
+* [Commit] [cl/phase1/forkchoice: return the finality checkpoints of the anchor block (#28473)](https://github.com/erigontech/erigon/commit/6741158be88511297a333b18067dc0089ea3dafb) - 2026-12-26
+* [Commit] [cl/cltypes: encode the data column sidecar slot as a JSON string (#28474)](https://github.com/erigontech/erigon/commit/d18594354da86d47233e33092322c7190cbfff91) - 2026-12-25
+* [Commit] [cl/beacon/handler: report finalized only for final attestation rewards (#28446)](https://github.com/erigontech/erigon/commit/25995f36020bc9ab6f3615bd2ba845b1b2634716) - 2026-12-25
+* [Commit] [cl/phase1/network/services: ignore a pre-merge block whose parent was never validated (#28480)](https://github.com/erigontech/erigon/commit/7df12a9235b6b0dc9e5a1c8261b065864cf6241b) - 2026-12-25
+* [Commit] [execution/execmodule: wait for idle in the frozen finality forkchoice test (#28482)](https://github.com/erigontech/erigon/commit/7761182e05ccc60cb98bd4d1a17521addfef41f2) - 2026-12-25
+* [Commit] [cl/beacon/handler: return meta.count from node/peers (#28439)](https://github.com/erigontech/erigon/commit/3fd31f7e40542c74080f7cbfd1dda82edd530287) - 2026-12-25
+* [Commit] [cl/phase1/forkchoice: keep the children of the finalized block (#28479)](https://github.com/erigontech/erigon/commit/1eeb9c261f9f49eab5ff36e7ac808301ea2c85bd) - 2026-12-25
+* [Commit] [cl/beacon, cl/phase1/network: answer 404 when the execution layer has no body for a block (#28431)](https://github.com/erigontech/erigon/commit/d974a3155573cc43d0c658ba7994d656a0daea07) - 2026-12-25
+* [Commit] [cl/cltypes: name the light client payload header "execution" in JSON (#28442)](https://github.com/erigontech/erigon/commit/b8fac7ea078814435bb34939b04177599a364a1b) - 2026-12-25
+* [Commit] [cl/beacon/handler: report the fork version in v2 pool GETs (#28440)](https://github.com/erigontech/erigon/commit/7f33808949a97f36b760e1d5a81c24b86f1e3e13) - 2026-12-25
+* [Commit] [cl/beacon/handler, cl/cltypes: serve data column sidecars in SSZ (#28447)](https://github.com/erigontech/erigon/commit/b9fd52a77f4c0ed22edb5b6ecece03f2a8efee82) - 2026-12-25
+* [Commit] [cl/beacon/handler: return only stored data column sidecars (#28444)](https://github.com/erigontech/erigon/commit/85173c24f77ed23acef3c028c6113d69f0c3059c) - 2026-12-25
+* [Commit] [cl: fix blocks with a zero execution block hash (#28441)](https://github.com/erigontech/erigon/commit/649b15d50e9163d13e111878abf33a3adb16a98f) - 2026-12-25
+* [Commit] [cl/spectest: print the mainnet test lines at once (#28471)](https://github.com/erigontech/erigon/commit/56f16d538a194e86f5302d311272b33bb5e81654) - 2026-12-25
+* [Commit] [cl/beacon/beaconhttp: read every Accept header line (#28470)](https://github.com/erigontech/erigon/commit/05457e74041aece5bed10e45be07fade1b97dcc4) - 2026-12-25
+* [Commit] [cl/beacon/beaconhttp: send Vary: Accept (#28450)](https://github.com/erigontech/erigon/commit/1283d47ced5b583b09f78ab3976df23345cbd966) - 2026-12-25
+* [Commit] [cl/beacon/handler: test each vote field and low inactivity scores in attestation rewards (#28401)](https://github.com/erigontech/erigon/commit/68ea7bf4bcd0dd176ed43615f714a48c7927fa91) - 2026-12-25
+* [Commit] [rpc/transactions: read one header per BLOCKHASH in debug traces (#28466)](https://github.com/erigontech/erigon/commit/6e94b78775abd1d8f927b628b7e5111d8afaf45c) - 2026-12-25
+* [Commit] [cmd/capcli: build Caplin indexes with salt 0 (#28371)](https://github.com/erigontech/erigon/commit/b913a763ac507e2aed7439d7ca1ca052ec377b6a) - 2026-12-25
+* [Commit] [p2p, p2p/discover: skip the addresses that netrestrict forbids before a hostname gets its address (#28377)](https://github.com/erigontech/erigon/commit/0493bce0c34a80d7d628beca60a89e4f8fbcf987) - 2026-12-25
+* [Commit] [p2p/discover: hold the table lock while revalidation uses the table (#28373)](https://github.com/erigontech/erigon/commit/662890660ad9c0f48a4ec76ec5f44bbba3ebbfdc) - 2026-12-25
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 

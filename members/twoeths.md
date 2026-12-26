@@ -292,6 +292,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: crash and rejected slashing in the first izar epoch](https://github.com/ChainSafe/lodestar/pull/11382#pullrequestreview-6494066613) - 2026-12-24
 * [Commit] [fix: do not downscore range sync peers for payloads rejected by the EL (#11385)](https://github.com/ChainSafe/lodestar/commit/d5d74f7f32a06b1c98d11ce26a193990d834603a) - 2026-12-24
 * [Commit] [fix: skip persisted epochs before reading block roots in processPastEpoch (#11381)](https://github.com/ChainSafe/lodestar/commit/2673ddfd1216216b00ac0b26c171827be052060d) - 2026-12-24
+* [Pull Request] [fix: subscribe held short-lived attnets on the next fork boundary](https://github.com/ChainSafe/lodestar/pull/11464) - 2026-12-25
+* [Review] [Review on: fix: subscribe held short-lived attnets on the next fork boundary](https://github.com/ChainSafe/lodestar/pull/11464#pullrequestreview-6511852120) - 2026-12-26
+* [Pull Request] [fix: check block root on slot-keyed execution payload envelope archive reads](https://github.com/ChainSafe/lodestar/pull/11471) - 2026-12-25
+* [Review] [Review on: fix: include the end of the epoch window in attestation validation](https://github.com/ChainSafe/lodestar/pull/11440#pullrequestreview-6506513390) - 2026-12-25
+* [Review] [Review on: fix: derive SECONDS_PER_SLOT from SLOT_DURATION_MS if missing](https://github.com/ChainSafe/lodestar/pull/11454#pullrequestreview-6504206637) - 2026-12-25
+* [Review] [Review on: fix: back off before restarting a failed range sync chain](https://github.com/ChainSafe/lodestar/pull/11452#pullrequestreview-6505247511) - 2026-12-25
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

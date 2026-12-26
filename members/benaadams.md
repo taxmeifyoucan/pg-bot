@@ -863,6 +863,13 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: feat(specs)!: scope Bogota to EIP-8483 and add Bogota2 for EIP-7851 and EIP-8151](https://github.com/NethermindEth/nethermind/pull/17208#pullrequestreview-6495939276) - 2026-12-24
 * [Review] [Review on: fix(config): honor false for the obsolete Init.UseMemDb setting](https://github.com/NethermindEth/nethermind/pull/17193#pullrequestreview-6495910927) - 2026-12-24
 * [Review] [Review on: fix(merge): do not log an error when the client leaves before an SSZ-REST response](https://github.com/NethermindEth/nethermind/pull/17196#pullrequestreview-6495910928) - 2026-12-24
+* [Review] [Review on: fix(eip8141): refuse calls other than pure-context precompiles in the sender's VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17240#pullrequestreview-6509877746) - 2026-12-25
+* [Review] [Review on: test(eip8141): keep the light client deploy frame test under MAX_VERIFY_GAS](https://github.com/NethermindEth/nethermind/pull/17241#pullrequestreview-6509877780) - 2026-12-25
+* [Review] [Review on: fix(state): sync contract code before the state is persisted](https://github.com/NethermindEth/nethermind/pull/17238#pullrequestreview-6509877731) - 2026-12-25
+* [Review] [Review on: fix(txpool): follow the chain after a switch to a much shorter branch](https://github.com/NethermindEth/nethermind/pull/17236#pullrequestreview-6509877720) - 2026-12-25
+* [Review] [Review on: fix: rebuild the lost chain level of the saved state block at start](https://github.com/NethermindEth/nethermind/pull/17226#pullrequestreview-6509877054) - 2026-12-25
+* [Review] [Review on: fix(discovery): stop lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17227#pullrequestreview-6509877035) - 2026-12-25
+* [Review] [Review on: refactor(blockchain): remove IBlockStore.GetRlp in favor of GetOwnedRlp](https://github.com/NethermindEth/nethermind/pull/17203#pullrequestreview-6509877043) - 2026-12-25
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

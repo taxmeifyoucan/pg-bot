@@ -1073,6 +1073,45 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(merge): do not log an error when the client leaves before an SSZ-REST response (#17196)](https://github.com/NethermindEth/nethermind/commit/7fbc60c213c40a3d9aa1d0208d8f2a01af01595a) - 2026-12-24
 * [Commit] [fix(merge): count SSZ-REST engine requests atomically (#17143)](https://github.com/NethermindEth/nethermind/commit/b745ff82e81c3516a35ec4a6dbd17db6cc92d42f) - 2026-12-24
 * [Commit] [chore: pin .NET SDK 11.0.101 (#17187)](https://github.com/NethermindEth/nethermind/commit/76f4682f046f54d7a21213d00a4c96ddbd094bcd) - 2026-12-24
+* [Review] [Review on: EIP-8141: read default code keys from the Keystore and answer calls](https://github.com/NethermindEth/nethermind/pull/17025#pullrequestreview-6511649976) - 2026-12-26
+* [Review] [Review on: feat(eip8563): add KECCAKF1600 opcode](https://github.com/NethermindEth/nethermind/pull/17054#pullrequestreview-6511647231) - 2026-12-26
+* [Review] [Review on: feat(beaconchain): propose blocks with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16314#pullrequestreview-6508188055) - 2026-12-25
+* [Review] [Review on: fix(eip8141): refuse calls other than pure-context precompiles in the sender's VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17240#pullrequestreview-6511641805) - 2026-12-26
+* [Review] [Review on: fix(network): keep complete blocks when the last eth/70 receipt list is empty](https://github.com/NethermindEth/nethermind/pull/17239#pullrequestreview-6511641033) - 2026-12-26
+* [Review] [Review on: refactor: address review follow-ups from the nullable default](https://github.com/NethermindEth/nethermind/pull/17188#pullrequestreview-6508147681) - 2026-12-25
+* [Pull Request] [fix(db): keep the receipts database open until queued block-data writes finish](https://github.com/NethermindEth/nethermind/pull/17245) - 2026-12-25
+* [Pull Request] [fix(state): sync contract code before the state is persisted](https://github.com/NethermindEth/nethermind/pull/17238) - 2026-12-25
+* [Review] [Review on: fix(state): sync contract code before the state is persisted](https://github.com/NethermindEth/nethermind/pull/17238#pullrequestreview-6508152503) - 2026-12-25
+* [Pull Request] [fix(receipts): give back the disk space the transaction hash migration takes](https://github.com/NethermindEth/nethermind/pull/17244) - 2026-12-25
+* [Pull Request] [fix(txpool): follow the chain after a switch to a much shorter branch](https://github.com/NethermindEth/nethermind/pull/17236) - 2026-12-25
+* [Review] [Review on: fix(txpool): follow the chain after a switch to a much shorter branch](https://github.com/NethermindEth/nethermind/pull/17236#pullrequestreview-6506716031) - 2026-12-25
+* [Review] [Review on: fix(discovery): stop lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17227#pullrequestreview-6504056704) - 2026-12-25
+* [Review] [Review on: refactor(blockchain): remove IBlockStore.GetRlp in favor of GetOwnedRlp](https://github.com/NethermindEth/nethermind/pull/17203#pullrequestreview-6508148695) - 2026-12-25
+* [Review] [Review on: EIP-8141: run SELFDESTRUCT normally in frame transactions](https://github.com/NethermindEth/nethermind/pull/17179#pullrequestreview-6508149172) - 2026-12-25
+* [Review] [Review on: docs: add REVIEW.md with code review instructions](https://github.com/NethermindEth/nethermind/pull/17191#pullrequestreview-6508148191) - 2026-12-25
+* [Review] [Review on: fix(eip8141): set MAX_VERIFY_GAS back to 100_000](https://github.com/NethermindEth/nethermind/pull/17183#pullrequestreview-6508149643) - 2026-12-25
+* [Review] [Review on: refactor(sync): run fast sync from a single runner](https://github.com/NethermindEth/nethermind/pull/17007#pullrequestreview-6508175295) - 2026-12-25
+* [Review] [Review on: feat(history): add opt-in flat file storage for historical blocks, receipts and BALs](https://github.com/NethermindEth/nethermind/pull/17124#pullrequestreview-6508188505) - 2026-12-25
+* [Review] [Review on: fix(sync): mark an invalid block whose required access list is not served](https://github.com/NethermindEth/nethermind/pull/17178#pullrequestreview-6508180995) - 2026-12-25
+* [Review] [Review on: feat(eip8141): admit a sender that deploys itself through the EIP-7997 factory on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17223#pullrequestreview-6508176942) - 2026-12-25
+* [Review] [Review on: perf: pool short-lived lists with ArrayPoolList](https://github.com/NethermindEth/nethermind/pull/17231#pullrequestreview-6508161529) - 2026-12-25
+* [Review] [Review on: fix(rpc-tests): prevent overwriting previously generated test files](https://github.com/NethermindEth/nethermind/pull/16768#pullrequestreview-6508153436) - 2026-12-25
+* [Review] [Review on: perf(engine): parallelize block access list imports from 16 KiB](https://github.com/NethermindEth/nethermind/pull/17152#pullrequestreview-6508150648) - 2026-12-25
+* [Review] [Review on: fix(trie): keep a reorg's unpersisted nodes below the last persisted block](https://github.com/NethermindEth/nethermind/pull/17180#pullrequestreview-6508147164) - 2026-12-25
+* [Review] [Review on: fix(rpc): reject non-array topics and accept null bounds with blockHash in log filters](https://github.com/NethermindEth/nethermind/pull/17181#pullrequestreview-6508146009) - 2026-12-25
+* [Review] [Review on: fix(discovery): require ENR replies from the requested endpoint](https://github.com/NethermindEth/nethermind/pull/17207#pullrequestreview-6508145491) - 2026-12-25
+* [Commit] [fix(state): sync contract code before the state is persisted (#17238)](https://github.com/NethermindEth/nethermind/commit/80777610c80e5a16f3dee958757a4278a13907f0) - 2026-12-25
+* [Commit] [fix(txpool): follow the chain after a switch to a much shorter branch (#17236)](https://github.com/NethermindEth/nethermind/commit/323c21b6123b35c466b2cce362652167de6e0c3d) - 2026-12-25
+* [Commit] [fix: rebuild the lost chain level of the saved state block at start (#17226)](https://github.com/NethermindEth/nethermind/commit/196ffed83b919d92647fb4f1673156b069e2a4e1) - 2026-12-25
+* [Commit] [fix(discovery): stop lookups before closing the UDP socket (#17227)](https://github.com/NethermindEth/nethermind/commit/24d8125e2784df6023a6d00bd4a94b726331d572) - 2026-12-25
+* [Commit] [fix(sync): start an empty node while the chain does not finalize (#17229)](https://github.com/NethermindEth/nethermind/commit/cf8b1d7b9916672b0457573e20ac24cbf7bc7732) - 2026-12-25
+* [Commit] [fix(blockchain): sync block tables before the state is persisted (#17215)](https://github.com/NethermindEth/nethermind/commit/837e69bd6ae007bb6dde8ef38e142497edced5d8) - 2026-12-25
+* [Commit] [fix(plugins): start when a removed plugin is left in the plugins directory (#17218)](https://github.com/NethermindEth/nethermind/commit/6c05466c8ab85584612f2a2d6020f6100173e1d6) - 2026-12-25
+* [Commit] [fix(merge): count SSZ-REST client disconnects atomically (#17214)](https://github.com/NethermindEth/nethermind/commit/da5a90ed15181ad9c35ab613528ec735062c08d2) - 2026-12-25
+* [Commit] [fix(sync): finish fast blocks feeds when the sync mode ends first (#17205)](https://github.com/NethermindEth/nethermind/commit/3563e3f32947b37c4129d47d0f82a40cb8debba1) - 2026-12-25
+* [Commit] [fix(sync): download beacon headers down to the split of a deep reorg (#17202)](https://github.com/NethermindEth/nethermind/commit/4f21c7e92da45dfd173c6db08b5aac4978a44fda) - 2026-12-25
+* [Commit] [fix(opcode-tracing): start in real-time mode with fast sync (#17221)](https://github.com/NethermindEth/nethermind/commit/2782d62ab4d4bb420c14b57e56f5f30d3cc5a8a6) - 2026-12-25
+* [Commit] [fix(sync): keep the cached forward headers on the branch that is synced (#17216)](https://github.com/NethermindEth/nethermind/commit/7f092fa1b816776e68474155c3169351af227eb7) - 2026-12-25
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

@@ -52,6 +52,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 * [Pull Request] [Log the first TimeLatch event instead of swallowing it](https://github.com/sigp/lighthouse/pull/10479) - 2026-11-17
 * [Pull Request] [Insert Gloas data column bid only after slot validation](https://github.com/sigp/lighthouse/pull/10466) - 2026-11-17
 * [Review] [Review on: Extend beacon block streamer test through Gloas](https://github.com/sigp/lighthouse/pull/10375#pullrequestreview-5938784221) - 2026-11-17
+* [Review] [Review on: Izar fork boilerplate](https://github.com/sigp/lighthouse/pull/10917#pullrequestreview-6510233115) - 2026-12-25
+* [Review] [Review on: Add leanXMSS keys, signing and verification](https://github.com/sigp/lighthouse/pull/10916#pullrequestreview-6510414421) - 2026-12-25
+* [Review] [Review on: [leanXMSS 1/3] Add public key and signature types and verification](https://github.com/sigp/lighthouse/pull/10914#pullrequestreview-6510270475) - 2026-12-25
+* [Issue] [Izar (PQ) tracking issue](https://github.com/sigp/lighthouse/issues/10943) - 2026-12-25
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Remove the EIP-8025 payload dependency](https://github.com/ethereum/consensus-specs/pull/5729) - 2026-10-11
 

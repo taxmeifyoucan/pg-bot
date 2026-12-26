@@ -664,6 +664,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [execution/commitment/trie: stop proof verifiers from panicking on malformed input](https://github.com/erigontech/erigon/pull/28304) - 2026-12-23
 * [Review] [Review on: execution/commitment/trie: stop proof verifiers from panicking on malformed input](https://github.com/erigontech/erigon/pull/28304#pullrequestreview-6490268814) - 2026-12-24
 * [Commit] [execution/commitment/trie: stop proof verifiers from panicking on malformed input (#28304)](https://github.com/erigontech/erigon/commit/feaf24d06263dd4ccf9be744634658a362c500de) - 2026-12-24
+* [Commit] [p2p/enr: reject records whose values are not canonical RLP (#28372)](https://github.com/erigontech/erigon/commit/37d8efb35c2fc87287ad76a1337c17b2ce7f6fdb) - 2026-12-25
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
@@ -1145,6 +1146,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [set_seq accepts a key that is not the record's and leaves an invalid signature](https://github.com/sigp/enr/issues/99) - 2026-12-24
 * [Issue] [insert_raw_rlp keeps a re-signed record that exceeds 300 bytes](https://github.com/sigp/enr/issues/98) - 2026-12-24
 * [Issue] [check_spec_reserved_keys decodes a secp256k1 value as a whole record](https://github.com/sigp/enr/issues/97) - 2026-12-24
+* [Issue] [remove_insert skips the reserved-key checks and can replace the signer's secp256k1 key](https://github.com/sigp/enr/issues/103) - 2026-12-25
+* [Issue] [insert_raw_rlp stores a value that is not RLP, and get then panics](https://github.com/sigp/enr/issues/102) - 2026-12-25
 ## Q3 2026
 
 

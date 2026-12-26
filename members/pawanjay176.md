@@ -91,6 +91,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Apawa
 * [Review] [Review on: Release v9.0.0](https://github.com/sigp/lighthouse/pull/10933#pullrequestreview-6504016510) - 2026-12-25
 * [Review] [Review on: Vendor deposit contract files instead of downloading them at build time](https://github.com/sigp/lighthouse/pull/10928#pullrequestreview-6503221834) - 2026-12-25
 * [Review] [Review on: Rust 1.101 lints](https://github.com/sigp/lighthouse/pull/10921#pullrequestreview-6501437045) - 2026-12-24
+* [Review] [Review on: Back merge 9.0.0](https://github.com/sigp/lighthouse/pull/10934#pullrequestreview-6504069865) - 2026-12-25
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Jimmy](https://github.com/protocolguild/documentation/pull/560#pullrequestreview-5424113559) - 2026-10-06
 

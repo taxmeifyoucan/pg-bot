@@ -198,6 +198,7 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: fix(sync): mark an invalid block whose required access list is not served](https://github.com/NethermindEth/nethermind/pull/17178#pullrequestreview-6494535096) - 2026-12-24
 * [Review] [Review on: fix(sync): mark an invalid block whose required access list is withheld on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17176#pullrequestreview-6494536630) - 2026-12-24
 * [Commit] [Add the post-quantum signature libraries (#17159)](https://github.com/NethermindEth/nethermind/commit/0920197ec154b33446902ca083c1ddc0a480c3a0) - 2026-12-24
+* [Pull Request] [fix(light-client): identify as Nethermind-LC to peers](https://github.com/NethermindEth/nethermind/pull/17243) - 2026-12-25
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

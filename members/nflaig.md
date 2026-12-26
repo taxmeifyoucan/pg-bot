@@ -1037,6 +1037,34 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: range sync from an unfinalized anchor state (#11384)](https://github.com/ChainSafe/lodestar/commit/c629033fa081cf46196fa36e72336bcdc6ab9a7a) - 2026-12-24
 * [Commit] [fix: fetch proposer duties after beacon node resynced (#11392)](https://github.com/ChainSafe/lodestar/commit/3c5bd7926dafd08c63b8c560508904fcffd0f57a) - 2026-12-24
 * [Commit] [fix: persist op pools on shutdown after an unfinalized start (#11388)](https://github.com/ChainSafe/lodestar/commit/770bb1682e2c9507255d04c2123dce23c382e448) - 2026-12-24
+* [Pull Request] [fix: align network configs with official values and between typescript and zig](https://github.com/ChainSafe/lodestar/pull/11484) - 2026-12-25
+* [Review] [Review on: fix: subscribe held short-lived attnets on the next fork boundary](https://github.com/ChainSafe/lodestar/pull/11464#pullrequestreview-6507059698) - 2026-12-25
+* [Review] [Review on: fix: include the end of the epoch window in attestation validation](https://github.com/ChainSafe/lodestar/pull/11440#pullrequestreview-6506583740) - 2026-12-25
+* [Review] [Review on: test: update web3signer e2e tests to gloas](https://github.com/ChainSafe/lodestar/pull/11483#pullrequestreview-6509924427) - 2026-12-25
+* [Pull Request] [chore: v2.1.1 release](https://github.com/ChainSafe/lodestar/pull/11481) - 2026-12-25
+* [Review] [Review on: fix: derive SECONDS_PER_SLOT from SLOT_DURATION_MS if missing](https://github.com/ChainSafe/lodestar/pull/11454#pullrequestreview-6506165364) - 2026-12-25
+* [Pull Request] [fix: do not inherit mainnet fork schedule in custom networks](https://github.com/ChainSafe/lodestar/pull/11479) - 2026-12-25
+* [Pull Request] [fix: apply mainnet network params if `--network` is not set](https://github.com/ChainSafe/lodestar/pull/11478) - 2026-12-25
+* [Review] [Review on: fix: apply mainnet network params if `--network` is not set](https://github.com/ChainSafe/lodestar/pull/11478#pullrequestreview-6508460408) - 2026-12-25
+* [Pull Request] [chore: merge v2.1.1 back to unstable](https://github.com/ChainSafe/lodestar/pull/11482) - 2026-12-25
+* [Pull Request] [fix: only cache pubkeys of activated validators](https://github.com/ChainSafe/lodestar/pull/11480) - 2026-12-25
+* [Review] [Review on: fix: only cache pubkeys of activated validators](https://github.com/ChainSafe/lodestar/pull/11480#pullrequestreview-6508622211) - 2026-12-25
+* [Review] [Review on: fix: back off before restarting a failed range sync chain](https://github.com/ChainSafe/lodestar/pull/11452#pullrequestreview-6506382286) - 2026-12-25
+* [Pull Request] [fix: verify izar gossip messages before upgrading a non-head block](https://github.com/ChainSafe/lodestar/pull/11476) - 2026-12-25
+* [Commit] [fix: do not download invalid blocks by root again (#11421)](https://github.com/ChainSafe/lodestar/commit/bc008fb71c2d88f389e258b687a720dd73f0137e) - 2026-12-26
+* [Commit] [chore: merge v2.1.1 back to unstable (#11482)](https://github.com/ChainSafe/lodestar/commit/4ba4fe384ba4b818b268df5165ec5aced971dfd9) - 2026-12-25
+* [Commit] [chore: v2.1.1 release (#11481)](https://github.com/ChainSafe/lodestar/commit/f2578ea5db3cbe4d5047364ddf2a019409f73c69) - 2026-12-25
+* [Commit] [fix: apply mainnet network params if `--network` is not set (#11478)](https://github.com/ChainSafe/lodestar/commit/dd74865b86ba6b7c86e48b2b2de2704913798fc8) - 2026-12-25
+* [Commit] [fix: do not inherit mainnet fork schedule in custom networks (#11479)](https://github.com/ChainSafe/lodestar/commit/18e738b9db0464663437aa98764e5ffd8ec408e0) - 2026-12-25
+* [Commit] [fix: derive SECONDS_PER_SLOT from SLOT_DURATION_MS if missing (#11454)](https://github.com/ChainSafe/lodestar/commit/f3d2a27e1ee8a5282b5876c873bcd5927615a09b) - 2026-12-25
+* [Commit] [chore: bump package versions to 2.1.1](https://github.com/ChainSafe/lodestar/commit/380e149df981981264e40b9e5d6b45c1cc5215e9) - 2026-12-25
+* [Commit] [fix: apply mainnet network params if `--network` is not set (#11478)](https://github.com/ChainSafe/lodestar/commit/9b7ef50b09e6023089b95e9849ec63e0963d1fd8) - 2026-12-25
+* [Commit] [fix: do not inherit mainnet fork schedule in custom networks (#11479)](https://github.com/ChainSafe/lodestar/commit/f8b07fd8e4957e87552f2ed1662db586159d7b7d) - 2026-12-25
+* [Commit] [chore: merge v2.1.0 back to unstable (#11474)](https://github.com/ChainSafe/lodestar/commit/4b82e699e6fd2212bfee0f0b66e123b7993e7000) - 2026-12-25
+* [Commit] [chore: v2.1.0 release (#11270)](https://github.com/ChainSafe/lodestar/commit/3d690ecdffb21120146c3d49eb273f02d78c3ad4) - 2026-12-25
+* [Commit] [fix: reject gossip blocks that do not build on the parent's execution head (#11438)](https://github.com/ChainSafe/lodestar/commit/c4f353e67cd8047e7f0588044c36637f92b9ba38) - 2026-12-25
+* [Commit] [fix: reject gossip data columns whose parent conflicts with finalization (#11439)](https://github.com/ChainSafe/lodestar/commit/c9ca284b999aa63fc59e64826d50e134fa88e243) - 2026-12-25
+* [Commit] [fix: derive SECONDS_PER_SLOT from SLOT_DURATION_MS if missing (#11454)](https://github.com/ChainSafe/lodestar/commit/d55c4cdd0560fc3be9c44d104a1a75685ddf08de) - 2026-12-25
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -1129,6 +1157,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Add EIP-8560 tests for the activation epoch and Izar (#6081)](https://github.com/ethereum/consensus-specs/commit/1d6a017eb216809958c2d53d26ce75676a36cf17) - 2026-12-24
 * [Commit] [Add Izar transition tests with votes from the last Heze epoch (#6080)](https://github.com/ethereum/consensus-specs/commit/6490624dadf655cbf52ea87a17d33854e78152a8) - 2026-12-24
 * [Commit] [Add consolidation tests for Izar (#6083)](https://github.com/ethereum/consensus-specs/commit/44e2f92c93d7d09f1d1d5ecec1c404debc690504) - 2026-12-24
+* [Pull Request] [Finalize the chain in gossip tests instead of overriding it](https://github.com/ethereum/consensus-specs/pull/6099) - 2026-12-25
+* [Pull Request] [Make blocks marked as failed invalid in gossip tests](https://github.com/ethereum/consensus-specs/pull/6097) - 2026-12-25
+* [Pull Request] [Look up the parent payload of a bid in the fork choice store](https://github.com/ethereum/consensus-specs/pull/6103) - 2026-12-25
+* [Pull Request] [Mark setup payloads as seen in gossip bid tests](https://github.com/ethereum/consensus-specs/pull/6098) - 2026-12-25
+* [Pull Request] [Use correct block hashes for payloads in gossip tests](https://github.com/ethereum/consensus-specs/pull/6096) - 2026-12-25
+* [Commit] [Make blocks marked as failed invalid in gossip tests (#6097)](https://github.com/ethereum/consensus-specs/commit/b7568632697193ad344fb4146e6596f7c37fc225) - 2026-12-25
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
@@ -1176,6 +1210,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Issue] [earliest_available_slot jumps to the head or stays after a slot without payload, other nodes can't sync from it](https://github.com/status-im/nimbus-eth2/issues/9703) - 2026-12-25
 * [Issue] [Izar: validator client rejects the Nimbus beacon node, HEZE_FORK_EPOCH missing in config/spec](https://github.com/status-im/nimbus-eth2/issues/9702) - 2026-12-25
 * [Issue] [Fast confirmation counts the orbit at Izar](https://github.com/status-im/nimbus-eth2/issues/9690) - 2026-12-24
+* [Issue] [Heze: validator client decodes the payload envelope as Gloas, payloads are never revealed](https://github.com/status-im/nimbus-eth2/issues/9722) - 2026-12-25
+* [Issue] [Sync gets stuck if the envelope of a known block is missing](https://github.com/status-im/nimbus-eth2/issues/9715) - 2026-12-25
+* [Issue] [Izar: committees of the fork epoch are cached one epoch too early](https://github.com/status-im/nimbus-eth2/issues/9714) - 2026-12-25
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Pull Request] [fix: align fork choice v2 with beacon api spec](https://github.com/OffchainLabs/prysm/pull/17636) - 2026-10-07
 
@@ -1192,6 +1229,11 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Issue] [Initial sync skips the data columns of the last block of a batch](https://github.com/OffchainLabs/prysm/issues/18138) - 2026-12-24
 * [Issue] [First self-built payload with blobs after a restart is not revealed](https://github.com/OffchainLabs/prysm/issues/18137) - 2026-12-24
 * [Issue] [Izar slashings: pool API and events use Electra types, blocks never include them](https://github.com/OffchainLabs/prysm/issues/18131) - 2026-12-24
+* [Issue] [Gloas: REST validator client waits until the attestation deadline if the payload arrives before it attests](https://github.com/OffchainLabs/prysm/issues/18153) - 2026-12-25
+* [Issue] [Checkpoint sync fails if the first slot of a fork epoch is empty](https://github.com/OffchainLabs/prysm/issues/18149) - 2026-12-25
+* [Issue] [Izar: `SUBNETS_PER_NODE_IZAR` is not used](https://github.com/OffchainLabs/prysm/issues/18151) - 2026-12-25
+* [Issue] [Izar: Heze blocks with an unknown parent are rejected while the head is an Izar block](https://github.com/OffchainLabs/prysm/issues/18150) - 2026-12-25
+* [Issue] [Izar: total active balance of the Heze state is used after the upgrade](https://github.com/OffchainLabs/prysm/issues/18148) - 2026-12-25
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [Blob transactions rarely reach the peer before inclusion on a two-node devnet](https://github.com/NethermindEth/nethermind/issues/14483) - 2026-10-09
 * [Issue] [engine_getBlobsV2 stops serving a transaction's blobs as soon as it is included](https://github.com/NethermindEth/nethermind/issues/14482) - 2026-10-09
@@ -1245,6 +1287,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Issue] [Izar duties return an all-zero pubkey](https://github.com/Consensys-Incorporated/teku/issues/12078) - 2026-12-24
 * [Issue] [SSZ response of the data column sidecars debug endpoint fails with a ClassCastException](https://github.com/Consensys-Incorporated/teku/issues/12077) - 2026-12-24
 * [Issue] [BLS proposer slashing from before Izar breaks block production](https://github.com/Consensys-Incorporated/teku/issues/12071) - 2026-12-24
+* [Issue] [Gloas: data columns of blocks waiting for their parent are requested every second and dropped](https://github.com/Consensys-Incorporated/teku/issues/12091) - 2026-12-25
+* [Issue] [Builder circuit breaker is engaged for nearly every proposal after finality with the minimal preset](https://github.com/Consensys-Incorporated/teku/issues/12087) - 2026-12-25
+* [Issue] [Gloas: custody backfill gets stuck on a block whose payload was withheld](https://github.com/Consensys-Incorporated/teku/issues/12086) - 2026-12-25
+* [Issue] [Peers are banned for 12 hours if they switch to the new fork digest slightly earlier](https://github.com/Consensys-Incorporated/teku/issues/12085) - 2026-12-25
+* [Issue] [Izar: checkpoint sync fails if the first slot of the fork epoch is empty](https://github.com/Consensys-Incorporated/teku/issues/12084) - 2026-12-25
+* [Issue] [More than 2 concurrent requests per protocol and peer](https://github.com/Consensys-Incorporated/teku/issues/12083) - 2026-12-25
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Issue] [Engine REST `/blobs/v4` returns compact cell lists instead of 128 indexed entries](https://github.com/paradigmxyz/reth/issues/28625) - 2026-11-20
 
@@ -1261,8 +1309,17 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 [grandinetech/grandine](https://github.com/grandinetech/grandine)
 * [Issue] [Pre-establish builder connections before requesting Gloas bids](https://github.com/grandinetech/grandine/issues/1165) - 2026-12-19
 
+* [Issue] [Gloas: data column backfill never gets past the finalized checkpoint](https://github.com/grandinetech/grandine/issues/1188) - 2026-12-25
+* [Issue] [Gloas: custody group count only includes validators that had a proposal](https://github.com/grandinetech/grandine/issues/1187) - 2026-12-25
+* [Issue] [Gloas: no payload is prepared for the first slot of an epoch if the proposer is only known from proposer preferences](https://github.com/grandinetech/grandine/issues/1186) - 2026-12-25
+* [Issue] [Node starts from genesis if checkpoint sync fails](https://github.com/grandinetech/grandine/issues/1184) - 2026-12-25
+* [Issue] [Peers are dropped if they switch to the new fork digest slightly earlier](https://github.com/grandinetech/grandine/issues/1183) - 2026-12-25
+* [Issue] [Izar: proposer preferences for the fork epoch are sent as Gloas container on the Izar topic](https://github.com/grandinetech/grandine/issues/1182) - 2026-12-25
+* [Issue] [Izar: blocks with an unknown parent are rejected while the head is a Heze block](https://github.com/grandinetech/grandine/issues/1181) - 2026-12-25
+* [Issue] [`ATTESTER_SLASHINGS_DISABLED_EPOCH` is not supported yet (January 7, 2027 on mainnet)](https://github.com/grandinetech/grandine/issues/1180) - 2026-12-25
 [sigp/lighthouse](https://github.com/sigp/lighthouse)
 * [Issue] [Pre-establish builder connections before requesting Gloas bids](https://github.com/sigp/lighthouse/issues/10882) - 2026-12-19
+* [Issue] [Heze: `sweep_threshold` is a number instead of a string in beacon API JSON](https://github.com/sigp/lighthouse/issues/10935) - 2026-12-25
 ## Q3 2026
 
 

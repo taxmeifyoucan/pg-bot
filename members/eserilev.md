@@ -133,6 +133,12 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Pull Request] [Vendor deposit contract files instead of downloading them at build time](https://github.com/sigp/lighthouse/pull/10928) - 2026-12-25
 * [Review] [Review on: Add `--block-delay` flag to support delayed block production](https://github.com/sigp/lighthouse/pull/10791#pullrequestreview-6503321820) - 2026-12-25
 * [Pull Request] [Rust 1.101 lints](https://github.com/sigp/lighthouse/pull/10921) - 2026-12-24
+* [Pull Request] [Add an XMSS leaf counter crate](https://github.com/sigp/lighthouse/pull/10946) - 2026-12-26
+* [Review] [Review on: Izar fork boilerplate](https://github.com/sigp/lighthouse/pull/10917#pullrequestreview-6511420408) - 2026-12-26
+* [Review] [Review on: EIP-8483 PQ pubkey state processing ](https://github.com/sigp/lighthouse/pull/10855#pullrequestreview-6509586550) - 2026-12-25
+* [Review] [Review on: Disallow new validators with BLS withdrawal credentials from Heze](https://github.com/sigp/lighthouse/pull/10342#pullrequestreview-6509488572) - 2026-12-25
+* [Review] [Review on: Add EIP-8483 PQ registration types for Heze](https://github.com/sigp/lighthouse/pull/10833#pullrequestreview-6509157138) - 2026-12-25
+* [Pull Request] [Back merge 9.0.0](https://github.com/sigp/lighthouse/pull/10934) - 2026-12-25
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

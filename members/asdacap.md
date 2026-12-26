@@ -285,6 +285,14 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: test(network): stop the real maintenance timer from running in eth/72 registry tests](https://github.com/NethermindEth/nethermind/pull/17209#pullrequestreview-6495300901) - 2026-12-24
 * [Review] [Review on: fix(merge): do not log an error when the client leaves before an SSZ-REST response](https://github.com/NethermindEth/nethermind/pull/17196#pullrequestreview-6491764888) - 2026-12-24
 * [Commit] [fix(simulate): look up overlay blocks by hash instead of by number (#17212)](https://github.com/NethermindEth/nethermind/commit/8a4e0693f75a87908abdead855b8f41b31f05ce1) - 2026-12-24
+* [Review] [Review on: feat(beaconchain): propose blocks with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16314#pullrequestreview-6505842762) - 2026-12-25
+* [Review] [Review on: fix(discovery): stop lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17227#pullrequestreview-6505572368) - 2026-12-25
+* [Pull Request] [refactor(sync): run fast sync from a single runner](https://github.com/NethermindEth/nethermind/pull/17007) - 2026-12-25
+* [Pull Request] [perf: pool short-lived lists with ArrayPoolList](https://github.com/NethermindEth/nethermind/pull/17231) - 2026-12-25
+* [Review] [Review on: perf: pool short-lived lists with ArrayPoolList](https://github.com/NethermindEth/nethermind/pull/17231#pullrequestreview-6507651548) - 2026-12-25
+* [Commit] [refactor(sync): run fast sync from a single runner (#17007)](https://github.com/NethermindEth/nethermind/commit/8b686782242d153b970e6e1dbed08f40430cfbb8) - 2026-12-25
+* [Commit] [perf: pool short-lived lists with ArrayPoolList (#17231)](https://github.com/NethermindEth/nethermind/commit/26c9bda334394d3b16bde3437b79efd1d75c007c) - 2026-12-25
+* [Commit] [perf(blockchain): avoid extra block copies in BlockStore.GetRlps (#17211)](https://github.com/NethermindEth/nethermind/commit/3b27ea788d64722f9adba1de9ce1f53cdb67e9ff) - 2026-12-25
 ## Q3 2026
 
 

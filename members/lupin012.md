@@ -351,6 +351,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [[r3.9] rpc/jsonrpc: check receipt cacheability once per block in getLogs](https://github.com/erigontech/erigon/pull/28305) - 2026-12-23
 * [Commit] [github/workflows: enable the RPC tests on latest fixed by geth v1.17.12 (#28379)](https://github.com/erigontech/erigon/commit/99db796b6eb1a88cb7323daa73cb92eff5cb6f7f) - 2026-12-25
 * [Commit] [rpc/rpchelper: send only the new logs inside a filter's block range (#28260)](https://github.com/erigontech/erigon/commit/e73765ba6ca5905dde797df113fed55f98a1a6f4) - 2026-12-24
+* [Commit] [rpc/transactions: apply the client trace timeout to the struct logger (#28403)](https://github.com/erigontech/erigon/commit/2115b6787128d60cdbed9f6e222042df03ae0aa1) - 2026-12-25
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -474,6 +475,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [integration: add debug_traceBlock tests (#681)](https://github.com/erigontech/rpc-tests/commit/028a9bd0a4112ee4fc90a86337a975ee45d4140f) - 2026-12-20
 * [Pull Request] [rpc_perf: report the anonymous, file and shared memory parts of the node RSS](https://github.com/erigontech/rpc-tests/pull/682) - 2026-12-22
 * [Commit] [rpc_perf: report the anonymous, file and shared memory parts of the node RSS (#682)](https://github.com/erigontech/rpc-tests/commit/ad1c865d0b33b1cad0bf6d93c51e934f0c6d27c2) - 2026-12-23
+* [Pull Request] [rpc_perf: check the receipts of the canonical block after a reorg](https://github.com/erigontech/rpc-tests/pull/683) - 2026-12-25
 ## Q3 2026
 
 

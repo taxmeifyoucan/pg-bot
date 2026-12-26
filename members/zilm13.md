@@ -158,6 +158,9 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 
 * [Review] [Review on: Fix canonical flag for non-canonical blocks at finalized slots](https://github.com/Consensys-Incorporated/teku/pull/12019#pullrequestreview-6480922480) - 2026-12-23
 * [Review] [Review on: Verify backfilled Gloas execution payload envelope signatures](https://github.com/Consensys-Incorporated/teku/pull/12062#pullrequestreview-6481200110) - 2026-12-23
+* [Pull Request] [Fix publishing of execution payload envelopes received before their block](https://github.com/Consensys-Incorporated/teku/pull/12093) - 2026-12-25
+* [Review] [Review on: Fix publishing of execution payload envelopes received before their block](https://github.com/Consensys-Incorporated/teku/pull/12093#pullrequestreview-6509187330) - 2026-12-25
+* [Review] [Review on: Verify backfilled Gloas execution payload envelope signatures](https://github.com/Consensys-Incorporated/teku/pull/12062#pullrequestreview-6508238873) - 2026-12-25
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8560: List the block rules like the other rules](https://github.com/ethereum/EIPs/pull/13008#pullrequestreview-6461502695) - 2026-12-22
 ## Q3 2026

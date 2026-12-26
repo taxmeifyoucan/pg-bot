@@ -121,6 +121,8 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Commit] [Add eth_getHeaderByHash and eth_getHeaderByNumber (#5410)](https://github.com/status-im/nimbus-eth1/commit/094bc40e92489b19a41b807b3d825bb8a6b334f3) - 2026-12-24
 * [Commit] [Add ethereum/execution-apis test using eest framework (#5406)](https://github.com/status-im/nimbus-eth1/commit/46b9938cca944b0b1a7d22098917e9c130d4b0e7) - 2026-12-24
 * [Commit] [Schedule Glamsterdam on Mainnet (#5403)](https://github.com/status-im/nimbus-eth1/commit/ee2b00ac253bcb1deac7041191a0ebbbbc7022c1) - 2026-12-24
+* [Pull Request] [Journalize ledger access list and self destruct](https://github.com/status-im/nimbus-eth1/pull/5417) - 2026-12-25
+* [Commit] [Journalize ledger access list and self destruct (#5417)](https://github.com/status-im/nimbus-eth1/commit/0f1e2a0ff0d317623fea7df1f007323e30278b33) - 2026-12-25
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

@@ -42,6 +42,9 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [caplin: add per-name topic filter to gossip services (#28038)](https://github.com/erigontech/erigon/commit/8fb91538ef9dcae2b8d725af971f10534d8a6586) - 2026-12-22
 * [Commit] [cl/cltypes: add common field schema across `ExecutionRequests` SSZ functions (#28157)](https://github.com/erigontech/erigon/commit/9fa76996051a64d7d8f1e8f5967ea06baf29d350) - 2026-12-22
 * [Commit] [cl: ignore attester slashings outside blocks with the gossip clock disparity (#28274)](https://github.com/erigontech/erigon/commit/9efcf6334dbec6c97c8bb7aa85f47ca7c875f271) - 2026-12-24
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Pull Request] [Update EIP-8205: reject 0x00 withdrawal credentials in preregistration](https://github.com/ethereum/EIPs/pull/13036) - 2026-12-25
 ## Q3 2026
 
 
