@@ -1429,6 +1429,37 @@ Team: Erigon
 * [Commit] [cmd/capcli: build Caplin indexes with salt 0 (#28371)](https://github.com/erigontech/erigon/commit/b913a763ac507e2aed7439d7ca1ca052ec377b6a) - 2026-12-25
 * [Commit] [p2p, p2p/discover: skip the addresses that netrestrict forbids before a hostname gets its address (#28377)](https://github.com/erigontech/erigon/commit/0493bce0c34a80d7d628beca60a89e4f8fbcf987) - 2026-12-25
 * [Commit] [p2p/discover: hold the table lock while revalidation uses the table (#28373)](https://github.com/erigontech/erigon/commit/662890660ad9c0f48a4ec76ec5f44bbba3ebbfdc) - 2026-12-25
+* [Pull Request] [[orb-devnet-1] cl/sentinel: keep the router of the idle peer tests from dialing an evicted peer again](https://github.com/erigontech/erigon/pull/28555) - 2026-12-27
+* [Pull Request] [[r3.9] cl/sentinel: keep the router of the idle peer tests from dialing an evicted peer again](https://github.com/erigontech/erigon/pull/28556) - 2026-12-27
+* [Pull Request] [[orb-devnet-1] ci: fail the Linux consensus spec job when its fixture setup fails](https://github.com/erigontech/erigon/pull/28554) - 2026-12-27
+* [Pull Request] [cl/sentinel: keep the router of the idle peer tests from dialing an evicted peer again](https://github.com/erigontech/erigon/pull/28536) - 2026-12-26
+* [Pull Request] [ci: fail the Linux consensus spec job when its fixture setup fails](https://github.com/erigontech/erigon/pull/28541) - 2026-12-26
+* [Review] [Review on: execution/state: journal new transient slots once per snapshot](https://github.com/erigontech/erigon/pull/28486#pullrequestreview-6514683173) - 2026-12-26
+* [Review] [Review on: execution/state: index transient slots in an open-addressing table](https://github.com/erigontech/erigon/pull/28500#pullrequestreview-6514695112) - 2026-12-26
+* [Pull Request] [cl/phase1/forkchoice: report unverified payloads as optimistic](https://github.com/erigontech/erigon/pull/28546) - 2026-12-26
+* [Review] [Review on: cl/phase1/forkchoice: report unverified payloads as optimistic](https://github.com/erigontech/erigon/pull/28546#pullrequestreview-6516281049) - 2026-12-26
+* [Pull Request] [cl/phase1: do not lose a signed envelope to forged copies](https://github.com/erigontech/erigon/pull/28534) - 2026-12-26
+* [Review] [Review on: cl/phase1: do not lose a signed envelope to forged copies](https://github.com/erigontech/erigon/pull/28534#pullrequestreview-6515199422) - 2026-12-26
+* [Pull Request] [[r3.9] cl/phase1: do not lose a signed envelope to forged copies](https://github.com/erigontech/erigon/pull/28538) - 2026-12-26
+* [Review] [Review on: [r3.9] cl/phase1: do not lose a signed envelope to forged copies](https://github.com/erigontech/erigon/pull/28538#pullrequestreview-6516217560) - 2026-12-26
+* [Pull Request] [[orb-devnet-1] cl: check the attester slashing signature limit outside fork choice](https://github.com/erigontech/erigon/pull/28545) - 2026-12-26
+* [Pull Request] [[orb-devnet-1] cl: run the consensus-specs v1.7.3 mainnet cases of all forks](https://github.com/erigontech/erigon/pull/28542) - 2026-12-26
+* [Issue] [cl/sentinel: TestEvictIdlePeersRunsOnlyAtThePeerCap failed once, the idle peer stayed connected](https://github.com/erigontech/erigon/issues/28530) - 2026-12-26
+* [Issue] [execution/tracing: prestateTracerLegacy reports a wrong balance, nonce or code for some transactions](https://github.com/erigontech/erigon/issues/28526) - 2026-12-26
+* [Commit] [cl/sentinel: keep the router of the idle peer tests from dialing an evicted peer again (#28536)](https://github.com/erigontech/erigon/commit/34d837ba2d6a337f93553cdf09d378b2bd285095) - 2026-12-27
+* [Commit] [ci: fail the Linux consensus spec job when its fixture setup fails (#28541)](https://github.com/erigontech/erigon/commit/5d09911d3e9fb4f9766828ee1518fd7cbd77a7ac) - 2026-12-27
+* [Commit] [cl, node: refuse a foreign beacon state, exit when Caplin fails (#28348)](https://github.com/erigontech/erigon/commit/5ce58cae654090d329e1c60c6e552a4ad40d9175) - 2026-12-26
+* [Commit] [cl/phase1/network: do not skip a backfill block whose body is not stored (#28357)](https://github.com/erigontech/erigon/commit/c1a5086d9c30ff8fcae4e46efcdb3a4c45d86336) - 2026-12-26
+* [Commit] [cl/persistence/state: read historical states without execution bodies (#28487)](https://github.com/erigontech/erigon/commit/cd16d26e3206ac23058354b6582da08db21502de) - 2026-12-26
+* [Commit] [rpc: use the canonical hash for BLOCKHASH in debug traces (#28524)](https://github.com/erigontech/erigon/commit/0d9428272f4a1f39b38a306e439818564347f2a6) - 2026-12-26
+* [Commit] [cl/phase1/network/services: reject a vote for a failed block before the slot checks (#28527)](https://github.com/erigontech/erigon/commit/3e669560a2db4d5497098ac16ed0be257aef7482) - 2026-12-26
+* [Commit] [cl/phase1/forkchoice, cl/beacon/handler: key the proposer lookahead cache by block root (#28495)](https://github.com/erigontech/erigon/commit/3a5eb95b086e408f96bf2f186286e546839cbe0b) - 2026-12-26
+* [Commit] [execution/state: copy the contract code in the state dump (#28525)](https://github.com/erigontech/erigon/commit/cb86f4aca2756d5a5e8d7480353dea14dce68c72) - 2026-12-26
+* [Commit] [cl/phase1/network: run the preferred HTTP fallback test in synctest (#28496)](https://github.com/erigontech/erigon/commit/d5890290105f964f27af953371a21ac990a111f3) - 2026-12-26
+* [Commit] [cl/persistence/blob_storage, cl/phase1/stages: keep stored blob history (#28364)](https://github.com/erigontech/erigon/commit/c2f0bdb670b5b4718243b64fad0d2c912fd77210) - 2026-12-26
+* [Commit] [cl/phase1/network/gossip: wait for the mesh link in TestRelayBackground_ForwardsAfterIgnore (#28494)](https://github.com/erigontech/erigon/commit/0d0a337eacd19d7a16ccec58de02c97fe6492943) - 2026-12-26
+* [Commit] [db/snapshotsync: do not dump over a caplin state segment without an index (#28394)](https://github.com/erigontech/erigon/commit/f050542e8546b00faad96d1b775120b3c41b9329) - 2026-12-26
+* [Commit] [cl/phase1, cl/beacon/handler: write finalized slot only in fork choice (#28355)](https://github.com/erigontech/erigon/commit/d5ec3bdb9ce47fc6bc5d7821f274fd7924e15d9f) - 2026-12-26
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 

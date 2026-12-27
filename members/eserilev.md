@@ -139,6 +139,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: Disallow new validators with BLS withdrawal credentials from Heze](https://github.com/sigp/lighthouse/pull/10342#pullrequestreview-6509488572) - 2026-12-25
 * [Review] [Review on: Add EIP-8483 PQ registration types for Heze](https://github.com/sigp/lighthouse/pull/10833#pullrequestreview-6509157138) - 2026-12-25
 * [Pull Request] [Back merge 9.0.0](https://github.com/sigp/lighthouse/pull/10934) - 2026-12-25
+* [Pull Request] [Prove the XMSS leaf counter never signs a leaf twice](https://github.com/sigp/lighthouse/pull/10947) - 2026-12-26
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

@@ -54,6 +54,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [stop testing Nim version-2-4 (#5378)](https://github.com/status-im/nimbus-eth1/commit/09a289381474d019969788f20f16448b7ba7a595) - 2026-12-21
 * [Pull Request] [Revert "stop testing Nim version-2-4"](https://github.com/status-im/nimbus-eth1/pull/5387) - 2026-12-22
 * [Commit] [Revert "stop testing Nim version-2-4" (#5387)](https://github.com/status-im/nimbus-eth1/commit/02335c0720499932ac6e9d68cdcffde2a8ad4331) - 2026-12-23
+* [Pull Request] [bump nimbus-eth2](https://github.com/status-im/nimbus-eth1/pull/5423) - 2026-12-27
+* [Pull Request] [update to nim-libp2p 2.5.4](https://github.com/status-im/nimbus-eth1/pull/5422) - 2026-12-27
+* [Commit] [update to nim-libp2p 2.5.4 (#5422)](https://github.com/status-im/nimbus-eth1/commit/2f26fdbc47ddc4a7b08b0d03f7f9bb80db11188f) - 2026-12-27
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -238,6 +241,17 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: fix(vc): publish batched attestations and record activity metrics](https://github.com/status-im/nimbus-eth2/pull/9611#pullrequestreview-6509992390) - 2026-12-25
 * [Review] [Review on: Keep storing orphans in the quarantine after a reorg](https://github.com/status-im/nimbus-eth2/pull/9720#pullrequestreview-6508323306) - 2026-12-25
 * [Review] [Review on: docs: correct Hoodi Besu flags and add faucet directory](https://github.com/status-im/nimbus-eth2/pull/9717#pullrequestreview-6508426593) - 2026-12-25
+* [Pull Request] [don't build all binaries in Jenkins CI](https://github.com/status-im/nimbus-eth2/pull/9739) - 2026-12-26
+* [Pull Request] [use PTC_SIZE_IZAR in Izar](https://github.com/status-im/nimbus-eth2/pull/9743) - 2026-12-26
+* [Pull Request] [avoid accidental aliasing via let vs var](https://github.com/status-im/nimbus-eth2/pull/9741) - 2026-12-26
+* [Pull Request] [rm sync committees from Izar](https://github.com/status-im/nimbus-eth2/pull/9740) - 2026-12-26
+* [Pull Request] [rm PQ registrations](https://github.com/status-im/nimbus-eth2/pull/9738) - 2026-12-26
+* [Pull Request] [avoid index -> validator cross-branch discrepancies leading up to Gloas fork](https://github.com/status-im/nimbus-eth2/pull/9731) - 2026-12-26
+* [Review] [Review on: avoid index -> validator cross-branch discrepancies leading up to Gloas fork](https://github.com/status-im/nimbus-eth2/pull/9731#pullrequestreview-6515721915) - 2026-12-26
+* [Pull Request] [split izar state state transition block/epoch from gloas/heze](https://github.com/status-im/nimbus-eth2/pull/9737) - 2026-12-26
+* [Pull Request] [fix self-built payloads taking fee recipient solely from deprecated Fulu beacon API](https://github.com/status-im/nimbus-eth2/pull/9734) - 2026-12-26
+* [Pull Request] [add Izar presets](https://github.com/status-im/nimbus-eth2/pull/9735) - 2026-12-26
+* [Pull Request] [get extend getBlobsV4 timeout to adjust to gloas slot composition](https://github.com/status-im/nimbus-eth2/pull/9733) - 2026-12-26
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

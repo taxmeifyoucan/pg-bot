@@ -739,6 +739,11 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cl/cltypes/solid: refuse an incomplete attesting set in JSON](https://github.com/erigontech/erigon/pull/28453#pullrequestreview-6506124703) - 2026-12-25
 * [Commit] [cl, Makefile: align Heze PQ registrations with consensus-specs v1.7.2 (#28425)](https://github.com/erigontech/erigon/commit/c46b53571f9169bf109c0685b92258f46e62dce4) - 2026-12-25
 * [Commit] [cl/persistence, cl/beacon/handler: report missing active validator indices (#28461)](https://github.com/erigontech/erigon/commit/b81acdcbf2a27ce2a35615725b91b9ff3f762759) - 2026-12-25
+* [Issue] [cl/das: a failed read of a stored column makes blob recovery delete it](https://github.com/erigontech/erigon/issues/28507) - 2026-12-26
+* [Commit] [cl: verify and assemble partial data columns (#28408)](https://github.com/erigontech/erigon/commit/7229db749f5ca74c42a62af80ffa2e2cb1b205ed) - 2026-12-26
+* [Commit] [cl/das: schedule blob recovery after a partial Fulu EL column import (#28504)](https://github.com/erigontech/erigon/commit/41711c1418fc74cee5e4b1529829d059ff4a8297) - 2026-12-26
+* [Commit] [cl/phase1/core/state, cl/transition/impl/eth2: verify block attestations without sorting attesting indices (#28309)](https://github.com/erigontech/erigon/commit/af4fcbb2d9273b6ed555e74d95ad29a63c68bc51) - 2026-12-26
+* [Commit] [cl, cmd/utils, docs: disable attester slashings by ATTESTER_SLASHINGS_DISABLED_EPOCH (EIP-8560) (#28422)](https://github.com/erigontech/erigon/commit/626a67e39b7944431558a034569dad5eb7749c3a) - 2026-12-26
 ## Q3 2026
 
 

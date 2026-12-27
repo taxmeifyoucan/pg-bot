@@ -224,6 +224,8 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Alucass
 * [Commit] [Update jvm-libp2p to 1.4.2 (#12053)](https://github.com/Consensys-Incorporated/teku/commit/d8d249b7932c26ca4ba9b9489d6d60c124a36eed) - 2026-12-21
 * [Commit] [Persist metadata seq_number across restarts (#12048)](https://github.com/Consensys-Incorporated/teku/commit/cedf2d93f8ce225e3fc4a8946a033ce4016ed82e) - 2026-12-21
 * [Issue] [Gloas/Heze ForkChoiceModelGloas rejects optimistically verified (SYNCING) FULL nodes in shouldExtendPayload and shouldBuildOnFull](https://github.com/Consensys-Incorporated/teku/issues/12073) - 2026-12-24
+* [Pull Request] [Trim changelog after the 26.12.1 release](https://github.com/Consensys-Incorporated/teku/pull/12094) - 2026-12-26
+* [Commit] [Trim changelog after the 26.12.1 release (#12094)](https://github.com/Consensys-Incorporated/teku/commit/476abe625bba4e658a7abbbaeaf72e4f90b3af57) - 2026-12-26
 [Consensys/tuweni](https://github.com/Consensys/tuweni)
 * [Pull Request] [Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73) - 2026-10-01
 * [Review] [Review on: Speed up ConcatenatedBytes random access and fix slice](https://github.com/Consensys-Incorporated/tuweni/pull/73#pullrequestreview-5378978076) - 2026-10-01

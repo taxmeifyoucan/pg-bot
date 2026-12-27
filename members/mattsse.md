@@ -1069,6 +1069,27 @@ Team: Reth
 * [Pull Request] [fix(net): retry snap requests on other peers](https://github.com/paradigmxyz/reth/pull/29406) - 2026-12-25
 * [Pull Request] [perf(storage): reuse state reverts for snap roots](https://github.com/paradigmxyz/reth/pull/29407) - 2026-12-25
 * [Review] [Review on: perf(snap-sync): split large contract storage](https://github.com/paradigmxyz/reth/pull/29385#pullrequestreview-6506197700) - 2026-12-25
+* [Pull Request] [perf(net): hash received txs in the session](https://github.com/paradigmxyz/reth/pull/29440) - 2026-12-26
+* [Review] [Review on: perf(net): hash received txs in the session](https://github.com/paradigmxyz/reth/pull/29440#pullrequestreview-6515040411) - 2026-12-26
+* [Pull Request] [perf(txpool): announce pending txs first](https://github.com/paradigmxyz/reth/pull/29438) - 2026-12-26
+* [Pull Request] [fix(net): record time spent propagating txs](https://github.com/paradigmxyz/reth/pull/29442) - 2026-12-26
+* [Pull Request] [perf(net): shrink network handle messages](https://github.com/paradigmxyz/reth/pull/29441) - 2026-12-26
+* [Pull Request] [test(net): fix hang in wide frame size test](https://github.com/paradigmxyz/reth/pull/29432) - 2026-12-26
+* [Pull Request] [perf(net): remember 4096 seen txs per peer](https://github.com/paradigmxyz/reth/pull/29443) - 2026-12-26
+* [Pull Request] [fix(net): keep queued block requests in order](https://github.com/paradigmxyz/reth/pull/29436) - 2026-12-26
+* [Pull Request] [perf(ecies): skip one MAC hash per frame](https://github.com/paradigmxyz/reth/pull/29439) - 2026-12-26
+* [Pull Request] [perf(net): poll only pending block responses](https://github.com/paradigmxyz/reth/pull/29437) - 2026-12-26
+* [Pull Request] [fix(net): avoid peers after invalid responses](https://github.com/paradigmxyz/reth/pull/29433) - 2026-12-26
+* [Pull Request] [test(e2e): close node databases before exit](https://github.com/paradigmxyz/reth/pull/29429) - 2026-12-26
+* [Pull Request] [fix(rpc): ignore cached BALs in pre-Cancun traces](https://github.com/paradigmxyz/reth/pull/29434) - 2026-12-26
+* [Pull Request] [fix(rpc): serve code by hash from cached BALs](https://github.com/paradigmxyz/reth/pull/29435) - 2026-12-26
+* [Pull Request] [test(node): send updates while a backfill stalls](https://github.com/paradigmxyz/reth/pull/29431) - 2026-12-26
+* [Pull Request] [fix(snap-sync): detect peers joining pre-wait](https://github.com/paradigmxyz/reth/pull/29430) - 2026-12-26
+* [Review] [Review on: fix(net): retry snap requests on other peers](https://github.com/paradigmxyz/reth/pull/29406#pullrequestreview-6514369334) - 2026-12-26
+* [Commit] [perf(storage): reuse state reverts for snap roots (#29407)](https://github.com/paradigmxyz/reth/commit/5add1b4a68775604769d1da45a0a3a2cb10ea2f1) - 2026-12-26
+* [Commit] [test(net): fix hang in wide frame size test (#29432)](https://github.com/paradigmxyz/reth/commit/56883a1beb6d6a89e8f129bd59963a53c034a783) - 2026-12-26
+* [Commit] [test: speed up slow tests and two CI jobs (#29395)](https://github.com/paradigmxyz/reth/commit/1848d36ee427037d62e6206900777d31d073318d) - 2026-12-26
+* [Commit] [fix: use POSIX redirects in Makefile (#29399)](https://github.com/paradigmxyz/reth/commit/3c77c3bb550a108e9891ea182e52c1e90cfe6115) - 2026-12-26
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

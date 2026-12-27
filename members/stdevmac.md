@@ -1112,6 +1112,19 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(sync): download beacon headers down to the split of a deep reorg (#17202)](https://github.com/NethermindEth/nethermind/commit/4f21c7e92da45dfd173c6db08b5aac4978a44fda) - 2026-12-25
 * [Commit] [fix(opcode-tracing): start in real-time mode with fast sync (#17221)](https://github.com/NethermindEth/nethermind/commit/2782d62ab4d4bb420c14b57e56f5f30d3cc5a8a6) - 2026-12-25
 * [Commit] [fix(sync): keep the cached forward headers on the branch that is synced (#17216)](https://github.com/NethermindEth/nethermind/commit/7f092fa1b816776e68474155c3169351af227eb7) - 2026-12-25
+* [Review] [Review on: ci: add OIDC federation check workflow](https://github.com/NethermindEth/nethermind/pull/17247#pullrequestreview-6514618198) - 2026-12-26
+* [Pull Request] [fix(network): free the pending inbound slot before RLPx shutdown returns](https://github.com/NethermindEth/nethermind/pull/17260) - 2026-12-27
+* [Pull Request] [fix(discovery): wait for lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17259) - 2026-12-27
+* [Review] [Review on: fix(discovery): wait for lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17259#pullrequestreview-6518658740) - 2026-12-27
+* [Pull Request] [fix(runner): report the reason before an unhandled exception ends the process](https://github.com/NethermindEth/nethermind/pull/17255) - 2026-12-26
+* [Review] [Review on: fix(runner): report the reason before an unhandled exception ends the process](https://github.com/NethermindEth/nethermind/pull/17255#pullrequestreview-6516466636) - 2026-12-26
+* [Review] [Review on: fix(receipts): give back the disk space the transaction hash migration takes](https://github.com/NethermindEth/nethermind/pull/17244#pullrequestreview-6516160626) - 2026-12-26
+* [Review] [Review on: fix(eip8141): refuse EXTCODE* and FRAMEPARAM_EXECUTION_GAS_USED in the sender's VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17249#pullrequestreview-6514612193) - 2026-12-26
+* [Review] [Review on: fix(eip8141): refuse a VERIFY frame after the validation prefix in the light client](https://github.com/NethermindEth/nethermind/pull/17250#pullrequestreview-6514612949) - 2026-12-26
+* [Pull Request] [fix(db): report read errors in iterator scans instead of ending early](https://github.com/NethermindEth/nethermind/pull/17248) - 2026-12-26
+* [Review] [Review on: fix(light-client): identify as Nethermind-LC to peers](https://github.com/NethermindEth/nethermind/pull/17243#pullrequestreview-6514613766) - 2026-12-26
+* [Commit] [fix(db): report read errors in iterator scans instead of ending early (#17248)](https://github.com/NethermindEth/nethermind/commit/c0eb2be85c14aa77f01ea296bdbb461d4789c611) - 2026-12-26
+* [Commit] [fix(db): keep the receipts database open until queued block-data writes finish (#17245)](https://github.com/NethermindEth/nethermind/commit/4c627cb26479c3e27fda6b126628bda58ab1cb09) - 2026-12-26
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

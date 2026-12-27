@@ -262,6 +262,7 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: fix: apply mainnet network params if `--network` is not set](https://github.com/ChainSafe/lodestar/pull/11478#pullrequestreview-6508616236) - 2026-12-25
 * [Review] [Review on: test(discv5): pause revalidation in the loopback lookup test](https://github.com/ChainSafe/lodestar/pull/11473#pullrequestreview-6508321620) - 2026-12-25
 * [Review] [Review on: feat: add leanXMSS signing and verification in Zig](https://github.com/ChainSafe/lodestar/pull/11241#pullrequestreview-6505763608) - 2026-12-25
+* [Review] [Review on: feat: add leanXMSS signing and verification in Zig](https://github.com/ChainSafe/lodestar/pull/11241#pullrequestreview-6512540306) - 2026-12-26
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

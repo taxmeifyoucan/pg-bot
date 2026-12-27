@@ -56,6 +56,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 * [Review] [Review on: Add leanXMSS keys, signing and verification](https://github.com/sigp/lighthouse/pull/10916#pullrequestreview-6510414421) - 2026-12-25
 * [Review] [Review on: [leanXMSS 1/3] Add public key and signature types and verification](https://github.com/sigp/lighthouse/pull/10914#pullrequestreview-6510270475) - 2026-12-25
 * [Issue] [Izar (PQ) tracking issue](https://github.com/sigp/lighthouse/issues/10943) - 2026-12-25
+* [Review] [Review on: Add leanXMSS keys, signing and verification](https://github.com/sigp/lighthouse/pull/10916#pullrequestreview-6517569699) - 2026-12-26
+* [Issue] [Izar: XMSS signing performance end goal](https://github.com/sigp/lighthouse/issues/10949) - 2026-12-26
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Remove the EIP-8025 payload dependency](https://github.com/ethereum/consensus-specs/pull/5729) - 2026-10-11
 
@@ -67,6 +69,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 * [Pull Request] [Only onboard builder deposits that cannot have been applied before the fork](https://github.com/ethereum/consensus-specs/pull/5836) - 2026-11-17
 * [Pull Request] [Verify the payload's block hash in envelope gossip validation](https://github.com/ethereum/consensus-specs/pull/5770) - 2026-11-26
 * [Commit] [Verify the payload's block hash in envelope gossip validation (#5770)](https://github.com/ethereum/consensus-specs/commit/1b1f4da7f495fa65fe9faf3ea8aeef9a6a6a3b7e) - 2026-11-26
+* [Pull Request] [Do not sign self-built envelopes](https://github.com/ethereum/consensus-specs/pull/6105) - 2026-12-26
+* [Issue] [Izar: the upgrade epoch breaks the shuffling dependent root rule](https://github.com/ethereum/consensus-specs/issues/6106) - 2026-12-26
 [eth-act/zkboost](https://github.com/eth-act/zkboost)
 * [Pull Request] [feat: beacon state witness from the top-level state leaves](https://github.com/eth-act/zkboost/pull/89) - 2026-10-14
 ## Q3 2026

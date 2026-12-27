@@ -293,6 +293,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [refactor(sync): run fast sync from a single runner (#17007)](https://github.com/NethermindEth/nethermind/commit/8b686782242d153b970e6e1dbed08f40430cfbb8) - 2026-12-25
 * [Commit] [perf: pool short-lived lists with ArrayPoolList (#17231)](https://github.com/NethermindEth/nethermind/commit/26c9bda334394d3b16bde3437b79efd1d75c007c) - 2026-12-25
 * [Commit] [perf(blockchain): avoid extra block copies in BlockStore.GetRlps (#17211)](https://github.com/NethermindEth/nethermind/commit/3b27ea788d64722f9adba1de9ce1f53cdb67e9ff) - 2026-12-25
+* [Commit] [refactor: address review follow-ups from the nullable default (#17188)](https://github.com/NethermindEth/nethermind/commit/82f5e57cb2a7200f2e89de2a4f112183b75520a2) - 2026-12-26
 ## Q3 2026
 
 

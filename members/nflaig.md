@@ -1065,6 +1065,14 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: reject gossip blocks that do not build on the parent's execution head (#11438)](https://github.com/ChainSafe/lodestar/commit/c4f353e67cd8047e7f0588044c36637f92b9ba38) - 2026-12-25
 * [Commit] [fix: reject gossip data columns whose parent conflicts with finalization (#11439)](https://github.com/ChainSafe/lodestar/commit/c9ca284b999aa63fc59e64826d50e134fa88e243) - 2026-12-25
 * [Commit] [fix: derive SECONDS_PER_SLOT from SLOT_DURATION_MS if missing (#11454)](https://github.com/ChainSafe/lodestar/commit/d55c4cdd0560fc3be9c44d104a1a75685ddf08de) - 2026-12-25
+* [Pull Request] [fix: only store validator index once it has an activation epoch](https://github.com/ChainSafe/lodestar/pull/11495) - 2026-12-27
+* [Pull Request] [fix: handle izar validator keys that differ between branches](https://github.com/ChainSafe/lodestar/pull/11494) - 2026-12-26
+* [Review] [Review on: fix: handle izar validator keys that differ between branches](https://github.com/ChainSafe/lodestar/pull/11494#pullrequestreview-6517296464) - 2026-12-26
+* [Review] [Review on: fix: only cache pubkeys of activated validators](https://github.com/ChainSafe/lodestar/pull/11480#pullrequestreview-6515589485) - 2026-12-26
+* [Pull Request] [fix: check pooled bls to execution changes against the block's state](https://github.com/ChainSafe/lodestar/pull/11493) - 2026-12-26
+* [Review] [Review on: fix: subscribe held short-lived attnets on the next fork boundary](https://github.com/ChainSafe/lodestar/pull/11464#pullrequestreview-6514027916) - 2026-12-26
+* [Commit] [fix: align network configs with official values and between typescript and zig (#11484)](https://github.com/ChainSafe/lodestar/commit/3b3cafb902a400f76273e406147989206f8627bb) - 2026-12-26
+* [Commit] [fix: include the end of the epoch window in attestation validation (#11440)](https://github.com/ChainSafe/lodestar/commit/9370649c2c25ef49949222b98af082f0edf4de50) - 2026-12-26
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

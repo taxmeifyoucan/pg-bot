@@ -278,6 +278,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Clarify what to do when an XMSS key runs out of leaves (#6095)](https://github.com/ethereum/consensus-specs/commit/f9429800aea3620a0fd10aed9a5cac10b3b10598) - 2026-12-25
 * [Commit] [Deprecate more unused functions and a preset (#6093)](https://github.com/ethereum/consensus-specs/commit/19ed5cd89fa678637d2851efb77340b8804ef593) - 2026-12-25
 * [Commit] [Fix key order in `XMSSPubkey` docstring (#6092)](https://github.com/ethereum/consensus-specs/commit/3a25c7cafbea4f9a574a1b4b5e97e5f6289ecd33) - 2026-12-25
+* [Review] [Review on: Disable deposits and allow late registrations](https://github.com/ethereum/consensus-specs/pull/6104#pullrequestreview-6517671338) - 2026-12-26
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 

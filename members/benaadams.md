@@ -870,6 +870,11 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix: rebuild the lost chain level of the saved state block at start](https://github.com/NethermindEth/nethermind/pull/17226#pullrequestreview-6509877054) - 2026-12-25
 * [Review] [Review on: fix(discovery): stop lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17227#pullrequestreview-6509877035) - 2026-12-25
 * [Review] [Review on: refactor(blockchain): remove IBlockStore.GetRlp in favor of GetOwnedRlp](https://github.com/NethermindEth/nethermind/pull/17203#pullrequestreview-6509877043) - 2026-12-25
+* [Review] [Review on: fix(runner): report the reason before an unhandled exception ends the process](https://github.com/NethermindEth/nethermind/pull/17255#pullrequestreview-6517254503) - 2026-12-26
+* [Review] [Review on: fix(receipts): give back the disk space the transaction hash migration takes](https://github.com/NethermindEth/nethermind/pull/17244#pullrequestreview-6515865741) - 2026-12-26
+* [Review] [Review on: fix(eip8141): refuse EXTCODE* and FRAMEPARAM_EXECUTION_GAS_USED in the sender's VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17249#pullrequestreview-6517257602) - 2026-12-26
+* [Review] [Review on: fix(network): reject a zero-byte receipt status in receipts messages](https://github.com/NethermindEth/nethermind/pull/17253#pullrequestreview-6517256985) - 2026-12-26
+* [Review] [Review on: fix(db): keep the receipts database open until queued block-data writes finish](https://github.com/NethermindEth/nethermind/pull/17245#pullrequestreview-6515430382) - 2026-12-26
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

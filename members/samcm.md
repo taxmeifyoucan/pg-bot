@@ -361,6 +361,12 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [Accept proposer duty keys of any length](https://github.com/ethpandaops/xatu/pull/1187) - 2026-12-19
 * [Pull Request] [Merge master into release/hegota-devnet-0](https://github.com/ethpandaops/xatu/pull/1189) - 2026-12-22
 * [Pull Request] [Merge master into release/orb-devnet-0](https://github.com/ethpandaops/xatu/pull/1188) - 2026-12-22
+* [Pull Request] [feat(cannon): record the execution address and maximum effective balance of Izar validators](https://github.com/ethpandaops/xatu/pull/1203) - 2026-12-26
+* [Pull Request] [feat: use Lighthouse's v1.7.3 Izar types, and read Izar validators in cannon](https://github.com/ethpandaops/xatu/pull/1202) - 2026-12-26
+* [Review] [Review on: feat: decode Izar blocks of consensus-specs v1.7.3](https://github.com/ethpandaops/xatu/pull/1199#pullrequestreview-6514386995) - 2026-12-26
+* [Pull Request] [server: bump maxminddb to 0.31 for RUSTSEC-2026-0712](https://github.com/ethpandaops/xatu/pull/1200) - 2026-12-26
+* [Pull Request] [sentry: look a lone attester up in its own committee](https://github.com/ethpandaops/xatu/pull/1201) - 2026-12-26
+* [Commit] [sentry: look a lone attester up in its own committee (#1201)](https://github.com/ethpandaops/xatu/commit/9ecbe46f1b3ea4711e712b85a2b31eefc1bd4e5e) - 2026-12-26
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

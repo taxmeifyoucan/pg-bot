@@ -298,6 +298,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: include the end of the epoch window in attestation validation](https://github.com/ChainSafe/lodestar/pull/11440#pullrequestreview-6506513390) - 2026-12-25
 * [Review] [Review on: fix: derive SECONDS_PER_SLOT from SLOT_DURATION_MS if missing](https://github.com/ChainSafe/lodestar/pull/11454#pullrequestreview-6504206637) - 2026-12-25
 * [Review] [Review on: fix: back off before restarting a failed range sync chain](https://github.com/ChainSafe/lodestar/pull/11452#pullrequestreview-6505247511) - 2026-12-25
+* [Commit] [fix: subscribe held short-lived attnets on the next fork boundary (#11464)](https://github.com/ChainSafe/lodestar/commit/290d8be52670fad04e03c343e022af8ad6de0a7d) - 2026-12-26
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

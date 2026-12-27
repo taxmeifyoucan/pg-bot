@@ -96,6 +96,7 @@ Team: Geth
 * [Pull Request] [Update EIP-8141: allow a sender to deploy itself in the public mempool](https://github.com/ethereum/EIPs/pull/13028) - 2026-12-24
 * [Pull Request] [Update EIP-8571: remove setDelegate](https://github.com/ethereum/EIPs/pull/13029) - 2026-12-24
 * [Commit] [Update EIP-8141: allow a sender to deploy itself in the public mempool](https://github.com/ethereum/EIPs/commit/ab15ef231550cb202792fa99e16e821ba10fbc7b) - 2026-12-24
+* [Review] [Review on: Update EIP-7851: vouch for a hash without a signature](https://github.com/ethereum/EIPs/pull/13032#pullrequestreview-6515158665) - 2026-12-26
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 

@@ -44,6 +44,7 @@ Team: Grandine
 * [Review] [Review on: Configure parallel ERA downloads](https://github.com/grandinetech/grandine/pull/1168#pullrequestreview-6460209947) - 2026-12-22
 * [Review] [Review on: Document database free space stats](https://github.com/grandinetech/grandine/pull/1170#pullrequestreview-6460202300) - 2026-12-22
 * [Review] [Review on: Add database compaction command](https://github.com/grandinetech/grandine/pull/1171#pullrequestreview-6460195442) - 2026-12-22
+* [Pull Request] [Feature/wait for slot tick](https://github.com/grandinetech/grandine/pull/1191) - 2026-12-26
 ## Q3 2026
 
 

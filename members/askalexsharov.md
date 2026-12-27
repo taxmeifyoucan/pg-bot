@@ -2062,6 +2062,22 @@ Team: Erigon
 * [Commit] [execution/state: return own writes before the version-map lookup (#28433)](https://github.com/erigontech/erigon/commit/64feb09a5017764aaf49763465af6b0f45d0c009) - 2026-12-26
 * [Commit] [tests: run sleep-bound tests on the synctest clock, shrink limit-test fixtures (#28484)](https://github.com/erigontech/erigon/commit/43cb5d39097535687d415d9e65fabf9bd977913b) - 2026-12-26
 * [Commit] [execution/vm: hash code for the jumpdest cache only on a second miss (#28359)](https://github.com/erigontech/erigon/commit/97aceb470198713577291b1fe0c8358e53286331) - 2026-12-25
+* [Pull Request] [execution/vm: run deep call chains in the interpreter loop](https://github.com/erigontech/erigon/pull/28532) - 2026-12-26
+* [Pull Request] [execution/vm: run calls and creates in the interpreter loop, not on the Go stack](https://github.com/erigontech/erigon/pull/28557) - 2026-12-27
+* [Review] [Review on: execution/vm: run calls and creates in the interpreter loop, not on the Go stack](https://github.com/erigontech/erigon/pull/28557#pullrequestreview-6518668258) - 2026-12-27
+* [Pull Request] [execution/vm: run CALLDATALOAD in the hot switch](https://github.com/erigontech/erigon/pull/28506) - 2026-12-26
+* [Review] [Review on: cl/sentinel: keep the router of the idle peer tests from dialing an evicted peer again](https://github.com/erigontech/erigon/pull/28536#pullrequestreview-6515418450) - 2026-12-26
+* [Pull Request] [execution/vm: a call runs the callee code its gas charge read](https://github.com/erigontech/erigon/pull/28516) - 2026-12-26
+* [Pull Request] [execution/vm: keep runs of the same cold op inside its fast case](https://github.com/erigontech/erigon/pull/28539) - 2026-12-26
+* [Review] [Review on: execution/state: journal new transient slots once per snapshot](https://github.com/erigontech/erigon/pull/28486#pullrequestreview-6518261436) - 2026-12-27
+* [Review] [Review on: execution/state: index transient slots in an open-addressing table](https://github.com/erigontech/erigon/pull/28500#pullrequestreview-6518261917) - 2026-12-27
+* [Review] [Review on: execution/vm: reuse the jumpdest analysis of an earlier nested frame](https://github.com/erigontech/erigon/pull/28493#pullrequestreview-6518240512) - 2026-12-27
+* [Pull Request] [execution/exec: prewarm system call slots and trie branches](https://github.com/erigontech/erigon/pull/28523) - 2026-12-26
+* [Review] [Review on: execution/exec: prewarm system call slots and trie branches](https://github.com/erigontech/erigon/pull/28523#pullrequestreview-6514821031) - 2026-12-26
+* [Pull Request] [execution: keep each exec worker's goroutine between runs](https://github.com/erigontech/erigon/pull/28513) - 2026-12-26
+* [Review] [Review on: cl/phase1/network: do not skip a backfill block whose body is not stored](https://github.com/erigontech/erigon/pull/28357#pullrequestreview-6514575210) - 2026-12-26
+* [Commit] [execution/tracing: legacy prestate tracer keeps the sender's code (#28483)](https://github.com/erigontech/erigon/commit/aeb21ad9917cf0a239a23df61081ad4931b0e6b5) - 2026-12-26
+* [Commit] [execution/vm: take SDIV, MULMOD and EXP speedups from a uint256 fork (#28388)](https://github.com/erigontech/erigon/commit/3a99c0e3156e96f5781dd84113f9ca7d24d0b53e) - 2026-12-26
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03
