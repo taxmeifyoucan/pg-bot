@@ -45,6 +45,9 @@ Team: Grandine
 * [Review] [Review on: Document database free space stats](https://github.com/grandinetech/grandine/pull/1170#pullrequestreview-6460202300) - 2026-12-22
 * [Review] [Review on: Add database compaction command](https://github.com/grandinetech/grandine/pull/1171#pullrequestreview-6460195442) - 2026-12-22
 * [Pull Request] [Feature/wait for slot tick](https://github.com/grandinetech/grandine/pull/1191) - 2026-12-26
+* [Pull Request] [Feature/mainnet gloas fork epoch](https://github.com/grandinetech/grandine/pull/1193) - 2026-12-27
+* [Pull Request] [Disable attester slashings from ATTESTER_SLASHINGS_DISABLED_EPOCH (EI…](https://github.com/grandinetech/grandine/pull/1192) - 2026-12-27
+* [Commit] [Pick bid not so early in the block building process](https://github.com/grandinetech/grandine/commit/7691c70776262e49bed83598797ba778364979a7) - 2026-12-27
 ## Q3 2026
 
 

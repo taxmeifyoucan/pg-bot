@@ -58,6 +58,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 * [Issue] [Izar (PQ) tracking issue](https://github.com/sigp/lighthouse/issues/10943) - 2026-12-25
 * [Review] [Review on: Add leanXMSS keys, signing and verification](https://github.com/sigp/lighthouse/pull/10916#pullrequestreview-6517569699) - 2026-12-26
 * [Issue] [Izar: XMSS signing performance end goal](https://github.com/sigp/lighthouse/issues/10949) - 2026-12-26
+* [Review] [Review on: Add an XMSS leaf counter to the slashing protection DB](https://github.com/sigp/lighthouse/pull/10946#pullrequestreview-6524581170) - 2026-12-28
+* [Pull Request] [Poll for payload bodies in execution engine tests](https://github.com/sigp/lighthouse/pull/10954) - 2026-12-27
+* [Pull Request] [Add the ERC-8519 post-quantum keystore](https://github.com/sigp/lighthouse/pull/10966) - 2026-12-28
+* [Pull Request] [Import and export XMSS keys in the EIP-8559 interchange format](https://github.com/sigp/lighthouse/pull/10965) - 2026-12-28
+* [Issue] [Izar: derive validator XMSS leaves from the slot](https://github.com/sigp/lighthouse/issues/10963) - 2026-12-27
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Remove the EIP-8025 payload dependency](https://github.com/ethereum/consensus-specs/pull/5729) - 2026-10-11
 
@@ -71,6 +76,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 * [Commit] [Verify the payload's block hash in envelope gossip validation (#5770)](https://github.com/ethereum/consensus-specs/commit/1b1f4da7f495fa65fe9faf3ea8aeef9a6a6a3b7e) - 2026-11-26
 * [Pull Request] [Do not sign self-built envelopes](https://github.com/ethereum/consensus-specs/pull/6105) - 2026-12-26
 * [Issue] [Izar: the upgrade epoch breaks the shuffling dependent root rule](https://github.com/ethereum/consensus-specs/issues/6106) - 2026-12-26
+* [Pull Request] [Add tests for duties in the Izar upgrade epoch](https://github.com/ethereum/consensus-specs/pull/6113) - 2026-12-28
+* [Pull Request] [Derive Izar legacy XMSS keys without hashing](https://github.com/ethereum/consensus-specs/pull/6111) - 2026-12-27
+* [Pull Request] [Use a zero VRF root for legacy validators in Izar](https://github.com/ethereum/consensus-specs/pull/6109) - 2026-12-27
 [eth-act/zkboost](https://github.com/eth-act/zkboost)
 * [Pull Request] [feat: beacon state witness from the top-level state leaves](https://github.com/eth-act/zkboost/pull/89) - 2026-10-14
 ## Q3 2026

@@ -875,6 +875,13 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(eip8141): refuse EXTCODE* and FRAMEPARAM_EXECUTION_GAS_USED in the sender's VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17249#pullrequestreview-6517257602) - 2026-12-26
 * [Review] [Review on: fix(network): reject a zero-byte receipt status in receipts messages](https://github.com/NethermindEth/nethermind/pull/17253#pullrequestreview-6517256985) - 2026-12-26
 * [Review] [Review on: fix(db): keep the receipts database open until queued block-data writes finish](https://github.com/NethermindEth/nethermind/pull/17245#pullrequestreview-6515430382) - 2026-12-26
+* [Review] [Review on: fix(eip8141): recheck pending frame transactions on code changes, not on every touch](https://github.com/NethermindEth/nethermind/pull/17263#pullrequestreview-6519764546) - 2026-12-27
+* [Review] [Review on: feat(xdc): support the TIPValidatorOrder and TIPFoundationWallet forks](https://github.com/NethermindEth/nethermind/pull/17271#pullrequestreview-6524770472) - 2026-12-28
+* [Review] [Review on: fix(runner): report the reason before an unhandled exception ends the process](https://github.com/NethermindEth/nethermind/pull/17255#pullrequestreview-6519765172) - 2026-12-27
+* [Review] [Review on: fix(db): write the corruption marker when an iterator scan hits a corrupted block](https://github.com/NethermindEth/nethermind/pull/17265#pullrequestreview-6521297859) - 2026-12-27
+* [Review] [Review on: fix(discovery): wait for lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17259#pullrequestreview-6519766292) - 2026-12-27
+* [Review] [Review on: fix(network): free the pending inbound slot before RLPx shutdown returns](https://github.com/NethermindEth/nethermind/pull/17260#pullrequestreview-6519765734) - 2026-12-27
+* [Review] [Review on: fix(flat): do not overwrite a newer persisted state id with a stale read](https://github.com/NethermindEth/nethermind/pull/17264#pullrequestreview-6520356986) - 2026-12-27
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

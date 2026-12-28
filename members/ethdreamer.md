@@ -40,6 +40,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [[leanXMSS 2/3] Add key generation, signing and tree cache support](https://github.com/sigp/lighthouse/pull/10915) - 2026-12-23
 * [Pull Request] [[leanXMSS 1/3] Add public key and signature types and verification](https://github.com/sigp/lighthouse/pull/10914) - 2026-12-23
 * [Pull Request] [Bump Lighthouse's MSRV to Rust 1.95.0](https://github.com/sigp/lighthouse/pull/10910) - 2026-12-23
+* [Review] [Review on: Make the execution payload envelope fork-aware for EIP-8483](https://github.com/sigp/lighthouse/pull/10797#pullrequestreview-6525310136) - 2026-12-28
+* [Issue] [Heze and Izar — short-term coordination for merging into unstable](https://github.com/sigp/lighthouse/issues/10961) - 2026-12-27
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 * [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02

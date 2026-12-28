@@ -66,6 +66,7 @@ Team: Erigon
 * [Review] [Review on: execution/state: formally-backed consolidation of the parallel-executor cell store](https://github.com/erigontech/erigon/pull/27618#pullrequestreview-6422744872) - 2026-12-19
 * [Review] [Review on: execution: relative-balance model for parallel execution (abs/rel)](https://github.com/erigontech/erigon/pull/28175#pullrequestreview-6487668119) - 2026-12-23
 * [Issue] [EEST hegota-devnet@v1.0.0 fixtures lag EIP-8141 #12845 (12000 vs 9000 frame intrinsic)](https://github.com/erigontech/erigon/issues/28540) - 2026-12-26
+* [Pull Request] [execution: adopt the hegota-devnet-1 EIP-8141 frame implementation (supersedes #28183)](https://github.com/erigontech/erigon/pull/28630) - 2026-12-27
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names)](https://github.com/erigontech/rpc-tests/pull/675) - 2026-12-09
 * [Commit] [integration: regenerate debug_trace* expected for erigon #27534 (refund-before-step + fork opcode names) (#675)](https://github.com/erigontech/rpc-tests/commit/d134748112b2300231974173b8da78586c0dd6d8) - 2026-12-09

@@ -367,6 +367,13 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [server: bump maxminddb to 0.31 for RUSTSEC-2026-0712](https://github.com/ethpandaops/xatu/pull/1200) - 2026-12-26
 * [Pull Request] [sentry: look a lone attester up in its own committee](https://github.com/ethpandaops/xatu/pull/1201) - 2026-12-26
 * [Commit] [sentry: look a lone attester up in its own committee (#1201)](https://github.com/ethpandaops/xatu/commit/9ecbe46f1b3ea4711e712b85a2b31eefc1bd4e5e) - 2026-12-26
+* [Pull Request] [fix(discovery): offer mplex, so Teku and Lodestar nodes are recorded](https://github.com/ethpandaops/xatu/pull/1211) - 2026-12-28
+* [Pull Request] [fix: record Lighthouse nodes in discovery, and accept node records the server never stored](https://github.com/ethpandaops/xatu/pull/1209) - 2026-12-28
+* [Pull Request] [fix(discovery): speak gossipsub, so Lighthouse doesn't ban the crawler](https://github.com/ethpandaops/xatu/pull/1210) - 2026-12-28
+* [Pull Request] [fix: record Lighthouse nodes, unknown seed statuses and start-up telemetry](https://github.com/ethpandaops/xatu/pull/1208) - 2026-12-28
+* [Pull Request] [fix(cannon): keep positions per chain, not per chain ID](https://github.com/ethpandaops/xatu/pull/1207) - 2026-12-28
+* [Pull Request] [fix(cannon): keep positions per chain, not per chain ID](https://github.com/ethpandaops/xatu/pull/1206) - 2026-12-28
+* [Commit] [fix(cannon): keep positions per chain, not per chain ID (#1206)](https://github.com/ethpandaops/xatu/commit/bedbc47b9fc841ebf9391a0f3cd055ca183c6216) - 2026-12-28
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -714,6 +721,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(post-quantum): PQ-Orbit page](https://github.com/ethpandaops/lab/pull/627) - 2026-12-21
 * [Commit] [feat(pqai): rename the Post-quantum section to PQAI and PQ-Orbit to Orbit (#628)](https://github.com/ethpandaops/lab/commit/7859e9bc2ee2758d6d83edee3aaa2a2110dd5cb5) - 2026-12-21
 * [Commit] [feat(post-quantum): add PQ-Orbit page showing who holds the core that finalizes Ethereum (#627)](https://github.com/ethpandaops/lab/commit/ee7df84830fc8c85d2463ff4d074eabd71cd9d56) - 2026-12-21
+* [Pull Request] [chore(pqai): follow the latest consensus-specs commit](https://github.com/ethpandaops/lab/pull/667) - 2026-12-27
+* [Commit] [chore(pqai): follow the latest consensus-specs commit (#667)](https://github.com/ethpandaops/lab/commit/4e6d27dbd7c8aefc524fa6cbed66dc57805b7a52) - 2026-12-27
 [ethpandaops/dora](https://github.com/ethpandaops/dora)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/dora/pull/916#pullrequestreview-5596799262) - 2026-10-21
 

@@ -146,6 +146,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Add test for invalid signature deposit consuming churn](https://github.com/ethereum/consensus-specs/pull/6002) - 2026-12-15
 * [Commit] [Add test for invalid signature deposit consuming churn (#6002)](https://github.com/ethereum/consensus-specs/commit/6bff4db28e214ae7654943ea445ac1aeb5674e8c) - 2026-12-15
 * [Commit] [Drop unused eth1 and deposit types from the Heze build (#6001)](https://github.com/ethereum/consensus-specs/commit/48841585e4683e684d6279f39d787fcbf6bed14f) - 2026-12-15
+* [Pull Request] [Exempt deposits processed before Heze from EIP-8365](https://github.com/ethereum/consensus-specs/pull/6107) - 2026-12-27
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Add EIP: Retire 0x00 Validators](https://github.com/ethereum/EIPs/pull/12390#pullrequestreview-5510656753) - 2026-10-13
 * [Commit] [Add EIP: Retire 0x00 Validators](https://github.com/ethereum/EIPs/commit/a53ca05661e55cb4326a7ece19c444d324e3d420) - 2026-10-14

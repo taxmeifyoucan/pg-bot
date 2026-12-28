@@ -113,6 +113,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [relay-monitor: record the signature of validator registrations](https://github.com/ethpandaops/xatu/pull/1197) - 2026-12-25
 * [Commit] [cannon, s3blobstore: record a blob's SHA-256 and never replace a stored blob (#1198)](https://github.com/ethpandaops/xatu/commit/c79e29123a3c911410ef49dfbc9776602c2f5f4b) - 2026-12-25
 * [Commit] [relay-monitor: record the signature of validator registrations (#1197)](https://github.com/ethpandaops/xatu/commit/75a2a623a16384f0b9f47831c1df05935d5df7bc) - 2026-12-25
+* [Pull Request] [clickhouse: store a signed gossip vote as the message it was gossiped as](https://github.com/ethpandaops/xatu/pull/1204) - 2026-12-27
+* [Pull Request] [fix(server): coordinate clients that report a peer the server never stored](https://github.com/ethpandaops/xatu/pull/1205) - 2026-12-28
+* [Commit] [clickhouse: store a signed gossip vote as the message it was gossiped as (#1204)](https://github.com/ethpandaops/xatu/commit/af74c73d5d33782d46168a1e358aedeba7fcf756) - 2026-12-28
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Review] [Review on: feat: support Gloas beacon events](https://github.com/ethpandaops/contributoor/pull/257#pullrequestreview-5452271544) - 2026-10-08
 * [Commit] [Merge pull request #257 from ethpandaops/feat/gloas-events](https://github.com/ethpandaops/contributoor/commit/00f0f60160d87dc0a26b53278020ff12feb5cb10) - 2026-10-08
@@ -298,6 +301,15 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(pqai): keep the simulator's run charts readable for wide ranges, and drop the monthly job (#661)](https://github.com/ethpandaops/lab/commit/4e91417e3464d4076d142260738878bcf995bddb) - 2026-12-24
 * [Commit] [fix(pqai): check the simulator's range ends, and count odd stake better (#660)](https://github.com/ethpandaops/lab/commit/6c55a9861d92d721601fd6683a429961ade364f3) - 2026-12-24
 * [Commit] [feat(pqai): run the Orbit simulator on what stakers did in the past (#659)](https://github.com/ethpandaops/lab/commit/133035d41cfc44a7abe51fef1e013d7e2b644104) - 2026-12-24
+* [Pull Request] [feat(bridges): a rejected claim can't hide another claim of the same withdrawal](https://github.com/ethpandaops/lab/pull/666) - 2026-12-27
+* [Pull Request] [feat(bridges): show rejected claims as rejected, and which chains aren't fully checked yet](https://github.com/ethpandaops/lab/pull/665) - 2026-12-27
+* [Pull Request] [feat(bridges): say which safeguard of a rollup changed](https://github.com/ethpandaops/lab/pull/664) - 2026-12-27
+* [Pull Request] [fix(pqai): go by what stakers merged only as far as it is recorded](https://github.com/ethpandaops/lab/pull/663) - 2026-12-27
+* [Commit] [feat(bridges): a rejected claim can't hide another claim of the same withdrawal (#666)](https://github.com/ethpandaops/lab/commit/b2e0190bda26030a7fc3158259dc4154e9596580) - 2026-12-27
+* [Commit] [feat(bridges): show rejected claims as rejected, and which chains aren't fully checked yet (#665)](https://github.com/ethpandaops/lab/commit/ffc699406b8e76c7794f8184ca9fc7b6608cd66d) - 2026-12-27
+* [Commit] [feat(bridges): say which safeguard of a rollup changed (#664)](https://github.com/ethpandaops/lab/commit/cdb08786b134d866702f9dad3ea7a012f8bc0a4c) - 2026-12-27
+* [Commit] [fix(pqai): go by what stakers merged only as far as it is recorded (#663)](https://github.com/ethpandaops/lab/commit/18c75184d26eb955788db52a98cdcff5f4531b85) - 2026-12-27
+* [Commit] [feat(pqai): read what stakers did from tables, not a file (#662)](https://github.com/ethpandaops/lab/commit/3c43688347b5a0787ba74749a300897eb37e8401) - 2026-12-27
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

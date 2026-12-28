@@ -113,6 +113,8 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Review] [Review on: Update EIP-8483: hegota-devnet-2 contract and spec fixes](https://github.com/ethereum/EIPs/pull/12998#pullrequestreview-6437263403) - 2026-12-21
 * [Pull Request] [Update EIP-8483: dequeue requests only after a minimum age](https://github.com/ethereum/EIPs/pull/13005) - 2026-12-22
 * [Review] [Review on: Update EIP-7851: vouch for a hash without a signature](https://github.com/ethereum/EIPs/pull/13032#pullrequestreview-6505662475) - 2026-12-25
+* [Pull Request] [Add EIP: Disable Post-Quantum Material Registration](https://github.com/ethereum/EIPs/pull/13044) - 2026-12-27
+* [Review] [Review on: Update EIP-8141: keep tx.sender after SELFDESTRUCT](https://github.com/ethereum/EIPs/pull/13016#pullrequestreview-6520232156) - 2026-12-27
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

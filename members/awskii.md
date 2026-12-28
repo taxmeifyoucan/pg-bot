@@ -1460,6 +1460,48 @@ Team: Erigon
 * [Commit] [cl/phase1/network/gossip: wait for the mesh link in TestRelayBackground_ForwardsAfterIgnore (#28494)](https://github.com/erigontech/erigon/commit/0d0a337eacd19d7a16ccec58de02c97fe6492943) - 2026-12-26
 * [Commit] [db/snapshotsync: do not dump over a caplin state segment without an index (#28394)](https://github.com/erigontech/erigon/commit/f050542e8546b00faad96d1b775120b3c41b9329) - 2026-12-26
 * [Commit] [cl/phase1, cl/beacon/handler: write finalized slot only in fork choice (#28355)](https://github.com/erigontech/erigon/commit/d5ec3bdb9ce47fc6bc5d7821f274fd7924e15d9f) - 2026-12-26
+* [Pull Request] [[hegota-devnet-0] execution/vm: faster precompile cache, skip invalid ecrecover inputs](https://github.com/erigontech/erigon/pull/28457) - 2026-12-28
+* [Review] [Review on: tests: cut RAM of the heaviest race-run tests](https://github.com/erigontech/erigon/pull/28641#pullrequestreview-6525896792) - 2026-12-28
+* [Review] [Review on: execution/vm: compile the cold-op switch to a jump table](https://github.com/erigontech/erigon/pull/28616#pullrequestreview-6525885444) - 2026-12-28
+* [Review] [Review on: execution/exec: build block 0 state without its trie root](https://github.com/erigontech/erigon/pull/28567#pullrequestreview-6525876412) - 2026-12-28
+* [Review] [Review on: execution/vm: skip the STATICCALL touch of an absent or code account](https://github.com/erigontech/erigon/pull/28639#pullrequestreview-6525873922) - 2026-12-28
+* [Review] [Review on: execution/vm: switch cold ops on a dense case number, compiled to a jump table](https://github.com/erigontech/erigon/pull/28608#pullrequestreview-6525868612) - 2026-12-28
+* [Pull Request] [cl/phase1/stages: keep a backfilled envelope signature that cannot be verified](https://github.com/erigontech/erigon/pull/28610) - 2026-12-27
+* [Review] [Review on: rpc/jsonrpc: build AuRa witnesses on a copy of the engine](https://github.com/erigontech/erigon/pull/28430#pullrequestreview-6519777292) - 2026-12-27
+* [Review] [Review on: rpcdaemon, rpc: requests wait at the read limit of a remote database](https://github.com/erigontech/erigon/pull/28549#pullrequestreview-6519663184) - 2026-12-27
+* [Review] [Review on: [r3.9] execution/state: backport #28082, #28181](https://github.com/erigontech/erigon/pull/28642#pullrequestreview-6525841926) - 2026-12-28
+* [Pull Request] [[r3.9] p2p: pick a port with TCP and UDP in turn in listenWithUDPTaken](https://github.com/erigontech/erigon/pull/28614) - 2026-12-27
+* [Pull Request] [cl/rpc: check the fork digest and the root of a downloaded block](https://github.com/erigontech/erigon/pull/28618) - 2026-12-27
+* [Pull Request] [cl/das, cl/phase1/forkchoice: request the columns of a Gloas block before its envelope](https://github.com/erigontech/erigon/pull/28621) - 2026-12-27
+* [Review] [Review on: rpc: limit the calls one connection has in flight](https://github.com/erigontech/erigon/pull/28551#pullrequestreview-6519678194) - 2026-12-27
+* [Pull Request] [cl/clparams: read SLOT_DURATION_MS from a custom network config](https://github.com/erigontech/erigon/pull/28627) - 2026-12-27
+* [Review] [Review on: cl/clparams: read SLOT_DURATION_MS from a custom network config](https://github.com/erigontech/erigon/pull/28627#pullrequestreview-6522419977) - 2026-12-27
+* [Pull Request] [cl/beacon/handler: run the timed parent payload wait tests in synctest](https://github.com/erigontech/erigon/pull/28635) - 2026-12-27
+* [Pull Request] [cl/phase1/network: run the two stale HTTP fallback tests in synctest](https://github.com/erigontech/erigon/pull/28631) - 2026-12-27
+* [Pull Request] [[orb-devnet-1] cl/sentinel, cl/clparams: answer light client and future ranges without a request slot](https://github.com/erigontech/erigon/pull/28632) - 2026-12-27
+* [Review] [Review on: [orb-devnet-1] cl/sentinel, cl/clparams: answer light client and future ranges without a request slot](https://github.com/erigontech/erigon/pull/28632#pullrequestreview-6523125896) - 2026-12-27
+* [Pull Request] [cl/sentinel: run at most five requests of one peer at a time](https://github.com/erigontech/erigon/pull/28629) - 2026-12-27
+* [Review] [Review on: cl/sentinel: run at most five requests of one peer at a time](https://github.com/erigontech/erigon/pull/28629#pullrequestreview-6522694734) - 2026-12-27
+* [Pull Request] [cl/sentinel: answer ResourceUnavailable for a block range that is not held](https://github.com/erigontech/erigon/pull/28611) - 2026-12-27
+* [Review] [Review on: cl/sentinel: answer ResourceUnavailable for a block range that is not held](https://github.com/erigontech/erigon/pull/28611#pullrequestreview-6521651189) - 2026-12-27
+* [Review] [Review on: rpc: make notifications wait for the subscription answer](https://github.com/erigontech/erigon/pull/28550#pullrequestreview-6519664503) - 2026-12-27
+* [Issue] [cl: a payload envelope received in time can count as late when another path stores it first](https://github.com/erigontech/erigon/issues/28643) - 2026-12-28
+* [Issue] [graphql: `block` returns the latest block for a number above MaxInt64](https://github.com/erigontech/erigon/issues/28561) - 2026-12-27
+* [Commit] [cl/phase1/stages: keep a backfilled envelope signature that cannot be verified (#28610)](https://github.com/erigontech/erigon/commit/05d5230ccbca06f448507f2973323550dbeedd59) - 2026-12-28
+* [Commit] [cl/rpc: check the fork digest and the root of a downloaded block (#28618)](https://github.com/erigontech/erigon/commit/dc59b7849d70275316008dae2ce6356ac29468bd) - 2026-12-28
+* [Commit] [cl/das, cl/phase1/forkchoice: request the columns of a Gloas block before its envelope (#28621)](https://github.com/erigontech/erigon/commit/594a5725620005309ed3be397ac445df2025d423) - 2026-12-28
+* [Commit] [cl/sentinel: delay rate-limited requests instead of refusing them (#28603)](https://github.com/erigontech/erigon/commit/c3ecbe917b9ec0acb08f7ef328c2d31bd233cb69) - 2026-12-27
+* [Commit] [cl: report blob data availability without the payload envelope (#28579)](https://github.com/erigontech/erigon/commit/990e3d4a405126ae42a4ef7453507eefa84ff47f) - 2026-12-27
+* [Commit] [execution/engineapi: wait for the active file build before the prune step of the reorg test (#28605)](https://github.com/erigontech/erigon/commit/56a7b01b9b878a1a62c1ecb52a40c9cc1e5501bf) - 2026-12-27
+* [Commit] [txnprovider/shutter: let the OS pick the ports of the block building test (#28585)](https://github.com/erigontech/erigon/commit/8f0e30d42ee5be19d6fd83fd547f536cff23d578) - 2026-12-27
+* [Commit] [cl/sentinel/handlers: renew the write deadline for each block and envelope chunk (#28578)](https://github.com/erigontech/erigon/commit/6df51fadb9ff93a5025f51bc587717b6993bdc42) - 2026-12-27
+* [Commit] [cl/antiquary, cmd/caplin: freeze a bounded blob archive from its start (#28363)](https://github.com/erigontech/erigon/commit/1c5a927d3f195e5468353e8045bac477f9d19d7d) - 2026-12-27
+* [Commit] [cl/phase1/forkchoice/fork_graph: keep the slot of a failed block (#28565)](https://github.com/erigontech/erigon/commit/d1e18eaefeedb4692358df6c062e6808e5ebe9bc) - 2026-12-27
+* [Commit] [cl/spectest: remove the fork choice test database after each case (#28571)](https://github.com/erigontech/erigon/commit/688b7ed69b69e1ffde832c0abd06c61fb3631a3d) - 2026-12-27
+* [Commit] [cl/phase1/forkchoice: report unverified payloads as optimistic (#28546)](https://github.com/erigontech/erigon/commit/687da6b899a80c51753cb25f1cf8864fee4e84dd) - 2026-12-27
+* [Commit] [cl/phase1: clear stale canonical roots at slots backfill skipped (#28383)](https://github.com/erigontech/erigon/commit/a6ecbf6d495b6132c6dbf309a86cce42fca9a786) - 2026-12-27
+* [Commit] [cl/phase1/forkchoice/fork_graph: clear an old failed mark when the block is imported (#28531)](https://github.com/erigontech/erigon/commit/57ce1bd8fc31a5b63b39c76c99aff1fc9a1c36f8) - 2026-12-27
+* [Commit] [cmd/utils/app, db/snapshotsync: remove Caplin overlaps in seg retire (#28345)](https://github.com/erigontech/erigon/commit/e1dd54544ab269e3b5260da2f7f723faf2951b60) - 2026-12-27
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 

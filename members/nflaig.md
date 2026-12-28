@@ -1073,6 +1073,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: subscribe held short-lived attnets on the next fork boundary](https://github.com/ChainSafe/lodestar/pull/11464#pullrequestreview-6514027916) - 2026-12-26
 * [Commit] [fix: align network configs with official values and between typescript and zig (#11484)](https://github.com/ChainSafe/lodestar/commit/3b3cafb902a400f76273e406147989206f8627bb) - 2026-12-26
 * [Commit] [fix: include the end of the epoch window in attestation validation (#11440)](https://github.com/ChainSafe/lodestar/commit/9370649c2c25ef49949222b98af082f0edf4de50) - 2026-12-26
+* [Review] [Review on: fix: only store validator index once it has an activation epoch](https://github.com/ChainSafe/lodestar/pull/11495#pullrequestreview-6519978880) - 2026-12-27
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -1171,6 +1172,8 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [Mark setup payloads as seen in gossip bid tests](https://github.com/ethereum/consensus-specs/pull/6098) - 2026-12-25
 * [Pull Request] [Use correct block hashes for payloads in gossip tests](https://github.com/ethereum/consensus-specs/pull/6096) - 2026-12-25
 * [Commit] [Make blocks marked as failed invalid in gossip tests (#6097)](https://github.com/ethereum/consensus-specs/commit/b7568632697193ad344fb4146e6596f7c37fc225) - 2026-12-25
+* [Pull Request] [Use the slot's fork version in sync committee gossip](https://github.com/ethereum/consensus-specs/pull/6110) - 2026-12-27
+* [Pull Request] [Use the attested block's committees in attestation gossip](https://github.com/ethereum/consensus-specs/pull/6108) - 2026-12-27
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

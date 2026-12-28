@@ -1661,6 +1661,7 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Review] [Review on: perf(flat): storage trie buckets rebuilt from flat, on by default for new DBs](https://github.com/NethermindEth/nethermind/pull/17082#pullrequestreview-6479194172) - 2026-12-23
 * [Review] [Review on: feat(specs)!: scope Bogota to EIP-8483 and add Bogota2 for EIP-7851 and EIP-8151](https://github.com/NethermindEth/nethermind/pull/17208#pullrequestreview-6494165314) - 2026-12-24
 * [Pull Request] [fix(network): reject a zero-byte receipt status in receipts messages](https://github.com/NethermindEth/nethermind/pull/17253) - 2026-12-26
+* [Commit] [fix(txpool): rank a frame transaction by max_fee over its intrinsic-inclusive max_gas (#17130)](https://github.com/NethermindEth/nethermind/commit/d27aef810179f65f594a56301739aa1eabd3d43a) - 2026-12-27
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

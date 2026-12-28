@@ -744,6 +744,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/das: schedule blob recovery after a partial Fulu EL column import (#28504)](https://github.com/erigontech/erigon/commit/41711c1418fc74cee5e4b1529829d059ff4a8297) - 2026-12-26
 * [Commit] [cl/phase1/core/state, cl/transition/impl/eth2: verify block attestations without sorting attesting indices (#28309)](https://github.com/erigontech/erigon/commit/af4fcbb2d9273b6ed555e74d95ad29a63c68bc51) - 2026-12-26
 * [Commit] [cl, cmd/utils, docs: disable attester slashings by ATTESTER_SLASHINGS_DISABLED_EPOCH (EIP-8560) (#28422)](https://github.com/erigontech/erigon/commit/626a67e39b7944431558a034569dad5eb7749c3a) - 2026-12-26
+* [Pull Request] [cl/utils/bls: decode uncached public keys in parallel in VerifyAggregate](https://github.com/erigontech/erigon/pull/28596) - 2026-12-27
+* [Review] [Review on: cl/utils/bls: decode uncached public keys in parallel in VerifyAggregate](https://github.com/erigontech/erigon/pull/28596#pullrequestreview-6523204287) - 2026-12-27
 ## Q3 2026
 
 

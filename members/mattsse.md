@@ -1090,6 +1090,9 @@ Team: Reth
 * [Commit] [test(net): fix hang in wide frame size test (#29432)](https://github.com/paradigmxyz/reth/commit/56883a1beb6d6a89e8f129bd59963a53c034a783) - 2026-12-26
 * [Commit] [test: speed up slow tests and two CI jobs (#29395)](https://github.com/paradigmxyz/reth/commit/1848d36ee427037d62e6206900777d31d073318d) - 2026-12-26
 * [Commit] [fix: use POSIX redirects in Makefile (#29399)](https://github.com/paradigmxyz/reth/commit/3c77c3bb550a108e9891ea182e52c1e90cfe6115) - 2026-12-26
+* [Commit] [perf(net): remember 4096 seen txs per peer (#29443)](https://github.com/paradigmxyz/reth/commit/96d4c3a977e8361dc53c91c8076d634eacd08b5a) - 2026-12-27
+* [Commit] [perf(net): shrink network handle messages (#29441)](https://github.com/paradigmxyz/reth/commit/a24bb38ea552f8607c78235a28ca26ffbbd36705) - 2026-12-27
+* [Commit] [perf(txpool): announce pending txs first (#29438)](https://github.com/paradigmxyz/reth/commit/9bba63d2cd35a8121a7baa8c175d840535d4bf5e) - 2026-12-27
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

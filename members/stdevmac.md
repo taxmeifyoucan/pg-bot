@@ -1125,6 +1125,33 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(light-client): identify as Nethermind-LC to peers](https://github.com/NethermindEth/nethermind/pull/17243#pullrequestreview-6514613766) - 2026-12-26
 * [Commit] [fix(db): report read errors in iterator scans instead of ending early (#17248)](https://github.com/NethermindEth/nethermind/commit/c0eb2be85c14aa77f01ea296bdbb461d4789c611) - 2026-12-26
 * [Commit] [fix(db): keep the receipts database open until queued block-data writes finish (#17245)](https://github.com/NethermindEth/nethermind/commit/4c627cb26479c3e27fda6b126628bda58ab1cb09) - 2026-12-26
+* [Review] [Review on: fix(eip8141): recheck pending frame transactions on code changes, not on every touch](https://github.com/NethermindEth/nethermind/pull/17263#pullrequestreview-6519525990) - 2026-12-27
+* [Pull Request] [fix(db): refuse to start on a metadata DB that RocksDB repaired](https://github.com/NethermindEth/nethermind/pull/17273) - 2026-12-28
+* [Review] [Review on: fix(network): reject a zero-byte receipt status in receipts messages](https://github.com/NethermindEth/nethermind/pull/17253#pullrequestreview-6519516464) - 2026-12-27
+* [Pull Request] [fix(db): write the corruption marker when an iterator scan hits a corrupted block](https://github.com/NethermindEth/nethermind/pull/17265) - 2026-12-27
+* [Review] [Review on: fix(db): write the corruption marker when an iterator scan hits a corrupted block](https://github.com/NethermindEth/nethermind/pull/17265#pullrequestreview-6521378345) - 2026-12-27
+* [Review] [Review on: ci: add OIDC federation check workflow](https://github.com/NethermindEth/nethermind/pull/17247#pullrequestreview-6519505553) - 2026-12-27
+* [Pull Request] [fix(flat): do not overwrite a newer persisted state id with a stale read](https://github.com/NethermindEth/nethermind/pull/17264) - 2026-12-27
+* [Review] [Review on: fix(eip8141): refuse EXTCODE* and FRAMEPARAM_EXECUTION_GAS_USED in the sender's VERIFY frame](https://github.com/NethermindEth/nethermind/pull/17249#pullrequestreview-6519517144) - 2026-12-27
+* [Review] [Review on: Verification: snap range check against EthLib, and a gate for Bytes.AreEqual32](https://github.com/NethermindEth/nethermind/pull/16878#pullrequestreview-6519521587) - 2026-12-27
+* [Review] [Review on: verification: parallel BAL execution equals sequential execution](https://github.com/NethermindEth/nethermind/pull/16832#pullrequestreview-6519521198) - 2026-12-27
+* [Review] [Review on: feat(crypto): verify scalar Keccak-f[1600] against leanVM with LeanCIL](https://github.com/NethermindEth/nethermind/pull/16794#pullrequestreview-6519520834) - 2026-12-27
+* [Review] [Review on: verification: eth and snap wire message serializers against EthLib](https://github.com/NethermindEth/nethermind/pull/16886#pullrequestreview-6519520442) - 2026-12-27
+* [Review] [Review on: perf(crypto): expose a raw eight-state Keccak-f[1600] permutation from KeccakHash](https://github.com/NethermindEth/nethermind/pull/16790#pullrequestreview-6519518550) - 2026-12-27
+* [Review] [Review on: fix: accept newer P2P protocol versions per EIP-8](https://github.com/NethermindEth/nethermind/pull/17256#pullrequestreview-6519515816) - 2026-12-27
+* [Review] [Review on: fix(beaconchain): derive the withdrawal status from the balance](https://github.com/NethermindEth/nethermind/pull/17262#pullrequestreview-6519515235) - 2026-12-27
+* [Review] [Review on: verification: prove the scalar BLAKE2f compression function](https://github.com/NethermindEth/nethermind/pull/16813#pullrequestreview-6519514198) - 2026-12-27
+* [Review] [Review on: EIP-8141: verify leanSPHINCS in the zkEVM guest](https://github.com/NethermindEth/nethermind/pull/16797#pullrequestreview-6519513550) - 2026-12-27
+* [Review] [Review on: Topic discovery](https://github.com/NethermindEth/nethermind/pull/16948#pullrequestreview-6519512363) - 2026-12-27
+* [Review] [Review on: verification: prove the discv4 layout and expiration checks and the ENR size limit against EthLib](https://github.com/NethermindEth/nethermind/pull/16885#pullrequestreview-6519511776) - 2026-12-27
+* [Review] [Review on: verification: prove the RLPx frame decoder and Snappy block check against EthLib](https://github.com/NethermindEth/nethermind/pull/16884#pullrequestreview-6519511243) - 2026-12-27
+* [Commit] [fix(xdc): stop a delayed vote from lowering the stored voted round (#17200)](https://github.com/NethermindEth/nethermind/commit/c9f7d8dd314b3c601080a463af416c83f9f24a15) - 2026-12-28
+* [Commit] [fix(receipts): give back the disk space the transaction hash migration takes (#17244)](https://github.com/NethermindEth/nethermind/commit/7c388375ba8bbaa328e2519efd9d251f5a31593a) - 2026-12-28
+* [Commit] [fix(runner): report the reason before an unhandled exception ends the process (#17255)](https://github.com/NethermindEth/nethermind/commit/25bbd92e0a67f7be260e846f69fc4d54597f6585) - 2026-12-27
+* [Commit] [fix(db): write the corruption marker when an iterator scan hits a corrupted block (#17265)](https://github.com/NethermindEth/nethermind/commit/5b5e35fd3ff856a32bbb8ae36fd7c6c4f927eb4f) - 2026-12-27
+* [Commit] [fix(discovery): wait for lookups before closing the UDP socket (#17259)](https://github.com/NethermindEth/nethermind/commit/cd9b5b2d14e3250a8f57a412ce4a24411fd798c5) - 2026-12-27
+* [Commit] [fix(network): free the pending inbound slot before RLPx shutdown returns (#17260)](https://github.com/NethermindEth/nethermind/commit/424acba93fa1461484176273762a7e23e5b3a9a9) - 2026-12-27
+* [Commit] [fix(flat): do not overwrite a newer persisted state id with a stale read (#17264)](https://github.com/NethermindEth/nethermind/commit/ae4a447ac301b600858b5304e37fd94cbfa17254) - 2026-12-27
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

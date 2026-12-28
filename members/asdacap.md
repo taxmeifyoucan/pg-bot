@@ -294,6 +294,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf: pool short-lived lists with ArrayPoolList (#17231)](https://github.com/NethermindEth/nethermind/commit/26c9bda334394d3b16bde3437b79efd1d75c007c) - 2026-12-25
 * [Commit] [perf(blockchain): avoid extra block copies in BlockStore.GetRlps (#17211)](https://github.com/NethermindEth/nethermind/commit/3b27ea788d64722f9adba1de9ce1f53cdb67e9ff) - 2026-12-25
 * [Commit] [refactor: address review follow-ups from the nullable default (#17188)](https://github.com/NethermindEth/nethermind/commit/82f5e57cb2a7200f2e89de2a4f112183b75520a2) - 2026-12-26
+* [Pull Request] [feat(beaconchain): perform sync committee duties with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16308) - 2026-12-27
+* [Commit] [refactor(blockchain): remove IBlockStore.GetRlp in favor of GetOwnedRlp (#17203)](https://github.com/NethermindEth/nethermind/commit/5c04054f1b0fe3afd9d3cad230dfcdd7b9527efe) - 2026-12-27
+* [Commit] [feat(beaconchain): perform sync committee duties with the embedded validator client (#16308)](https://github.com/NethermindEth/nethermind/commit/816d916d92578e396253fa5dc7053d46ffd3dda6) - 2026-12-27
 ## Q3 2026
 
 

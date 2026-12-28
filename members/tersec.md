@@ -57,6 +57,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [bump nimbus-eth2](https://github.com/status-im/nimbus-eth1/pull/5423) - 2026-12-27
 * [Pull Request] [update to nim-libp2p 2.5.4](https://github.com/status-im/nimbus-eth1/pull/5422) - 2026-12-27
 * [Commit] [update to nim-libp2p 2.5.4 (#5422)](https://github.com/status-im/nimbus-eth1/commit/2f26fdbc47ddc4a7b08b0d03f7f9bb80db11188f) - 2026-12-27
+* [Pull Request] [update to nimbus-eth2 v26.12.1](https://github.com/status-im/nimbus-eth1/pull/5430) - 2026-12-27
+* [Commit] [version v26.12.0](https://github.com/status-im/nimbus-eth1/commit/0d092078d3b1dcfd06fdc31ab0c4bee9e6b843ea) - 2026-12-27
+* [Commit] [update to nimbus-eth2 v26.12.1 (#5430)](https://github.com/status-im/nimbus-eth1/commit/030e416386c27e38718cdf6c8430ffc29bc678fd) - 2026-12-27
+* [Commit] [bump nimbus-eth2 (#5423)](https://github.com/status-im/nimbus-eth1/commit/f9943b0cad125d7347d048e5d543c167a6fc99ad) - 2026-12-27
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [rm pre-Fulu status messages](https://github.com/status-im/nimbus-eth2/pull/9165) - 2026-10-02
 * [Pull Request] [loosen Nim development version requirements](https://github.com/status-im/nimbus-eth2/pull/9159) - 2026-10-01
@@ -252,6 +256,11 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [fix self-built payloads taking fee recipient solely from deprecated Fulu beacon API](https://github.com/status-im/nimbus-eth2/pull/9734) - 2026-12-26
 * [Pull Request] [add Izar presets](https://github.com/status-im/nimbus-eth2/pull/9735) - 2026-12-26
 * [Pull Request] [get extend getBlobsV4 timeout to adjust to gloas slot composition](https://github.com/status-im/nimbus-eth2/pull/9733) - 2026-12-26
+* [Pull Request] [add Heze to getConfig beacon API endpoint](https://github.com/status-im/nimbus-eth2/pull/9753) - 2026-12-28
+* [Pull Request] [prepare for XMSS pubkeys in Izar](https://github.com/status-im/nimbus-eth2/pull/9752) - 2026-12-27
+* [Review] [Review on: Treat unknown response codes as error responses](https://github.com/status-im/nimbus-eth2/pull/9730#pullrequestreview-6524705490) - 2026-12-28
+* [Pull Request] [mv spec summary comparison linting to GitHub Actions](https://github.com/status-im/nimbus-eth2/pull/9745) - 2026-12-27
+* [Commit] [version v26.12.1](https://github.com/status-im/nimbus-eth2/commit/0608140f37b2abf9ac3a3bbc1d5579fc0904e019) - 2026-12-27
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 
