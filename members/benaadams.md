@@ -882,6 +882,12 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(discovery): wait for lookups before closing the UDP socket](https://github.com/NethermindEth/nethermind/pull/17259#pullrequestreview-6519766292) - 2026-12-27
 * [Review] [Review on: fix(network): free the pending inbound slot before RLPx shutdown returns](https://github.com/NethermindEth/nethermind/pull/17260#pullrequestreview-6519765734) - 2026-12-27
 * [Review] [Review on: fix(flat): do not overwrite a newer persisted state id with a stale read](https://github.com/NethermindEth/nethermind/pull/17264#pullrequestreview-6520356986) - 2026-12-27
+* [Review] [Review on: fix(xdc): bound timeout certificate checks and the timeout pool](https://github.com/NethermindEth/nethermind/pull/17278#pullrequestreview-6532266337) - 2026-12-28
+* [Review] [Review on: fix(xdc): require a low-s block seal again](https://github.com/NethermindEth/nethermind/pull/17272#pullrequestreview-6528326951) - 2026-12-28
+* [Review] [Review on: feat(runner)!: resolve relative directory options against the working directory](https://github.com/NethermindEth/nethermind/pull/17279#pullrequestreview-6535445489) - 2026-12-28
+* [Review] [Review on: fix(sync): keep blocks above the first header window when the feed wakes up on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17276#pullrequestreview-6532842796) - 2026-12-28
+* [Review] [Review on: fix(sync): drop blocks kept from an abandoned branch when the feed wakes up](https://github.com/NethermindEth/nethermind/pull/17274#pullrequestreview-6529831800) - 2026-12-28
+* [Review] [Review on: fix(db): skip range-deleted keys in pooled ceiling seeks](https://github.com/NethermindEth/nethermind/pull/17171#pullrequestreview-6532253125) - 2026-12-28
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

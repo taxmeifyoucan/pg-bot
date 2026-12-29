@@ -36,6 +36,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Review] [Review on: Update EIP-8483: hegota-devnet-2 contract and spec fixes](https://github.com/ethereum/EIPs/pull/12998#pullrequestreview-6440590367) - 2026-12-21
 * [Review] [Review on: Update EIP-8483: hegota-devnet-2 updates](https://github.com/ethereum/EIPs/pull/12998#pullrequestreview-6465143372) - 2026-12-22
 * [Commit] [Update EIP-8483: hegota-devnet-2 updates](https://github.com/ethereum/EIPs/commit/7107043e221513e888054c266b6fb0b1b53b7c1d) - 2026-12-26
+* [Pull Request] [Update EIP-8483: remove constructor value check and update predeploy addresses](https://github.com/ethereum/EIPs/pull/13058) - 2026-12-28
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03

@@ -18,6 +18,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: Update EIP-7773: Clear postponed Hoodi activation](https://github.com/ethereum/EIPs/pull/12568#pullrequestreview-5961330980) - 2026-11-18
 * [Review] [Review on: Update EIP-8081: CL updates post ACDC 193](https://github.com/ethereum/EIPs/pull/12908#pullrequestreview-6296658447) - 2026-12-11
 * [Review] [Review on: Update EIP-7773: Add Hoodi timestamp](https://github.com/ethereum/EIPs/pull/12781#pullrequestreview-6296604629) - 2026-12-11
+* [Review] [Review on: Update EIP-7773: Add EIP-8560 to Glamsterdam](https://github.com/ethereum/EIPs/pull/13023#pullrequestreview-6532405790) - 2026-12-28
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Issue] [phase0 `compute_weak_subjectivity_period` raises TypeError (Slot and Gwei)](https://github.com/ethereum/consensus-specs/issues/5830) - 2026-11-14
 
@@ -41,6 +42,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 * [Review] [Review on: feat: recognise ethlambda and ethrex](https://github.com/ethpandaops/assertoor/pull/267#pullrequestreview-6500999368) - 2026-12-24
 * [Commit] [Merge pull request #267 from MegaRedHand/add-ethlambda](https://github.com/ethpandaops/assertoor/commit/9e5c3c4e4373ac40f8a8a6908a350ced8598782c) - 2026-12-24
+* [Pull Request] [fix: support izar as of consensus-specs v1.7.3](https://github.com/ethpandaops/assertoor/pull/271) - 2026-12-28
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Pull Request] [Fix finalized checkpoint slots per epoch and time, output server address, ParseAddress](https://github.com/ethpandaops/contributoor/pull/266) - 2026-12-07
 * [Pull Request] [Fix beacon restart, health, subnet and shutdown bugs from scanner review](https://github.com/ethpandaops/contributoor/pull/267) - 2026-12-08
@@ -54,6 +56,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 [ethpandaops/cartographoor](https://github.com/ethpandaops/cartographoor)
 * [Review] [Review on: feat: add ethlambda, and tag ethrex validator ranges](https://github.com/ethpandaops/cartographoor/pull/131#pullrequestreview-6501000345) - 2026-12-24
+
+[Consensys/teku](https://github.com/Consensys/teku)
+* [Issue] [VC ignores --xmss-cache-url: SlashingProtectedValidatorProvider does not delegate getPqAccount(), every leanXMSS key is rebuilt from seed](https://github.com/Consensys-Incorporated/teku/issues/12102) - 2026-12-28
 ## Q3 2026
 
 

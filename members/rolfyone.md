@@ -438,6 +438,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Pull Request] [Support Izar slashings in the attester slashing pool API](https://github.com/Consensys-Incorporated/teku/pull/12074) - 2026-12-24
 * [Commit] [Upgrade to consensus-specs v1.7.3 with configurable EIP-8560 epoch (#12070)](https://github.com/Consensys-Incorporated/teku/commit/a41c092eb1a268debb8564abe23b4a40a0ae05e7) - 2026-12-24
 * [Commit] [Add PQ registrations to Heze (EIP-8483) (#12067)](https://github.com/Consensys-Incorporated/teku/commit/47831013750f708b9329fe1b6ff6f4b45b0dd19a) - 2026-12-24
+* [Review] [Review on: Fork Art](https://github.com/Consensys-Incorporated/teku/pull/12097#pullrequestreview-6528357944) - 2026-12-28
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

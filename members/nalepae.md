@@ -219,6 +219,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 * [Pull Request] [Validate BLS public keys in parallel when the cache is cold](https://github.com/OffchainLabs/prysm/pull/18142) - 2026-12-24
 * [Pull Request] [Verify pending aggregated attestations in one batch](https://github.com/OffchainLabs/prysm/pull/18161) - 2026-12-26
 * [Issue] [A single late block can keep the beacon node behind the head for a long time](https://github.com/OffchainLabs/prysm/issues/18160) - 2026-12-26
+* [Issue] [The first block of an epoch can be imported very late, because the same epoch transition is computed many times](https://github.com/OffchainLabs/prysm/issues/18186) - 2026-12-28
+* [Issue] [The first block of an epoch can be imported very late, because the same epoch transition is computed many times](https://github.com/OffchainLabs/prysm/issues/18185) - 2026-12-28
+* [Issue] [Data column reconstruction is triggered when not needed on Glamsterdam](https://github.com/OffchainLabs/prysm/issues/18172) - 2026-12-28
+* [Issue] [Wallet with an accented password can't be opened after rolling back from v7.5.0 to v7.4.0](https://github.com/OffchainLabs/prysm/issues/18171) - 2026-12-28
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 

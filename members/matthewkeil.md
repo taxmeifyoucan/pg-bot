@@ -44,6 +44,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: chore: v2.1.0 release](https://github.com/ChainSafe/lodestar/pull/11270#pullrequestreview-6488866477) - 2026-12-24
 * [Review] [Review on: chore: v2.1.1 release](https://github.com/ChainSafe/lodestar/pull/11481#pullrequestreview-6509840271) - 2026-12-25
 * [Review] [Review on: chore: merge v2.1.1 back to unstable](https://github.com/ChainSafe/lodestar/pull/11482#pullrequestreview-6509962907) - 2026-12-25
+* [Issue] [Keymanager API endpoints are case-sensitive on validator pubkeys](https://github.com/ChainSafe/lodestar/issues/11499) - 2026-12-28
 ## Q3 2026
 
 

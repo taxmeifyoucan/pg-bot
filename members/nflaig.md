@@ -1074,6 +1074,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: align network configs with official values and between typescript and zig (#11484)](https://github.com/ChainSafe/lodestar/commit/3b3cafb902a400f76273e406147989206f8627bb) - 2026-12-26
 * [Commit] [fix: include the end of the epoch window in attestation validation (#11440)](https://github.com/ChainSafe/lodestar/commit/9370649c2c25ef49949222b98af082f0edf4de50) - 2026-12-26
 * [Review] [Review on: fix: only store validator index once it has an activation epoch](https://github.com/ChainSafe/lodestar/pull/11495#pullrequestreview-6519978880) - 2026-12-27
+* [Pull Request] [feat: use eth-xmss-vrf instead of leanVM for XMSS signatures](https://github.com/ChainSafe/lodestar/pull/11512) - 2026-12-29
+* [Pull Request] [fix: tolerate clock disparity when checking peer fork digest](https://github.com/ChainSafe/lodestar/pull/11462) - 2026-12-28
+* [Pull Request] [fix: retry fetching validator duties in the next slot](https://github.com/ChainSafe/lodestar/pull/11467) - 2026-12-28
+* [Pull Request] [fix: do not regenerate the parent state to check the bid of a gossip block](https://github.com/ChainSafe/lodestar/pull/11472) - 2026-12-28
+* [Review] [Review on: chore(deps): bump the actions group with 2 updates](https://github.com/ChainSafe/lodestar/pull/11503#pullrequestreview-6533320727) - 2026-12-28
+* [Commit] [fix: tolerate clock disparity when checking peer fork digest (#11462)](https://github.com/ChainSafe/lodestar/commit/f11afa9f565b31ac42039bf17119d20b1973f711) - 2026-12-28
+* [Commit] [fix: import votes and attester slashings of all blocks into fork choice (#11453)](https://github.com/ChainSafe/lodestar/commit/c485379c5b5ff87fdb6e94aa1355a272a96a69bf) - 2026-12-28
+* [Commit] [fix: retry fetching validator duties in the next slot (#11467)](https://github.com/ChainSafe/lodestar/commit/f925bc8691191c5e3405d244a5070e80c68390c5) - 2026-12-28
+* [Commit] [fix: do not regenerate the parent state to check the bid of a gossip block (#11472)](https://github.com/ChainSafe/lodestar/commit/a5d381960e5b5ae01d61f044b26f9b0708f10d16) - 2026-12-28
+* [Commit] [fix: only cache pubkeys of activated validators (#11480)](https://github.com/ChainSafe/lodestar/commit/d2e3541acae151e38eca1f22eb9c7dbcb072b87e) - 2026-12-28
+* [Commit] [fix: check pooled bls to execution changes against the block's state (#11493)](https://github.com/ChainSafe/lodestar/commit/2db99cdb1b032555d32ad947a05b3b888a190142) - 2026-12-28
+* [Commit] [fix: only store validator index once it has an activation epoch (#11495)](https://github.com/ChainSafe/lodestar/commit/d1c7243b37b323a606b86a90fdf3a975ef9b063c) - 2026-12-28
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -1174,6 +1186,11 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Make blocks marked as failed invalid in gossip tests (#6097)](https://github.com/ethereum/consensus-specs/commit/b7568632697193ad344fb4146e6596f7c37fc225) - 2026-12-25
 * [Pull Request] [Use the slot's fork version in sync committee gossip](https://github.com/ethereum/consensus-specs/pull/6110) - 2026-12-27
 * [Pull Request] [Use the attested block's committees in attestation gossip](https://github.com/ethereum/consensus-specs/pull/6108) - 2026-12-27
+* [Review] [Review on: Allow creation of 0x00 validators from pre-Heze deposits](https://github.com/ethereum/consensus-specs/pull/6107#pullrequestreview-6529755746) - 2026-12-28
+* [Commit] [Finalize the chain in gossip tests instead of overriding it (#6099)](https://github.com/ethereum/consensus-specs/commit/cd23929e933bd2ff1d3add3b664ce5849b9016e6) - 2026-12-28
+* [Commit] [Use correct block hashes for payloads in gossip tests (#6096)](https://github.com/ethereum/consensus-specs/commit/94a7e43fbd82cce6d3b694c84738874c60f708e1) - 2026-12-28
+* [Commit] [Use the attested block's committees in attestation gossip (#6108)](https://github.com/ethereum/consensus-specs/commit/42b5c82bcd57cf2389b2232025c243144b9fa9b0) - 2026-12-28
+* [Commit] [Look up the parent payload of a bid in the fork choice store (#6103)](https://github.com/ethereum/consensus-specs/commit/e75c6b02bfc5502a7319a587a47bbe0904556f26) - 2026-12-28
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 
@@ -1202,6 +1219,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: Update EIP-8560: Move to Last Call](https://github.com/ethereum/EIPs/pull/13006#pullrequestreview-6480237665) - 2026-12-23
 * [Commit] [Update EIP-8560: Activate at an epoch set per network](https://github.com/ethereum/EIPs/commit/ac34b0a5761332f33805f910d6aab52ccc495954) - 2026-12-23
 * [Commit] [Update EIP-8560: Move to Last Call](https://github.com/ethereum/EIPs/commit/e9ce5c346c224354d21092e1c03e022e816857b5) - 2026-12-23
+* [Commit] [Update EIP-7773: Add EIP-8560 to Glamsterdam](https://github.com/ethereum/EIPs/commit/38758e0cb0172d2dd7d55ec37ec92b8b94ed2e32) - 2026-12-28
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Review] [Review on: core: better caching for jumpdest analysis](https://github.com/ethereum/go-ethereum/pull/35881#pullrequestreview-5418545030) - 2026-10-05
 

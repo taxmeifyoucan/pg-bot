@@ -200,6 +200,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Issue] [Test Release Tracker: `hegota-devnet@v2.0.0`](https://github.com/ethereum/execution-specs/issues/4245) - 2026-12-22
 * [Commit] [docs(spec-specs,test-client-clis): EIP-8141 - fix the fork docstring and two mapper comments (#4243)](https://github.com/ethereum/execution-specs/commit/19214180889dcd0ad63661d6bd258d7c93e5fcd3) - 2026-12-22
 * [Commit] [fix(test-client-clis): map frame and PQ registration rejection messages (#4242)](https://github.com/ethereum/execution-specs/commit/6fa21e8ee1e71885ca919c2824e463af3f9a69c7) - 2026-12-22
+* [Commit] [fix(test-client-clis): map geth frame fee bound rejections (#4254)](https://github.com/ethereum/execution-specs/commit/2f3393a821974b33256dd86a33f144fcff74c25c) - 2026-12-28
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06

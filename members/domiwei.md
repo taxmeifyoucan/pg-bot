@@ -746,6 +746,11 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl, cmd/utils, docs: disable attester slashings by ATTESTER_SLASHINGS_DISABLED_EPOCH (EIP-8560) (#28422)](https://github.com/erigontech/erigon/commit/626a67e39b7944431558a034569dad5eb7749c3a) - 2026-12-26
 * [Pull Request] [cl/utils/bls: decode uncached public keys in parallel in VerifyAggregate](https://github.com/erigontech/erigon/pull/28596) - 2026-12-27
 * [Review] [Review on: cl/utils/bls: decode uncached public keys in parallel in VerifyAggregate](https://github.com/erigontech/erigon/pull/28596#pullrequestreview-6523204287) - 2026-12-27
+* [Review] [Review on: cl/das: keep unreadable columns that cannot be rebuilt](https://github.com/erigontech/erigon/pull/28515#pullrequestreview-6526751401) - 2026-12-28
+* [Review] [Review on: cl: pack loose data columns after finalization](https://github.com/erigontech/erigon/pull/28593#pullrequestreview-6526573385) - 2026-12-28
+* [Review] [Review on: cmd/utils, cl: add the --caplin.prune.* retention flags](https://github.com/erigontech/erigon/pull/28421#pullrequestreview-6526864734) - 2026-12-28
+* [Issue] [cl/phase1/stages: checkpoint sync stalls when no peer serves the Gloas anchor envelope, even if the beacon API has it](https://github.com/erigontech/erigon/issues/28683) - 2026-12-28
+* [Commit] [cl/p2p, cl/phase1/network/registry: limit envelopes before they are marked as seen (#28699)](https://github.com/erigontech/erigon/commit/82226f1f50220e9ae3512d64a735e03e81f77fb7) - 2026-12-28
 ## Q3 2026
 
 

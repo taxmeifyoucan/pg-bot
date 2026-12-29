@@ -374,6 +374,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [fix(cannon): keep positions per chain, not per chain ID](https://github.com/ethpandaops/xatu/pull/1207) - 2026-12-28
 * [Pull Request] [fix(cannon): keep positions per chain, not per chain ID](https://github.com/ethpandaops/xatu/pull/1206) - 2026-12-28
 * [Commit] [fix(cannon): keep positions per chain, not per chain ID (#1206)](https://github.com/ethpandaops/xatu/commit/bedbc47b9fc841ebf9391a0f3cd055ca183c6216) - 2026-12-28
+* [Pull Request] [fix(frametx): decode the frame transactions of orb-devnet-1's execution clients](https://github.com/ethpandaops/xatu/pull/1214) - 2026-12-28
+* [Pull Request] [fix(frametx): decode hegota-devnet-1's frame transactions](https://github.com/ethpandaops/xatu/pull/1213) - 2026-12-28
+* [Pull Request] [fix(discovery): dial QUIC, so nodes without a TCP listener are recorded](https://github.com/ethpandaops/xatu/pull/1212) - 2026-12-28
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

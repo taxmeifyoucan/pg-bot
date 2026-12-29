@@ -366,6 +366,9 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [.github/workflows: add the memory of the clients to the RPC perf comparison, bump rpc-tests to v2.49.0 (#28413)](https://github.com/erigontech/erigon/commit/b728284171700e72378bcc7e70546f1e78052ceb) - 2026-12-27
 * [Commit] [rpc/jsonrpc: report the real action.gas above 500M in trace_* (#28552)](https://github.com/erigontech/erigon/commit/c21f66a6895e8e154ffc7b021a0c0dda624aa418) - 2026-12-27
 * [Commit] [rpc/jsonrpc: reject gasPrice with blobs in eth_fillTransaction (#28547)](https://github.com/erigontech/erigon/commit/90ddb3738de305ef40b135ce862de179dde4bdb0) - 2026-12-27
+* [Pull Request] [rpc/jsonrpc: run calls on the state at the end of the requested block](https://github.com/erigontech/erigon/pull/28680) - 2026-12-28
+* [Commit] [rpc/jsonrpc: run calls on the state at the end of the requested block (#28680)](https://github.com/erigontech/erigon/commit/0d32a9233d80025ea2edf6ccce4b77a44c11e10b) - 2026-12-29
+* [Commit] [rpc/jsonrpc: report missing commitment history in the witness methods as 4444 (#28700)](https://github.com/erigontech/erigon/commit/c3e582be4937ad916653bce7dd0773a044644294) - 2026-12-28
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -490,6 +493,9 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [rpc_perf: report the anonymous, file and shared memory parts of the node RSS](https://github.com/erigontech/rpc-tests/pull/682) - 2026-12-22
 * [Commit] [rpc_perf: report the anonymous, file and shared memory parts of the node RSS (#682)](https://github.com/erigontech/rpc-tests/commit/ad1c865d0b33b1cad0bf6d93c51e934f0c6d27c2) - 2026-12-23
 * [Pull Request] [rpc_perf: check the receipts of the canonical block after a reorg](https://github.com/erigontech/rpc-tests/pull/683) - 2026-12-25
+* [Pull Request] [integration: expect next as hex in debug_accountRange](https://github.com/erigontech/rpc-tests/pull/684) - 2026-12-28
+* [Commit] [integration: expect next as hex in debug_accountRange (#684)](https://github.com/erigontech/rpc-tests/commit/c19b71dd931e378506a0da5dfea2d8459753be6e) - 2026-12-28
+* [Commit] [rpc_perf: check the receipts of the canonical block after a reorg (#683)](https://github.com/erigontech/rpc-tests/commit/28ca8a58900fae6d8e53cc6f649b0479691001d0) - 2026-12-28
 ## Q3 2026
 
 

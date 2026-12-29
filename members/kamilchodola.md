@@ -152,6 +152,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [perf(rpc): write block, transaction and receipt results straight from core objects (#17077)](https://github.com/NethermindEth/nethermind/commit/3689a7442bf5f3b4d21bd193ea0c50db7050240b) - 2026-12-21
 * [Commit] [perf(receipts): cache recent transaction locations and size the receipts cache by config (#17076)](https://github.com/NethermindEth/nethermind/commit/c2334a193e9228907723fd3fad593186b5fc9725) - 2026-12-21
 * [Commit] [refactor(consensus): remove Clique and the chains that run on it (Linea, JOC) (#14421)](https://github.com/NethermindEth/nethermind/commit/dc370e4edf7d417812e0c74b76dea9d964842d10) - 2026-12-21
+* [Pull Request] [perf(flat): decode persisted trie records during warm-up](https://github.com/NethermindEth/nethermind/pull/17286) - 2026-12-29
+* [Pull Request] [perf(evm): write MSTORE directly into initialized memory](https://github.com/NethermindEth/nethermind/pull/17285) - 2026-12-29
+* [Review] [Review on: perf(evm): write MSTORE directly into initialized memory](https://github.com/NethermindEth/nethermind/pull/17285#pullrequestreview-6539386887) - 2026-12-29
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

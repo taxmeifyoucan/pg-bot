@@ -18,6 +18,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [PQ: experimental rotating committee geometries for measurement](https://github.com/ethereum/consensus-specs/pull/5879) - 2026-11-27
 * [Pull Request] [Resolve pending consolidation chains at the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6039) - 2026-12-18
 * [Review] [Review on: Add EIP-8560 to Gloas](https://github.com/ethereum/consensus-specs/pull/6043#pullrequestreview-6446258557) - 2026-12-21
+* [Pull Request] [Add XMSS validator and builder deposit requests to Izar](https://github.com/ethereum/consensus-specs/pull/6117) - 2026-12-28
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: specify multiplexer behavior for exchangeCapabilities](https://github.com/ethereum/execution-apis/pull/913) - 2026-10-01
 
@@ -42,6 +43,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [Bump Lighthouse's MSRV to Rust 1.95.0](https://github.com/sigp/lighthouse/pull/10910) - 2026-12-23
 * [Review] [Review on: Make the execution payload envelope fork-aware for EIP-8483](https://github.com/sigp/lighthouse/pull/10797#pullrequestreview-6525310136) - 2026-12-28
 * [Issue] [Heze and Izar — short-term coordination for merging into unstable](https://github.com/sigp/lighthouse/issues/10961) - 2026-12-27
+* [Review] [Review on: Make the execution payload envelope fork-aware for EIP-8483](https://github.com/sigp/lighthouse/pull/10797#pullrequestreview-6532607477) - 2026-12-28
+* [Review] [Review on: Exempt pre-Heze BLS deposits from EIP-8365 skip](https://github.com/sigp/lighthouse/pull/10980#pullrequestreview-6538404449) - 2026-12-29
+* [Issue] [Switch the XMSS backend from leanVM to eth-xmss-vrf once stable](https://github.com/sigp/lighthouse/issues/10979) - 2026-12-28
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 * [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02

@@ -42,6 +42,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Pull Request] [🐞 fix(tests): EIP-7778 block header gas](https://github.com/ethereum/execution-specs/pull/4221) - 2026-12-19
 * [Commit] [fix(tests): EIP-7778 block header gas (#4221)](https://github.com/ethereum/execution-specs/commit/6760700806bd2c3c5fc4de6397d3bd6b9fe49986) - 2026-12-21
 * [Pull Request] [✨ feat(consume): A compact summary of results](https://github.com/ethereum/execution-specs/pull/4268) - 2026-12-24
+* [Pull Request] [🧪 test: Additional BAL coverage for system contracts](https://github.com/ethereum/execution-specs/pull/4275) - 2026-12-28
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8141: Move mode section under Frame definition](https://github.com/ethereum/EIPs/commit/d02998e877c6589597f887df324d550a8e07389a) - 2026-10-22
 

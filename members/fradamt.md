@@ -20,6 +20,13 @@ Team: Consensus R&D (EF)
 * [Review] [Review on: Revise the Izar fork transition](https://github.com/ethereum/consensus-specs/pull/6050#pullrequestreview-6458255696) - 2026-12-22
 * [Pull Request] [Fix the handling of late deposits at the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6071) - 2026-12-23
 * [Pull Request] [Disable deposits and allow late registrations in Izar](https://github.com/ethereum/consensus-specs/pull/6104) - 2026-12-25
+* [Pull Request] [Remove the attestation packing order from validator guide](https://github.com/ethereum/consensus-specs/pull/6115) - 2026-12-28
+* [Review] [Review on: Disable deposits and allow late registrations](https://github.com/ethereum/consensus-specs/pull/6104#pullrequestreview-6529049852) - 2026-12-28
+* [Commit] [Remove the attestation packing order from validator guide (#6115)](https://github.com/ethereum/consensus-specs/commit/070d8d236394911f3c74d536c9689806b876daa4) - 2026-12-28
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Pull Request] [Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/pull/13051) - 2026-12-28
+* [Commit] [Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/commit/59cd5a7324ec3d5e34d87223ebe98cd248e4f762) - 2026-12-28
 ## Q2 2026
 
 

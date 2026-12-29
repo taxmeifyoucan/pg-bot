@@ -85,6 +85,10 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Commit] [Schedule the Gloas fork on mainnet (#18084)](https://github.com/OffchainLabs/prysm/commit/961c8e3d59c085038beb9c924f69784d25eef4ed) - 2026-12-21
 * [Review] [Review on: Key the PQ fork epoch committee cache by the last pre-fork block root](https://github.com/OffchainLabs/prysm/pull/18132#pullrequestreview-6496429437) - 2026-12-24
 * [Pull Request] [Return 400 for attester slashing submissions from the disabled epoch](https://github.com/OffchainLabs/prysm/pull/18167) - 2026-12-28
+* [Review] [Review on: Update changelog for v7.5.0](https://github.com/OffchainLabs/prysm/pull/18187#pullrequestreview-6539233003) - 2026-12-29
+* [Review] [Review on: Apply --reject-attester-slashings to submitted slashings and blocks](https://github.com/OffchainLabs/prysm/pull/18120#pullrequestreview-6537396102) - 2026-12-28
+* [Review] [Review on: Validate the committee index of pending attestations](https://github.com/OffchainLabs/prysm/pull/18170#pullrequestreview-6530474242) - 2026-12-28
+* [Commit] [Return 400 for attester slashing submissions from the disabled epoch (#18167)](https://github.com/OffchainLabs/prysm/commit/24cc458b58fcd0a5c054d9f7f0313974d06ec1f4) - 2026-12-28
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 
@@ -101,11 +105,16 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Pull Request] [Set CORE_SIZE to 7,168 and ORBIT_SIZE to 1,024](https://github.com/ethereum/consensus-specs/pull/6007) - 2026-12-15
 * [Pull Request] [PQ Orbit: Allow a one-time validator XMSS signing key rotation](https://github.com/ethereum/consensus-specs/pull/6040) - 2026-12-19
 * [Review] [Review on: Make EIP-8560 activation epoch configurable](https://github.com/ethereum/consensus-specs/pull/6072#pullrequestreview-6488350559) - 2026-12-23
+* [Review] [Review on: Derive legacy XMSS keys without hashing](https://github.com/ethereum/consensus-specs/pull/6111#pullrequestreview-6533359245) - 2026-12-28
+* [Review] [Review on: Store the core sorted by validator index](https://github.com/ethereum/consensus-specs/pull/6116#pullrequestreview-6533388299) - 2026-12-28
+* [Review] [Review on: Use a zero VRF root for legacy validators](https://github.com/ethereum/consensus-specs/pull/6109#pullrequestreview-6533347226) - 2026-12-28
+* [Review] [Review on: Remove the attestation packing order from validator guide](https://github.com/ethereum/consensus-specs/pull/6115#pullrequestreview-6530450219) - 2026-12-28
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
 * [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11
 * [Commit] [Add EIP: Post-Quantum Orbit Consensus](https://github.com/ethereum/EIPs/commit/92808c5065daa5690cd46c1e6973bd30e8ae6be2) - 2026-12-15
 * [Pull Request] [Update EIP-8558: Add Barnabé and Potuz as authors](https://github.com/ethereum/EIPs/pull/12942) - 2026-12-16
+* [Review] [Review on: Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/pull/13051#pullrequestreview-6530401503) - 2026-12-28
 ## Q3 2026
 
 

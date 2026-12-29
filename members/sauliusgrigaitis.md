@@ -48,6 +48,8 @@ Team: Grandine
 * [Pull Request] [Feature/mainnet gloas fork epoch](https://github.com/grandinetech/grandine/pull/1193) - 2026-12-27
 * [Pull Request] [Disable attester slashings from ATTESTER_SLASHINGS_DISABLED_EPOCH (EI…](https://github.com/grandinetech/grandine/pull/1192) - 2026-12-27
 * [Commit] [Pick bid not so early in the block building process](https://github.com/grandinetech/grandine/commit/7691c70776262e49bed83598797ba778364979a7) - 2026-12-27
+* [Commit] [Schedule Gloas on mainnet at epoch 505600](https://github.com/grandinetech/grandine/commit/22ffb10bd55688f8ccf75dbc4f19779a5bc39504) - 2026-12-28
+* [Commit] [Disable attester slashings from ATTESTER_SLASHINGS_DISABLED_EPOCH (EIP-8560)](https://github.com/grandinetech/grandine/commit/2483203e034b260bd72fc767479816d86a987083) - 2026-12-28
 ## Q3 2026
 
 

@@ -279,12 +279,21 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Deprecate more unused functions and a preset (#6093)](https://github.com/ethereum/consensus-specs/commit/19ed5cd89fa678637d2851efb77340b8804ef593) - 2026-12-25
 * [Commit] [Fix key order in `XMSSPubkey` docstring (#6092)](https://github.com/ethereum/consensus-specs/commit/3a25c7cafbea4f9a574a1b4b5e97e5f6289ecd33) - 2026-12-25
 * [Review] [Review on: Disable deposits and allow late registrations](https://github.com/ethereum/consensus-specs/pull/6104#pullrequestreview-6517671338) - 2026-12-26
+* [Review] [Review on: Derive legacy XMSS keys without hashing](https://github.com/ethereum/consensus-specs/pull/6111#pullrequestreview-6533542602) - 2026-12-28
+* [Review] [Review on: Allow creation of 0x00 validators from pre-Heze deposits](https://github.com/ethereum/consensus-specs/pull/6107#pullrequestreview-6531914139) - 2026-12-28
+* [Review] [Review on: Use the attested block's committees in attestation gossip](https://github.com/ethereum/consensus-specs/pull/6108#pullrequestreview-6534438493) - 2026-12-28
+* [Review] [Review on: Add fork choice test for an empty justified epoch start](https://github.com/ethereum/consensus-specs/pull/6112#pullrequestreview-6534341832) - 2026-12-28
+* [Review] [Review on: Store the core sorted by validator index](https://github.com/ethereum/consensus-specs/pull/6116#pullrequestreview-6533515832) - 2026-12-28
+* [Review] [Review on: Use a zero VRF root for legacy validators](https://github.com/ethereum/consensus-specs/pull/6109#pullrequestreview-6533415668) - 2026-12-28
+* [Review] [Review on: Add tests for duties in the Izar upgrade epoch](https://github.com/ethereum/consensus-specs/pull/6113#pullrequestreview-6530988477) - 2026-12-28
+* [Review] [Review on: Remove the attestation packing order from validator guide](https://github.com/ethereum/consensus-specs/pull/6115#pullrequestreview-6530770071) - 2026-12-28
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
 * [Issue] [All Core Devs - Testing (ACDT) #102 October 26, 2026](https://github.com/ethereum/pm/issues/2281) - 2026-10-21
 * [Issue] [All Core Devs - Testing (ACDT) #106, December 7, 2026](https://github.com/ethereum/pm/issues/2328) - 2026-11-30
 * [Issue] [All Core Devs - Testing (ACDT) #108, December 21, 2026](https://github.com/ethereum/pm/issues/2348) - 2026-12-14
+* [Issue] [All Core Devs - Testing (ACDT) #110, Jan 4, 2027](https://github.com/ethereum/pm/issues/2360) - 2026-12-28
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Issue] [Recurring periods of late block imports](https://github.com/Consensys-Incorporated/teku/issues/11465) - 2026-10-09
 

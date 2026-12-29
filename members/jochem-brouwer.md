@@ -119,6 +119,12 @@ Team: [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-
 * [Review] [Review on: Update EIP-8560: Move to Last Call](https://github.com/ethereum/EIPs/pull/13006#pullrequestreview-6479930682) - 2026-12-23
 * [Review] [Review on: Update EIP-8141: allow a sender to deploy itself in the public mempool](https://github.com/ethereum/EIPs/pull/13028#pullrequestreview-6500601508) - 2026-12-24
 * [Pull Request] [Update EIP-8141: clarify behavior on emptied payer accounts](https://github.com/ethereum/EIPs/pull/13033) - 2026-12-24
+* [Review] [Review on: Add EIP: Disable Post-Quantum Material Registration](https://github.com/ethereum/EIPs/pull/13044#pullrequestreview-6530908297) - 2026-12-28
+* [Review] [Review on: Add EIP: PQ Light Client Verification](https://github.com/ethereum/EIPs/pull/13007#pullrequestreview-6537273910) - 2026-12-28
+* [Review] [Review on: Add EIP: Application Code for Keyed Accounts](https://github.com/ethereum/EIPs/pull/13041#pullrequestreview-6537319967) - 2026-12-28
+* [Review] [Review on: Add EIP: Codeless Post-Quantum EOAs](https://github.com/ethereum/EIPs/pull/13034#pullrequestreview-6537310771) - 2026-12-28
+* [Review] [Review on: Add EIP: Post-Quantum Validator Key Rotation](https://github.com/ethereum/EIPs/pull/13024#pullrequestreview-6537301958) - 2026-12-28
+* [Pull Request] [Update EIP-8141: make transient storage transaction-scoped](https://github.com/ethereum/EIPs/pull/13054) - 2026-12-28
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Add EIP-8253 devnet prestate](https://github.com/ethpandaops/template-devnets/pull/197) - 2026-10-12
 ## Q3 2026

@@ -75,6 +75,7 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Pull Request] [Support Gloas deposit requests beyond Electra limit](https://github.com/grandinetech/grandine/pull/1172) - 2026-12-21
 * [Pull Request] [Decode ssz attestation list by phase](https://github.com/grandinetech/grandine/pull/1169) - 2026-12-21
 * [Commit] [Ignore zero finalized roots in peer status check](https://github.com/grandinetech/grandine/commit/3722e95cf4bb5a89e49b830b3da1718b7f08b8b7) - 2026-12-21
+* [Pull Request] [Ignore payload variants whose descendants are all non-viable](https://github.com/grandinetech/grandine/pull/1194) - 2026-12-28
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [PQ: minimal preset keeps mainnet attestation signature limits, so Prysm proposes blocks that other clients reject](https://github.com/OffchainLabs/prysm/issues/18102) - 2026-12-17
 ## Q3 2026

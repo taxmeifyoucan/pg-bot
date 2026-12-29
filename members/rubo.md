@@ -203,6 +203,10 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: feat(runner)!: default the data directory to the per-user data directory of the OS](https://github.com/NethermindEth/nethermind/pull/17126#pullrequestreview-6497305518) - 2026-12-24
 * [Commit] [feat(runner)!: default the data directory to the per-user data directory of the OS (#17126)](https://github.com/NethermindEth/nethermind/commit/0cc4c35421727467c1c3a72baed90330eea72915) - 2026-12-24
 * [Review] [Review on: Auto-update fast sync settings](https://github.com/NethermindEth/nethermind/pull/17258#pullrequestreview-6518216963) - 2026-12-27
+* [Pull Request] [docs(agents): fix conflicting and stale guidance in AGENTS.md and skills](https://github.com/NethermindEth/nethermind/pull/17281) - 2026-12-28
+* [Pull Request] [feat(runner)!: resolve relative directory options against the working directory](https://github.com/NethermindEth/nethermind/pull/17279) - 2026-12-28
+* [Review] [Review on: feat(runner)!: resolve relative directory options against the working directory](https://github.com/NethermindEth/nethermind/pull/17279#pullrequestreview-6535710075) - 2026-12-28
+* [Commit] [docs(agents): fix conflicting and stale guidance in AGENTS.md and skills (#17281)](https://github.com/NethermindEth/nethermind/commit/c53abeaf17c18e16d3fcb19d8d1a3ebc3d5fa878) - 2026-12-28
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

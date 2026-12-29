@@ -173,6 +173,8 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Configure parallel ERA downloads](https://github.com/grandinetech/grandine/commit/bb4cec473afb2767c574b649ba780921a43bc5aa) - 2026-12-22
 * [Commit] [Report reclaimable database space](https://github.com/grandinetech/grandine/commit/d8ed0953bb7b572ae38c2f74457f427f9b208aca) - 2026-12-22
 * [Commit] [Add database compaction command](https://github.com/grandinetech/grandine/commit/6b4ed1ae686534188600e5251df51cbd2f926d00) - 2026-12-22
+* [Review] [Review on: Disable attester slashings from ATTESTER_SLASHINGS_DISABLED_EPOCH (EI…](https://github.com/grandinetech/grandine/pull/1192#pullrequestreview-6530556244) - 2026-12-28
+* [Commit] [Document ERA sync and archive storage](https://github.com/grandinetech/grandine/commit/50ecafc6317bb657e570e3a60b711662e9a9b948) - 2026-12-28
 ## Q3 2026
 
 

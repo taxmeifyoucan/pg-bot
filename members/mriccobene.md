@@ -70,6 +70,8 @@ Team: Erigon
 * [Review] [Review on: rpc_perf: take the timestamp of receipts without logs from their head](https://github.com/erigontech/rpc-tests/pull/680#pullrequestreview-6347423743) - 2026-12-15
 * [Review] [Review on: integration: add debug_traceBlock tests](https://github.com/erigontech/rpc-tests/pull/681#pullrequestreview-6432449781) - 2026-12-20
 * [Review] [Review on: rpc_perf: report the anonymous, file and shared memory parts of the node RSS](https://github.com/erigontech/rpc-tests/pull/682#pullrequestreview-6475679589) - 2026-12-23
+* [Review] [Review on: integration: expect next as hex in debug_accountRange](https://github.com/erigontech/rpc-tests/pull/684#pullrequestreview-6532630814) - 2026-12-28
+* [Review] [Review on: rpc_perf: check the receipts of the canonical block after a reorg](https://github.com/erigontech/rpc-tests/pull/683#pullrequestreview-6528095674) - 2026-12-28
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Review] [Review on: QA: read the rpc-tests version from rpc_version.env in the RPC perf workflows; run the latest perf test with rpc_perf](https://github.com/erigontech/erigon/pull/24539#pullrequestreview-5426655801) - 2026-10-06
 * [Review] [Review on: QA: read the rpc-tests version from rpc_version.env in the RPC perf workflows; run the latest perf test with rpc_perf](https://github.com/erigontech/erigon/pull/24539#pullrequestreview-5440541702) - 2026-10-07

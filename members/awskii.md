@@ -1502,6 +1502,50 @@ Team: Erigon
 * [Commit] [cl/phase1: clear stale canonical roots at slots backfill skipped (#28383)](https://github.com/erigontech/erigon/commit/a6ecbf6d495b6132c6dbf309a86cce42fca9a786) - 2026-12-27
 * [Commit] [cl/phase1/forkchoice/fork_graph: clear an old failed mark when the block is imported (#28531)](https://github.com/erigontech/erigon/commit/57ce1bd8fc31a5b63b39c76c99aff1fc9a1c36f8) - 2026-12-27
 * [Commit] [cmd/utils/app, db/snapshotsync: remove Caplin overlaps in seg retire (#28345)](https://github.com/erigontech/erigon/commit/e1dd54544ab269e3b5260da2f7f723faf2951b60) - 2026-12-27
+* [Pull Request] [db/seg: skip a raw file scan in CompressNone](https://github.com/erigontech/erigon/pull/28703) - 2026-12-28
+* [Pull Request] [db/seg: save literal gaps when decoding a word](https://github.com/erigontech/erigon/pull/28693) - 2026-12-28
+* [Pull Request] [db/datastruct/btindex: skip unused reads in a .bt lookup](https://github.com/erigontech/erigon/pull/28715) - 2026-12-28
+* [Pull Request] [db/datastruct/btindex: narrow large pivot buckets by suffix](https://github.com/erigontech/erigon/pull/28716) - 2026-12-28
+* [Pull Request] [db/recsplit/eliasfano32, db/datastruct/btindex: reuse the upper word](https://github.com/erigontech/erigon/pull/28717) - 2026-12-28
+* [Pull Request] [cl/phase1/forkchoice, cl/sentinel: hold a gossip envelope for as long as it waits](https://github.com/erigontech/erigon/pull/28739) - 2026-12-29
+* [Pull Request] [[orb-devnet-1] cl/phase1/forkchoice, cl/sentinel: hold a gossip envelope for as long as it waits](https://github.com/erigontech/erigon/pull/28740) - 2026-12-29
+* [Review] [Review on: docs: December 2026 w52 — v3.9.0 update](https://github.com/erigontech/erigon/pull/28301#pullrequestreview-6532705106) - 2026-12-28
+* [Review] [Review on: [r3.9] docs: December 2026 w52 — v3.9.0 update](https://github.com/erigontech/erigon/pull/28300#pullrequestreview-6532700614) - 2026-12-28
+* [Review] [Review on: cl: pack loose data columns after finalization](https://github.com/erigontech/erigon/pull/28593#pullrequestreview-6526497727) - 2026-12-28
+* [Pull Request] [db/snapshotsync, cl/antiquary: merge Caplin state segments into 1m files](https://github.com/erigontech/erigon/pull/28381) - 2026-12-29
+* [Pull Request] [cmd/utils, cl: add the --caplin.prune.* retention flags](https://github.com/erigontech/erigon/pull/28421) - 2026-12-29
+* [Issue] [caplin: peers get an empty answer for a payload envelope that waits for its data columns](https://github.com/erigontech/erigon/issues/28723) - 2026-12-28
+* [Issue] [execution/tracing: prestateTracerLegacy leaves out accounts that a replay needs](https://github.com/erigontech/erigon/issues/28672) - 2026-12-28
+* [Issue] [rpc: logs and receipts below the receipt cache window return an error, not a re-execution](https://github.com/erigontech/erigon/issues/28646) - 2026-12-28
+* [Issue] [execution/engineapi: TestEngineApiReorgSchedules/repeated_unwind failed once with "txns not found in block"](https://github.com/erigontech/erigon/issues/28711) - 2026-12-28
+* [Issue] [torrent_hashes --targetfile does not write a list that got shorter](https://github.com/erigontech/erigon/issues/28685) - 2026-12-28
+* [Issue] [cl/beacon: payload attestation data gives an early false for blob data, and 204 for an imported block that is not the head](https://github.com/erigontech/erigon/issues/28659) - 2026-12-28
+* [Commit] [db/seg: save literal gaps when decoding a word (#28693)](https://github.com/erigontech/erigon/commit/1b362af454a7d5ec859e7f272568104bed006695) - 2026-12-29
+* [Commit] [db/seg: skip a raw file scan in CompressNone (#28703)](https://github.com/erigontech/erigon/commit/3ce000fb2e9469b743f4a6979f464eccbb192b19) - 2026-12-29
+* [Commit] [db/datastruct/btindex: skip unused reads in a .bt lookup (#28715)](https://github.com/erigontech/erigon/commit/fe89fd3c8fce4177949e1e5b2f924996c6710b4e) - 2026-12-29
+* [Commit] [db/snapshotsync, cl/antiquary: merge Caplin state segments into 1m files (#28381)](https://github.com/erigontech/erigon/commit/7631b9eb4e82afc4e67e3de929ffc76f67077952) - 2026-12-29
+* [Commit] [cmd/utils, cl: add the --caplin.prune.* retention flags (#28421)](https://github.com/erigontech/erigon/commit/813e5516a907de68f12edc4fffd9affbff04413f) - 2026-12-29
+* [Commit] [cl/phase1: do not lose a signed envelope to forged copies (#28534)](https://github.com/erigontech/erigon/commit/1e4d22079a1ebbebb79e6b5ff7d4849394c65eb1) - 2026-12-29
+* [Commit] [db/seg: size Huffman subtables by local depth (#28697)](https://github.com/erigontech/erigon/commit/7df34e18032c2a39920da4dd09d94b1d1d3de7c1) - 2026-12-29
+* [Commit] [cl/sentinel, cl/phase1: serve a payload envelope that waits for its data columns (#28724)](https://github.com/erigontech/erigon/commit/c6e71a7b284be4d58a2ca0dc22459e5772774eb3) - 2026-12-29
+* [Commit] [db/seg: skip pattern lengths above the configured limit (#28719)](https://github.com/erigontech/erigon/commit/058f355ae0556f49c010f56098af5182ef211adb) - 2026-12-29
+* [Commit] [cmd/caplin: accept --caplin.nat in the standalone command (#28706)](https://github.com/erigontech/erigon/commit/9c71bd305f0aacbc0c946fce8c67654ccbc4efdb) - 2026-12-29
+* [Commit] [cl/phase1/stages: use a real genesis bid in the anchor envelope test (#28718)](https://github.com/erigontech/erigon/commit/798cf41f92f50fa3f1a0587121a9d73fa48993b5) - 2026-12-29
+* [Commit] [db/seg: use the repeat bitmap for shorter position lists (#28722)](https://github.com/erigontech/erigon/commit/07d643ea58575782c2f041c3edbb650bd1ae3369) - 2026-12-29
+* [Commit] [execution/protocol: return a state read error from a nested call (#28533)](https://github.com/erigontech/erigon/commit/9a2a6eb6726ba94fb15ee2f4b21da61042c016ae) - 2026-12-29
+* [Commit] [cl/clparams: require two whole epochs in SLOTS_PER_HISTORICAL_ROOT and share the slot time limits (#28660)](https://github.com/erigontech/erigon/commit/eeb733762cc8687634fcd7276c9558719b843afc) - 2026-12-28
+* [Commit] [db/seg/patricia: store lone trie edges inline (#28702)](https://github.com/erigontech/erigon/commit/7ac13d1e76265bd5a805e4dfdd82769254213009) - 2026-12-28
+* [Commit] [cl/phase1/network: do not ban a backfill peer that answers ResourceUnavailable (#28657)](https://github.com/erigontech/erigon/commit/adf7b5c787f94c9f291d29db85f8a8f281e0fae1) - 2026-12-28
+* [Commit] [cl/beacon/handler: send the event stream headers at once (#28695)](https://github.com/erigontech/erigon/commit/0a5a6ebad5ec6874a4642faa05104013b6a1ed70) - 2026-12-28
+* [Commit] [cl/phase1/stages: do not fetch the genesis envelope or reject known blocks (#28691)](https://github.com/erigontech/erigon/commit/72e57d11e1ca107b795249aedb26b7d4657a54a3) - 2026-12-28
+* [Commit] [db/seg: count dense pattern positions with a bitmap (#28694)](https://github.com/erigontech/erigon/commit/7ba888df1f005992bf02acb004deadd998e4ea8f) - 2026-12-28
+* [Commit] [cl/beacon/handler: run the timed parent payload wait tests in synctest (#28635)](https://github.com/erigontech/erigon/commit/2775f3613087d061369f99942b8c984f8e58d415) - 2026-12-28
+* [Commit] [cl/sentinel: send held blocks that the canonical index does not have yet (#28667)](https://github.com/erigontech/erigon/commit/ac0664ddc6708432cfee3a3f4d51b2cb5239c93d) - 2026-12-28
+* [Commit] [cl/phase1/forkchoice: keep the optimistic flag of side-fork blocks right (#28677)](https://github.com/erigontech/erigon/commit/20266a219be7313438068e5eebf95cf9eecaef44) - 2026-12-28
+* [Commit] [cl/phase1/forkchoice: drop pruned blocks from the optimistic store (#28678)](https://github.com/erigontech/erigon/commit/36fdc9fed2723eddb20a99e6a3ad442087d12ddf) - 2026-12-28
+* [Commit] [cl/clparams: do not use mainnet bootnodes with a custom config (#28690)](https://github.com/erigontech/erigon/commit/3120db606be95057eae3c746c5bcad2a93cc6099) - 2026-12-28
+* [Commit] [cl: test the blob data flag, the HTTP preference and the ban for an envelope digest (#28661)](https://github.com/erigontech/erigon/commit/0f8fc1f7f40a6b4e7f4c0a157345b0ad3e629a1f) - 2026-12-28
+* [Commit] [cl/sentinel: run at most two DB requests of one peer at a time for each protocol (#28629)](https://github.com/erigontech/erigon/commit/d7c2d0c1b1c3a517e09d9659e19ae03c555ff8b5) - 2026-12-28
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 

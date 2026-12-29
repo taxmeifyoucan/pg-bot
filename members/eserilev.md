@@ -143,6 +143,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 * [Review] [Review on: EIP-8483 PQ pubkey state processing ](https://github.com/sigp/lighthouse/pull/10855#pullrequestreview-6525331619) - 2026-12-28
 * [Review] [Review on: Poll for payload bodies in execution engine tests](https://github.com/sigp/lighthouse/pull/10954#pullrequestreview-6524877354) - 2026-12-28
 * [Review] [Review on: Import and export XMSS keys in the EIP-8559 interchange format](https://github.com/sigp/lighthouse/pull/10965#pullrequestreview-6524780097) - 2026-12-28
+* [Review] [Review on: EIP-8015: Remove `deposit` and `eth1data` fields](https://github.com/sigp/lighthouse/pull/10336#pullrequestreview-6540151091) - 2026-12-29
+* [Pull Request] [Exempt pre-Heze BLS deposits from EIP-8365 skip](https://github.com/sigp/lighthouse/pull/10980) - 2026-12-28
+* [Review] [Review on: Cache the unsigned payload bid where the signature is not needed](https://github.com/sigp/lighthouse/pull/10975#pullrequestreview-6538401701) - 2026-12-29
+* [Review] [Review on: Import and export XMSS keys in the EIP-8559 interchange format](https://github.com/sigp/lighthouse/pull/10965#pullrequestreview-6534268201) - 2026-12-28
+* [Issue] [Unpin the cargo-udeps nightly once asn1-rs builds again](https://github.com/sigp/lighthouse/issues/10984) - 2026-12-29
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5486802221) - 2026-10-12
 * [Review] [Review on: Apply block messages before queued children in comptests](https://github.com/ethereum/consensus-specs/pull/5873#pullrequestreview-6114177978) - 2026-11-30

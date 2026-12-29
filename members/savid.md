@@ -310,6 +310,15 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(bridges): say which safeguard of a rollup changed (#664)](https://github.com/ethpandaops/lab/commit/cdb08786b134d866702f9dad3ea7a012f8bc0a4c) - 2026-12-27
 * [Commit] [fix(pqai): go by what stakers merged only as far as it is recorded (#663)](https://github.com/ethpandaops/lab/commit/18c75184d26eb955788db52a98cdcff5f4531b85) - 2026-12-27
 * [Commit] [feat(pqai): read what stakers did from tables, not a file (#662)](https://github.com/ethpandaops/lab/commit/3c43688347b5a0787ba74749a300897eb37e8401) - 2026-12-27
+* [Pull Request] [fix(network): draw a single day of a stack as bars](https://github.com/ethpandaops/lab/pull/672) - 2026-12-29
+* [Pull Request] [fix(lab): say why Builders and Network cards are empty](https://github.com/ethpandaops/lab/pull/671) - 2026-12-29
+* [Pull Request] [feat(lab): read hourly tables for a network's first week](https://github.com/ethpandaops/lab/pull/670) - 2026-12-28
+* [Pull Request] [fix(execution): never hold a page back for the reference node check](https://github.com/ethpandaops/lab/pull/669) - 2026-12-28
+* [Pull Request] [feat(execution): show all nodes on networks without reference nodes](https://github.com/ethpandaops/lab/pull/668) - 2026-12-28
+* [Commit] [fix(lab): say why Builders and Network cards are empty (#671)](https://github.com/ethpandaops/lab/commit/16ff1a1ba95080d445bfdd30b05b3702e9e80a48) - 2026-12-29
+* [Commit] [feat(lab): read hourly tables for a network's first week (#670)](https://github.com/ethpandaops/lab/commit/5e5ffef9298ef77c215e6a1b3f69a55b71e7f7e7) - 2026-12-29
+* [Commit] [fix(execution): never hold a page back for the reference node check (#669)](https://github.com/ethpandaops/lab/commit/626d6dfffcbc9a9c1c9dd5cb74a16cc29bee4287) - 2026-12-28
+* [Commit] [feat(execution): show all nodes on networks without reference nodes (#668)](https://github.com/ethpandaops/lab/commit/a9f6dabd22b691cce965827fc76652a48f4a2e8d) - 2026-12-28
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

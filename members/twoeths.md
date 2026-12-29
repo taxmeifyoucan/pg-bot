@@ -300,6 +300,13 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: back off before restarting a failed range sync chain](https://github.com/ChainSafe/lodestar/pull/11452#pullrequestreview-6505247511) - 2026-12-25
 * [Commit] [fix: subscribe held short-lived attnets on the next fork boundary (#11464)](https://github.com/ChainSafe/lodestar/commit/290d8be52670fad04e03c343e022af8ad6de0a7d) - 2026-12-26
 * [Review] [Review on: feat: add peer management for native networking](https://github.com/ChainSafe/lodestar/pull/10674#pullrequestreview-6524275415) - 2026-12-27
+* [Pull Request] [refactor(discv5): receive datagrams inside Transport.advance](https://github.com/ChainSafe/lodestar/pull/11517) - 2026-12-29
+* [Pull Request] [refactor: receive datagrams inside discv5 Transport.advance](https://github.com/ChainSafe/lodestar/pull/11515) - 2026-12-29
+* [Review] [Review on: refactor: receive datagrams inside discv5 Transport.advance](https://github.com/ChainSafe/lodestar/pull/11515#pullrequestreview-6540037081) - 2026-12-29
+* [Pull Request] [refactor(discv5): move bootnode seeding into Engine](https://github.com/ChainSafe/lodestar/pull/11516) - 2026-12-29
+* [Pull Request] [refactor(discv5): move bootnode seeding into Engine](https://github.com/ChainSafe/lodestar/pull/11511) - 2026-12-29
+* [Pull Request] [refactor(discv5): make Transport borrow its Engine](https://github.com/ChainSafe/lodestar/pull/11497) - 2026-12-28
+* [Pull Request] [refactor(network): make QUIC Transport borrow its Engine](https://github.com/ChainSafe/lodestar/pull/11498) - 2026-12-28
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

@@ -367,6 +367,22 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: feat: add ATTESTER_SLASHINGS_DISABLED_EPOCH for EIP-8560](https://github.com/ChainSafe/lodestar/pull/11370#pullrequestreview-6484223000) - 2026-12-23
 * [Review] [Review on: fix: do not download invalid blocks by root again](https://github.com/ChainSafe/lodestar/pull/11421#pullrequestreview-6497172813) - 2026-12-24
 * [Review] [Review on: fix: apply mainnet network params if `--network` is not set](https://github.com/ChainSafe/lodestar/pull/11478#pullrequestreview-6509595318) - 2026-12-25
+* [Pull Request] [fix(fork-choice): apply invalid verdicts to branches imported before the justified block](https://github.com/ChainSafe/lodestar/pull/11510) - 2026-12-29
+* [Pull Request] [fix(fork-choice): handle unknown head parent in proposer reorg checks](https://github.com/ChainSafe/lodestar/pull/11509) - 2026-12-29
+* [Review] [Review on: docs(network): explain stream protocol lifecycle and routing](https://github.com/ChainSafe/lodestar/pull/11404#pullrequestreview-6533999740) - 2026-12-28
+* [Review] [Review on: fix: tolerate clock disparity when checking peer fork digest](https://github.com/ChainSafe/lodestar/pull/11462#pullrequestreview-6533804809) - 2026-12-28
+* [Review] [Review on: fix: import votes and attester slashings of all blocks into fork choice](https://github.com/ChainSafe/lodestar/pull/11453#pullrequestreview-6533772021) - 2026-12-28
+* [Review] [Review on: fix: retry fetching validator duties in the next slot](https://github.com/ChainSafe/lodestar/pull/11467#pullrequestreview-6533649701) - 2026-12-28
+* [Review] [Review on: fix: do not regenerate the parent state to check the bid of a gossip block](https://github.com/ChainSafe/lodestar/pull/11472#pullrequestreview-6533622511) - 2026-12-28
+* [Review] [Review on: fix: return 404 from blocks/{slot}/root for an empty slot](https://github.com/ChainSafe/lodestar/pull/11490#pullrequestreview-6533298214) - 2026-12-28
+* [Review] [Review on: fix: only cache pubkeys of activated validators](https://github.com/ChainSafe/lodestar/pull/11480#pullrequestreview-6533602099) - 2026-12-28
+* [Review] [Review on: fix: match keymanager API pubkeys case-insensitively](https://github.com/ChainSafe/lodestar/pull/11491#pullrequestreview-6533269719) - 2026-12-28
+* [Review] [Review on: fix: reject malformed beacon_attestation messages in batch validation](https://github.com/ChainSafe/lodestar/pull/11492#pullrequestreview-6533244932) - 2026-12-28
+* [Review] [Review on: fix: check pooled bls to execution changes against the block's state](https://github.com/ChainSafe/lodestar/pull/11493#pullrequestreview-6533217595) - 2026-12-28
+* [Review] [Review on: fix: only store validator index once it has an activation epoch](https://github.com/ChainSafe/lodestar/pull/11495#pullrequestreview-6533197388) - 2026-12-28
+* [Review] [Review on: refactor(network): simplify ReqResp lifecycle and receive buffer sizing](https://github.com/ChainSafe/lodestar/pull/11501#pullrequestreview-6533187669) - 2026-12-28
+* [Review] [Review on: feat: add leanXMSS signing and verification in Zig](https://github.com/ChainSafe/lodestar/pull/11241#pullrequestreview-6532583196) - 2026-12-28
+* [Commit] [feat: add discv5 for native networking (#10669)](https://github.com/ChainSafe/lodestar/commit/d27136b555daf00031fb81af28d092ba1050f5d5) - 2026-12-28
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

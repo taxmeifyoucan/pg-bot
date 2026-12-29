@@ -261,11 +261,24 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: Treat unknown response codes as error responses](https://github.com/status-im/nimbus-eth2/pull/9730#pullrequestreview-6524705490) - 2026-12-28
 * [Pull Request] [mv spec summary comparison linting to GitHub Actions](https://github.com/status-im/nimbus-eth2/pull/9745) - 2026-12-27
 * [Commit] [version v26.12.1](https://github.com/status-im/nimbus-eth2/commit/0608140f37b2abf9ac3a3bbc1d5579fc0904e019) - 2026-12-27
+* [Pull Request] [add Izar withdrawal request operations tests](https://github.com/status-im/nimbus-eth2/pull/9774) - 2026-12-28
+* [Pull Request] [add Izar attester slashing operations tests](https://github.com/status-im/nimbus-eth2/pull/9771) - 2026-12-28
+* [Pull Request] [resolve 7 debugHezeComments](https://github.com/status-im/nimbus-eth2/pull/9770) - 2026-12-28
+* [Pull Request] [rm unused statediff](https://github.com/status-im/nimbus-eth2/pull/9769) - 2026-12-28
+* [Pull Request] [add Izar deposit request and proposer slashing operations tests](https://github.com/status-im/nimbus-eth2/pull/9768) - 2026-12-28
+* [Pull Request] [add Izar pending deposit epoch processing tests](https://github.com/status-im/nimbus-eth2/pull/9766) - 2026-12-28
+* [Pull Request] [add Izar operations withdrawals tests](https://github.com/status-im/nimbus-eth2/pull/9762) - 2026-12-28
+* [Pull Request] [fix Glamsterdam fork datetime in changelog; rm broken Sepolia Makefile targets](https://github.com/status-im/nimbus-eth2/pull/9765) - 2026-12-28
+* [Pull Request] [add Izar to getConfig/fork schedules](https://github.com/status-im/nimbus-eth2/pull/9761) - 2026-12-28
+* [Pull Request] [initial Izar epoch tests](https://github.com/status-im/nimbus-eth2/pull/9759) - 2026-12-28
+* [Pull Request] [add Izar attesting set/active stake logic](https://github.com/status-im/nimbus-eth2/pull/9757) - 2026-12-28
+* [Review] [Review on: Treat unknown response codes as error responses](https://github.com/status-im/nimbus-eth2/pull/9730#pullrequestreview-6527381987) - 2026-12-28
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Clear pending builder payments of slashed proposers](https://github.com/ethereum/consensus-specs/pull/5719#pullrequestreview-5457955347) - 2026-10-08
+* [Review] [Review on: Allow creation of 0x00 validators from pre-Heze deposits](https://github.com/ethereum/consensus-specs/pull/6107#pullrequestreview-6531302379) - 2026-12-28
 ## Q3 2026
 
 

@@ -63,6 +63,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 * [Pull Request] [Add the ERC-8519 post-quantum keystore](https://github.com/sigp/lighthouse/pull/10966) - 2026-12-28
 * [Pull Request] [Import and export XMSS keys in the EIP-8559 interchange format](https://github.com/sigp/lighthouse/pull/10965) - 2026-12-28
 * [Issue] [Izar: derive validator XMSS leaves from the slot](https://github.com/sigp/lighthouse/issues/10963) - 2026-12-27
+* [Pull Request] [Cache the unsigned payload bid where the signature is not needed](https://github.com/sigp/lighthouse/pull/10975) - 2026-12-28
+* [Pull Request] [Add a helper for signed blocks with an empty signature](https://github.com/sigp/lighthouse/pull/10978) - 2026-12-28
+* [Review] [Review on: Import and export XMSS keys in the EIP-8559 interchange format](https://github.com/sigp/lighthouse/pull/10965#pullrequestreview-6527432967) - 2026-12-28
+* [Pull Request] [Keep the slashing DB lock for the life of the process](https://github.com/sigp/lighthouse/pull/10972) - 2026-12-28
+* [Review] [Review on: Keep the slashing DB lock for the life of the process](https://github.com/sigp/lighthouse/pull/10972#pullrequestreview-6528319110) - 2026-12-28
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Remove the EIP-8025 payload dependency](https://github.com/ethereum/consensus-specs/pull/5729) - 2026-10-11
 
@@ -79,6 +84,10 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 * [Pull Request] [Add tests for duties in the Izar upgrade epoch](https://github.com/ethereum/consensus-specs/pull/6113) - 2026-12-28
 * [Pull Request] [Derive Izar legacy XMSS keys without hashing](https://github.com/ethereum/consensus-specs/pull/6111) - 2026-12-27
 * [Pull Request] [Use a zero VRF root for legacy validators in Izar](https://github.com/ethereum/consensus-specs/pull/6109) - 2026-12-27
+* [Pull Request] [Store the core sorted by validator index](https://github.com/ethereum/consensus-specs/pull/6116) - 2026-12-28
+* [Commit] [Store the core sorted by validator index (#6116)](https://github.com/ethereum/consensus-specs/commit/688332c5ec384fe1a2584c76e27143cfb62d6e04) - 2026-12-28
+* [Commit] [Use a zero VRF root for legacy validators (#6109)](https://github.com/ethereum/consensus-specs/commit/2a2c59b6def4157c0aab2bb882900fad6a4ecf21) - 2026-12-28
+* [Commit] [Derive legacy XMSS keys without hashing (#6111)](https://github.com/ethereum/consensus-specs/commit/c5e2d6ff888bc346ef610a42f9ae7f2a5f18ea4f) - 2026-12-28
 [eth-act/zkboost](https://github.com/eth-act/zkboost)
 * [Pull Request] [feat: beacon state witness from the top-level state leaves](https://github.com/eth-act/zkboost/pull/89) - 2026-10-14
 ## Q3 2026

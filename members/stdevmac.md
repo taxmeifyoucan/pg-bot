@@ -1152,6 +1152,26 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(discovery): wait for lookups before closing the UDP socket (#17259)](https://github.com/NethermindEth/nethermind/commit/cd9b5b2d14e3250a8f57a412ce4a24411fd798c5) - 2026-12-27
 * [Commit] [fix(network): free the pending inbound slot before RLPx shutdown returns (#17260)](https://github.com/NethermindEth/nethermind/commit/424acba93fa1461484176273762a7e23e5b3a9a9) - 2026-12-27
 * [Commit] [fix(flat): do not overwrite a newer persisted state id with a stale read (#17264)](https://github.com/NethermindEth/nethermind/commit/ae4a447ac301b600858b5304e37fd94cbfa17254) - 2026-12-27
+* [Pull Request] [ci: start CI change guard from pull_request_target again](https://github.com/NethermindEth/nethermind/pull/17287) - 2026-12-29
+* [Review] [Review on: feat(history): add opt-in flat file storage for historical blocks, receipts and BALs](https://github.com/NethermindEth/nethermind/pull/17124#pullrequestreview-6540272088) - 2026-12-29
+* [Review] [Review on: feat(evm): prototype the frame side of leanPCS](https://github.com/NethermindEth/nethermind/pull/17280#pullrequestreview-6540270500) - 2026-12-29
+* [Review] [Review on: perf(flat): decode persisted trie records during warm-up](https://github.com/NethermindEth/nethermind/pull/17286#pullrequestreview-6540270198) - 2026-12-29
+* [Review] [Review on: feat(runner)!: resolve relative directory options against the working directory](https://github.com/NethermindEth/nethermind/pull/17279#pullrequestreview-6534985924) - 2026-12-28
+* [Review] [Review on: fix(logging): use NLog matching for Init.LogRules overrides](https://github.com/NethermindEth/nethermind/pull/17277#pullrequestreview-6532403599) - 2026-12-28
+* [Review] [Review on: fix(sync): keep blocks above the first header window when the feed wakes up on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17276#pullrequestreview-6532410067) - 2026-12-28
+* [Review] [Review on: EIP-8141: read default code keys from the Keystore and answer calls](https://github.com/NethermindEth/nethermind/pull/17025#pullrequestreview-6532411296) - 2026-12-28
+* [Review] [Review on: fix(db): skip range-deleted keys in pooled ceiling seeks](https://github.com/NethermindEth/nethermind/pull/17171#pullrequestreview-6532457727) - 2026-12-28
+* [Review] [Review on: fix(rpc): return 4444 for pruned history in debug_getRawBlock and debug_getRawHeader](https://github.com/NethermindEth/nethermind/pull/17267#pullrequestreview-6532404837) - 2026-12-28
+* [Review] [Review on: Align native creation and JavaScript tracer diagnostics with Geth](https://github.com/NethermindEth/nethermind/pull/14076#pullrequestreview-6532437728) - 2026-12-28
+* [Review] [Review on: verification(fees): base fee, blob base fee and gas limit bounds against EthLib](https://github.com/NethermindEth/nethermind/pull/16851#pullrequestreview-6532423250) - 2026-12-28
+* [Review] [Review on: Align dynamic opcode callbacks and JavaScript refund context](https://github.com/NethermindEth/nethermind/pull/14100#pullrequestreview-6532415127) - 2026-12-28
+* [Review] [Review on: feat(ots): add block details and transaction pages](https://github.com/NethermindEth/nethermind/pull/15666#pullrequestreview-6532413840) - 2026-12-28
+* [Review] [Review on: feat(beaconchain): propose blocks with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16314#pullrequestreview-6532412585) - 2026-12-28
+* [Review] [Review on: fix(discovery): limit discv5 handshake attempts per source](https://github.com/NethermindEth/nethermind/pull/17206#pullrequestreview-6532408688) - 2026-12-28
+* [Review] [Review on: fix(trie): keep a reorg's unpersisted nodes below the last persisted block](https://github.com/NethermindEth/nethermind/pull/17180#pullrequestreview-6532407398) - 2026-12-28
+* [Review] [Review on: fix(rpc): ignore the frame transaction type in a call without frames](https://github.com/NethermindEth/nethermind/pull/17268#pullrequestreview-6532406100) - 2026-12-28
+* [Commit] [fix(erae): do not take the total difficulty from the archive (#17190)](https://github.com/NethermindEth/nethermind/commit/20e721d295b3c2c55d957da0d25f7aaddf17b0b3) - 2026-12-28
+* [Commit] [fix(erae): accept the merge epoch of the public mainnet archive (#17185)](https://github.com/NethermindEth/nethermind/commit/29798ebcbd487d3e6cf6d97df40cec4d3b207381) - 2026-12-28
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

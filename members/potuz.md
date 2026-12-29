@@ -90,6 +90,18 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Commit] [Apply `--reject-attester-slashings` from a per-network epoch (#18127)](https://github.com/OffchainLabs/prysm/commit/536398569e03cf34f2cfd6d171ff0c47690d3e18) - 2026-12-23
 * [Pull Request] [Update spec references to v1.7.2 on hegota-devnet-1](https://github.com/OffchainLabs/prysm/pull/18133) - 2026-12-24
 * [Pull Request] [Key the PQ fork epoch committee cache by the last pre-fork block root](https://github.com/OffchainLabs/prysm/pull/18132) - 2026-12-24
+* [Pull Request] [Fix web3signer envelopes, light client and version labels for Heze](https://github.com/OffchainLabs/prysm/pull/18181) - 2026-12-28
+* [Pull Request] [Add the Heze execution payload envelope types](https://github.com/OffchainLabs/prysm/pull/18177) - 2026-12-28
+* [Pull Request] [Handle execution payload envelopes through their interfaces](https://github.com/OffchainLabs/prysm/pull/18183) - 2026-12-28
+* [Pull Request] [Run the Heze state transition spec tests](https://github.com/OffchainLabs/prysm/pull/18179) - 2026-12-28
+* [Pull Request] [Count Heze as a supported fork version](https://github.com/OffchainLabs/prysm/pull/18182) - 2026-12-28
+* [Pull Request] [Run the Heze fork choice and networking spec tests](https://github.com/OffchainLabs/prysm/pull/18180) - 2026-12-28
+* [Pull Request] [Carry and process the EIP-8483 requests in Heze blocks](https://github.com/OffchainLabs/prysm/pull/18178) - 2026-12-28
+* [Pull Request] [Process EIP-8483 PQ registration requests](https://github.com/OffchainLabs/prysm/pull/18176) - 2026-12-28
+* [Pull Request] [Add the EIP-8483 PQ registries to the Heze beacon state](https://github.com/OffchainLabs/prysm/pull/18175) - 2026-12-28
+* [Pull Request] [Add the EIP-8483 execution request types and config](https://github.com/OffchainLabs/prysm/pull/18174) - 2026-12-28
+* [Pull Request] [Bump consensus spec tests and spec references to v1.7.2](https://github.com/OffchainLabs/prysm/pull/18173) - 2026-12-28
+* [Pull Request] [Validate the committee index of pending attestations](https://github.com/OffchainLabs/prysm/pull/18170) - 2026-12-28
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20

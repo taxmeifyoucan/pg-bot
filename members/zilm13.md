@@ -161,6 +161,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Pull Request] [Fix publishing of execution payload envelopes received before their block](https://github.com/Consensys-Incorporated/teku/pull/12093) - 2026-12-25
 * [Review] [Review on: Fix publishing of execution payload envelopes received before their block](https://github.com/Consensys-Incorporated/teku/pull/12093#pullrequestreview-6509187330) - 2026-12-25
 * [Review] [Review on: Verify backfilled Gloas execution payload envelope signatures](https://github.com/Consensys-Incorporated/teku/pull/12062#pullrequestreview-6508238873) - 2026-12-25
+* [Pull Request] [Accept Gloas and Heze attester slashings in the Beacon API pool endpoints](https://github.com/Consensys-Incorporated/teku/pull/12100) - 2026-12-28
+* [Pull Request] [Name the slot's fork in execution payload bid and other new events](https://github.com/Consensys-Incorporated/teku/pull/12101) - 2026-12-28
+* [Pull Request] [Serialize data column sidecars from the debug API as an SSZ list](https://github.com/Consensys-Incorporated/teku/pull/12099) - 2026-12-28
+* [Pull Request] [Announce RPC protocols in libp2p identify](https://github.com/Consensys-Incorporated/teku/pull/12098) - 2026-12-28
+* [Commit] [Gossip Gloas data columns after the execution payload envelope (#12045)](https://github.com/Consensys-Incorporated/teku/commit/92c457ef9cc8d7b69fe86fa72267c4504f981769) - 2026-12-28
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8560: List the block rules like the other rules](https://github.com/ethereum/EIPs/pull/13008#pullrequestreview-6461502695) - 2026-12-22
 ## Q3 2026

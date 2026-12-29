@@ -518,6 +518,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: Bound the XMSS leaf counter by the key's leaves](https://github.com/ethereum/consensus-specs/pull/5951#pullrequestreview-6227676943) - 2026-12-07
 * [Commit] [Let a validator update the second half of its PQ registration (#5956)](https://github.com/ethereum/consensus-specs/commit/5b3e787519c0e1a6a09219bd3c4d47bd75874547) - 2026-12-07
 * [Pull Request] [Add fork choice test for an empty justified epoch start](https://github.com/ethereum/consensus-specs/pull/6112) - 2026-12-27
+* [Commit] [Add fork choice test for an empty justified epoch start (#6112)](https://github.com/ethereum/consensus-specs/commit/69a245bcdc6147402ba8a53d9124bd3efda44732) - 2026-12-28
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add examples for forkchoiceUpdatedV4/V5 and newPayloadV6](https://github.com/ethereum/execution-apis/pull/1007) - 2026-11-21
 * [Pull Request] [Engine: fix the case of inclusionListTransactions in bogota.md](https://github.com/ethereum/execution-apis/pull/1006) - 2026-11-21
@@ -675,6 +676,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [p2p/enr: reject records whose values are not canonical RLP (#28372)](https://github.com/erigontech/erigon/commit/37d8efb35c2fc87287ad76a1337c17b2ce7f6fdb) - 2026-12-25
 * [Pull Request] [rpc/jsonrpc: compute eth_createAccessList gasUsed with the returned list](https://github.com/erigontech/erigon/pull/28634) - 2026-12-27
 * [Pull Request] [execution/execmodule: keep null for unavailable bodies at the end of a range](https://github.com/erigontech/erigon/pull/28633) - 2026-12-27
+* [Commit] [rpc/jsonrpc: compute eth_createAccessList gasUsed with the returned list (#28634)](https://github.com/erigontech/erigon/commit/9f7fbee1000cb2b0a1ccc6b496ee56022d95ce30) - 2026-12-28
 [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/ethereum/go-ethereum/issues/36196) - 2026-11-21
 
@@ -696,6 +698,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [trie: verify absence proofs against the empty root (#36322)](https://github.com/ethereum/go-ethereum/commit/6b70de98c33ea0091806697e296b74899648dbcf) - 2026-12-10
 * [Issue] [p2p/enr: records with non-canonical RLP values are accepted and relayed unchanged](https://github.com/ethereum/go-ethereum/issues/36510) - 2026-12-24
 * [Issue] [p2p/discover/v5wire: pending handshake map is unbounded and scanned on every packet](https://github.com/ethereum/go-ethereum/issues/36508) - 2026-12-24
+* [Issue] [eth/filters: eth_newFilter and logs subscriptions ignore blockHash](https://github.com/ethereum/go-ethereum/issues/36551) - 2026-12-28
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/NethermindEth/nethermind/issues/16255) - 2026-11-21
 
@@ -727,6 +730,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: fix(discovery): limit discv5 handshake attempts per source](https://github.com/NethermindEth/nethermind/pull/17206#pullrequestreview-6524027144) - 2026-12-27
 * [Pull Request] [fix(rpc): ignore the frame transaction type in a call without frames](https://github.com/NethermindEth/nethermind/pull/17268) - 2026-12-27
 * [Pull Request] [fix(rpc): return 4444 for pruned history in debug_getRawBlock](https://github.com/NethermindEth/nethermind/pull/17267) - 2026-12-27
+* [Review] [Review on: fix(trie): keep a reorg's unpersisted nodes below the last persisted block](https://github.com/NethermindEth/nethermind/pull/17180#pullrequestreview-6530411291) - 2026-12-28
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 
@@ -741,6 +745,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [A crash during the first start leaves header 0 and the head without the genesis state](https://github.com/status-im/nimbus-eth1/issues/5397) - 2026-12-23
 * [Issue] [snap: a storage record survives a re-fetch that empties the account's storage, and snap sync stalls](https://github.com/status-im/nimbus-eth1/issues/5396) - 2026-12-23
 * [Issue] [snap: range check ignores proof leaves, so a peer can drop keys or end a range early](https://github.com/status-im/nimbus-eth1/issues/5395) - 2026-12-23
+* [Issue] [eth_blockNumber and gas price methods follow the last imported payload, not the forkchoice head](https://github.com/status-im/nimbus-eth1/issues/5434) - 2026-12-28
 [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
 * [Issue] [Builder bid signature and parent hash are not verified](https://github.com/ChainSafe/lodestar/issues/10709) - 2026-11-22
 
@@ -1087,6 +1092,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [EIP-8141: Bound frame transaction fees below 2^128](https://github.com/besu-eth/besu/pull/12375) - 2026-12-21
 * [Pull Request] [EIP-8141: Halt APPROVE in a static context outside a VERIFY frame](https://github.com/besu-eth/besu/pull/12374) - 2026-12-21
 * [Pull Request] [Return 4444 from eth_getLogs and eth_getBlockReceipts for pruned blocks](https://github.com/besu-eth/besu/pull/12421) - 2026-12-27
+* [Pull Request] [Keep logs added to a filter while eth_getFilterChanges reads it](https://github.com/besu-eth/besu/pull/12425) - 2026-12-28
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [fix(engine): require targetGasLimit in fcU V4 attributes](https://github.com/paradigmxyz/reth/pull/28839) - 2026-11-28
 * [Commit] [fix(engine): require targetGasLimit in fcU V4 attributes (#28839)](https://github.com/paradigmxyz/reth/commit/c962e252e1ed9cc5c5dd1ffaba75e480e9a96b89) - 2026-11-29
@@ -1102,6 +1108,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [fix(chainspec): give the first London block the initial base fee](https://github.com/paradigmxyz/reth/pull/28997) - 2026-12-04
 * [Commit] [fix(chainspec): give the first London block the initial base fee (#28997)](https://github.com/paradigmxyz/reth/commit/b25b79de93674c99d8dc3a423e3da016ec8ec182) - 2026-12-05
 * [Commit] [fix(eth-wire): ignore higher p2p protocol versions in hello (#28964)](https://github.com/paradigmxyz/reth/commit/8ac2ee56f6e5c2000154d69f7dcd94acff66df81) - 2026-12-06
+* [Pull Request] [fix(engine): reject a requests hash in newPayload as invalid params](https://github.com/paradigmxyz/reth/pull/29478) - 2026-12-28
+* [Pull Request] [fix(rpc): use exact feeHistory rewards for off-grid percentiles](https://github.com/paradigmxyz/reth/pull/29477) - 2026-12-28
+* [Pull Request] [fix(rpc): return pruned history error for pruned transaction receipts](https://github.com/paradigmxyz/reth/pull/29476) - 2026-12-28
 [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo)
 * [Pull Request] [devp2p: reject RLPx messages above 16 MiB uncompressed](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4463) - 2026-12-02
 * [Pull Request] [e2store: reject an entry whose data ends before its length](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4465) - 2026-12-03

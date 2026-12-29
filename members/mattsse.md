@@ -1093,6 +1093,14 @@ Team: Reth
 * [Commit] [perf(net): remember 4096 seen txs per peer (#29443)](https://github.com/paradigmxyz/reth/commit/96d4c3a977e8361dc53c91c8076d634eacd08b5a) - 2026-12-27
 * [Commit] [perf(net): shrink network handle messages (#29441)](https://github.com/paradigmxyz/reth/commit/a24bb38ea552f8607c78235a28ca26ffbbd36705) - 2026-12-27
 * [Commit] [perf(txpool): announce pending txs first (#29438)](https://github.com/paradigmxyz/reth/commit/9bba63d2cd35a8121a7baa8c175d840535d4bf5e) - 2026-12-27
+* [Pull Request] [fix(stages): don't blame blocks for local errors](https://github.com/paradigmxyz/reth/pull/29473) - 2026-12-28
+* [Commit] [perf(net): hash received txs in the session (#29440)](https://github.com/paradigmxyz/reth/commit/f5fefb6ab1474a0211e804fff8cd5dc59ef979a4) - 2026-12-28
+* [Commit] [fix(rpc): serve code by hash from cached BALs (#29435)](https://github.com/paradigmxyz/reth/commit/b5b1b8e3154214765332b12a4f35122b262e1f65) - 2026-12-28
+* [Commit] [fix(rpc): ignore cached BALs in pre-Cancun traces (#29434)](https://github.com/paradigmxyz/reth/commit/75d765eced0d6507733e2db4d3b80626e7a9cf99) - 2026-12-28
+* [Commit] [fix(net): record time spent propagating txs (#29442)](https://github.com/paradigmxyz/reth/commit/ab30020d372d9c9e3d4dbc5f6ab4d3c6424dab23) - 2026-12-28
+* [Commit] [perf(net): poll only pending block responses (#29437)](https://github.com/paradigmxyz/reth/commit/f0302950d7ae53d03dfcc6e6d3d53a8e8dafa32f) - 2026-12-28
+* [Commit] [fix(net): avoid peers after invalid responses (#29433)](https://github.com/paradigmxyz/reth/commit/a931a53a30c52ceb6cacc3164be525b6283dec26) - 2026-12-28
+* [Commit] [fix(net): retry snap requests on other peers (#29406)](https://github.com/paradigmxyz/reth/commit/5cff4dd2700c39c52ab761f851bc27c5255c2425) - 2026-12-28
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

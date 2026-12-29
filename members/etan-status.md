@@ -93,6 +93,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Support checkpoints that follow multiple empty epochs](https://github.com/status-im/nimbus-eth2/pull/9727) - 2026-12-26
 * [Pull Request] [Use slot of checkpoint state for light client data](https://github.com/status-im/nimbus-eth2/pull/9751) - 2026-12-27
 * [Pull Request] [Require 0x prefix for hex in REST JSON](https://github.com/status-im/nimbus-eth2/pull/9750) - 2026-12-27
+* [Pull Request] [Fix ranking of light client updates after a restart](https://github.com/status-im/nimbus-eth2/pull/9767) - 2026-12-28
+* [Pull Request] [Accept finality from whole period in historic updates](https://github.com/status-im/nimbus-eth2/pull/9763) - 2026-12-28
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 

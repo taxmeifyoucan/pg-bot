@@ -2097,6 +2097,34 @@ Team: Erigon
 * [Commit] [execution/state: journal new transient slots once per snapshot (#28486)](https://github.com/erigontech/erigon/commit/db9d0f685807fdaad5b9f432e0c484f427c85d12) - 2026-12-27
 * [Commit] [execution/vm: reuse the jumpdest analysis of an earlier nested frame (#28493)](https://github.com/erigontech/erigon/commit/9abc495d1fd3a167135f36dc7b3b762434520c28) - 2026-12-27
 * [Commit] [execution/vm: faster MODEXP and EXP of odd bases with large exponents (#28521)](https://github.com/erigontech/erigon/commit/0115b13ce5bd6a537ca715c8f0334af833d4af08) - 2026-12-27
+* [Pull Request] [Makefile, cl, execution: run test-bench only on benchmark packages, shrink heavy benchmark setups under -short](https://github.com/erigontech/erigon/pull/28744) - 2026-12-29
+* [Review] [Review on: db/seg: skip a raw file scan in CompressNone](https://github.com/erigontech/erigon/pull/28703#pullrequestreview-6530505268) - 2026-12-28
+* [Review] [Review on: db/seg: save literal gaps when decoding a word](https://github.com/erigontech/erigon/pull/28693#pullrequestreview-6530041838) - 2026-12-28
+* [Review] [Review on: db/datastruct/btindex: skip unused reads in a .bt lookup](https://github.com/erigontech/erigon/pull/28715#pullrequestreview-6538798373) - 2026-12-29
+* [Review] [Review on: db/datastruct/btindex: narrow large pivot buckets by suffix](https://github.com/erigontech/erigon/pull/28716#pullrequestreview-6540028267) - 2026-12-29
+* [Pull Request] [node/gointerfaces/grpcutil: check the server certificate against --tls.cacert](https://github.com/erigontech/erigon/pull/28743) - 2026-12-29
+* [Review] [Review on: node/gointerfaces/grpcutil: check the server certificate against --tls.cacert](https://github.com/erigontech/erigon/pull/28743#pullrequestreview-6540284445) - 2026-12-29
+* [Pull Request] [db/state: speed up the storage prefix walk of self-destruct](https://github.com/erigontech/erigon/pull/28742) - 2026-12-29
+* [Pull Request] [cl/gossip, cl/p2p, cl/utils: compute gossip message id without per-message allocations](https://github.com/erigontech/erigon/pull/28741) - 2026-12-29
+* [Review] [Review on: cl/gossip, cl/p2p, cl/utils: compute gossip message id without per-message allocations](https://github.com/erigontech/erigon/pull/28741#pullrequestreview-6540102919) - 2026-12-29
+* [Review] [Review on: rpc/jsonrpc: run calls on the state at the end of the requested block](https://github.com/erigontech/erigon/pull/28680#pullrequestreview-6539388079) - 2026-12-29
+* [Review] [Review on: db/recsplit/eliasfano32, db/datastruct/btindex: reuse the upper word](https://github.com/erigontech/erigon/pull/28717#pullrequestreview-6540027664) - 2026-12-29
+* [Review] [Review on: cmd/rpcdaemon/graphql, rpc/jsonrpc: fill raw, rawHeader and rawReceipt](https://github.com/erigontech/erigon/pull/28737#pullrequestreview-6539042557) - 2026-12-29
+* [Review] [Review on: cl/phase1/forkchoice, cl/sentinel: hold a gossip envelope for as long as it waits](https://github.com/erigontech/erigon/pull/28739#pullrequestreview-6539984063) - 2026-12-29
+* [Review] [Review on: execution/abi/bind: check the event signature in UnpackLog](https://github.com/erigontech/erigon/pull/28726#pullrequestreview-6539929454) - 2026-12-29
+* [Review] [Review on: cl/phase1/network/services: ignore an attestation with an unknown block before checking its target epoch](https://github.com/erigontech/erigon/pull/28728#pullrequestreview-6539927345) - 2026-12-29
+* [Review] [Review on: cl/phase1/network/gossip: drop local deliveries to unread topic subscriptions](https://github.com/erigontech/erigon/pull/28729#pullrequestreview-6539925652) - 2026-12-29
+* [Review] [Review on: cl/beacon/handler: answer validator inclusion for epochs with a missed first or last slot](https://github.com/erigontech/erigon/pull/28721#pullrequestreview-6539795977) - 2026-12-29
+* [Review] [Review on: cl/beacon/handler: skip pooled slashings whose signatures do not verify on the proposal state](https://github.com/erigontech/erigon/pull/28228#pullrequestreview-6539808882) - 2026-12-29
+* [Review] [Review on: cl/cltypes: require every JSON field in beacon block headers and attestation data](https://github.com/erigontech/erigon/pull/28416#pullrequestreview-6539820574) - 2026-12-29
+* [Review] [Review on: execution/types, txnprovider/txpool: frame transaction hash is the signature hash](https://github.com/erigontech/erigon/pull/28514#pullrequestreview-6531288803) - 2026-12-28
+* [Review] [Review on: cl/beacon: cache global validator inclusion only from historical states](https://github.com/erigontech/erigon/pull/28673#pullrequestreview-6539799780) - 2026-12-29
+* [Review] [Review on: db/kv/membatchwithdb: fix DeleteCurrent after ClearTable](https://github.com/erigontech/erigon/pull/28705#pullrequestreview-6530614595) - 2026-12-28
+* [Commit] [execution/vm: run nested calls without Go recursion (#28557)](https://github.com/erigontech/erigon/commit/f0913d2bc49f644c6ced2bc0c056a00fccaa10dc) - 2026-12-29
+* [Commit] [tests: cut wall-clock waits and repeated fixture work in slow tests (#28568)](https://github.com/erigontech/erigon/commit/41cef654f195ea16e34e82b7be88853d7c0587de) - 2026-12-28
+* [Commit] [execution/vm: compile the cold-op switch to a jump table (#28616)](https://github.com/erigontech/erigon/commit/d627a44274417f32c083b917d00f2746981f1563) - 2026-12-28
+* [Commit] [execution/tracing: legacy prestate tracer reads the tx accounts before the tx (#28636)](https://github.com/erigontech/erigon/commit/b22c53a22d3e2724692f3c716696ca2fa814173b) - 2026-12-28
+* [Commit] [execution/vm: skip the STATICCALL touch of an absent or code account (#28639)](https://github.com/erigontech/erigon/commit/d579171b9334c55d3a52c10907b2a0ad215190ec) - 2026-12-28
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03
