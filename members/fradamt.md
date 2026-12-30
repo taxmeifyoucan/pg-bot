@@ -24,6 +24,11 @@ Team: Consensus R&D (EF)
 * [Review] [Review on: Disable deposits and allow late registrations](https://github.com/ethereum/consensus-specs/pull/6104#pullrequestreview-6529049852) - 2026-12-28
 * [Commit] [Remove the attestation packing order from validator guide (#6115)](https://github.com/ethereum/consensus-specs/commit/070d8d236394911f3c74d536c9689806b876daa4) - 2026-12-28
 
+* [Pull Request] [Apply Izar's deposit churn only to top-ups](https://github.com/ethereum/consensus-specs/pull/6121) - 2026-12-29
+* [Pull Request] [Refuse pre-Izar blocks with attester slashings in Izar fork choice](https://github.com/ethereum/consensus-specs/pull/6126) - 2026-12-30
+* [Review] [Review on: Add EIP-8394 to Izar](https://github.com/ethereum/consensus-specs/pull/6117#pullrequestreview-6552536616) - 2026-12-29
+* [Review] [Review on: Ignore data columns not newer than the finalized slot](https://github.com/ethereum/consensus-specs/pull/6122#pullrequestreview-6552392921) - 2026-12-29
+* [Pull Request] [Raise Izar's deposit limits](https://github.com/ethereum/consensus-specs/pull/6120) - 2026-12-29
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/pull/13051) - 2026-12-28
 * [Commit] [Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/commit/59cd5a7324ec3d5e34d87223ebe98cd248e4f762) - 2026-12-28

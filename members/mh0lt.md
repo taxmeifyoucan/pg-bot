@@ -73,6 +73,7 @@ Team: Erigon
 
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [fix(test-client-clis): map erigon's 128-bit frame fee overflow rejections](https://github.com/ethereum/execution-specs/pull/4269) - 2026-12-24
+* [Commit] [fix(test-client-clis): map erigon's 128-bit frame fee overflow rejections (#4269)](https://github.com/ethereum/execution-specs/commit/51692985ff023778f6539fb9c9d07faf86adac00) - 2026-12-29
 ## Q3 2026
 
 

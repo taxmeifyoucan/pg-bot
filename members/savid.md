@@ -319,6 +319,9 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(lab): read hourly tables for a network's first week (#670)](https://github.com/ethpandaops/lab/commit/5e5ffef9298ef77c215e6a1b3f69a55b71e7f7e7) - 2026-12-29
 * [Commit] [fix(execution): never hold a page back for the reference node check (#669)](https://github.com/ethpandaops/lab/commit/626d6dfffcbc9a9c1c9dd5cb74a16cc29bee4287) - 2026-12-28
 * [Commit] [feat(execution): show all nodes on networks without reference nodes (#668)](https://github.com/ethpandaops/lab/commit/a9f6dabd22b691cce965827fc76652a48f4a2e8d) - 2026-12-28
+* [Pull Request] [feat(forks): show how much stake has updated for the attester slashing pause](https://github.com/ethpandaops/lab/pull/673) - 2026-12-29
+* [Review] [Review on: feat(forks): show how much stake has updated for the attester slashing pause](https://github.com/ethpandaops/lab/pull/673#pullrequestreview-6555186504) - 2026-12-30
+* [Commit] [fix(network): draw a single day of a stack as bars (#672)](https://github.com/ethpandaops/lab/commit/754a38b13f5cca5057a8c0a3bee09cf9ff89078e) - 2026-12-29
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

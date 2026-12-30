@@ -102,6 +102,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Pull Request] [Add the EIP-8483 execution request types and config](https://github.com/OffchainLabs/prysm/pull/18174) - 2026-12-28
 * [Pull Request] [Bump consensus spec tests and spec references to v1.7.2](https://github.com/OffchainLabs/prysm/pull/18173) - 2026-12-28
 * [Pull Request] [Validate the committee index of pending attestations](https://github.com/OffchainLabs/prysm/pull/18170) - 2026-12-28
+* [Commit] [Apply --reject-attester-slashings to submitted slashings and blocks (#18120)](https://github.com/OffchainLabs/prysm/commit/e2374fedb12704cb23e4e2d348d46596b8162c99) - 2026-12-29
+* [Commit] [Validate the committee index of pending attestations (#18170)](https://github.com/OffchainLabs/prysm/commit/6da0dcd854b68d4c4bb34d29c76ab2d5ba167578) - 2026-12-29
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20
@@ -140,6 +142,8 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Commit] [Check attestation data in `is_valid_single_attestation_for_block` (#6077)](https://github.com/ethereum/consensus-specs/commit/51803c2f41f84883a442a33faa5cd90dbee8bcbf) - 2026-12-23
 * [Commit] [Reject gossip blocks with mismatched signature counts (#6076)](https://github.com/ethereum/consensus-specs/commit/3c2f7efb5de3e00f6c00c40f7c2c56336aa5dfff) - 2026-12-23
 * [Commit] [Avoid quadratic list lookups in the Izar upgrade (#6066)](https://github.com/ethereum/consensus-specs/commit/3da9fb84223ae0a756a2255be96e75e563195bc2) - 2026-12-24
+* [Review] [Review on: Add EIP-8394 to Izar](https://github.com/ethereum/consensus-specs/pull/6117#pullrequestreview-6551868118) - 2026-12-29
+* [Review] [Review on: Raise Izar's deposit limits](https://github.com/ethereum/consensus-specs/pull/6120#pullrequestreview-6547051912) - 2026-12-29
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12

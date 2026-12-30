@@ -377,6 +377,11 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [fix(frametx): decode the frame transactions of orb-devnet-1's execution clients](https://github.com/ethpandaops/xatu/pull/1214) - 2026-12-28
 * [Pull Request] [fix(frametx): decode hegota-devnet-1's frame transactions](https://github.com/ethpandaops/xatu/pull/1213) - 2026-12-28
 * [Pull Request] [fix(discovery): dial QUIC, so nodes without a TCP listener are recorded](https://github.com/ethpandaops/xatu/pull/1212) - 2026-12-28
+* [Pull Request] [fix(discovery): dial QUIC, and skip execution nodes on another fork](https://github.com/ethpandaops/xatu/pull/1216) - 2026-12-29
+* [Pull Request] [fix(discovery): don't store or dial execution nodes on another fork](https://github.com/ethpandaops/xatu/pull/1215) - 2026-12-29
+* [Commit] [fix(discovery): dial QUIC, and skip execution nodes on another fork (#1216)](https://github.com/ethpandaops/xatu/commit/c7a7179deaabb1a1711493012c82eca72832656e) - 2026-12-30
+* [Commit] [discovery: advertise the discv5 UDP port in the local ENR (#1184)](https://github.com/ethpandaops/xatu/commit/6c5f418f856ce4ef3d4cf091bb82d392dbe41363) - 2026-12-29
+* [Commit] [fix: record Lighthouse, Teku and Lodestar nodes in discovery, and accept node records the server never stored (#1209)](https://github.com/ethpandaops/xatu/commit/2da305e63e01283c582a0a9929e243bf3cf6db43) - 2026-12-29
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08

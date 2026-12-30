@@ -263,6 +263,13 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Review] [Review on: test(discv5): pause revalidation in the loopback lookup test](https://github.com/ChainSafe/lodestar/pull/11473#pullrequestreview-6508321620) - 2026-12-25
 * [Review] [Review on: feat: add leanXMSS signing and verification in Zig](https://github.com/ChainSafe/lodestar/pull/11241#pullrequestreview-6505763608) - 2026-12-25
 * [Review] [Review on: feat: add leanXMSS signing and verification in Zig](https://github.com/ChainSafe/lodestar/pull/11241#pullrequestreview-6512540306) - 2026-12-26
+* [Pull Request] [fix(fork_choice): accept a vote for a pruned block imported after the finalized block](https://github.com/ChainSafe/lodestar/pull/11524) - 2026-12-29
+* [Review] [Review on: fix(network): label rate-limited responses in native ReqResp metrics](https://github.com/ChainSafe/lodestar/pull/11514#pullrequestreview-6541295963) - 2026-12-29
+* [Pull Request] [test(fork_choice): check Gloas fork choice rules with Owi](https://github.com/ChainSafe/lodestar/pull/11525) - 2026-12-29
+* [Review] [Review on: fix: handle izar validator keys that differ between branches](https://github.com/ChainSafe/lodestar/pull/11494#pullrequestreview-6544366302) - 2026-12-29
+* [Pull Request] [fix(fork_choice): widen an earlier INVALID verdict to an older latest valid hash](https://github.com/ChainSafe/lodestar/pull/11521) - 2026-12-29
+* [Review] [Review on: fix(fork_choice): widen an earlier INVALID verdict to an older latest valid hash](https://github.com/ChainSafe/lodestar/pull/11521#pullrequestreview-6543718020) - 2026-12-29
+* [Pull Request] [fix(fork_choice): refuse a syncing envelope on an invalidated parent payload](https://github.com/ChainSafe/lodestar/pull/11522) - 2026-12-29
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

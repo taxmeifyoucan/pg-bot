@@ -125,6 +125,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Commit] [Journalize ledger access list and self destruct (#5417)](https://github.com/status-im/nimbus-eth1/commit/0f1e2a0ff0d317623fea7df1f007323e30278b33) - 2026-12-25
 * [Pull Request] [Move computeTxHash to nim-eth](https://github.com/status-im/nimbus-eth1/pull/5438) - 2026-12-29
 * [Pull Request] [Merge master to hegota-devnet-1](https://github.com/status-im/nimbus-eth1/pull/5432) - 2026-12-28
+* [Pull Request] [Check PooledTransaction and BAL trailing bytes](https://github.com/status-im/nimbus-eth1/pull/5440) - 2026-12-29
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

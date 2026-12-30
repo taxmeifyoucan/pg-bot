@@ -2125,6 +2125,35 @@ Team: Erigon
 * [Commit] [execution/vm: compile the cold-op switch to a jump table (#28616)](https://github.com/erigontech/erigon/commit/d627a44274417f32c083b917d00f2746981f1563) - 2026-12-28
 * [Commit] [execution/tracing: legacy prestate tracer reads the tx accounts before the tx (#28636)](https://github.com/erigontech/erigon/commit/b22c53a22d3e2724692f3c716696ca2fa814173b) - 2026-12-28
 * [Commit] [execution/vm: skip the STATICCALL touch of an absent or code account (#28639)](https://github.com/erigontech/erigon/commit/d579171b9334c55d3a52c10907b2a0ad215190ec) - 2026-12-28
+* [Review] [Review on: rpc/jsonrpc: fail overlay_getLogs when a worker's view has another chain](https://github.com/erigontech/erigon/pull/28790#pullrequestreview-6555413608) - 2026-12-30
+* [Pull Request] [db/datastruct/btindex, db/state: return read error from Cursor.Next](https://github.com/erigontech/erigon/pull/28886) - 2026-12-30
+* [Review] [Review on: db/datastruct/btindex, db/state: return read error from Cursor.Next](https://github.com/erigontech/erigon/pull/28886#pullrequestreview-6555400056) - 2026-12-30
+* [Pull Request] [db/kv/mdbx: chaindata readahead only while the DB fits in half of RAM](https://github.com/erigontech/erigon/pull/28798) - 2026-12-29
+* [Review] [Review on: db/kv/mdbx: chaindata readahead only while the DB fits in half of RAM](https://github.com/erigontech/erigon/pull/28798#pullrequestreview-6553649347) - 2026-12-30
+* [Pull Request] [execution/tracing: legacy prestate keeps collided address, reads beneficiary](https://github.com/erigontech/erigon/pull/28885) - 2026-12-30
+* [Review] [Review on: execution/tracing: legacy prestate keeps collided address, reads beneficiary](https://github.com/erigontech/erigon/pull/28885#pullrequestreview-6555357630) - 2026-12-30
+* [Review] [Review on: db/seg: remove a stale pattern comment and a trie map alias](https://github.com/erigontech/erigon/pull/28761#pullrequestreview-6555401501) - 2026-12-30
+* [Review] [Review on: db/state: return B-tree cursor errors from range and prefix scans](https://github.com/erigontech/erigon/pull/28871#pullrequestreview-6555386965) - 2026-12-30
+* [Review] [Review on: execution/tracing: legacy prestate reads delegates and new contracts](https://github.com/erigontech/erigon/pull/28738#pullrequestreview-6540791710) - 2026-12-29
+* [Review] [Review on: db/downloader: bound webseed metainfo fetch time and size](https://github.com/erigontech/erigon/pull/28893#pullrequestreview-6555369031) - 2026-12-30
+* [Review] [Review on: cl/p2p: compute the gossip message id without per-message allocations](https://github.com/erigontech/erigon/pull/28741#pullrequestreview-6553252244) - 2026-12-30
+* [Review] [Review on: db/kv: lock a remote transaction for cursor calls, refuse a rolled back one](https://github.com/erigontech/erigon/pull/28789#pullrequestreview-6555345601) - 2026-12-30
+* [Review] [Review on: [r3.9] cl/beacon: fix response headers and reject blocks from a different fork](https://github.com/erigontech/erigon/pull/28782#pullrequestreview-6553520867) - 2026-12-30
+* [Pull Request] [execution/vm: skip the precompile cache for a rejected ecrecover input](https://github.com/erigontech/erigon/pull/28791) - 2026-12-29
+* [Review] [Review on: execution/vm: skip the precompile cache for a rejected ecrecover input](https://github.com/erigontech/erigon/pull/28791#pullrequestreview-6555303020) - 2026-12-30
+* [Review] [Review on: [r3.9] execution/execmodule: check finality before catch-up and handle deep payload forks](https://github.com/erigontech/erigon/pull/28773#pullrequestreview-6553508544) - 2026-12-30
+* [Review] [Review on: execution/stagedsync: hash storage slots directly for v3 prefetch](https://github.com/erigontech/erigon/pull/28854#pullrequestreview-6555292129) - 2026-12-30
+* [Review] [Review on: execution/stagedsync: cover fee revival and cross-block storage deletion](https://github.com/erigontech/erigon/pull/28874#pullrequestreview-6555287465) - 2026-12-30
+* [Review] [Review on: db/state, rpcdaemon, eth: reject incompatible commitment files during open](https://github.com/erigontech/erigon/pull/28875#pullrequestreview-6555286078) - 2026-12-30
+* [Review] [Review on: [r3.9] cl/phase1/forkchoice: keep Gloas heads optimistic when all Fulu slots are skipped](https://github.com/erigontech/erigon/pull/28882#pullrequestreview-6555276326) - 2026-12-30
+* [Review] [Review on: [r3.9] cl/phase1/stages: use the test clock for Gloas envelope retries](https://github.com/erigontech/erigon/pull/28888#pullrequestreview-6555275437) - 2026-12-30
+* [Review] [Review on: Makefile, cl, execution: run test-bench only on benchmark packages](https://github.com/erigontech/erigon/pull/28744#pullrequestreview-6541023676) - 2026-12-29
+* [Review] [Review on: [r3.9] execution/stagedsync: scope V3 prefetch queue reuse to each execution stage](https://github.com/erigontech/erigon/pull/28889#pullrequestreview-6555274497) - 2026-12-30
+* [Review] [Review on: execution/state: keep BAL field changes in index order](https://github.com/erigontech/erigon/pull/28855#pullrequestreview-6553887686) - 2026-12-30
+* [Review] [Review on: execution/state: test a base read error before a BAL refund](https://github.com/erigontech/erigon/pull/28868#pullrequestreview-6553882823) - 2026-12-30
+* [Commit] [execution/vm: read-only Run test fails in Go code, not on nil pointer (#28748)](https://github.com/erigontech/erigon/commit/407232b13c6dd00866debbcdb7b6aab5e8902d32) - 2026-12-30
+* [Commit] [execution/cache: newPayload reads fill the state cache again (#28688)](https://github.com/erigontech/erigon/commit/8deeeb5208bcb03bab21acfb903e3c26ca7874a7) - 2026-12-30
+* [Commit] [go.mod: bump otter to main, about 10% faster state-cache hits (#28756)](https://github.com/erigontech/erigon/commit/2011ac37721b7a72b648c7c506edb8c77d0acee2) - 2026-12-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

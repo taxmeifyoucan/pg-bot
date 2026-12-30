@@ -273,6 +273,13 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [initial Izar epoch tests](https://github.com/status-im/nimbus-eth2/pull/9759) - 2026-12-28
 * [Pull Request] [add Izar attesting set/active stake logic](https://github.com/status-im/nimbus-eth2/pull/9757) - 2026-12-28
 * [Review] [Review on: Treat unknown response codes as error responses](https://github.com/status-im/nimbus-eth2/pull/9730#pullrequestreview-6527381987) - 2026-12-28
+* [Pull Request] [add Izar fork choice and column gossip validation tests](https://github.com/status-im/nimbus-eth2/pull/9784) - 2026-12-30
+* [Pull Request] [use v1.7.4 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9783) - 2026-12-29
+* [Pull Request] [add Izar fork and transition tests](https://github.com/status-im/nimbus-eth2/pull/9781) - 2026-12-29
+* [Pull Request] [add remaining Izar operations and block sanity tests](https://github.com/status-im/nimbus-eth2/pull/9779) - 2026-12-29
+* [Pull Request] [align Izar BeaconBlocks with specs](https://github.com/status-im/nimbus-eth2/pull/9778) - 2026-12-29
+* [Pull Request] [add remaining Izar epoch processing and slot sanity tests](https://github.com/status-im/nimbus-eth2/pull/9776) - 2026-12-29
+* [Pull Request] [add 3 more Izar operations and 2 Izar epoch processing test suites](https://github.com/status-im/nimbus-eth2/pull/9775) - 2026-12-29
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

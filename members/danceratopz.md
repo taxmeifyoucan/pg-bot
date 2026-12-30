@@ -162,6 +162,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Pull Request] [feat(spec-specs,tests): remove the transient storage vouch from EIP-8151 ecrecover](https://github.com/ethereum/execution-specs/pull/4223) - 2026-12-21
 * [Review] [Review on: feat(spec-specs,tests): remove the transient storage vouch from EIP-8151 ecrecover](https://github.com/ethereum/execution-specs/pull/4223#pullrequestreview-6439209880) - 2026-12-21
 * [Pull Request] [feat(spec-specs,test-forks,tests): lower EIP-8151's ecrecover base gas to 2800](https://github.com/ethereum/execution-specs/pull/4154) - 2026-12-21
+* [Pull Request] [fix(test-client-clis): match any fork name in nethermind pre-fork tx type errors](https://github.com/ethereum/execution-specs/pull/4276) - 2026-12-29
+* [Commit] [fix(test-client-clis): match any fork name in nethermind pre-fork tx type errors (#4276)](https://github.com/ethereum/execution-specs/commit/8835334702aa3037fc5309e0cac2f0855c8a22f0) - 2026-12-29
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/pull/12466) - 2026-10-09
 * [Commit] [Update EIP-7906: say that a failed assertion reverts the execution body](https://github.com/ethereum/EIPs/commit/fedcaf7ffbbcaa3e98326d3f9a3b2264e39e85f3) - 2026-10-09

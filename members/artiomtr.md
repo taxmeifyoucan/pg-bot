@@ -175,6 +175,9 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Commit] [Add database compaction command](https://github.com/grandinetech/grandine/commit/6b4ed1ae686534188600e5251df51cbd2f926d00) - 2026-12-22
 * [Review] [Review on: Disable attester slashings from ATTESTER_SLASHINGS_DISABLED_EPOCH (EI…](https://github.com/grandinetech/grandine/pull/1192#pullrequestreview-6530556244) - 2026-12-28
 * [Commit] [Document ERA sync and archive storage](https://github.com/grandinetech/grandine/commit/50ecafc6317bb657e570e3a60b711662e9a9b948) - 2026-12-28
+* [Review] [Review on: Support Gloas deposit requests beyond Electra limit](https://github.com/grandinetech/grandine/pull/1172#pullrequestreview-6546410038) - 2026-12-29
+* [Pull Request] [Avoid next-slot state prep for old blocks](https://github.com/grandinetech/grandine/pull/1198) - 2026-12-29
+* [Review] [Review on: Derive withdrawal validator statuses from balance](https://github.com/grandinetech/grandine/pull/1197#pullrequestreview-6545098674) - 2026-12-29
 ## Q3 2026
 
 

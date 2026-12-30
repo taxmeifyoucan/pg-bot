@@ -307,6 +307,15 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [refactor(discv5): move bootnode seeding into Engine](https://github.com/ChainSafe/lodestar/pull/11511) - 2026-12-29
 * [Pull Request] [refactor(discv5): make Transport borrow its Engine](https://github.com/ChainSafe/lodestar/pull/11497) - 2026-12-28
 * [Pull Request] [refactor(network): make QUIC Transport borrow its Engine](https://github.com/ChainSafe/lodestar/pull/11498) - 2026-12-28
+* [Pull Request] [refactor(discv5): make Discovery own its Engine](https://github.com/ChainSafe/lodestar/pull/11540) - 2026-12-30
+* [Review] [Review on: fix(cli): reject checkpoint states that are not at an epoch boundary](https://github.com/ChainSafe/lodestar/pull/11513#pullrequestreview-6541306716) - 2026-12-29
+* [Pull Request] [fix: reject gossip execution payload envelopes with a mismatched topic fork type](https://github.com/ChainSafe/lodestar/pull/11535) - 2026-12-30
+* [Review] [Review on: fix: keep sync committee duties when a new validator is discovered](https://github.com/ChainSafe/lodestar/pull/11469#pullrequestreview-6543839382) - 2026-12-29
+* [Review] [Review on: fix: return 404 for historical states if `--serveHistoricalState` is not set](https://github.com/ChainSafe/lodestar/pull/11466#pullrequestreview-6543878565) - 2026-12-29
+* [Review] [Review on: fix: verify izar gossip messages before upgrading a non-head block](https://github.com/ChainSafe/lodestar/pull/11476#pullrequestreview-6543420360) - 2026-12-29
+* [Review] [Review on: fix: reject malformed beacon_attestation messages in batch validation](https://github.com/ChainSafe/lodestar/pull/11492#pullrequestreview-6542825880) - 2026-12-29
+* [Commit] [refactor(discv5): receive datagrams inside Transport.advance (#11517)](https://github.com/ChainSafe/lodestar/commit/bc91d4555953dea889f5eb10b82bcea5d5dc868f) - 2026-12-29
+* [Commit] [refactor(discv5): move bootnode seeding into Engine (#11516)](https://github.com/ChainSafe/lodestar/commit/141054a9cf9a6cb6a959c51c6c77849032e648f6) - 2026-12-29
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

@@ -638,6 +638,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: feat(tests): EIP-8037 - take the CALL child share after the new-account charge](https://github.com/ethereum/execution-specs/pull/4266#pullrequestreview-6486537884) - 2026-12-23
 * [Issue] [Trie, proof and snap-range test cases that no shared test covers](https://github.com/ethereum/execution-specs/issues/4263) - 2026-12-23
 * [Commit] [feat(tests): EIP-8037 - test a restoration refill spent in the same basic block (#4238)](https://github.com/ethereum/execution-specs/commit/a7c0f8f66608c9c4d0f0a77a03abfdb3754adb58) - 2026-12-23
+* [Pull Request] [feat(tests): EIP-1014 - read code around the re-creation of a revived contract](https://github.com/ethereum/execution-specs/pull/4278) - 2026-12-29
+* [Review] [Review on: feat(tests): EIP-1014 - read code around the re-creation of a revived contract](https://github.com/ethereum/execution-specs/pull/4278#pullrequestreview-6547054657) - 2026-12-29
+* [Commit] [feat(tests): EIP-8037 - take the CALL child share after the new-account charge (#4266)](https://github.com/ethereum/execution-specs/commit/1715b62ac669ab8b2d9a68cf078f72e2f71dd4a0) - 2026-12-29
 [erigontech/erigon](https://github.com/erigontech/erigon)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/erigontech/erigon/issues/26668) - 2026-11-21
 
@@ -830,6 +833,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Commit] [Version Gloas gossip events by the fork of their slot](https://github.com/grandinetech/grandine/commit/5c8b37c86dbd37c73127fe9927b027e46c59dc05) - 2026-12-15
 * [Commit] [Do not export slashing protection of keys that failed to delete](https://github.com/grandinetech/grandine/commit/a25481309b5325f78a731f260e84641683a354cf) - 2026-12-15
 * [Commit] [Credit the sync aggregate proposer reward per participating seat](https://github.com/grandinetech/grandine/commit/f8c14a0501b637983d5bf037a7ca956bfacf77ae) - 2026-12-15
+* [Pull Request] [Derive withdrawal validator statuses from balance](https://github.com/grandinetech/grandine/pull/1197) - 2026-12-29
+* [Pull Request] [Make pool attestations query filters optional](https://github.com/grandinetech/grandine/pull/1196) - 2026-12-29
+* [Commit] [Derive withdrawal validator statuses from balance](https://github.com/grandinetech/grandine/commit/b3b821a407fc59f6147bb97ea4195ad9ba12791d) - 2026-12-29
 [sigp/discv5](https://github.com/sigp/discv5)
 * [Issue] [Distance-0 FINDNODE replies are not checked against the peer's node ID](https://github.com/sigp/discv5/issues/317) - 2026-11-22
 
@@ -937,6 +943,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Issue] [PQ: light client Req/Resp methods are still registered](https://github.com/Consensys-Incorporated/teku/issues/11905) - 2026-12-06
 * [Commit] [Clear cached effective balances when a validator is slashed (#11878)](https://github.com/Consensys-Incorporated/teku/commit/ffdc9e2f5d154f5353232ff27df0f9b0adacbb8f) - 2026-12-07
 * [Commit] [Validate attestations against the attested chain's shuffling (#11856)](https://github.com/Consensys-Incorporated/teku/commit/cae7355795fd18d9c72953af1686eb94b812f698) - 2026-12-07
+* [Issue] [Attestation rewards API uses the Altair inactivity penalty quotient on Bellatrix and later](https://github.com/Consensys-Incorporated/teku/issues/12104) - 2026-12-29
 [sigp/lighthouse](https://github.com/sigp/lighthouse)
 * [Issue] [Checkpoint sync stores empty data column sidecars for a Fulu anchor given an empty blob list](https://github.com/sigp/lighthouse/issues/10660) - 2026-11-25
 * [Issue] [Gloas fork: route pending deposits by withdrawal credentials when onboarding builders](https://github.com/sigp/lighthouse/issues/10663) - 2026-11-25
@@ -1044,6 +1051,8 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Review] [Review on: Add EIP-8483 post-quantum registration requests to Heze](https://github.com/OffchainLabs/prysm/pull/18028#pullrequestreview-6329483536) - 2026-12-14
 * [Commit] [Register next-period sync subnets relative to the current epoch (#17995)](https://github.com/OffchainLabs/prysm/commit/7fc7f060ed190262cccc6b05a897f1fbd6f5cc08) - 2026-12-14
 * [Commit] [Read the FFG equivocation score from the pulled-up head state (#18019)](https://github.com/OffchainLabs/prysm/commit/32ffa4d79c8cb8c7465a61ba9a815cf867aa9e2b) - 2026-12-17
+* [Pull Request] [Return the root of the served state from the state root endpoint](https://github.com/OffchainLabs/prysm/pull/18195) - 2026-12-29
+* [Issue] [State root endpoint does not return the root of the state served for empty slots and checkpoints](https://github.com/OffchainLabs/prysm/issues/18194) - 2026-12-29
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Pull Request] [Run system calls with the block's coinbase](https://github.com/besu-eth/besu/pull/12078) - 2026-11-28
 * [Pull Request] [fix: include the blob gas cost in the 2^256 upfront cost check](https://github.com/besu-eth/besu/pull/12077) - 2026-11-28
@@ -1111,6 +1120,9 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [fix(engine): reject a requests hash in newPayload as invalid params](https://github.com/paradigmxyz/reth/pull/29478) - 2026-12-28
 * [Pull Request] [fix(rpc): use exact feeHistory rewards for off-grid percentiles](https://github.com/paradigmxyz/reth/pull/29477) - 2026-12-28
 * [Pull Request] [fix(rpc): return pruned history error for pruned transaction receipts](https://github.com/paradigmxyz/reth/pull/29476) - 2026-12-28
+* [Pull Request] [fix(rpc): return pruned history error from debug raw getters](https://github.com/paradigmxyz/reth/pull/29483) - 2026-12-29
+* [Review] [Review on: fix(rpc): return pruned history error for pruned transaction receipts](https://github.com/paradigmxyz/reth/pull/29476#pullrequestreview-6543086159) - 2026-12-29
+* [Commit] [fix(rpc): return pruned history error for pruned transaction receipts (#29476)](https://github.com/paradigmxyz/reth/commit/5a3e220ecad8e487b9963d567356c6c884e64331) - 2026-12-29
 [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo)
 * [Pull Request] [devp2p: reject RLPx messages above 16 MiB uncompressed](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4463) - 2026-12-02
 * [Pull Request] [e2store: reject an entry whose data ends before its length](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4465) - 2026-12-03

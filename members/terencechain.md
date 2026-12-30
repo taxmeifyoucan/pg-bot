@@ -89,6 +89,13 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Review] [Review on: Apply --reject-attester-slashings to submitted slashings and blocks](https://github.com/OffchainLabs/prysm/pull/18120#pullrequestreview-6537396102) - 2026-12-28
 * [Review] [Review on: Validate the committee index of pending attestations](https://github.com/OffchainLabs/prysm/pull/18170#pullrequestreview-6530474242) - 2026-12-28
 * [Commit] [Return 400 for attester slashing submissions from the disabled epoch (#18167)](https://github.com/OffchainLabs/prysm/commit/24cc458b58fcd0a5c054d9f7f0313974d06ec1f4) - 2026-12-28
+* [Pull Request] [Ignore execution payload envelopes from the finalized slot on gossip](https://github.com/OffchainLabs/prysm/pull/18209) - 2026-12-29
+* [Pull Request] [Ignore Gloas data column sidecars not newer than the finalized slot](https://github.com/OffchainLabs/prysm/pull/18208) - 2026-12-29
+* [Review] [Review on: Add the EIP-8483 execution request types and config](https://github.com/OffchainLabs/prysm/pull/18174#pullrequestreview-6549733699) - 2026-12-29
+* [Review] [Review on: Bump consensus spec tests and spec references to v1.7.2](https://github.com/OffchainLabs/prysm/pull/18173#pullrequestreview-6549595639) - 2026-12-29
+* [Issue] [PQ: Check XMSS leaf allocation across registration and first duty for pruned keys](https://github.com/OffchainLabs/prysm/issues/18213) - 2026-12-30
+* [Issue] [Izar: fork choice counts non core weight until justification reaches the fork epoch](https://github.com/OffchainLabs/prysm/issues/18203) - 2026-12-29
+* [Issue] [Izar: getRecentPreState reuses the head state at the fork epoch](https://github.com/OffchainLabs/prysm/issues/18202) - 2026-12-29
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 
@@ -109,12 +116,18 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Review] [Review on: Store the core sorted by validator index](https://github.com/ethereum/consensus-specs/pull/6116#pullrequestreview-6533388299) - 2026-12-28
 * [Review] [Review on: Use a zero VRF root for legacy validators](https://github.com/ethereum/consensus-specs/pull/6109#pullrequestreview-6533347226) - 2026-12-28
 * [Review] [Review on: Remove the attestation packing order from validator guide](https://github.com/ethereum/consensus-specs/pull/6115#pullrequestreview-6530450219) - 2026-12-28
+* [Pull Request] [Refund legacy deposits from the last payload before Izar](https://github.com/ethereum/consensus-specs/pull/6127) - 2026-12-30
+* [Review] [Review on: Refuse pre-Izar blocks with attester slashings in Izar fork choice](https://github.com/ethereum/consensus-specs/pull/6126#pullrequestreview-6554665877) - 2026-12-30
+* [Review] [Review on: Ignore data columns not newer than the finalized slot](https://github.com/ethereum/consensus-specs/pull/6122#pullrequestreview-6549836615) - 2026-12-29
+* [Review] [Review on: Ignore payload envelopes from the finalized slot](https://github.com/ethereum/consensus-specs/pull/6123#pullrequestreview-6549842633) - 2026-12-29
+* [Issue] [Izar: no reference test for fork choice weights with a justified checkpoint from before the upgrade](https://github.com/ethereum/consensus-specs/issues/6119) - 2026-12-29
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
 * [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11
 * [Commit] [Add EIP: Post-Quantum Orbit Consensus](https://github.com/ethereum/EIPs/commit/92808c5065daa5690cd46c1e6973bd30e8ae6be2) - 2026-12-15
 * [Pull Request] [Update EIP-8558: Add Barnabé and Potuz as authors](https://github.com/ethereum/EIPs/pull/12942) - 2026-12-16
 * [Review] [Review on: Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/pull/13051#pullrequestreview-6530401503) - 2026-12-28
+* [Review] [Review on: Update EIP-8558: align leanXMSS public key size with EIP-8483](https://github.com/ethereum/EIPs/pull/13065#pullrequestreview-6550039746) - 2026-12-29
 ## Q3 2026
 
 

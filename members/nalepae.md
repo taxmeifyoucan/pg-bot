@@ -223,6 +223,14 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 * [Issue] [The first block of an epoch can be imported very late, because the same epoch transition is computed many times](https://github.com/OffchainLabs/prysm/issues/18185) - 2026-12-28
 * [Issue] [Data column reconstruction is triggered when not needed on Glamsterdam](https://github.com/OffchainLabs/prysm/issues/18172) - 2026-12-28
 * [Issue] [Wallet with an accented password can't be opened after rolling back from v7.5.0 to v7.4.0](https://github.com/OffchainLabs/prysm/issues/18171) - 2026-12-28
+* [Pull Request] [Write concurrent data column saves of the same block once](https://github.com/OffchainLabs/prysm/pull/18207) - 2026-12-29
+* [Review] [Review on: Speed up the node start (3.5x faster to sync)](https://github.com/OffchainLabs/prysm/pull/18142#pullrequestreview-6545655947) - 2026-12-29
+* [Review] [Review on: Shuffle validator lists more efficiently](https://github.com/OffchainLabs/prysm/pull/18191#pullrequestreview-6545248233) - 2026-12-29
+* [Review] [Review on: Prune expired blobs at startup](https://github.com/OffchainLabs/prysm/pull/18199#pullrequestreview-6544351350) - 2026-12-29
+* [Review] [Review on: Cover `ShuffleList` fully in spectest and fuzzing](https://github.com/OffchainLabs/prysm/pull/18190#pullrequestreview-6545112058) - 2026-12-29
+* [Pull Request] [Reconstruct data columns only when needed, once they stop arriving](https://github.com/OffchainLabs/prysm/pull/18201) - 2026-12-29
+* [Pull Request] [`ProcessSlots`: Compute the same epoch transition only once](https://github.com/OffchainLabs/prysm/pull/18200) - 2026-12-29
+* [Commit] [Speed up the node start (3.5x faster to sync) (#18142)](https://github.com/OffchainLabs/prysm/commit/99390665d1e60ee885604e412e74ca6f112c234b) - 2026-12-29
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Use one `execution_proof` subnet by proof type](https://github.com/ethereum/consensus-specs/pull/5726) - 2026-10-09
 
@@ -236,6 +244,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Analepae)
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: leanXMSS Signing Protection Interchange](https://github.com/ethereum/EIPs/pull/12926) - 2026-12-16
 * [Commit] [Add EIP: leanXMSS Signing Protection Interchange](https://github.com/ethereum/EIPs/commit/a38a2ca2e7cd25b32281c1c55eeccc290a2e77f8) - 2026-12-16
+* [Review] [Review on: Update EIP-8559: Use 40-byte leanXMSS public keys in the example](https://github.com/ethereum/EIPs/pull/12996#pullrequestreview-6548031482) - 2026-12-29
 ## Q3 2026
 
 

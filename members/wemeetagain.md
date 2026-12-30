@@ -383,6 +383,11 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: refactor(network): simplify ReqResp lifecycle and receive buffer sizing](https://github.com/ChainSafe/lodestar/pull/11501#pullrequestreview-6533187669) - 2026-12-28
 * [Review] [Review on: feat: add leanXMSS signing and verification in Zig](https://github.com/ChainSafe/lodestar/pull/11241#pullrequestreview-6532583196) - 2026-12-28
 * [Commit] [feat: add discv5 for native networking (#10669)](https://github.com/ChainSafe/lodestar/commit/d27136b555daf00031fb81af28d092ba1050f5d5) - 2026-12-28
+* [Review] [Review on: refactor(network): require explicit gossipsub options in Protocols](https://github.com/ChainSafe/lodestar/pull/11519#pullrequestreview-6550229260) - 2026-12-29
+* [Review] [Review on: chore(network): update gossip bit set names and clean up SHA-256 test threads](https://github.com/ChainSafe/lodestar/pull/11518#pullrequestreview-6550211471) - 2026-12-29
+* [Review] [Review on: refactor(discv5): receive datagrams inside Transport.advance](https://github.com/ChainSafe/lodestar/pull/11517#pullrequestreview-6550185848) - 2026-12-29
+* [Review] [Review on: refactor(discv5): move bootnode seeding into Engine](https://github.com/ChainSafe/lodestar/pull/11516#pullrequestreview-6550037717) - 2026-12-29
+* [Review] [Review on: fix(network): label rate-limited responses in native ReqResp metrics](https://github.com/ChainSafe/lodestar/pull/11514#pullrequestreview-6547117845) - 2026-12-29
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

@@ -155,6 +155,17 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [perf(flat): decode persisted trie records during warm-up](https://github.com/NethermindEth/nethermind/pull/17286) - 2026-12-29
 * [Pull Request] [perf(evm): write MSTORE directly into initialized memory](https://github.com/NethermindEth/nethermind/pull/17285) - 2026-12-29
 * [Review] [Review on: perf(evm): write MSTORE directly into initialized memory](https://github.com/NethermindEth/nethermind/pull/17285#pullrequestreview-6539386887) - 2026-12-29
+* [Pull Request] [ci(expb): reduce steady-state variance from age-based RocksDB compaction](https://github.com/NethermindEth/nethermind/pull/17305) - 2026-12-29
+* [Review] [Review on: ci(expb): reduce steady-state variance from age-based RocksDB compaction](https://github.com/NethermindEth/nethermind/pull/17305#pullrequestreview-6550050914) - 2026-12-29
+* [Review] [Review on: perf(evm): write MSTORE directly into initialized memory](https://github.com/NethermindEth/nethermind/pull/17285#pullrequestreview-6543620934) - 2026-12-29
+* [Pull Request] [ci(expb): warm up Fusaka before comparing labeled PRs with master](https://github.com/NethermindEth/nethermind/pull/17297) - 2026-12-29
+* [Review] [Review on: ci(expb): warm up Fusaka before comparing labeled PRs with master](https://github.com/NethermindEth/nethermind/pull/17297#pullrequestreview-6543141246) - 2026-12-29
+* [Pull Request] [perf(evm): defer fixed-gas checks to the next charging opcode](https://github.com/NethermindEth/nethermind/pull/17044) - 2026-12-29
+* [Review] [Review on: perf(flat): decode persisted trie records during warm-up](https://github.com/NethermindEth/nethermind/pull/17286#pullrequestreview-6543571520) - 2026-12-29
+* [Commit] [perf(evm): write MSTORE directly into initialized memory (#17285)](https://github.com/NethermindEth/nethermind/commit/28eac35680baa4a43cc8acaaccb7f199a5b9d32f) - 2026-12-29
+* [Commit] [ci(expb): warm up Fusaka before comparing labeled PRs with master (#17297)](https://github.com/NethermindEth/nethermind/commit/822a98dab73c005145dec8d164e9321563a45bde) - 2026-12-29
+* [Commit] [perf(evm): defer fixed-gas checks to the next charging opcode (#17044)](https://github.com/NethermindEth/nethermind/commit/e8a686b17ca33047c1fe31022bfdcc5f59c8f0d1) - 2026-12-29
+* [Commit] [perf(flat): decode persisted trie records during warm-up (#17286)](https://github.com/NethermindEth/nethermind/commit/0039443ff5d4f7c40492d3cdbcccd2f64669b6ed) - 2026-12-29
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Pull Request] [Update Marcos Maceo's contribution from 0.5 to 1](https://github.com/protocolguild/documentation/pull/584) - 2026-10-15
 ## Q3 2026

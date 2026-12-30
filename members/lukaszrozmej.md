@@ -1663,6 +1663,9 @@ Team: [NethermindEth contributions](https://github.com/LukaszRozmej?org=Nethermi
 * [Pull Request] [fix(network): reject a zero-byte receipt status in receipts messages](https://github.com/NethermindEth/nethermind/pull/17253) - 2026-12-26
 * [Commit] [fix(txpool): rank a frame transaction by max_fee over its intrinsic-inclusive max_gas (#17130)](https://github.com/NethermindEth/nethermind/commit/d27aef810179f65f594a56301739aa1eabd3d43a) - 2026-12-27
 * [Commit] [fix(network): reject a zero-byte receipt status in receipts messages (#17253)](https://github.com/NethermindEth/nethermind/commit/8b6ae39eda68095192e72f4d0acc0442f78691d4) - 2026-12-28
+* [Pull Request] [perf(crypto): check the commitment before computing proofs in canonical cell recovery](https://github.com/NethermindEth/nethermind/pull/17303) - 2026-12-29
+* [Review] [Review on: perf(txpool): size the account cache to the pools](https://github.com/NethermindEth/nethermind/pull/17300#pullrequestreview-6544795440) - 2026-12-29
+* [Pull Request] [fix(sync): validate snap proof nodes before resolving them](https://github.com/NethermindEth/nethermind/pull/17302) - 2026-12-29
 [NethermindEth/bflat-riscv64](https://github.com/NethermindEth/bflat-riscv64)
 * [Review] [Review on: Softfloat on riscv64](https://github.com/NethermindEth/bflat-riscv64/pull/38#pullrequestreview-5390617911) - 2026-10-02
 * [Commit] [Require explicit guest success in the ZisK regression test](https://github.com/NethermindEth/bflat-riscv64/commit/4d155d507bce510a52f01b64e679605fe346fc85) - 2026-10-02

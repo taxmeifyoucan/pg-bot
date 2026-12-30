@@ -205,6 +205,8 @@ Team: [hyperledger/besu](https://github.com/hyperledger/besu/pulls?q=author%3Ajf
 * [Pull Request] [Limit contract code size at Spurious Dragon](https://github.com/besu-eth/besu/pull/12385) - 2026-12-22
 * [Pull Request] [Report a downloaded block that cannot be decoded as invalid](https://github.com/besu-eth/besu/pull/12391) - 2026-12-23
 * [Pull Request] [Allow BPO forks after Bogota](https://github.com/besu-eth/besu/pull/12390) - 2026-12-23
+* [Pull Request] [Add the Heze hardfork with EIP-8483](https://github.com/besu-eth/besu/pull/12426) - 2026-12-29
+* [Issue] [Heze hardfork: EIP-8483 post-quantum material registration](https://github.com/besu-eth/besu/issues/12427) - 2026-12-29
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(client-clis): add besu EIP-8250 keyed nonce exception mappings](https://github.com/ethereum/execution-specs/pull/3805) - 2026-10-13
 

@@ -72,6 +72,8 @@ Team: EthereumJS
 * [Pull Request] [Genesis empty BAL hash for Amsterdam-at-genesis chains / Common dnsNetworks for custom chains](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4524) - 2026-12-19
 * [Commit] [block, common: fix empty BAL genesis hash and dnsNetworks for custom chains (#4524)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/5312629d9ef8903f7d60d68aa62f84c2191156d1) - 2026-12-19
 * [Pull Request] [EIP-8141 frame transaction decoding (Hegota preview) / Raw-byte transaction root in verifyBlockBundleRoots](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4526) - 2026-12-20
+* [Pull Request] [Nested RLP list decoding without copying / Nesting depth limit (rlp)](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4540) - 2026-12-29
+* [Commit] [rlp: decode nested lists without copying and limit nesting depth (#4540)](https://github.com/ethereumjs/ethereumjs-monorepo/commit/a17c796bf3099252ab9a4c7ce25f3c33f4de561b) - 2026-12-29
 ## Q3 2026
 
 

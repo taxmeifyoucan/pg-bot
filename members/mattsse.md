@@ -1101,6 +1101,9 @@ Team: Reth
 * [Commit] [perf(net): poll only pending block responses (#29437)](https://github.com/paradigmxyz/reth/commit/f0302950d7ae53d03dfcc6e6d3d53a8e8dafa32f) - 2026-12-28
 * [Commit] [fix(net): avoid peers after invalid responses (#29433)](https://github.com/paradigmxyz/reth/commit/a931a53a30c52ceb6cacc3164be525b6283dec26) - 2026-12-28
 * [Commit] [fix(net): retry snap requests on other peers (#29406)](https://github.com/paradigmxyz/reth/commit/5cff4dd2700c39c52ab761f851bc27c5255c2425) - 2026-12-28
+* [Review] [Review on: fix(txpool): revalidate frame code deps on code changes only](https://github.com/paradigmxyz/reth/pull/29466#pullrequestreview-6544114959) - 2026-12-29
+* [Review] [Review on: fix(rpc): return pruned history error for pruned transaction receipts](https://github.com/paradigmxyz/reth/pull/29476#pullrequestreview-6543150518) - 2026-12-29
+* [Commit] [fix(rpc): bound flashbots validation concurrency (#28822)](https://github.com/paradigmxyz/reth/commit/4af0ea15fdb8e6eadf4267c0f8bd9e11e834cfcc) - 2026-12-29
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

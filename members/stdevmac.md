@@ -1172,6 +1172,38 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Review] [Review on: fix(rpc): ignore the frame transaction type in a call without frames](https://github.com/NethermindEth/nethermind/pull/17268#pullrequestreview-6532406100) - 2026-12-28
 * [Commit] [fix(erae): do not take the total difficulty from the archive (#17190)](https://github.com/NethermindEth/nethermind/commit/20e721d295b3c2c55d957da0d25f7aaddf17b0b3) - 2026-12-28
 * [Commit] [fix(erae): accept the merge epoch of the public mainnet archive (#17185)](https://github.com/NethermindEth/nethermind/commit/29798ebcbd487d3e6cf6d97df40cec4d3b207381) - 2026-12-28
+* [Review] [Review on: feat(eip8141): use SHAKE256/320 SSZ tree hashes for frame transactions](https://github.com/NethermindEth/nethermind/pull/17307#pullrequestreview-6552086488) - 2026-12-29
+* [Pull Request] [fix(processing): count a block for IsProcessingBlocks when it is processed, not when it is queued](https://github.com/NethermindEth/nethermind/pull/17296) - 2026-12-29
+* [Review] [Review on: fix(processing): count a block for IsProcessingBlocks when it is processed, not when it is queued](https://github.com/NethermindEth/nethermind/pull/17296#pullrequestreview-6544159470) - 2026-12-29
+* [Pull Request] [fix(era): preserve earlier manifests when export writes fail](https://github.com/NethermindEth/nethermind/pull/17291) - 2026-12-29
+* [Review] [Review on: fix(era): preserve earlier manifests when export writes fail](https://github.com/NethermindEth/nethermind/pull/17291#pullrequestreview-6541272629) - 2026-12-29
+* [Pull Request] [fix(snapshot): resume a linked archive from the size of its target](https://github.com/NethermindEth/nethermind/pull/17321) - 2026-12-29
+* [Review] [Review on: feat(eip8483): update predeploy addresses to sys-asm 7ac11570](https://github.com/NethermindEth/nethermind/pull/17306#pullrequestreview-6550728377) - 2026-12-29
+* [Pull Request] [perf(receipts): borrow stored receipt data for the lifetime of the iterator](https://github.com/NethermindEth/nethermind/pull/17293) - 2026-12-29
+* [Review] [Review on: perf(receipts): borrow stored receipt data for the lifetime of the iterator](https://github.com/NethermindEth/nethermind/pull/17293#pullrequestreview-6544383640) - 2026-12-29
+* [Pull Request] [perf(txpool): size the account cache to the pools](https://github.com/NethermindEth/nethermind/pull/17300) - 2026-12-29
+* [Review] [Review on: perf(txpool): size the account cache to the pools](https://github.com/NethermindEth/nethermind/pull/17300#pullrequestreview-6546054979) - 2026-12-29
+* [Review] [Review on: ci(expb): reduce steady-state variance from age-based RocksDB compaction](https://github.com/NethermindEth/nethermind/pull/17305#pullrequestreview-6549972464) - 2026-12-29
+* [Review] [Review on: ci(expb): warm up Fusaka before comparing labeled PRs with master](https://github.com/NethermindEth/nethermind/pull/17297#pullrequestreview-6544508521) - 2026-12-29
+* [Pull Request] [fix(rpc): bound eth_capabilities tx and receipts by the transaction index](https://github.com/NethermindEth/nethermind/pull/17289) - 2026-12-29
+* [Review] [Review on: fix(rpc): bound eth_capabilities tx and receipts by the transaction index](https://github.com/NethermindEth/nethermind/pull/17289#pullrequestreview-6544340716) - 2026-12-29
+* [Pull Request] [fix(rpc): report the gas of the list eth_createAccessList returns when optimize is off](https://github.com/NethermindEth/nethermind/pull/17298) - 2026-12-29
+* [Pull Request] [fix(healthchecks): honor MaxIntervalWithoutProcessedBlock after the Merge](https://github.com/NethermindEth/nethermind/pull/17294) - 2026-12-29
+* [Review] [Review on: fix(healthchecks): honor MaxIntervalWithoutProcessedBlock after the Merge](https://github.com/NethermindEth/nethermind/pull/17294#pullrequestreview-6544043751) - 2026-12-29
+* [Pull Request] [fix(snapshot): check free space where the archive is downloaded](https://github.com/NethermindEth/nethermind/pull/17290) - 2026-12-29
+* [Review] [Review on: fix(snapshot): check free space where the archive is downloaded](https://github.com/NethermindEth/nethermind/pull/17290#pullrequestreview-6541609917) - 2026-12-29
+* [Pull Request] [fix(rpc): fail eth_getProof on a missing trie node instead of returning zero values](https://github.com/NethermindEth/nethermind/pull/17288) - 2026-12-29
+* [Review] [Review on: ci: start CI change guard from pull_request_target again](https://github.com/NethermindEth/nethermind/pull/17287#pullrequestreview-6541825462) - 2026-12-29
+* [Commit] [fix(processing): count a block for IsProcessingBlocks when it is processed, not when it is queued (#17296)](https://github.com/NethermindEth/nethermind/commit/aacc09aab8a23dcdccb096474ca9f5cd52d4cfb0) - 2026-12-30
+* [Commit] [fix(era): preserve earlier manifests when export writes fail (#17291)](https://github.com/NethermindEth/nethermind/commit/48c9e79d270bc129195892b138ea46539aec777a) - 2026-12-30
+* [Commit] [fix(snapshot): resume a linked archive from the size of its target (#17321)](https://github.com/NethermindEth/nethermind/commit/eb0c074a668aa6ff3c240de823ba131bef47fd95) - 2026-12-30
+* [Commit] [perf(receipts): borrow stored receipt data for the lifetime of the iterator (#17293)](https://github.com/NethermindEth/nethermind/commit/e3eaf9aec283427be840efbdb498e8db200794ff) - 2026-12-30
+* [Commit] [perf(txpool): size the account cache to the pools (#17300)](https://github.com/NethermindEth/nethermind/commit/154a96ee51b74147d6d1fd3dfcede530b72a9b52) - 2026-12-30
+* [Commit] [fix(rpc): report the gas of the list eth_createAccessList returns when optimize is off (#17298)](https://github.com/NethermindEth/nethermind/commit/bd23783f40382058d261124194857298bb213a7b) - 2026-12-29
+* [Commit] [fix(healthchecks): honor MaxIntervalWithoutProcessedBlock after the Merge (#17294)](https://github.com/NethermindEth/nethermind/commit/679316509b4b82efa882e690b1e9ecb7d7734620) - 2026-12-29
+* [Commit] [fix(snapshot): check free space where the archive is downloaded (#17290)](https://github.com/NethermindEth/nethermind/commit/52e038c17dfec8c0f22eceb5890190b494cca228) - 2026-12-29
+* [Commit] [fix(rpc): fail eth_getProof on a missing trie node instead of returning zero values (#17288)](https://github.com/NethermindEth/nethermind/commit/eac5d5ce8838f213be3270ac68a22e31198c10da) - 2026-12-29
+* [Commit] [ci: start CI change guard from pull_request_target again (#17287)](https://github.com/NethermindEth/nethermind/commit/c4faf4fd0b16b4eeb049aff8a9b20d52d59f1184) - 2026-12-29
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

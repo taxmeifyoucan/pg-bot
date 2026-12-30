@@ -95,6 +95,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Require 0x prefix for hex in REST JSON](https://github.com/status-im/nimbus-eth2/pull/9750) - 2026-12-27
 * [Pull Request] [Fix ranking of light client updates after a restart](https://github.com/status-im/nimbus-eth2/pull/9767) - 2026-12-28
 * [Pull Request] [Accept finality from whole period in historic updates](https://github.com/status-im/nimbus-eth2/pull/9763) - 2026-12-28
+* [Pull Request] [Seal only periods with complete light client data](https://github.com/status-im/nimbus-eth2/pull/9780) - 2026-12-29
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -155,6 +156,12 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Update EIP-8526: Name test vectors in sequence, Union path in proofs](https://github.com/ethereum/EIPs/commit/608e014ca95fcacb09075b02dae508c21a4836e3) - 2026-12-19
 * [Commit] [Update EIP-6493: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/commit/dbc456950040521a928c4852758ce733b2ea2e6d) - 2026-12-18
 * [Commit] [Update EIP-8526: Switch to SHAKE256/320](https://github.com/ethereum/EIPs/commit/d80f23fc578b1e63b28b485b057a5a4fe75dea63) - 2026-12-18
+* [Pull Request] [Update EIP-8530: Describe impact on smart contracts](https://github.com/ethereum/EIPs/pull/13066) - 2026-12-30
+* [Review] [Review on: Update EIP-8530: align with the Izar specification](https://github.com/ethereum/EIPs/pull/13019#pullrequestreview-6554038675) - 2026-12-30
+* [Pull Request] [Update EIP-8016: Fix claim about roots of empty lists](https://github.com/ethereum/EIPs/pull/13064) - 2026-12-29
+* [Pull Request] [Update EIP-8016: Move to Review](https://github.com/ethereum/EIPs/pull/13063) - 2026-12-29
+* [Commit] [Update EIP-8141: Use SSZ tree hashes](https://github.com/ethereum/EIPs/commit/b02c5f5f8915879a3fad6748505c53c9709d3742) - 2026-12-30
+* [Commit] [Update EIP-8016: Fix claim about roots of empty lists](https://github.com/ethereum/EIPs/commit/4025507e45f00e43fb143fda7f1dd3c7d8ba8981) - 2026-12-29
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

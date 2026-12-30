@@ -1086,6 +1086,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [fix: only cache pubkeys of activated validators (#11480)](https://github.com/ChainSafe/lodestar/commit/d2e3541acae151e38eca1f22eb9c7dbcb072b87e) - 2026-12-28
 * [Commit] [fix: check pooled bls to execution changes against the block's state (#11493)](https://github.com/ChainSafe/lodestar/commit/2db99cdb1b032555d32ad947a05b3b888a190142) - 2026-12-28
 * [Commit] [fix: only store validator index once it has an activation epoch (#11495)](https://github.com/ChainSafe/lodestar/commit/d1c7243b37b323a606b86a90fdf3a975ef9b063c) - 2026-12-28
+* [Pull Request] [chore: update consensus specs to v1.7.4](https://github.com/ChainSafe/lodestar/pull/11534) - 2026-12-30
+* [Pull Request] [feat: update izar to consensus specs v1.7.4](https://github.com/ChainSafe/lodestar/pull/11533) - 2026-12-30
+* [Pull Request] [feat: send own large blocks to one fast peer first](https://github.com/ChainSafe/lodestar/pull/11523) - 2026-12-29
+* [Review] [Review on: fix: keep sync committee duties when a new validator is discovered](https://github.com/ChainSafe/lodestar/pull/11469#pullrequestreview-6544022740) - 2026-12-29
+* [Pull Request] [test: add nightly random state transition test against the pyspec](https://github.com/ChainSafe/lodestar/pull/11526) - 2026-12-29
+* [Review] [Review on: fix: verify izar gossip messages before upgrading a non-head block](https://github.com/ChainSafe/lodestar/pull/11476#pullrequestreview-6543647543) - 2026-12-29
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

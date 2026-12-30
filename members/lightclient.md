@@ -97,6 +97,7 @@ Team: Geth
 * [Pull Request] [Update EIP-8571: remove setDelegate](https://github.com/ethereum/EIPs/pull/13029) - 2026-12-24
 * [Commit] [Update EIP-8141: allow a sender to deploy itself in the public mempool](https://github.com/ethereum/EIPs/commit/ab15ef231550cb202792fa99e16e821ba10fbc7b) - 2026-12-24
 * [Review] [Review on: Update EIP-7851: vouch for a hash without a signature](https://github.com/ethereum/EIPs/pull/13032#pullrequestreview-6515158665) - 2026-12-26
+* [Pull Request] [Add EIP: Keep transaction sender after SELFDESTRUCT](https://github.com/ethereum/EIPs/pull/13067) - 2026-12-30
 [protocolguild/documentation](https://github.com/protocolguild/documentation)
 * [Review] [Review on: Remove Milos Stankovic](https://github.com/protocolguild/documentation/pull/553#pullrequestreview-5382716899) - 2026-10-01
 
@@ -126,6 +127,7 @@ Team: Geth
 * [Pull Request] [hegota-devnet-1 tracker](https://github.com/ethereum/go-ethereum/pull/36493) - 2026-12-22
 * [Pull Request] [core/txpool/framepool: add the frame transaction pool](https://github.com/ethereum/go-ethereum/pull/36495) - 2026-12-22
 * [Review] [Review on: core, params: update 8151, lowering the base cost of ecrecover](https://github.com/ethereum/go-ethereum/pull/36436#pullrequestreview-6483693964) - 2026-12-23
+* [Review] [Review on: cmd, core, eth, internal: define heze fork](https://github.com/ethereum/go-ethereum/pull/36562#pullrequestreview-6554983172) - 2026-12-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/pull/2260) - 2026-10-05
 * [Commit] [Add contributors for Geth in mainnet plan](https://github.com/ethereum/pm/commit/04a85746fad0f2d694d73126c476ceaf80fc05fd) - 2026-10-05

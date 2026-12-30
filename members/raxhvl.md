@@ -72,6 +72,8 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Pull Request] [✨ feat(tests,pq): Rotating committee tests](https://github.com/ethereum/consensus-specs/pull/5934) - 2026-12-05
 * [Pull Request] [🧪 test(Gloas): Gossip rejects invalid attestations](https://github.com/ethereum/consensus-specs/pull/6058) - 2026-12-22
 * [Commit] [Add EIP-8560 test for block import at activation boundary (#6090)](https://github.com/ethereum/consensus-specs/commit/df787fc2e6dd3d4d7ee11612c9204b76f5da542f) - 2026-12-24
+* [Pull Request] [Add an Izar test for sweep below effective balance](https://github.com/ethereum/consensus-specs/pull/6124) - 2026-12-29
+* [Commit] [Add an Izar test for sweep below effective balance (#6124)](https://github.com/ethereum/consensus-specs/commit/747312d3ee7c5576c1d77503c277cd39c1300789) - 2026-12-29
 ## Q3 2026
 
 

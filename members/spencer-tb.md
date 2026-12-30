@@ -201,6 +201,16 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [docs(spec-specs,test-client-clis): EIP-8141 - fix the fork docstring and two mapper comments (#4243)](https://github.com/ethereum/execution-specs/commit/19214180889dcd0ad63661d6bd258d7c93e5fcd3) - 2026-12-22
 * [Commit] [fix(test-client-clis): map frame and PQ registration rejection messages (#4242)](https://github.com/ethereum/execution-specs/commit/6fa21e8ee1e71885ca919c2824e463af3f9a69c7) - 2026-12-22
 * [Commit] [fix(test-client-clis): map geth frame fee bound rejections (#4254)](https://github.com/ethereum/execution-specs/commit/2f3393a821974b33256dd86a33f144fcff74c25c) - 2026-12-28
+* [Pull Request] [feat(spec-specs,test-forks,tests,ci): add the Heze fork with EIP-8483 and keep frames in Bogota](https://github.com/ethereum/execution-specs/pull/4277) - 2026-12-29
+* [Review] [Review on: feat(tests): cover EIP-8282 queue carryover with fresh requests](https://github.com/ethereum/execution-specs/pull/4262#pullrequestreview-6547166064) - 2026-12-29
+* [Review] [Review on: fix(tests): keep withdrawal indices sequential in EIP-4895 fixtures](https://github.com/ethereum/execution-specs/pull/3854#pullrequestreview-6546855571) - 2026-12-29
+* [Review] [Review on: 🧪 test: Defer BAL edge case for system contracts to a later fork](https://github.com/ethereum/execution-specs/pull/4275#pullrequestreview-6545633060) - 2026-12-29
+* [Review] [Review on: fix(test-benchmark): merge point evaluation benchmarks and chain the input](https://github.com/ethereum/execution-specs/pull/4265#pullrequestreview-6546377535) - 2026-12-29
+* [Review] [Review on: feat(tests): EIP-8037 - take the CALL child share after the new-account charge](https://github.com/ethereum/execution-specs/pull/4266#pullrequestreview-6546160889) - 2026-12-29
+* [Review] [Review on: fix(test-client-clis): map erigon's 128-bit frame fee overflow rejections](https://github.com/ethereum/execution-specs/pull/4269#pullrequestreview-6545747798) - 2026-12-29
+* [Review] [Review on: fix(test-client-clis): match any fork name in nethermind pre-fork tx type errors](https://github.com/ethereum/execution-specs/pull/4276#pullrequestreview-6544807538) - 2026-12-29
+* [Commit] [feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration (#4236)](https://github.com/ethereum/execution-specs/commit/2ccb54390c175759e09c505dadf5d4c64ad0a43f) - 2026-12-29
+* [Commit] [fix(ci): sweep pull requests into the default branch in the outside contributor gate (#4248)](https://github.com/ethereum/execution-specs/commit/03fc7ef66ea6bfb46a759805946e06d5e7b365c2) - 2026-12-29
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06

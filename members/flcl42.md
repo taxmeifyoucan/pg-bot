@@ -206,6 +206,21 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/17269#pullrequestreview-6535315512) - 2026-12-28
 * [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/17257#pullrequestreview-6534798911) - 2026-12-28
 * [Review] [Review on: chore: Update Dockerfiles](https://github.com/NethermindEth/nethermind/pull/17182#pullrequestreview-6534703147) - 2026-12-28
+* [Review] [Review on: Add support for eth_queryBlocks, eth_queryTransactions, eth_queryLogs, eth_queryTraces, eth_queryTransfers methods](https://github.com/NethermindEth/nethermind/pull/17301#pullrequestreview-6554398063) - 2026-12-30
+* [Review] [Review on: perf(receipts): borrow stored receipt data for the lifetime of the iterator](https://github.com/NethermindEth/nethermind/pull/17293#pullrequestreview-6554120755) - 2026-12-30
+* [Pull Request] [fix(pq): harden key state, key restore and long inputs in the PQ libraries](https://github.com/NethermindEth/nethermind/pull/17322) - 2026-12-30
+* [Issue] [Replace the native EIP-8141 leanSPHINCS binding with Nethermind.PQ.Ethereum](https://github.com/NethermindEth/nethermind/issues/17316) - 2026-12-29
+* [Issue] [Benchmark managed PQ signatures and hashes against platform and client implementations](https://github.com/NethermindEth/nethermind/issues/17311) - 2026-12-29
+* [Issue] [Update leanXMSS and leanSPHINCS interoperability tests for Izar and the execution layer](https://github.com/NethermindEth/nethermind/issues/17309) - 2026-12-29
+* [Issue] [Prepare the managed PQ libraries for Izar, frame transactions and browser wallets](https://github.com/NethermindEth/nethermind/issues/17308) - 2026-12-29
+* [Issue] [Use current Ethereum.LeanPq releases for PQ interoperability and benchmark comparisons](https://github.com/NethermindEth/nethermind/issues/17317) - 2026-12-29
+* [Issue] [Publish Nethermind.PQ and Nethermind.PQ.Ethereum to NuGet alongside Kademlia](https://github.com/NethermindEth/nethermind/issues/17319) - 2026-12-29
+* [Issue] [Verify current EIP-8141 leanSPHINCS claims in the zkEVM guest](https://github.com/NethermindEth/nethermind/issues/17318) - 2026-12-29
+* [Issue] [Measure browser WebAssembly compatibility and footprint of the managed PQ libraries](https://github.com/NethermindEth/nethermind/issues/17315) - 2026-12-29
+* [Issue] [Improve single-message SHA-256 and other measured hot paths in Nethermind.PQ](https://github.com/NethermindEth/nethermind/issues/17314) - 2026-12-29
+* [Issue] [Improve leanXMSS and leanSPHINCS verification across batch sizes and CPU paths](https://github.com/NethermindEth/nethermind/issues/17313) - 2026-12-29
+* [Issue] [Reduce allocations in leanXMSS batch verification and leanSPHINCS signing](https://github.com/NethermindEth/nethermind/issues/17312) - 2026-12-29
+* [Issue] [Verify Izar RANDAO reveals in Nethermind.PQ.Ethereum](https://github.com/NethermindEth/nethermind/issues/17310) - 2026-12-29
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

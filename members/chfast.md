@@ -605,6 +605,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Pull Request] [fix(test-benchmark): merge point evaluation benchmarks and chain the input](https://github.com/ethereum/execution-specs/pull/4265) - 2026-12-23
 * [Pull Request] [fix(test-benchmark): merge BLS12-381 benchmarks and change the input per call](https://github.com/ethereum/execution-specs/pull/4260) - 2026-12-23
 * [Pull Request] [fix(test-benchmark): merge CREATE benchmarks and avoid the state gas limit](https://github.com/ethereum/execution-specs/pull/4259) - 2026-12-23
+* [Pull Request] [fix(test-benchmark): merge authorization and contract creation benchmarks](https://github.com/ethereum/execution-specs/pull/4281) - 2026-12-29
+* [Commit] [fix(test-benchmark): merge point evaluation benchmarks and chain the input (#4265)](https://github.com/ethereum/execution-specs/commit/0e283f9268affa1b82e4e90fe727bd8a771b5044) - 2026-12-29
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Issue] [Slow block import: StackedUpdater.commit with nested self-DELEGATECALL storage writes](https://github.com/besu-eth/besu/issues/11627) - 2026-10-16
 

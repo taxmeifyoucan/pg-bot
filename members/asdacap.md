@@ -297,6 +297,13 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [feat(beaconchain): perform sync committee duties with the embedded validator client](https://github.com/NethermindEth/nethermind/pull/16308) - 2026-12-27
 * [Commit] [refactor(blockchain): remove IBlockStore.GetRlp in favor of GetOwnedRlp (#17203)](https://github.com/NethermindEth/nethermind/commit/5c04054f1b0fe3afd9d3cad230dfcdd7b9527efe) - 2026-12-27
 * [Commit] [feat(beaconchain): perform sync committee duties with the embedded validator client (#16308)](https://github.com/NethermindEth/nethermind/commit/816d916d92578e396253fa5dc7053d46ffd3dda6) - 2026-12-27
+* [Review] [Review on: feat(history): add opt-in flat file storage for historical blocks, receipts and BALs](https://github.com/NethermindEth/nethermind/pull/17124#pullrequestreview-6544595538) - 2026-12-29
+* [Review] [Review on: fix(processing): count a block for IsProcessingBlocks when it is processed, not when it is queued](https://github.com/NethermindEth/nethermind/pull/17296#pullrequestreview-6545697045) - 2026-12-29
+* [Review] [Review on: fix(era): preserve earlier manifests when export writes fail](https://github.com/NethermindEth/nethermind/pull/17291#pullrequestreview-6545741369) - 2026-12-29
+* [Review] [Review on: fix(txpool): keep peers relaying transactions under-gassed since a fork](https://github.com/NethermindEth/nethermind/pull/17299#pullrequestreview-6545687448) - 2026-12-29
+* [Review] [Review on: fix(rpc): report call failures and timeouts in debug_traceCallMany](https://github.com/NethermindEth/nethermind/pull/17295#pullrequestreview-6545709129) - 2026-12-29
+* [Review] [Review on: fix(logging): use NLog matching for Init.LogRules overrides](https://github.com/NethermindEth/nethermind/pull/17277#pullrequestreview-6545746631) - 2026-12-29
+* [Review] [Review on: fix(discovery): exempt managed trusted nodes from subnet limits](https://github.com/NethermindEth/nethermind/pull/17292#pullrequestreview-6545734862) - 2026-12-29
 ## Q3 2026
 
 

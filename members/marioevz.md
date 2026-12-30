@@ -131,6 +131,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: feat(spec-specs,test-forks,tests): EIP-8141 - total gas cap, fee caps and approval halts](https://github.com/ethereum/execution-specs/pull/4225#pullrequestreview-6448926684) - 2026-12-21
 * [Review] [Review on: feat(spec-specs,test-forks,test-types,test-vm,tests): EIP-8141 - update claims and hashes to latest](https://github.com/ethereum/execution-specs/pull/4209#pullrequestreview-6446751992) - 2026-12-21
 * [Review] [Review on: feat(spec-specs,test-forks,test-types,test-execute,tests): update EIP-8483 (hegota-devnet-2)](https://github.com/ethereum/execution-specs/pull/4256#pullrequestreview-6468427353) - 2026-12-22
+* [Review] [Review on: feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration](https://github.com/ethereum/execution-specs/pull/4236#pullrequestreview-6548257347) - 2026-12-29
+* [Review] [Review on: fix(ci): sweep pull requests into the default branch in the outside contributor gate](https://github.com/ethereum/execution-specs/pull/4248#pullrequestreview-6545659359) - 2026-12-29
 [ethereum/hive](https://github.com/ethereum/hive)
 * [Review] [Review on: simulators/ethereum/engine: wait for sent tx to reach the pending pool before payload building](https://github.com/ethereum/hive/pull/1610#pullrequestreview-5435808997) - 2026-10-06
 

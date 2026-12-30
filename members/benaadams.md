@@ -888,6 +888,20 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(sync): keep blocks above the first header window when the feed wakes up on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17276#pullrequestreview-6532842796) - 2026-12-28
 * [Review] [Review on: fix(sync): drop blocks kept from an abandoned branch when the feed wakes up](https://github.com/NethermindEth/nethermind/pull/17274#pullrequestreview-6529831800) - 2026-12-28
 * [Review] [Review on: fix(db): skip range-deleted keys in pooled ceiling seeks](https://github.com/NethermindEth/nethermind/pull/17171#pullrequestreview-6532253125) - 2026-12-28
+* [Review] [Review on: fix(processing): count a block for IsProcessingBlocks when it is processed, not when it is queued](https://github.com/NethermindEth/nethermind/pull/17296#pullrequestreview-6544511983) - 2026-12-29
+* [Review] [Review on: fix(era): preserve earlier manifests when export writes fail](https://github.com/NethermindEth/nethermind/pull/17291#pullrequestreview-6544512920) - 2026-12-29
+* [Review] [Review on: fix(snapshot): resume a linked archive from the size of its target](https://github.com/NethermindEth/nethermind/pull/17321#pullrequestreview-6554878374) - 2026-12-30
+* [Review] [Review on: feat(eip8483): update predeploy addresses to sys-asm 7ac11570](https://github.com/NethermindEth/nethermind/pull/17306#pullrequestreview-6554881721) - 2026-12-30
+* [Review] [Review on: feat(eip8141): keep tx.sender after SELFDESTRUCT in frame transactions](https://github.com/NethermindEth/nethermind/pull/17320#pullrequestreview-6554880100) - 2026-12-30
+* [Review] [Review on: perf(crypto): check the commitment before computing proofs in canonical cell recovery](https://github.com/NethermindEth/nethermind/pull/17303#pullrequestreview-6554874769) - 2026-12-30
+* [Review] [Review on: perf(txpool): size the account cache to the pools](https://github.com/NethermindEth/nethermind/pull/17300#pullrequestreview-6544512446) - 2026-12-29
+* [Review] [Review on: ci(expb): warm up Fusaka before comparing labeled PRs with master](https://github.com/NethermindEth/nethermind/pull/17297#pullrequestreview-6544521925) - 2026-12-29
+* [Review] [Review on: perf(flat): decode persisted trie records during warm-up](https://github.com/NethermindEth/nethermind/pull/17286#pullrequestreview-6544514268) - 2026-12-29
+* [Review] [Review on: fix(rpc): bound eth_capabilities tx and receipts by the transaction index](https://github.com/NethermindEth/nethermind/pull/17289#pullrequestreview-6544508674) - 2026-12-29
+* [Review] [Review on: fix(rpc): report the gas of the list eth_createAccessList returns when optimize is off](https://github.com/NethermindEth/nethermind/pull/17298#pullrequestreview-6544518292) - 2026-12-29
+* [Review] [Review on: fix(healthchecks): honor MaxIntervalWithoutProcessedBlock after the Merge](https://github.com/NethermindEth/nethermind/pull/17294#pullrequestreview-6544516518) - 2026-12-29
+* [Review] [Review on: fix(rpc): fail eth_getProof on a missing trie node instead of returning zero values](https://github.com/NethermindEth/nethermind/pull/17288#pullrequestreview-6544516727) - 2026-12-29
+* [Review] [Review on: ci: start CI change guard from pull_request_target again](https://github.com/NethermindEth/nethermind/pull/17287#pullrequestreview-6544514990) - 2026-12-29
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

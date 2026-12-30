@@ -369,6 +369,9 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [rpc/jsonrpc: run calls on the state at the end of the requested block](https://github.com/erigontech/erigon/pull/28680) - 2026-12-28
 * [Commit] [rpc/jsonrpc: run calls on the state at the end of the requested block (#28680)](https://github.com/erigontech/erigon/commit/0d32a9233d80025ea2edf6ccce4b77a44c11e10b) - 2026-12-29
 * [Commit] [rpc/jsonrpc: report missing commitment history in the witness methods as 4444 (#28700)](https://github.com/erigontech/erigon/commit/c3e582be4937ad916653bce7dd0773a044644294) - 2026-12-28
+* [Commit] [rpc/jsonrpc: serve eth_baseFee and eth_blobBaseFee on a plain db tx (#28732)](https://github.com/erigontech/erigon/commit/2994b8ab114becf61414690225bd9032c8ea5c85) - 2026-12-29
+* [Commit] [rpc/jsonrpc: keep the cold fee recipient in eth_createAccessList before Shanghai (#28681)](https://github.com/erigontech/erigon/commit/c92bf947c4ce7bd3fb8194ee3b6743023cd7f1f5) - 2026-12-29
+* [Commit] [execution/state, rpc/jsonrpc: return next as hex in debug_accountRange (#28704)](https://github.com/erigontech/erigon/commit/e15fbb9d596e539b64607ddb37c82c28ddbbf14c) - 2026-12-29
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

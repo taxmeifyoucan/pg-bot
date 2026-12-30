@@ -751,6 +751,23 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Review] [Review on: cmd/utils, cl: add the --caplin.prune.* retention flags](https://github.com/erigontech/erigon/pull/28421#pullrequestreview-6526864734) - 2026-12-28
 * [Issue] [cl/phase1/stages: checkpoint sync stalls when no peer serves the Gloas anchor envelope, even if the beacon API has it](https://github.com/erigontech/erigon/issues/28683) - 2026-12-28
 * [Commit] [cl/p2p, cl/phase1/network/registry: limit envelopes before they are marked as seen (#28699)](https://github.com/erigontech/erigon/commit/82226f1f50220e9ae3512d64a735e03e81f77fb7) - 2026-12-28
+* [Review] [Review on: db/snaptype, db/snapcfg: merge Caplin state segments into 100k files](https://github.com/erigontech/erigon/pull/28840#pullrequestreview-6551581276) - 2026-12-29
+* [Review] [Review on: cl: preserve early envelope receipts across sync and Beacon API admission](https://github.com/erigontech/erigon/pull/28841#pullrequestreview-6551894605) - 2026-12-29
+* [Review] [Review on: cl/p2p: compute the gossip message id without per-message allocations](https://github.com/erigontech/erigon/pull/28741#pullrequestreview-6543286852) - 2026-12-29
+* [Review] [Review on: [r3.9] cl/beacon: fix response headers and reject blocks from a different fork](https://github.com/erigontech/erigon/pull/28782#pullrequestreview-6551365649) - 2026-12-29
+* [Review] [Review on: Makefile, cl, execution: run test-bench only on benchmark packages](https://github.com/erigontech/erigon/pull/28744#pullrequestreview-6543309321) - 2026-12-29
+* [Pull Request] [[r3.9] cl/sentinel, cl/phase1: serve a payload envelope that waits for its data columns](https://github.com/erigontech/erigon/pull/28783) - 2026-12-29
+* [Review] [Review on: [r3.9] cl/sentinel, cl/phase1: serve a payload envelope that waits for its data columns](https://github.com/erigontech/erigon/pull/28783#pullrequestreview-6547432307) - 2026-12-29
+* [Review] [Review on: cl/beacon: align Beacon API HTTP handling across Caplin modes](https://github.com/erigontech/erigon/pull/28760#pullrequestreview-6543829547) - 2026-12-29
+* [Review] [Review on: Erigon 3.9.1](https://github.com/erigontech/erigon/pull/28851#pullrequestreview-6551377091) - 2026-12-29
+* [Review] [Review on: cl/cltypes: require every field of the fork in beacon body and execution requests JSON](https://github.com/erigontech/erigon/pull/28757#pullrequestreview-6542895878) - 2026-12-29
+* [Review] [Review on: cl/sentinel: reuse the column pack for each block response](https://github.com/erigontech/erigon/pull/28861#pullrequestreview-6551676222) - 2026-12-29
+* [Pull Request] [cl/transition, cl/phase1, cl/utils: process block attestations in parallel](https://github.com/erigontech/erigon/pull/28848) - 2026-12-29
+* [Review] [Review on: cl/phase1/forkchoice: reuse viable headers in pre-Gloas head selection](https://github.com/erigontech/erigon/pull/28852#pullrequestreview-6551551655) - 2026-12-29
+* [Review] [Review on: cl/beacon/handler: decode published blocks before Deneb](https://github.com/erigontech/erigon/pull/28751#pullrequestreview-6542849308) - 2026-12-29
+* [Commit] [cl/sentinel, cl/phase1: hide invalid held envelopes and keep them on a disk error (#28839)](https://github.com/erigontech/erigon/commit/9870d9813a513e25d83fafd54fd0a3f0191c8354) - 2026-12-30
+* [Commit] [cl/phase1/network: skip the walk over stored blocks when the canonical roots are already right (#28759)](https://github.com/erigontech/erigon/commit/12e332db97ff4ae15104f284cfb2499cbb2acc01) - 2026-12-29
+* [Commit] [cl/gossip, cl/p2p, cl/phase1/network/registry: share one per-peer limiter (#28758)](https://github.com/erigontech/erigon/commit/af7ce7d53e109275e8779ac42403e87d77667317) - 2026-12-29
 ## Q3 2026
 
 

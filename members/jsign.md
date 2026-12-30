@@ -37,6 +37,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Review] [Review on: Update EIP-8483: hegota-devnet-2 updates](https://github.com/ethereum/EIPs/pull/12998#pullrequestreview-6465143372) - 2026-12-22
 * [Commit] [Update EIP-8483: hegota-devnet-2 updates](https://github.com/ethereum/EIPs/commit/7107043e221513e888054c266b6fb0b1b53b7c1d) - 2026-12-26
 * [Pull Request] [Update EIP-8483: remove constructor value check and update predeploy addresses](https://github.com/ethereum/EIPs/pull/13058) - 2026-12-28
+* [Commit] [Update EIP-8483: remove constructor value check and update predeploy addresses](https://github.com/ethereum/EIPs/commit/f47b12ce76f518c65223aa782e7defa3f8bf5e9e) - 2026-12-29
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03
@@ -81,6 +82,8 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Review] [Review on: feat(spec-specs,test-forks,test-types,tests): update EIP-8483 (hegota-devnet-1)](https://github.com/ethereum/execution-specs/pull/4183#pullrequestreview-6400407430) - 2026-12-17
 * [Pull Request] [feat(spec-specs,test-forks,test-types,test-execute,tests): update EIP-8483 (hegota-devnet-2)](https://github.com/ethereum/execution-specs/pull/4256) - 2026-12-22
 * [Review] [Review on: feat(spec-specs,test-forks,test-types,test-execute,tests): update EIP-8483 (hegota-devnet-2)](https://github.com/ethereum/execution-specs/pull/4256#pullrequestreview-6466230895) - 2026-12-22
+* [Pull Request] [feat(spec-specs,test-forks,test-execute,tests): update EIP-8483 constructors and addresses](https://github.com/ethereum/execution-specs/pull/4280) - 2026-12-29
+* [Review] [Review on: feat(spec-specs,test-forks,test-execute,tests): update EIP-8483 constructors and addresses](https://github.com/ethereum/execution-specs/pull/4280#pullrequestreview-6551736790) - 2026-12-29
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add GET /payloads/{payloadId}/witness to REST + SSZ proposal](https://github.com/ethereum/execution-apis/pull/917) - 2026-10-05
 

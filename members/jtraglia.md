@@ -287,6 +287,11 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Use a zero VRF root for legacy validators](https://github.com/ethereum/consensus-specs/pull/6109#pullrequestreview-6533415668) - 2026-12-28
 * [Review] [Review on: Add tests for duties in the Izar upgrade epoch](https://github.com/ethereum/consensus-specs/pull/6113#pullrequestreview-6530988477) - 2026-12-28
 * [Review] [Review on: Remove the attestation packing order from validator guide](https://github.com/ethereum/consensus-specs/pull/6115#pullrequestreview-6530770071) - 2026-12-28
+* [Review] [Review on: Add EIP-8394 to Izar](https://github.com/ethereum/consensus-specs/pull/6117#pullrequestreview-6552392734) - 2026-12-29
+* [Pull Request] [Ignore data columns not newer than the finalized slot](https://github.com/ethereum/consensus-specs/pull/6122) - 2026-12-29
+* [Review] [Review on: Add an Izar test for sweep below effective balance](https://github.com/ethereum/consensus-specs/pull/6124#pullrequestreview-6552195034) - 2026-12-29
+* [Pull Request] [Ignore payload envelopes from the finalized slot](https://github.com/ethereum/consensus-specs/pull/6123) - 2026-12-29
+* [Review] [Review on: Raise Izar's deposit limits](https://github.com/ethereum/consensus-specs/pull/6120#pullrequestreview-6547407577) - 2026-12-29
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -317,6 +322,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Update EIP-8530: align with the Izar specification](https://github.com/ethereum/EIPs/pull/13019) - 2026-12-22
 * [Pull Request] [Update EIP-8558: remove preregistrations and voluntary exits](https://github.com/ethereum/EIPs/pull/13038) - 2026-12-25
 * [Pull Request] [Update EIP-8390: redistribute the sync committee reward](https://github.com/ethereum/EIPs/pull/13037) - 2026-12-25
+* [Commit] [Update EIP-8530: align with the Izar specification](https://github.com/ethereum/EIPs/commit/962817682b75d9b1c14534210f75ca54f6faa7e9) - 2026-12-30
 ## Q3 2026
 
 
