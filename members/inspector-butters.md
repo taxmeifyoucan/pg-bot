@@ -56,6 +56,7 @@ Github: [@inspector-butters](https://github.com/inspector-butters)
 * [Review] [Review on: Update changelog for v7.4.0](https://github.com/OffchainLabs/prysm/pull/18025#pullrequestreview-6228343298) - 2026-12-07
 * [Review] [Review on: Use the finalized root to detect genesis in light client updates](https://github.com/OffchainLabs/prysm/pull/18038#pullrequestreview-6297415890) - 2026-12-11
 * [Review] [Review on: Don't fail block requests when the execution client lacks a payload](https://github.com/OffchainLabs/prysm/pull/18113#pullrequestreview-6411333675) - 2026-12-18
+* [Commit] [Hdiff state look up metrics (#17890)](https://github.com/OffchainLabs/prysm/commit/6cf2245ae6d2528748375bdfe9d15bc131a6d099) - 2026-12-30
 ## Q3 2026
 
 

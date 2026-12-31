@@ -104,6 +104,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Pull Request] [Validate the committee index of pending attestations](https://github.com/OffchainLabs/prysm/pull/18170) - 2026-12-28
 * [Commit] [Apply --reject-attester-slashings to submitted slashings and blocks (#18120)](https://github.com/OffchainLabs/prysm/commit/e2374fedb12704cb23e4e2d348d46596b8162c99) - 2026-12-29
 * [Commit] [Validate the committee index of pending attestations (#18170)](https://github.com/OffchainLabs/prysm/commit/6da0dcd854b68d4c4bb34d29c76ab2d5ba167578) - 2026-12-29
+* [Commit] [Bump consensus spec tests and spec references to v1.7.2 (#18173)](https://github.com/OffchainLabs/prysm/commit/8e47f0483da097c8ef2c55db0c37b734d23f04e7) - 2026-12-31
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/pull/12553) - 2026-10-20
 * [Commit] [Update EIP-7732: align with current consensus specs](https://github.com/ethereum/EIPs/commit/ed9b712690ba810f652d2ec76293ec5c299e2069) - 2026-10-20
@@ -144,6 +145,7 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Apotuz) , [
 * [Commit] [Avoid quadratic list lookups in the Izar upgrade (#6066)](https://github.com/ethereum/consensus-specs/commit/3da9fb84223ae0a756a2255be96e75e563195bc2) - 2026-12-24
 * [Review] [Review on: Add EIP-8394 to Izar](https://github.com/ethereum/consensus-specs/pull/6117#pullrequestreview-6551868118) - 2026-12-29
 * [Review] [Review on: Raise Izar's deposit limits](https://github.com/ethereum/consensus-specs/pull/6120#pullrequestreview-6547051912) - 2026-12-29
+* [Review] [Review on: Preserve historical validator versions](https://github.com/ethereum/consensus-specs/pull/6141#pullrequestreview-6567118022) - 2026-12-30
 [OffchainLabs/hashtree](https://github.com/OffchainLabs/hashtree)
 * [Review] [Review on: arm64: keep the NEON kernel frame inside the Go frame](https://github.com/OffchainLabs/hashtree/pull/79#pullrequestreview-5875581988) - 2026-11-12
 * [Review] [Review on: riscv: never run instructions the CPU does not support](https://github.com/OffchainLabs/hashtree/pull/81#pullrequestreview-5875406396) - 2026-11-12

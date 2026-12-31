@@ -206,6 +206,12 @@ Github: [@maximmenshikov](https://github.com/maximmenshikov)
 * [Pull Request] [patch_elf: pack the unwind tables of an ELF32 image into the ROM (--pack-eh)](https://github.com/NethermindEth/bflat-riscv64/pull/89) - 2026-12-22
 * [Commit] [Merge pull request #89 from NethermindEth/feat/pack-eh](https://github.com/NethermindEth/bflat-riscv64/commit/26073a5c3a7f360a505e042743dc42d107d95509) - 2026-12-22
 * [Commit] [patch_elf: pack the unwind tables of an ELF32 image into the ROM (--pack-eh)](https://github.com/NethermindEth/bflat-riscv64/commit/f3ba242b69909a8d90aac26412560441d7109bd3) - 2026-12-22
+* [Pull Request] [ci: Require every test of the bflat-ts parts to pass](https://github.com/NethermindEth/bflat-riscv64/pull/91) - 2026-12-30
+* [Pull Request] [ci: run the bflat-ts suite of a pull request in three parts](https://github.com/NethermindEth/bflat-riscv64/pull/90) - 2026-12-30
+* [Commit] [Merge pull request #91 from NethermindEth/ci/bflat-ts-require-pass](https://github.com/NethermindEth/bflat-riscv64/commit/5f58789f0bb6bc8f4d326d7c5bf7ff477f6190c5) - 2026-12-30
+* [Commit] [ci: Require every test of the bflat-ts parts to pass](https://github.com/NethermindEth/bflat-riscv64/commit/9e0357b7eac516cb603b25dca52d4f992c6b1d94) - 2026-12-30
+* [Commit] [Merge pull request #90 from NethermindEth/ci/bflat-ts-parts](https://github.com/NethermindEth/bflat-riscv64/commit/016b69594cfa9c04039ccbe4984dca352e7376d0) - 2026-12-30
+* [Commit] [ci: run the bflat-ts suite of a pull request in three parts](https://github.com/NethermindEth/bflat-riscv64/commit/36c5023245a17d9c4d2e8769b06111c1ec96bdd1) - 2026-12-30
 ## Q3 2026
 
 

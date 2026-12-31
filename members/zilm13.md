@@ -166,6 +166,14 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Pull Request] [Serialize data column sidecars from the debug API as an SSZ list](https://github.com/Consensys-Incorporated/teku/pull/12099) - 2026-12-28
 * [Pull Request] [Announce RPC protocols in libp2p identify](https://github.com/Consensys-Incorporated/teku/pull/12098) - 2026-12-28
 * [Commit] [Gossip Gloas data columns after the execution payload envelope (#12045)](https://github.com/Consensys-Incorporated/teku/commit/92c457ef9cc8d7b69fe86fa72267c4504f981769) - 2026-12-28
+* [Pull Request] [Stop the builder circuit breaker check at finalized block](https://github.com/Consensys-Incorporated/teku/pull/12112) - 2026-12-30
+* [Pull Request] [Upgrade minimatch to 11.0.25 in the OpenAPI docs tooling](https://github.com/Consensys-Incorporated/teku/pull/12113) - 2026-12-30
+* [Pull Request] [Don't backfill columns of blocks whose payload was withheld](https://github.com/Consensys-Incorporated/teku/pull/12111) - 2026-12-30
+* [Pull Request] [Keep data columns of blocks waiting for their parent](https://github.com/Consensys-Incorporated/teku/pull/12110) - 2026-12-30
+* [Pull Request] [Hold the request slot until the peer's response is complete](https://github.com/Consensys-Incorporated/teku/pull/12109) - 2026-12-30
+* [Pull Request] [Tolerate peers switching fork digest slightly before or after us](https://github.com/Consensys-Incorporated/teku/pull/12108) - 2026-12-30
+* [Pull Request] [Use the valid message id when publishing to unsubscribed gossip topics](https://github.com/Consensys-Incorporated/teku/pull/12107) - 2026-12-30
+* [Issue] [Gloas: data columns are gossiped while the block is still uploading, delaying our own block](https://github.com/Consensys-Incorporated/teku/issues/12106) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8560: List the block rules like the other rules](https://github.com/ethereum/EIPs/pull/13008#pullrequestreview-6461502695) - 2026-12-22
 ## Q3 2026

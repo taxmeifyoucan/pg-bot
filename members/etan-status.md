@@ -96,6 +96,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Fix ranking of light client updates after a restart](https://github.com/status-im/nimbus-eth2/pull/9767) - 2026-12-28
 * [Pull Request] [Accept finality from whole period in historic updates](https://github.com/status-im/nimbus-eth2/pull/9763) - 2026-12-28
 * [Pull Request] [Seal only periods with complete light client data](https://github.com/status-im/nimbus-eth2/pull/9780) - 2026-12-29
+* [Pull Request] [Add Heze and Izar fork version and epoch to config/spec](https://github.com/status-im/nimbus-eth2/pull/9796) - 2026-12-30
+* [Pull Request] [Process Heze payload envelopes in light client sync](https://github.com/status-im/nimbus-eth2/pull/9795) - 2026-12-30
+* [Pull Request] [Request next sync committee before period ends](https://github.com/status-im/nimbus-eth2/pull/9790) - 2026-12-30
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -108,6 +111,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Reject aggregate public keys at infinity in `FastAggregateVerify` (#5905)](https://github.com/ethereum/consensus-specs/commit/6fe6bab28af7145ca8f07ec74742ccc4e607e16f) - 2026-12-01
 * [Commit] [Ignore gossip messages for far-future slots without overflow (#5895)](https://github.com/ethereum/consensus-specs/commit/ee690844c8e5ca590dcb1e5f4388b71a7e25ed74) - 2026-11-30
 * [Review] [Review on: Allow gaps in light client updates by range](https://github.com/ethereum/consensus-specs/pull/5928#pullrequestreview-6188169721) - 2026-12-04
+* [Pull Request] [Enable light client tests for Heze](https://github.com/ethereum/consensus-specs/pull/6139) - 2026-12-30
+* [Commit] [Enable light client tests for Heze (#6139)](https://github.com/ethereum/consensus-specs/commit/ef2f03957c2149bbf9b5a0a5822e6a7ddaf82b91) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-7495: Clarify inactive field merkleization](https://github.com/ethereum/EIPs/pull/12419#pullrequestreview-5406836527) - 2026-10-04
 * [Review] [Review on: Update EIP-8116: Define gasUsed and RPC cumulativeGasUsed](https://github.com/ethereum/EIPs/pull/12430#pullrequestreview-5420739697) - 2026-10-05
@@ -162,6 +167,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Update EIP-8016: Move to Review](https://github.com/ethereum/EIPs/pull/13063) - 2026-12-29
 * [Commit] [Update EIP-8141: Use SSZ tree hashes](https://github.com/ethereum/EIPs/commit/b02c5f5f8915879a3fad6748505c53c9709d3742) - 2026-12-30
 * [Commit] [Update EIP-8016: Fix claim about roots of empty lists](https://github.com/ethereum/EIPs/commit/4025507e45f00e43fb143fda7f1dd3c7d8ba8981) - 2026-12-29
+* [Commit] [Update EIP-8530: Describe impact on smart contracts](https://github.com/ethereum/EIPs/commit/7e9692c7af4ce1a83de5d62e9716bac94f24c732) - 2026-12-30
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

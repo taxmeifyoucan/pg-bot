@@ -21,6 +21,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Pull Request] [Add XMSS validator and builder deposit requests to Izar](https://github.com/ethereum/consensus-specs/pull/6117) - 2026-12-28
 * [Pull Request] [Refund legacy Izar deposits through a protocol builder](https://github.com/ethereum/consensus-specs/pull/6128) - 2026-12-30
 * [Commit] [Add EIP-8394 to Izar (#6117)](https://github.com/ethereum/consensus-specs/commit/596eac64ef4e95e9110e6df5af23133294a8b45b) - 2026-12-30
+* [Review] [Review on: Refund legacy deposits as builder withdrawals](https://github.com/ethereum/consensus-specs/pull/6128#pullrequestreview-6562287165) - 2026-12-30
+* [Commit] [Refund legacy deposits as builder withdrawals (#6128)](https://github.com/ethereum/consensus-specs/commit/a5bfd186899bf9885c0bedb0c740b8a9bca7a87c) - 2026-12-30
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: specify multiplexer behavior for exchangeCapabilities](https://github.com/ethereum/execution-apis/pull/913) - 2026-10-01
 
@@ -49,6 +51,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Review] [Review on: Exempt pre-Heze BLS deposits from EIP-8365 skip](https://github.com/sigp/lighthouse/pull/10980#pullrequestreview-6538404449) - 2026-12-29
 * [Issue] [Switch the XMSS backend from leanVM to eth-xmss-vrf once stable](https://github.com/sigp/lighthouse/issues/10979) - 2026-12-28
 * [Review] [Review on: Add a helper for signed blocks with an empty signature](https://github.com/sigp/lighthouse/pull/10978#pullrequestreview-6548303040) - 2026-12-29
+* [Pull Request] [Quote sweep_threshold in Heze PQ registration JSON](https://github.com/sigp/lighthouse/pull/10998) - 2026-12-30
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 * [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02

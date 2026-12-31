@@ -221,6 +221,9 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Issue] [Improve leanXMSS and leanSPHINCS verification across batch sizes and CPU paths](https://github.com/NethermindEth/nethermind/issues/17313) - 2026-12-29
 * [Issue] [Reduce allocations in leanXMSS batch verification and leanSPHINCS signing](https://github.com/NethermindEth/nethermind/issues/17312) - 2026-12-29
 * [Issue] [Verify Izar RANDAO reveals in Nethermind.PQ.Ethereum](https://github.com/NethermindEth/nethermind/issues/17310) - 2026-12-29
+* [Review] [Review on: Alternative MIP-16, with extra indexes](https://github.com/NethermindEth/nethermind/pull/17325#pullrequestreview-6565791399) - 2026-12-30
+* [Review] [Review on: MIP-16: add support for eth_queryBlocks, eth_queryTransactions, eth_queryLogs, eth_queryTraces, eth_queryTransfers](https://github.com/NethermindEth/nethermind/pull/17301#pullrequestreview-6556590715) - 2026-12-30
+* [Commit] [fix(light-client): identify as nmlc to peers (#17243)](https://github.com/NethermindEth/nethermind/commit/95ea4fc6d07f29126400c30c5327029fe936fcc8) - 2026-12-30
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

@@ -116,6 +116,7 @@ Team: [status-im/nimbus-eth1 Portal](https://github.com/status-im/nimbus-eth1/pu
 * [Pull Request] [Use default jemalloc dirty decay and muzzy decay settings](https://github.com/status-im/nimbus-eth1/pull/5386) - 2026-12-22
 * [Commit] [Use default jemalloc dirty decay and muzzy decay settings (#5386)](https://github.com/status-im/nimbus-eth1/commit/2c340d267433a68661c955af646ecb6130e516d7) - 2026-12-22
 * [Pull Request] [Order vertexes on disk using a custom rocksdb comparator](https://github.com/status-im/nimbus-eth1/pull/5413) - 2026-12-24
+* [Pull Request] [Use PosTable in LedgerAccessList journal](https://github.com/status-im/nimbus-eth1/pull/5447) - 2026-12-30
 ## Q3 2026
 
 

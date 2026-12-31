@@ -207,6 +207,16 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [feat(runner)!: resolve relative directory options against the working directory](https://github.com/NethermindEth/nethermind/pull/17279) - 2026-12-28
 * [Review] [Review on: feat(runner)!: resolve relative directory options against the working directory](https://github.com/NethermindEth/nethermind/pull/17279#pullrequestreview-6535710075) - 2026-12-28
 * [Commit] [docs(agents): fix conflicting and stale guidance in AGENTS.md and skills (#17281)](https://github.com/NethermindEth/nethermind/commit/c53abeaf17c18e16d3fcb19d8d1a3ebc3d5fa878) - 2026-12-28
+* [Review] [Review on: refactor(network)!: remove DotNetty](https://github.com/NethermindEth/nethermind/pull/16614#pullrequestreview-6567091722) - 2026-12-30
+* [Pull Request] [build(tests): remove Microsoft.NET.Test.Sdk](https://github.com/NethermindEth/nethermind/pull/17342) - 2026-12-30
+* [Pull Request] [chore(deps)!: update NuGet packages](https://github.com/NethermindEth/nethermind/pull/17341) - 2026-12-30
+* [Review] [Review on: chore(deps)!: update NuGet packages](https://github.com/NethermindEth/nethermind/pull/17341#pullrequestreview-6563788485) - 2026-12-30
+* [Pull Request] [ci: use bot identities for workflow commits](https://github.com/NethermindEth/nethermind/pull/17336) - 2026-12-30
+* [Pull Request] [ci: skip docs update on patch releases and remove old versions](https://github.com/NethermindEth/nethermind/pull/17340) - 2026-12-30
+* [Pull Request] [chore: update CODEOWNERS](https://github.com/NethermindEth/nethermind/pull/17335) - 2026-12-30
+* [Commit] [build(tests): remove Microsoft.NET.Test.Sdk (#17342)](https://github.com/NethermindEth/nethermind/commit/1fa87821ddbd6ccee683271179f07e5b70a11ba0) - 2026-12-30
+* [Commit] [chore(deps)!: update NuGet packages (#17341)](https://github.com/NethermindEth/nethermind/commit/3dc3124e75fd87f16fec3faad9a0032e8a6914d2) - 2026-12-30
+* [Commit] [chore: update CODEOWNERS (#17335)](https://github.com/NethermindEth/nethermind/commit/f6f08e269d73f55d834b96af37b286b0107f4b5a) - 2026-12-30
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06

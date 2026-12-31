@@ -388,6 +388,18 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: refactor(discv5): receive datagrams inside Transport.advance](https://github.com/ChainSafe/lodestar/pull/11517#pullrequestreview-6550185848) - 2026-12-29
 * [Review] [Review on: refactor(discv5): move bootnode seeding into Engine](https://github.com/ChainSafe/lodestar/pull/11516#pullrequestreview-6550037717) - 2026-12-29
 * [Review] [Review on: fix(network): label rate-limited responses in native ReqResp metrics](https://github.com/ChainSafe/lodestar/pull/11514#pullrequestreview-6547117845) - 2026-12-29
+* [Review] [Review on: fix: release states during historical state regen](https://github.com/ChainSafe/lodestar/pull/11548#pullrequestreview-6565687951) - 2026-12-30
+* [Pull Request] [feat: add izar containers, presets and config](https://github.com/ChainSafe/lodestar/pull/11552) - 2026-12-30
+* [Pull Request] [fix(fork_choice): protect only what an unfinalized anchor's state includes](https://github.com/ChainSafe/lodestar/pull/11551) - 2026-12-30
+* [Review] [Review on: fix(fork-choice): invalidate down to the justified block on forkchoiceUpdated INVALID](https://github.com/ChainSafe/lodestar/pull/11543#pullrequestreview-6565997430) - 2026-12-30
+* [Review] [Review on: refactor: make NetworkCore own the QUIC Engine](https://github.com/ChainSafe/lodestar/pull/11542#pullrequestreview-6565974686) - 2026-12-30
+* [Review] [Review on: chore: update consensus specs to v1.7.4](https://github.com/ChainSafe/lodestar/pull/11534#pullrequestreview-6565738378) - 2026-12-30
+* [Review] [Review on: refactor(discv5): make Transport borrow its Engine](https://github.com/ChainSafe/lodestar/pull/11545#pullrequestreview-6565938554) - 2026-12-30
+* [Review] [Review on: fix(network): advertise gossip to fanout peers of subscribed topics](https://github.com/ChainSafe/lodestar/pull/11546#pullrequestreview-6565909993) - 2026-12-30
+* [Review] [Review on: fix(fork-choice): prune the native store when the archiver lags](https://github.com/ChainSafe/lodestar/pull/11538#pullrequestreview-6565887409) - 2026-12-30
+* [Review] [Review on: refactor(network): select gossip forward recipients in the overlay](https://github.com/ChainSafe/lodestar/pull/11550#pullrequestreview-6565663843) - 2026-12-30
+* [Review] [Review on: fix(fork_choice): widen an earlier INVALID verdict to an older latest valid hash](https://github.com/ChainSafe/lodestar/pull/11521#pullrequestreview-6565574824) - 2026-12-30
+* [Review] [Review on: fix(fork_choice): refuse a syncing envelope on an invalidated parent payload](https://github.com/ChainSafe/lodestar/pull/11522#pullrequestreview-6562948309) - 2026-12-30
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Commit] [fix: stage composite child roots (#747)](https://github.com/ChainSafe/lodestar-z/commit/b70e8f5662a08a0d177b2f7c96e2c16e5b1b6cce) - 2026-10-01
 * [Commit] [chore(deps): bump hashtree revision (#743)](https://github.com/ChainSafe/lodestar-z/commit/fa5056811dab729ccdf10f54898bab68a7af9bd5) - 2026-10-01

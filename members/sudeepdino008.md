@@ -43,6 +43,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/cltypes: add common field schema across `ExecutionRequests` SSZ functions (#28157)](https://github.com/erigontech/erigon/commit/9fa76996051a64d7d8f1e8f5967ea06baf29d350) - 2026-12-22
 * [Commit] [cl: ignore attester slashings outside blocks with the gossip clock disparity (#28274)](https://github.com/erigontech/erigon/commit/9efcf6334dbec6c97c8bb7aa85f47ca7c875f271) - 2026-12-24
 
+* [Pull Request] [execution/vm, execution/chain: add bsc hooke fork with pq signature verify precompiles](https://github.com/erigontech/erigon/pull/28958) - 2026-12-30
+* [Issue] [bsc: support the Hooke hard fork (BEP-736 post-quantum precompiles)](https://github.com/erigontech/erigon/issues/28940) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8205: reject 0x00 withdrawal credentials in preregistration](https://github.com/ethereum/EIPs/pull/13036) - 2026-12-25
 ## Q3 2026

@@ -304,6 +304,7 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(rpc): report call failures and timeouts in debug_traceCallMany](https://github.com/NethermindEth/nethermind/pull/17295#pullrequestreview-6545709129) - 2026-12-29
 * [Review] [Review on: fix(logging): use NLog matching for Init.LogRules overrides](https://github.com/NethermindEth/nethermind/pull/17277#pullrequestreview-6545746631) - 2026-12-29
 * [Review] [Review on: fix(discovery): exempt managed trusted nodes from subnet limits](https://github.com/NethermindEth/nethermind/pull/17292#pullrequestreview-6545734862) - 2026-12-29
+* [Commit] [feat(history): add opt-in flat file storage for historical blocks, receipts and BALs (#17124)](https://github.com/NethermindEth/nethermind/commit/e299222f2134c9322dded817158734fb9bf9c2e8) - 2026-12-30
 ## Q3 2026
 
 

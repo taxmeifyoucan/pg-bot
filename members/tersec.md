@@ -280,6 +280,15 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [align Izar BeaconBlocks with specs](https://github.com/status-im/nimbus-eth2/pull/9778) - 2026-12-29
 * [Pull Request] [add remaining Izar epoch processing and slot sanity tests](https://github.com/status-im/nimbus-eth2/pull/9776) - 2026-12-29
 * [Pull Request] [add 3 more Izar operations and 2 Izar epoch processing test suites](https://github.com/status-im/nimbus-eth2/pull/9775) - 2026-12-29
+* [Pull Request] [add Izar execution payload bid gossip validation tests](https://github.com/status-im/nimbus-eth2/pull/9801) - 2026-12-31
+* [Review] [Review on: look up Izar block proposers by XMSS key](https://github.com/status-im/nimbus-eth2/pull/9799#pullrequestreview-6569719973) - 2026-12-31
+* [Pull Request] [Heze sync support](https://github.com/status-im/nimbus-eth2/pull/9797) - 2026-12-30
+* [Review] [Review on: compute duties across the Izar fork](https://github.com/status-im/nimbus-eth2/pull/9800#pullrequestreview-6568670952) - 2026-12-31
+* [Pull Request] [add Izar proposer preferences gossip validation tests](https://github.com/status-im/nimbus-eth2/pull/9798) - 2026-12-30
+* [Pull Request] [add Izar attestation gossip validation tests](https://github.com/status-im/nimbus-eth2/pull/9794) - 2026-12-30
+* [Pull Request] [add Izar slashing gossip validator and consolidation epoch processing tests](https://github.com/status-im/nimbus-eth2/pull/9791) - 2026-12-30
+* [Pull Request] [add leanXMSS support](https://github.com/status-im/nimbus-eth2/pull/9788) - 2026-12-30
+* [Pull Request] [enable Izar tests requiring xmss_verify](https://github.com/status-im/nimbus-eth2/pull/9789) - 2026-12-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 

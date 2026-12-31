@@ -1204,6 +1204,29 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(snapshot): check free space where the archive is downloaded (#17290)](https://github.com/NethermindEth/nethermind/commit/52e038c17dfec8c0f22eceb5890190b494cca228) - 2026-12-29
 * [Commit] [fix(rpc): fail eth_getProof on a missing trie node instead of returning zero values (#17288)](https://github.com/NethermindEth/nethermind/commit/eac5d5ce8838f213be3270ac68a22e31198c10da) - 2026-12-29
 * [Commit] [ci: start CI change guard from pull_request_target again (#17287)](https://github.com/NethermindEth/nethermind/commit/c4faf4fd0b16b4eeb049aff8a9b20d52d59f1184) - 2026-12-29
+* [Pull Request] [fix(rpc): report the recorded transaction index floor in eth_capabilities](https://github.com/NethermindEth/nethermind/pull/17345) - 2026-12-30
+* [Review] [Review on: fix(rpc): report the recorded transaction index floor in eth_capabilities](https://github.com/NethermindEth/nethermind/pull/17345#pullrequestreview-6567162552) - 2026-12-30
+* [Pull Request] [fix(snapshot): handle a linked archive as the file behind the link](https://github.com/NethermindEth/nethermind/pull/17346) - 2026-12-30
+* [Review] [Review on: fix(snapshot): handle a linked archive as the file behind the link](https://github.com/NethermindEth/nethermind/pull/17346#pullrequestreview-6567318319) - 2026-12-30
+* [Review] [Review on: feat(tracing): add native ERC-7562 validation tracer](https://github.com/NethermindEth/nethermind/pull/17347#pullrequestreview-6567653235) - 2026-12-30
+* [Review] [Review on: refactor(network)!: remove DotNetty](https://github.com/NethermindEth/nethermind/pull/16614#pullrequestreview-6566499697) - 2026-12-30
+* [Review] [Review on: fix(sync): restore the followed branch below a downloaded stale block on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17344#pullrequestreview-6565741809) - 2026-12-30
+* [Pull Request] [fix(era): stop writing zero accumulator roots and in-place manifests](https://github.com/NethermindEth/nethermind/pull/17333) - 2026-12-30
+* [Review] [Review on: fix(era): stop writing zero accumulator roots and in-place manifests](https://github.com/NethermindEth/nethermind/pull/17333#pullrequestreview-6565951811) - 2026-12-30
+* [Review] [Review on: chore(deps)!: update NuGet packages](https://github.com/NethermindEth/nethermind/pull/17341#pullrequestreview-6563762412) - 2026-12-30
+* [Review] [Review on: fix(sync): answer INVALID after a beacon reorg or a lost peer](https://github.com/NethermindEth/nethermind/pull/17339#pullrequestreview-6565735354) - 2026-12-30
+* [Review] [Review on: fix(sync): keep blocks behind a withheld one when the feed falls asleep](https://github.com/NethermindEth/nethermind/pull/17334#pullrequestreview-6560624808) - 2026-12-30
+* [Pull Request] [fix(healthchecks): report a syncing node whose blocks only fail](https://github.com/NethermindEth/nethermind/pull/17332) - 2026-12-30
+* [Review] [Review on: fix(healthchecks): report a syncing node whose blocks only fail](https://github.com/NethermindEth/nethermind/pull/17332#pullrequestreview-6559985368) - 2026-12-30
+* [Review] [Review on: ci: use bot identities for workflow commits](https://github.com/NethermindEth/nethermind/pull/17336#pullrequestreview-6561333769) - 2026-12-30
+* [Review] [Review on: chore: update CODEOWNERS](https://github.com/NethermindEth/nethermind/pull/17335#pullrequestreview-6561333738) - 2026-12-30
+* [Commit] [fix(healthchecks): report a syncing node whose blocks only fail (#17332)](https://github.com/NethermindEth/nethermind/commit/9318c6a0c54df751838483ab9184438c829f8342) - 2026-12-30
+* [Commit] [fix(rpc): bound eth_capabilities tx and receipts by the transaction index (#17289)](https://github.com/NethermindEth/nethermind/commit/fe399a3d17757032747e38c84329b4e511837672) - 2026-12-30
+* [Commit] [test: fix flaky full pruning disk tests and JSON-RPC runner port selection (#17330)](https://github.com/NethermindEth/nethermind/commit/fa791581b14e62435a0b67b321f2000d652d4e16) - 2026-12-30
+* [Commit] [test: stabilize JS deadlines, paused account reads and stalled price lookups (#17324)](https://github.com/NethermindEth/nethermind/commit/caf73a00b7cca59a1c34423b5cc3f772012f2d0a) - 2026-12-30
+* [Commit] [fix(metrics): count trie operations in the flat node record path (#17326)](https://github.com/NethermindEth/nethermind/commit/3dd8b90df14ec1edb5539882f2742ad11e8445fa) - 2026-12-30
+* [Commit] [perf(receipts): decide regeneration from one iterator read (#17328)](https://github.com/NethermindEth/nethermind/commit/0ea578e9cf57f1d702b05a157bd0120cb1135339) - 2026-12-30
+* [Commit] [test(sync): track snap recovery buffer returns without relying on shared pool reuse (#17327)](https://github.com/NethermindEth/nethermind/commit/b5737a9b03e6d4762da02e29027f7554fa8c6075) - 2026-12-30
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

@@ -84,6 +84,7 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Review] [Review on: feat(spec-specs,test-forks,test-types,test-execute,tests): update EIP-8483 (hegota-devnet-2)](https://github.com/ethereum/execution-specs/pull/4256#pullrequestreview-6466230895) - 2026-12-22
 * [Pull Request] [feat(spec-specs,test-forks,test-execute,tests): update EIP-8483 constructors and addresses](https://github.com/ethereum/execution-specs/pull/4280) - 2026-12-29
 * [Review] [Review on: feat(spec-specs,test-forks,test-execute,tests): update EIP-8483 constructors and addresses](https://github.com/ethereum/execution-specs/pull/4280#pullrequestreview-6551736790) - 2026-12-29
+* [Commit] [feat(spec-specs,test-forks,test-execute,tests): update EIP-8483 constructors and addresses (#4280)](https://github.com/ethereum/execution-specs/commit/ad16ad0906b3c98d4cdbf2e3f891eaf1d8fd4a51) - 2026-12-30
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [engine: add GET /payloads/{payloadId}/witness to REST + SSZ proposal](https://github.com/ethereum/execution-apis/pull/917) - 2026-10-05
 

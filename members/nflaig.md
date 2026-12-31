@@ -1092,6 +1092,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: keep sync committee duties when a new validator is discovered](https://github.com/ChainSafe/lodestar/pull/11469#pullrequestreview-6544022740) - 2026-12-29
 * [Pull Request] [test: add nightly random state transition test against the pyspec](https://github.com/ChainSafe/lodestar/pull/11526) - 2026-12-29
 * [Review] [Review on: fix: verify izar gossip messages before upgrading a non-head block](https://github.com/ChainSafe/lodestar/pull/11476#pullrequestreview-6543647543) - 2026-12-29
+* [Commit] [chore: update consensus specs to v1.7.4 (#11534)](https://github.com/ChainSafe/lodestar/commit/69aec1f72acb10222e2c212c73273d55815208b5) - 2026-12-30
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01
@@ -1197,6 +1198,7 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Commit] [Use correct block hashes for payloads in gossip tests (#6096)](https://github.com/ethereum/consensus-specs/commit/94a7e43fbd82cce6d3b694c84738874c60f708e1) - 2026-12-28
 * [Commit] [Use the attested block's committees in attestation gossip (#6108)](https://github.com/ethereum/consensus-specs/commit/42b5c82bcd57cf2389b2232025c243144b9fa9b0) - 2026-12-28
 * [Commit] [Look up the parent payload of a bid in the fork choice store (#6103)](https://github.com/ethereum/consensus-specs/commit/e75c6b02bfc5502a7319a587a47bbe0904556f26) - 2026-12-28
+* [Commit] [Use the slot's fork version in sync committee gossip (#6110)](https://github.com/ethereum/consensus-specs/commit/c519adba0c79aba9cda748f2ca7850305c1e75a4) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8333: Move to Withdrawn](https://github.com/ethereum/EIPs/pull/12413#pullrequestreview-5380054054) - 2026-10-01
 

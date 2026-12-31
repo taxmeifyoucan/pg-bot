@@ -372,6 +372,8 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [rpc/jsonrpc: serve eth_baseFee and eth_blobBaseFee on a plain db tx (#28732)](https://github.com/erigontech/erigon/commit/2994b8ab114becf61414690225bd9032c8ea5c85) - 2026-12-29
 * [Commit] [rpc/jsonrpc: keep the cold fee recipient in eth_createAccessList before Shanghai (#28681)](https://github.com/erigontech/erigon/commit/c92bf947c4ce7bd3fb8194ee3b6743023cd7f1f5) - 2026-12-29
 * [Commit] [execution/state, rpc/jsonrpc: return next as hex in debug_accountRange (#28704)](https://github.com/erigontech/erigon/commit/e15fbb9d596e539b64607ddb37c82c28ddbbf14c) - 2026-12-29
+* [Review] [Review on: db/rawdb, db/state, rpc/jsonrpc: re-execute receipts below the receipt cache window](https://github.com/erigontech/erigon/pull/28825#pullrequestreview-6557609060) - 2026-12-30
+* [Commit] [execution/tracing/tracers/js: report the refund before the step in log.getRefund (#28826)](https://github.com/erigontech/erigon/commit/87bf69bf725994e749f2568eaa5a37aea2a83fd5) - 2026-12-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03
@@ -499,6 +501,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Pull Request] [integration: expect next as hex in debug_accountRange](https://github.com/erigontech/rpc-tests/pull/684) - 2026-12-28
 * [Commit] [integration: expect next as hex in debug_accountRange (#684)](https://github.com/erigontech/rpc-tests/commit/c19b71dd931e378506a0da5dfea2d8459753be6e) - 2026-12-28
 * [Commit] [rpc_perf: check the receipts of the canonical block after a reorg (#683)](https://github.com/erigontech/rpc-tests/commit/28ca8a58900fae6d8e53cc6f649b0479691001d0) - 2026-12-28
+* [Pull Request] [integration: add tests for nine methods without coverage](https://github.com/erigontech/rpc-tests/pull/685) - 2026-12-30
 ## Q3 2026
 
 

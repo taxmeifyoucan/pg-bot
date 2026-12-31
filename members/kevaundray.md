@@ -36,6 +36,8 @@ Team: Consensus R&D (EF)
 * [Review] [Review on: Update EIP-8394: Prevent Validator Deposit Front-Running](https://github.com/ethereum/EIPs/pull/12968#pullrequestreview-6401226324) - 2026-12-17
 * [Pull Request] [Add EIP: leanSPHINCS Hash-Based Signature Scheme](https://github.com/ethereum/EIPs/pull/13011) - 2026-12-22
 * [Pull Request] [Add EIP: leanSPHINCS Protocol Verifier](https://github.com/ethereum/EIPs/pull/13013) - 2026-12-22
+* [Review] [Review on: Update EIP-8394: Post-Quantum Deposit System Contract](https://github.com/ethereum/EIPs/pull/12968#pullrequestreview-6569180993) - 2026-12-31
+* [Review] [Review on: Add EIP: System Registry](https://github.com/ethereum/EIPs/pull/13053#pullrequestreview-6569322559) - 2026-12-31
 ## Q3 2026
 
 

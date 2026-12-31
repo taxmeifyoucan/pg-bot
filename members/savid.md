@@ -322,6 +322,25 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [feat(forks): show how much stake has updated for the attester slashing pause](https://github.com/ethpandaops/lab/pull/673) - 2026-12-29
 * [Review] [Review on: feat(forks): show how much stake has updated for the attester slashing pause](https://github.com/ethpandaops/lab/pull/673#pullrequestreview-6555186504) - 2026-12-30
 * [Commit] [fix(network): draw a single day of a stack as bars (#672)](https://github.com/ethpandaops/lab/commit/754a38b13f5cca5057a8c0a3bee09cf9ff89078e) - 2026-12-29
+* [Pull Request] [feat(forks): required versions sit with "Do I need to update?", with a margin on each share](https://github.com/ethpandaops/lab/pull/680) - 2026-12-30
+* [Review] [Review on: feat(forks): required versions sit with "Do I need to update?", with a margin on each share](https://github.com/ethpandaops/lab/pull/680#pullrequestreview-6558612775) - 2026-12-30
+* [Pull Request] [feat(forks): one panel says whether you need to update](https://github.com/ethpandaops/lab/pull/679) - 2026-12-30
+* [Pull Request] [feat(forks): each panel shows how its numbers are worked out](https://github.com/ethpandaops/lab/pull/678) - 2026-12-30
+* [Review] [Review on: feat(forks): each panel shows how its numbers are worked out](https://github.com/ethpandaops/lab/pull/678#pullrequestreview-6557655801) - 2026-12-30
+* [Pull Request] [feat(forks): updated stake by operator first, without the nodes estimate](https://github.com/ethpandaops/lab/pull/677) - 2026-12-30
+* [Pull Request] [feat(forks): updated stake by client or operator on the EIP-8560 page](https://github.com/ethpandaops/lab/pull/675) - 2026-12-30
+* [Review] [Review on: feat(forks): updated stake by client or operator on the EIP-8560 page](https://github.com/ethpandaops/lab/pull/675#pullrequestreview-6556817234) - 2026-12-30
+* [Pull Request] [fix(forks): operator squares match the total and only show shares of stake](https://github.com/ethpandaops/lab/pull/676) - 2026-12-30
+* [Pull Request] [feat(forks): link preview and review fixes for the EIP-8560 page](https://github.com/ethpandaops/lab/pull/674) - 2026-12-30
+* [Review] [Review on: feat(forks): link preview and review fixes for the EIP-8560 page](https://github.com/ethpandaops/lab/pull/674#pullrequestreview-6555895681) - 2026-12-30
+* [Commit] [feat(forks): required versions sit with "Do I need to update?", with a margin on each share (#680)](https://github.com/ethpandaops/lab/commit/2c8b74bc7b6e539cbdb36d1ff786710b0e76e117) - 2026-12-30
+* [Commit] [feat(forks): one panel says whether you need to update (#679)](https://github.com/ethpandaops/lab/commit/e44f8f27ace6bd39a55bf5f7110352a7ed725d9d) - 2026-12-30
+* [Commit] [feat(forks): each panel shows how its numbers are worked out (#678)](https://github.com/ethpandaops/lab/commit/d7702c4dbbcd0ffcff6b1aed00bf94dd3c7407ad) - 2026-12-30
+* [Commit] [feat(forks): updated stake by operator first, without the nodes estimate (#677)](https://github.com/ethpandaops/lab/commit/6bb5ab731dfecf542fd1784003b8c4766d5dabae) - 2026-12-30
+* [Commit] [fix(forks): operator squares match the total and only show shares of stake (#676)](https://github.com/ethpandaops/lab/commit/a536a84725be41035cbfdcb2638d158e3e6e6d2c) - 2026-12-30
+* [Commit] [feat(forks): updated stake by client or operator on the EIP-8560 page (#675)](https://github.com/ethpandaops/lab/commit/5997b1a871b2f8162821441ea91895bb2a4b12d8) - 2026-12-30
+* [Commit] [feat(forks): link preview and review fixes for the EIP-8560 page (#674)](https://github.com/ethpandaops/lab/commit/3ae3a80428b432139947949bd7826409b8c575cd) - 2026-12-30
+* [Commit] [feat(forks): show how much stake has updated for EIP-8560 (#673)](https://github.com/ethpandaops/lab/commit/3df24b1c39ec54236a767390d2336892ab6639a7) - 2026-12-30
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25

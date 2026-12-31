@@ -1104,6 +1104,9 @@ Team: Reth
 * [Review] [Review on: fix(txpool): revalidate frame code deps on code changes only](https://github.com/paradigmxyz/reth/pull/29466#pullrequestreview-6544114959) - 2026-12-29
 * [Review] [Review on: fix(rpc): return pruned history error for pruned transaction receipts](https://github.com/paradigmxyz/reth/pull/29476#pullrequestreview-6543150518) - 2026-12-29
 * [Commit] [fix(rpc): bound flashbots validation concurrency (#28822)](https://github.com/paradigmxyz/reth/commit/4af0ea15fdb8e6eadf4267c0f8bd9e11e834cfcc) - 2026-12-29
+* [Review] [Review on: fix(rpc): keep successful access list rerun](https://github.com/paradigmxyz/reth/pull/29467#pullrequestreview-6560121316) - 2026-12-30
+* [Pull Request] [feat(txpool): add values to intrinsic gas error](https://github.com/paradigmxyz/reth/pull/29496) - 2026-12-30
+* [Commit] [feat(txpool): add values to intrinsic gas error (#29496)](https://github.com/paradigmxyz/reth/commit/2a06dd9340c208b2f973dc4f69373edaab4a6f26) - 2026-12-30
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

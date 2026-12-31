@@ -270,6 +270,9 @@ Github: [@spiral-ladder](https://github.com/spiral-ladder)
 * [Pull Request] [fix(fork_choice): widen an earlier INVALID verdict to an older latest valid hash](https://github.com/ChainSafe/lodestar/pull/11521) - 2026-12-29
 * [Review] [Review on: fix(fork_choice): widen an earlier INVALID verdict to an older latest valid hash](https://github.com/ChainSafe/lodestar/pull/11521#pullrequestreview-6543718020) - 2026-12-29
 * [Pull Request] [fix(fork_choice): refuse a syncing envelope on an invalidated parent payload](https://github.com/ChainSafe/lodestar/pull/11522) - 2026-12-29
+* [Review] [Review on: fix: release states during historical state regen](https://github.com/ChainSafe/lodestar/pull/11548#pullrequestreview-6560873276) - 2026-12-30
+* [Commit] [fix(fork_choice): widen an earlier INVALID verdict to an older latest valid hash (#11521)](https://github.com/ChainSafe/lodestar/commit/c8b18de0cc9460eb99ed5219c79e33bb785b7b8d) - 2026-12-30
+* [Commit] [fix(fork_choice): refuse a syncing envelope on an invalidated parent payload (#11522)](https://github.com/ChainSafe/lodestar/commit/a18314a0b5a248c763bd0d9ad9f1ec5efa7aa88c) - 2026-12-30
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: chore: release 2.0.0](https://github.com/ChainSafe/lodestar-z/pull/692#pullrequestreview-5382084532) - 2026-10-01
 * [Review] [Review on: fix: stage composite child roots](https://github.com/ChainSafe/lodestar-z/pull/747#pullrequestreview-5382070388) - 2026-10-01

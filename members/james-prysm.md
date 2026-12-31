@@ -166,6 +166,13 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Review] [Review on: Align consensus spec tests with the spec config at v1.7.0](https://github.com/OffchainLabs/prysm/pull/18122#pullrequestreview-6448387153) - 2026-12-21
 * [Commit] [Update libp2p, GossipSub, and quic-go (#18114)](https://github.com/OffchainLabs/prysm/commit/c33366bd5eb76c121f3982f11346425c2a79285e) - 2026-12-21
 * [Pull Request] [Cache parent builder exits for bid gossip](https://github.com/OffchainLabs/prysm/pull/18210) - 2026-12-29
+* [Review] [Review on: Count Heze as a supported fork version](https://github.com/OffchainLabs/prysm/pull/18182#pullrequestreview-6570347214) - 2026-12-31
+* [Review] [Review on: Fix web3signer envelopes, light client and version labels for Heze](https://github.com/OffchainLabs/prysm/pull/18181#pullrequestreview-6569994695) - 2026-12-31
+* [Review] [Review on: Process EIP-8483 PQ registration requests](https://github.com/OffchainLabs/prysm/pull/18176#pullrequestreview-6569101591) - 2026-12-31
+* [Review] [Review on: Add the EIP-8483 PQ registries to the Heze beacon state](https://github.com/OffchainLabs/prysm/pull/18175#pullrequestreview-6566498570) - 2026-12-30
+* [Review] [Review on: Add the EIP-8483 execution request types and config](https://github.com/OffchainLabs/prysm/pull/18174#pullrequestreview-6566391188) - 2026-12-30
+* [Review] [Review on: Bump consensus spec tests and spec references to v1.7.2](https://github.com/OffchainLabs/prysm/pull/18173#pullrequestreview-6566165067) - 2026-12-30
+* [Review] [Review on: Start E2E from Fulu](https://github.com/OffchainLabs/prysm/pull/18211#pullrequestreview-6570088414) - 2026-12-31
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010#pullrequestreview-6395879825) - 2026-12-17
 ## Q3 2026

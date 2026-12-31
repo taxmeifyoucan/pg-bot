@@ -71,6 +71,7 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 * [Review] [Review on: Make the execution payload envelope fork-aware for EIP-8483](https://github.com/sigp/lighthouse/pull/10797#pullrequestreview-6553643369) - 2026-12-30
 * [Pull Request] [Ignore the eventsource-stream advisory in cargo audit](https://github.com/sigp/lighthouse/pull/10990) - 2026-12-30
 * [Pull Request] [Load XMSS validator keys](https://github.com/sigp/lighthouse/pull/10989) - 2026-12-30
+* [Pull Request] [Add the Izar block and signed message types](https://github.com/sigp/lighthouse/pull/10993) - 2026-12-30
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Remove the EIP-8025 payload dependency](https://github.com/ethereum/consensus-specs/pull/5729) - 2026-10-11
 

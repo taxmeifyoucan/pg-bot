@@ -768,6 +768,15 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/sentinel, cl/phase1: hide invalid held envelopes and keep them on a disk error (#28839)](https://github.com/erigontech/erigon/commit/9870d9813a513e25d83fafd54fd0a3f0191c8354) - 2026-12-30
 * [Commit] [cl/phase1/network: skip the walk over stored blocks when the canonical roots are already right (#28759)](https://github.com/erigontech/erigon/commit/12e332db97ff4ae15104f284cfb2499cbb2acc01) - 2026-12-29
 * [Commit] [cl/gossip, cl/p2p, cl/phase1/network/registry: share one per-peer limiter (#28758)](https://github.com/erigontech/erigon/commit/af7ce7d53e109275e8779ac42403e87d77667317) - 2026-12-29
+* [Review] [Review on: execution/p2p: keep replies flowing and apply the first usable replay event atomically](https://github.com/erigontech/erigon/pull/28932#pullrequestreview-6557447148) - 2026-12-30
+* [Pull Request] [cl/sentinel, cl/phase1: hide held envelopes that build on a rejected payload](https://github.com/erigontech/erigon/pull/28962) - 2026-12-30
+* [Review] [Review on: node/eth, cl: store the Caplin retention regime in the datadir](https://github.com/erigontech/erigon/pull/28427#pullrequestreview-6561915227) - 2026-12-30
+* [Review] [Review on: cl/antiquary: freeze a pruned node's beacon blocks with --caplin.snapgen](https://github.com/erigontech/erigon/pull/28405#pullrequestreview-6562120147) - 2026-12-30
+* [Review] [Review on: ci: keep logs and failure records of RPC integration runs](https://github.com/erigontech/erigon/pull/28928#pullrequestreview-6557398702) - 2026-12-30
+* [Commit] [cl/transition: check Gloas signatures beside the state transition (#28931)](https://github.com/erigontech/erigon/commit/7da1fd27aab0ddb21aa47f6bc6f46b530bda1988) - 2026-12-31
+* [Commit] [cl/transition, cl/phase1, cl/utils: process block attestations in parallel (#28848)](https://github.com/erigontech/erigon/commit/448893b86f5c0f8776ce1ea1e58d1b62bd60b240) - 2026-12-31
+* [Commit] [cl/phase1/forkchoice: avoid checkpoint state rebuilds after a restart (#28934)](https://github.com/erigontech/erigon/commit/8b62b2e4ae69a4b8c81e5d346cf09f947a73a7fe) - 2026-12-30
+* [Commit] [cl/phase1, cl/transition: follow the bid and Heze deposit rules of consensus-specs v1.7.4 (#28880)](https://github.com/erigontech/erigon/commit/d6adba9de42a6ae141597003ec24a8a6275c5002) - 2026-12-30
 ## Q3 2026
 
 

@@ -96,6 +96,17 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Issue] [PQ: Check XMSS leaf allocation across registration and first duty for pruned keys](https://github.com/OffchainLabs/prysm/issues/18213) - 2026-12-30
 * [Issue] [Izar: fork choice counts non core weight until justification reaches the fork epoch](https://github.com/OffchainLabs/prysm/issues/18203) - 2026-12-29
 * [Issue] [Izar: getRecentPreState reuses the head state at the fork epoch](https://github.com/OffchainLabs/prysm/issues/18202) - 2026-12-29
+* [Review] [Review on: Count Heze as a supported fork version](https://github.com/OffchainLabs/prysm/pull/18182#pullrequestreview-6569989966) - 2026-12-31
+* [Review] [Review on: Fix web3signer envelopes, light client and version labels for Heze](https://github.com/OffchainLabs/prysm/pull/18181#pullrequestreview-6569942457) - 2026-12-31
+* [Review] [Review on: Update go-ethereum to v1.17.11](https://github.com/OffchainLabs/prysm/pull/18206#pullrequestreview-6570163813) - 2026-12-31
+* [Review] [Review on: Process EIP-8483 PQ registration requests](https://github.com/OffchainLabs/prysm/pull/18176#pullrequestreview-6566260586) - 2026-12-30
+* [Review] [Review on: Add the EIP-8483 PQ registries to the Heze beacon state](https://github.com/OffchainLabs/prysm/pull/18175#pullrequestreview-6566158728) - 2026-12-30
+* [Review] [Review on: Start E2E from Fulu](https://github.com/OffchainLabs/prysm/pull/18211#pullrequestreview-6570013020) - 2026-12-31
+* [Review] [Review on: Cover Fulu to Gloas transition in minimal E2E](https://github.com/OffchainLabs/prysm/pull/18214#pullrequestreview-6570025077) - 2026-12-31
+* [Review] [Review on: Run the Heze fork choice and networking spec tests](https://github.com/OffchainLabs/prysm/pull/18180#pullrequestreview-6569908240) - 2026-12-31
+* [Review] [Review on: Run the Heze state transition spec tests](https://github.com/OffchainLabs/prysm/pull/18179#pullrequestreview-6569811107) - 2026-12-31
+* [Review] [Review on: Carry and process the EIP-8483 requests in Heze blocks](https://github.com/OffchainLabs/prysm/pull/18178#pullrequestreview-6569770474) - 2026-12-31
+* [Review] [Review on: Add the Heze execution payload envelope types](https://github.com/OffchainLabs/prysm/pull/18177#pullrequestreview-6567785029) - 2026-12-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Prysm incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2252) - 2026-10-04
 
@@ -121,6 +132,12 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 * [Review] [Review on: Ignore data columns not newer than the finalized slot](https://github.com/ethereum/consensus-specs/pull/6122#pullrequestreview-6549836615) - 2026-12-29
 * [Review] [Review on: Ignore payload envelopes from the finalized slot](https://github.com/ethereum/consensus-specs/pull/6123#pullrequestreview-6549842633) - 2026-12-29
 * [Issue] [Izar: no reference test for fork choice weights with a justified checkpoint from before the upgrade](https://github.com/ethereum/consensus-specs/issues/6119) - 2026-12-29
+* [Review] [Review on: Reduce the unregistered withdrawal delay to 2048 epochs](https://github.com/ethereum/consensus-specs/pull/6138#pullrequestreview-6566118292) - 2026-12-30
+* [Review] [Review on: Refund legacy deposits as builder withdrawals](https://github.com/ethereum/consensus-specs/pull/6128#pullrequestreview-6561127701) - 2026-12-30
+* [Review] [Review on: Reduce core size and max attestations per block](https://github.com/ethereum/consensus-specs/pull/6137#pullrequestreview-6565410874) - 2026-12-30
+* [Review] [Review on: Increase the PTC size to 64](https://github.com/ethereum/consensus-specs/pull/6136#pullrequestreview-6565335684) - 2026-12-30
+* [Review] [Review on: Remove the balance limit on consolidation requests](https://github.com/ethereum/consensus-specs/pull/6131#pullrequestreview-6562101084) - 2026-12-30
+* [Review] [Review on: Keep attester slashings disabled](https://github.com/ethereum/consensus-specs/pull/6135#pullrequestreview-6562628939) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904) - 2026-12-11
 * [Review] [Review on: Add EIP: Post-Quantum Consensus Without Aggregation](https://github.com/ethereum/EIPs/pull/12904#pullrequestreview-6297020731) - 2026-12-11

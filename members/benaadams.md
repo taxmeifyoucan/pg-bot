@@ -902,6 +902,16 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(healthchecks): honor MaxIntervalWithoutProcessedBlock after the Merge](https://github.com/NethermindEth/nethermind/pull/17294#pullrequestreview-6544516518) - 2026-12-29
 * [Review] [Review on: fix(rpc): fail eth_getProof on a missing trie node instead of returning zero values](https://github.com/NethermindEth/nethermind/pull/17288#pullrequestreview-6544516727) - 2026-12-29
 * [Review] [Review on: ci: start CI change guard from pull_request_target again](https://github.com/NethermindEth/nethermind/pull/17287#pullrequestreview-6544514990) - 2026-12-29
+* [Review] [Review on: fix(rpc): report the recorded transaction index floor in eth_capabilities](https://github.com/NethermindEth/nethermind/pull/17345#pullrequestreview-6567331961) - 2026-12-30
+* [Review] [Review on: fix(snapshot): handle a linked archive as the file behind the link](https://github.com/NethermindEth/nethermind/pull/17346#pullrequestreview-6567393315) - 2026-12-30
+* [Review] [Review on: Revert deferred fixed-gas checks in EVM dispatch (#17044)](https://github.com/NethermindEth/nethermind/pull/17353#pullrequestreview-6569071374) - 2026-12-31
+* [Review] [Review on: fix(sync): restore the followed branch below a downloaded stale block on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17344#pullrequestreview-6567143330) - 2026-12-30
+* [Review] [Review on: fix(era): stop writing zero accumulator roots and in-place manifests](https://github.com/NethermindEth/nethermind/pull/17333#pullrequestreview-6565806341) - 2026-12-30
+* [Review] [Review on: build(tests): remove Microsoft.NET.Test.Sdk](https://github.com/NethermindEth/nethermind/pull/17342#pullrequestreview-6565777619) - 2026-12-30
+* [Review] [Review on: chore(deps)!: update NuGet packages](https://github.com/NethermindEth/nethermind/pull/17341#pullrequestreview-6565766152) - 2026-12-30
+* [Review] [Review on: fix(sync): answer INVALID after a beacon reorg or a lost peer](https://github.com/NethermindEth/nethermind/pull/17339#pullrequestreview-6565814915) - 2026-12-30
+* [Review] [Review on: fix(sync): keep blocks behind a withheld one when the feed falls asleep](https://github.com/NethermindEth/nethermind/pull/17334#pullrequestreview-6565793202) - 2026-12-30
+* [Review] [Review on: fix(pq): harden key state, key restore and long inputs in the PQ libraries](https://github.com/NethermindEth/nethermind/pull/17322#pullrequestreview-6565778036) - 2026-12-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

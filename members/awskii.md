@@ -1627,13 +1627,72 @@ Team: Erigon
 * [Commit] [db/state, db/recsplit: prefetch history filter pages with madvise (#28713)](https://github.com/erigontech/erigon/commit/4d113d457961dd846e568067fc7eb91114718402) - 2026-12-29
 * [Commit] [db/datastruct/btindex: narrow large pivot buckets by suffix (#28716)](https://github.com/erigontech/erigon/commit/e84bfed9cae272db025d02e282ddd9376a669f34) - 2026-12-29
 * [Commit] [db/state, db/datastruct: reuse the fuse hash across domain files (#28712)](https://github.com/erigontech/erigon/commit/114506ef6c97bd268e5fef2a68e61b1b1b9c01c4) - 2026-12-29
+* [Pull Request] [db/snapshotsync: no Caplin state merge across an unindexed file](https://github.com/erigontech/erigon/pull/28919) - 2026-12-30
+* [Review] [Review on: execution/tracing: stop JS getState on read errors, fix padding limit](https://github.com/erigontech/erigon/pull/28979#pullrequestreview-6570371139) - 2026-12-31
+* [Review] [Review on: db/state, btindex: return an error on a .kv file ending after a key](https://github.com/erigontech/erigon/pull/28980#pullrequestreview-6570368606) - 2026-12-31
+* [Review] [Review on: execution/vm, execution/chain: add bsc hooke fork with pq signature verify precompiles](https://github.com/erigontech/erigon/pull/28958#pullrequestreview-6570343439) - 2026-12-31
+* [Review] [Review on: cl/sentinel, cl/phase1: hide held envelopes that build on a rejected payload](https://github.com/erigontech/erigon/pull/28962#pullrequestreview-6570338528) - 2026-12-31
+* [Review] [Review on: node/eth, cl: store the Caplin retention regime in the datadir](https://github.com/erigontech/erigon/pull/28427#pullrequestreview-6563061725) - 2026-12-30
+* [Review] [Review on: common/crypto/bls12381, execution/vm: map Fp2 to G2 with blst](https://github.com/erigontech/erigon/pull/28961#pullrequestreview-6570332580) - 2026-12-31
+* [Review] [Review on: cl/p2p: keep the pooled msg-id buffer when the preimage is too large](https://github.com/erigontech/erigon/pull/28975#pullrequestreview-6570316365) - 2026-12-31
+* [Pull Request] [db/state: test commitment history wider than domain files](https://github.com/erigontech/erigon/pull/28967) - 2026-12-30
+* [Pull Request] [db/state: check a late v3 history root with an explicit transaction](https://github.com/erigontech/erigon/pull/28968) - 2026-12-30
+* [Pull Request] [execution/cache: benchmark snapshot reads and pinned view hits](https://github.com/erigontech/erigon/pull/28969) - 2026-12-30
+* [Pull Request] [caplin, capcli: exclude concurrent Caplin writers](https://github.com/erigontech/erigon/pull/28970) - 2026-12-30
+* [Pull Request] [db/integrity: check latest code and storage without account history files](https://github.com/erigontech/erigon/pull/28971) - 2026-12-30
+* [Pull Request] [db/integrity, cmd/utils/app: check all latest code entries on request](https://github.com/erigontech/erigon/pull/28983) - 2026-12-31
+* [Pull Request] [cl/beacon/handler: simplify builder handoff test setup](https://github.com/erigontech/erigon/pull/28965) - 2026-12-30
+* [Pull Request] [[DNM] ci: keep documentation-only merge groups on the site checks](https://github.com/erigontech/erigon/pull/28943) - 2026-12-30
+* [Review] [Review on: cl/antiquary: freeze a pruned node's beacon blocks with --caplin.snapgen](https://github.com/erigontech/erigon/pull/28405#pullrequestreview-6556084987) - 2026-12-30
+* [Pull Request] [db/snapshotsync, db/snaptype: pair beacon and blob segments with their indexes](https://github.com/erigontech/erigon/pull/28985) - 2026-12-31
+* [Pull Request] [db/snaptype, db/snapcfg: export IsCaplinState, drop the 1m seedable case](https://github.com/erigontech/erigon/pull/28984) - 2026-12-31
+* [Review] [Review on: db/snapshotsync: preserve the last usable index during overlap cleanup](https://github.com/erigontech/erigon/pull/28981#pullrequestreview-6570047529) - 2026-12-31
+* [Review] [Review on: db/snapshotsync: preserve shared indexes and replacement segments during reclamation](https://github.com/erigontech/erigon/pull/28982#pullrequestreview-6570049567) - 2026-12-31
+* [Pull Request] [ci: run five Hive gate jobs on GitHub-hosted runners](https://github.com/erigontech/erigon/pull/28942) - 2026-12-30
+* [Pull Request] [db/state: reuse history seek buffers and advance from DupSort hits](https://github.com/erigontech/erigon/pull/28955) - 2026-12-30
+* [Issue] [db/snapshotsync: detect a stale Caplin index after the other segment version is gone](https://github.com/erigontech/erigon/issues/28986) - 2026-12-31
+* [Issue] [db/kv/mdbx: the automatic dirty page limit can prevent startup on 64 KiB pages](https://github.com/erigontech/erigon/issues/28920) - 2026-12-30
+* [Issue] [execution/tracing: legacy prestate can stop at an undefined opcode before Constantinople](https://github.com/erigontech/erigon/issues/28916) - 2026-12-30
+* [Issue] [execution/tracing: JavaScript tracers return zero on a failed storage read](https://github.com/erigontech/erigon/issues/28917) - 2026-12-30
+* [Issue] [execution/tracing: legacy prestate can fail on a valid CREATE2 memory range](https://github.com/erigontech/erigon/issues/28913) - 2026-12-30
+* [Issue] [caplin: follow-ups of the stored retention and the private block freeze](https://github.com/erigontech/erigon/issues/28922) - 2026-12-30
+* [Commit] [execution/execmodule: open overlay reads outside the module lock (#28872)](https://github.com/erigontech/erigon/commit/4b47f76fb2ff1cb3ce3587670caa02d0087e84b0) - 2026-12-31
+* [Commit] [db/state: skip redundant seeks when adding index chunks (#28864)](https://github.com/erigontech/erigon/commit/761df13494715614c50a18c02def4603cabfb440) - 2026-12-31
+* [Commit] [db/seg, db/state: stop PagedWriter workers on Close (#28378)](https://github.com/erigontech/erigon/commit/988aa5098e227fbadb162be47a76513d68e9036c) - 2026-12-31
+* [Commit] [db/snapshotsync: share commitment checks before header download (#28923)](https://github.com/erigontech/erigon/commit/8f09857824c05e893bb623c100504795b0e2dd19) - 2026-12-31
+* [Commit] [db/etl: advance the winning merge input in place (#28844)](https://github.com/erigontech/erigon/commit/4ea3d8dd555f48b7e998a01d1615527546fe0e50) - 2026-12-31
+* [Commit] [execution/commitment/v3: reuse feed buffers and storage task indices (#28853)](https://github.com/erigontech/erigon/commit/e7b9d9e6d334b9ca92068c467a4dfadd79431134) - 2026-12-30
+* [Commit] [db/snapshotsync: batch Caplin state reads during dumps (#28870)](https://github.com/erigontech/erigon/commit/8d086750075ec40f5a6698474af1abc1856c06d8) - 2026-12-30
+* [Commit] [db/etl: cache fixed-width key prefixes during sort (#28842)](https://github.com/erigontech/erigon/commit/2edc2d4ff13cc631ad476740f23845fa81a179fe) - 2026-12-30
+* [Commit] [db/kv/mdbx: reuse cursor results in read-only ranges (#28859)](https://github.com/erigontech/erigon/commit/1991da295665b7d3135ba8a44d0b36bc448cc5e1) - 2026-12-30
+* [Commit] [execution/bal, stagedsync: visit changed keys without building state writes (#28904)](https://github.com/erigontech/erigon/commit/2463f481a11c6366ce978d199edc667040f92c02) - 2026-12-30
+* [Commit] [db/seg: skip pattern replay for literal prefixes (#28785)](https://github.com/erigontech/erigon/commit/cbf05dc1991f018699eaf4da1516745c055af6b8) - 2026-12-30
+* [Commit] [cmd/utils, db/datadir: add --caplin to snapshots reset (#28392)](https://github.com/erigontech/erigon/commit/479bd48e3bdad08e33fc3ba428eb4e43a312b482) - 2026-12-30
+* [Commit] [cl/phase1/forkchoice: use viableUncut throughout head selection (#28953)](https://github.com/erigontech/erigon/commit/b62578bcf5e2c43f54a586149722b9c971715aa0) - 2026-12-30
+* [Commit] [ci: split the Hive RLP tests into three shards (#28944)](https://github.com/erigontech/erigon/commit/06b8a820752ef1e59a348e2b71086369f4721ee3) - 2026-12-30
+* [Commit] [db/integrity: check commitment index offsets before caching (#28866)](https://github.com/erigontech/erigon/commit/a29d1e8c97b26def447ccbd48edad2dc34643e13) - 2026-12-30
+* [Commit] [db/kv/membatchwithdb: keep the next distinct key after a duplicate seek (#28946)](https://github.com/erigontech/erigon/commit/945da0239d1f96b2639ac06888dd2e3f674bade9) - 2026-12-30
+* [Commit] [execution/state: share BAL read checks and use the flushed removal (#28902)](https://github.com/erigontech/erigon/commit/7841265bc0ceda335d2e33ecf180e25d39b1f053) - 2026-12-30
+* [Commit] [merge, misc: read deposit requests directly from receipts (#28865)](https://github.com/erigontech/erigon/commit/728781127521b2c666bdc6684abfce97d1cd0fd4) - 2026-12-30
+* [Commit] [db/seg: bound the bytes of a cover batch (#28921)](https://github.com/erigontech/erigon/commit/97c08fd4aa3ab0d64df9a48650ba5384c3611195) - 2026-12-30
+* [Commit] [cmd/integration: allow ten seconds for the recovery probe (#28926)](https://github.com/erigontech/erigon/commit/f40671d1eb9c428d7f428af8fcc2dcd032b78bb6) - 2026-12-30
+* [Commit] [execution/execmodule: do not wrap a nil error when the parent total difficulty is missing (#28911)](https://github.com/erigontech/erigon/commit/60cf7c21d7be80f38cb524e32255f14b5cb4c2ff) - 2026-12-30
+* [Commit] [db/state: keep history range seeks within key bounds (#28925)](https://github.com/erigontech/erigon/commit/2518001b75673db499688cd5c069b7d1155a7b98) - 2026-12-30
+* [Commit] [cmd/integration: document memory use for a mainnet v3 rebuild (#28935)](https://github.com/erigontech/erigon/commit/3d28d5a7d3d38e53f3e7c41aeb097a52d54e05f2) - 2026-12-30
+* [Commit] [db/state: stop history reads at the exclusive key bound (#28814)](https://github.com/erigontech/erigon/commit/8a52c6284895b0dd6651cbbc5eee76952abfc027) - 2026-12-30
+* [Commit] [db/seg: read patterns in leaf order when building the Huffman table (#28765)](https://github.com/erigontech/erigon/commit/8797137084da698b7bd939083ff9443eb4cd1e6c) - 2026-12-30
+* [Commit] [db/seg: reuse a byte buffer for Huffman depths (#28763)](https://github.com/erigontech/erigon/commit/41ace0b4a0c60a0160239b0155f727b7a00f4cdf) - 2026-12-30
+* [Commit] [db/seg: store Huffman child indices in pattern codewords (#28762)](https://github.com/erigontech/erigon/commit/5b9870c022427a771174787c0e0df69f6c6671ff) - 2026-12-30
+* [Commit] [db/kv/mdbx: reuse an idle cursor for read-only duplicate ranges (#28915)](https://github.com/erigontech/erigon/commit/5510b7509a29a9b02787a28971ae7239b8764b1b) - 2026-12-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 
+* [Review] [Review on: integration: debug_traceCall tests without gas expect the 200M default gas cap](https://github.com/erigontech/rpc-tests/pull/679#pullrequestreview-6570347298) - 2026-12-31
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(tests): cover identity before Byzantium and EIP-198 long operand gas](https://github.com/ethereum/execution-specs/pull/4247) - 2026-12-22
 * [Review] [Review on: feat(tests): cover identity before Byzantium and EIP-198 long operand gas](https://github.com/ethereum/execution-specs/pull/4247#pullrequestreview-6472781444) - 2026-12-23
 * [Issue] [Missing gas cases: identity before Byzantium, EIP-198 MODEXP over 1,024 bytes](https://github.com/ethereum/execution-specs/issues/4246) - 2026-12-22
+* [Review] [Review on: feat(tests): cover identity before Byzantium and EIP-198 long operand gas](https://github.com/ethereum/execution-specs/pull/4247#pullrequestreview-6557168403) - 2026-12-30
 ## Q3 2026
 
 

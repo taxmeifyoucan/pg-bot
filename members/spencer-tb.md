@@ -211,6 +211,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: fix(test-client-clis): match any fork name in nethermind pre-fork tx type errors](https://github.com/ethereum/execution-specs/pull/4276#pullrequestreview-6544807538) - 2026-12-29
 * [Commit] [feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration (#4236)](https://github.com/ethereum/execution-specs/commit/2ccb54390c175759e09c505dadf5d4c64ad0a43f) - 2026-12-29
 * [Commit] [fix(ci): sweep pull requests into the default branch in the outside contributor gate (#4248)](https://github.com/ethereum/execution-specs/commit/03fc7ef66ea6bfb46a759805946e06d5e7b365c2) - 2026-12-29
+* [Issue] [Test Release Tracker: `heze-devnet@v4.1.0`](https://github.com/ethereum/execution-specs/issues/4283) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06
@@ -268,6 +269,8 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Review] [Review on: cmd/hiveview, cmd/hq: add run end time to listing](https://github.com/ethereum/hive/pull/1634#pullrequestreview-5612307956) - 2026-10-22
 * [Pull Request] [clients/erigon: bump Go builder image to 1.26.8](https://github.com/ethereum/hive/pull/1645) - 2026-12-07
 * [Commit] [clients/erigon: bump Go builder image to 1.26.8 (#1645)](https://github.com/ethereum/hive/commit/fcf3484528038efe5013ac1affb9a44f12dd7265) - 2026-12-07
+* [Pull Request] [clients: add heze time to execution layer client mappers](https://github.com/ethereum/hive/pull/1687) - 2026-12-30
+* [Commit] [clients: add heze time to execution layer client mappers (#1687)](https://github.com/ethereum/hive/commit/65edd0510105182f475525cb2572fc6eb6aeba09) - 2026-12-30
 [paradigmxyz/reth](https://github.com/paradigmxyz/reth)
 * [Pull Request] [chore(hive): regenerate no_sim_build.diff for hive's simulator build configs](https://github.com/paradigmxyz/reth/pull/28020) - 2026-10-19
 * [Pull Request] [chore(hive): run the eels simulators from the published execution-specs images](https://github.com/paradigmxyz/reth/pull/28021) - 2026-10-19

@@ -316,6 +316,20 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: reject malformed beacon_attestation messages in batch validation](https://github.com/ChainSafe/lodestar/pull/11492#pullrequestreview-6542825880) - 2026-12-29
 * [Commit] [refactor(discv5): receive datagrams inside Transport.advance (#11517)](https://github.com/ChainSafe/lodestar/commit/bc91d4555953dea889f5eb10b82bcea5d5dc868f) - 2026-12-29
 * [Commit] [refactor(discv5): move bootnode seeding into Engine (#11516)](https://github.com/ChainSafe/lodestar/commit/141054a9cf9a6cb6a959c51c6c77849032e648f6) - 2026-12-29
+* [Pull Request] [refactor(discv5): ask Engine whether a lookup is active](https://github.com/ChainSafe/lodestar/pull/11554) - 2026-12-31
+* [Pull Request] [refactor: make the transport borrow the QUIC engine](https://github.com/ChainSafe/lodestar/pull/11553) - 2026-12-31
+* [Pull Request] [fix(discv5): return the newest known ENR from Engine responses](https://github.com/ChainSafe/lodestar/pull/11556) - 2026-12-31
+* [Pull Request] [fix: release states during historical state regen](https://github.com/ChainSafe/lodestar/pull/11548) - 2026-12-30
+* [Pull Request] [refactor: make NetworkCore own the QUIC Engine](https://github.com/ChainSafe/lodestar/pull/11542) - 2026-12-30
+* [Pull Request] [refactor(discv5): make Transport borrow its Engine](https://github.com/ChainSafe/lodestar/pull/11545) - 2026-12-30
+* [Pull Request] [fix: release states loaded from bytes in API handlers](https://github.com/ChainSafe/lodestar/pull/11549) - 2026-12-30
+* [Pull Request] [refactor(discv5): let Discovery keep its own key pair](https://github.com/ChainSafe/lodestar/pull/11544) - 2026-12-30
+* [Review] [Review on: fix: verify proposer signature before regenerating state in gossip validation](https://github.com/ChainSafe/lodestar/pull/11536#pullrequestreview-6557142282) - 2026-12-30
+* [Review] [Review on: fix: keep sync committee duties when a new validator is discovered](https://github.com/ChainSafe/lodestar/pull/11469#pullrequestreview-6555865854) - 2026-12-30
+* [Review] [Review on: fix: verify izar gossip messages before upgrading a non-head block](https://github.com/ChainSafe/lodestar/pull/11476#pullrequestreview-6555843788) - 2026-12-30
+* [Review] [Review on: fix(cli): reject checkpoint states that are not at an epoch boundary](https://github.com/ChainSafe/lodestar/pull/11513#pullrequestreview-6555826019) - 2026-12-30
+* [Commit] [refactor(discv5): make Transport borrow its Engine (#11545)](https://github.com/ChainSafe/lodestar/commit/618a005a71aeea2260088c58e65b225942dd0b1a) - 2026-12-30
+* [Commit] [fix: release states during historical state regen (#11548)](https://github.com/ChainSafe/lodestar/commit/d5005968ca3dee141b3230a306b8b8bd9ee9b082) - 2026-12-30
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

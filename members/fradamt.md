@@ -29,9 +29,24 @@ Team: Consensus R&D (EF)
 * [Review] [Review on: Add EIP-8394 to Izar](https://github.com/ethereum/consensus-specs/pull/6117#pullrequestreview-6552536616) - 2026-12-29
 * [Review] [Review on: Ignore data columns not newer than the finalized slot](https://github.com/ethereum/consensus-specs/pull/6122#pullrequestreview-6552392921) - 2026-12-29
 * [Pull Request] [Raise Izar's deposit limits](https://github.com/ethereum/consensus-specs/pull/6120) - 2026-12-29
+* [Pull Request] [Set core entry churn limit independently](https://github.com/ethereum/consensus-specs/pull/6133) - 2026-12-30
+* [Pull Request] [Set exit and consolidation churn limits from the core's stake](https://github.com/ethereum/consensus-specs/pull/6134) - 2026-12-30
+* [Review] [Review on: Refund legacy deposits as builder withdrawals](https://github.com/ethereum/consensus-specs/pull/6128#pullrequestreview-6559047462) - 2026-12-30
+* [Pull Request] [Reduce core size and max attestations per block](https://github.com/ethereum/consensus-specs/pull/6137) - 2026-12-30
+* [Review] [Review on: Increase the PTC size to 64](https://github.com/ethereum/consensus-specs/pull/6136#pullrequestreview-6565385568) - 2026-12-30
+* [Review] [Review on: Refuse pre-Izar blocks with attester slashings in Izar fork choice](https://github.com/ethereum/consensus-specs/pull/6126#pullrequestreview-6556249299) - 2026-12-30
+* [Review] [Review on: Remove the balance limit on consolidation requests](https://github.com/ethereum/consensus-specs/pull/6131#pullrequestreview-6561742119) - 2026-12-30
+* [Review] [Review on: Keep attester slashings disabled](https://github.com/ethereum/consensus-specs/pull/6135#pullrequestreview-6562999116) - 2026-12-30
+* [Commit] [Set core entry churn limit independently (#6133)](https://github.com/ethereum/consensus-specs/commit/c15b4d0880e58be770efe8dccc19fb7da1a92e20) - 2026-12-31
+* [Commit] [Set exit and consolidation churn limits from the core's stake (#6134)](https://github.com/ethereum/consensus-specs/commit/c837e9f46f9911ef181c2b133d87e25b91b1b2f7) - 2026-12-30
+* [Commit] [Increase deposit churn and max deposits per epoch (#6120)](https://github.com/ethereum/consensus-specs/commit/f3834bd38746ed327d0074ab1b406558256b705f) - 2026-12-30
+* [Commit] [Reduce core size and max attestations per block (#6137)](https://github.com/ethereum/consensus-specs/commit/c2f71151edd5cc12c49b304844f2e4c3788b8cf1) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/pull/13051) - 2026-12-28
 * [Commit] [Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/commit/59cd5a7324ec3d5e34d87223ebe98cd248e4f762) - 2026-12-28
+* [Pull Request] [Update EIP-8483: note exiting validators and partial consolidations](https://github.com/ethereum/EIPs/pull/13073) - 2026-12-30
+* [Pull Request] [Update EIP-8558: correct balances and consolidations at the fork](https://github.com/ethereum/EIPs/pull/13072) - 2026-12-30
+* [Pull Request] [Update EIP-8530: correct the treatment of unregistered validators](https://github.com/ethereum/EIPs/pull/13071) - 2026-12-30
 ## Q2 2026
 
 

@@ -43,6 +43,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Commit] [fix(tests): EIP-7778 block header gas (#4221)](https://github.com/ethereum/execution-specs/commit/6760700806bd2c3c5fc4de6397d3bd6b9fe49986) - 2026-12-21
 * [Pull Request] [✨ feat(consume): A compact summary of results](https://github.com/ethereum/execution-specs/pull/4268) - 2026-12-24
 * [Pull Request] [🧪 test: Additional BAL coverage for system contracts](https://github.com/ethereum/execution-specs/pull/4275) - 2026-12-28
+* [Pull Request] [✨ feat(spec,tests): Keep transaction sender after SELFDESTRUCT](https://github.com/ethereum/execution-specs/pull/4282) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Commit] [Update EIP-8141: Move mode section under Frame definition](https://github.com/ethereum/EIPs/commit/d02998e877c6589597f887df324d550a8e07389a) - 2026-10-22
 
@@ -53,6 +54,7 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Review] [Review on: Update EIP-7805: Rebase and update EIP-7805](https://github.com/ethereum/EIPs/pull/12470#pullrequestreview-5994888076) - 2026-11-20
 * [Pull Request] [🧹 chore: sweep threshold request type](https://github.com/ethereum/EIPs/pull/13021) - 2026-12-23
 * [Pull Request] [🧹 chore(EIP-8560): Account for gossip clock disparity](https://github.com/ethereum/EIPs/pull/13030) - 2026-12-24
+* [Review] [Review on: Add EIP: Keep transaction sender after SELFDESTRUCT](https://github.com/ethereum/EIPs/pull/13067#pullrequestreview-6555579552) - 2026-12-30
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Pull Request] [✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956) - 2026-10-23
 
@@ -74,6 +76,9 @@ Team: EF Protocol Prototyping [raxhvl/pglanding-raxhvl](https://github.com/raxhv
 * [Commit] [Add EIP-8560 test for block import at activation boundary (#6090)](https://github.com/ethereum/consensus-specs/commit/df787fc2e6dd3d4d7ee11612c9204b76f5da542f) - 2026-12-24
 * [Pull Request] [Add an Izar test for sweep below effective balance](https://github.com/ethereum/consensus-specs/pull/6124) - 2026-12-29
 * [Commit] [Add an Izar test for sweep below effective balance (#6124)](https://github.com/ethereum/consensus-specs/commit/747312d3ee7c5576c1d77503c277cd39c1300789) - 2026-12-29
+* [Pull Request] [Add an Izar test for a validator withdrawable at the fork](https://github.com/ethereum/consensus-specs/pull/6129) - 2026-12-30
+* [Commit] [Add gossip tests rejecting `data.index > 1` for unimported blocks (#6058)](https://github.com/ethereum/consensus-specs/commit/1f14eee439aee42cac95766b62391632b71ac496) - 2026-12-31
+* [Commit] [Add an Izar test for a validator withdrawable at the fork (#6129)](https://github.com/ethereum/consensus-specs/commit/079066c43642c9eece736f7977aeaaeb06057bc6) - 2026-12-30
 ## Q3 2026
 
 

@@ -42,6 +42,12 @@ Team: [ethresearch](https://ethresear.ch/u/mkalinin), [hackmd](https://hackmd.io
 * [Review] [Review on: Derive legacy XMSS keys without hashing](https://github.com/ethereum/consensus-specs/pull/6111#pullrequestreview-6539652199) - 2026-12-29
 * [Review] [Review on: Allow creation of 0x00 validators from pre-Heze deposits](https://github.com/ethereum/consensus-specs/pull/6107#pullrequestreview-6526486960) - 2026-12-28
 * [Review] [Review on: Disable deposits and allow late registrations](https://github.com/ethereum/consensus-specs/pull/6104#pullrequestreview-6528467518) - 2026-12-28
+* [Review] [Review on: Set exit and consolidation churn limits from the core's stake](https://github.com/ethereum/consensus-specs/pull/6134#pullrequestreview-6567512214) - 2026-12-30
+* [Review] [Review on: Increase deposit churn and max deposits per epoch](https://github.com/ethereum/consensus-specs/pull/6120#pullrequestreview-6566821414) - 2026-12-30
+* [Review] [Review on: Preserve historical validator versions](https://github.com/ethereum/consensus-specs/pull/6141#pullrequestreview-6566808296) - 2026-12-30
+* [Review] [Review on: Refund legacy deposits as builder withdrawals](https://github.com/ethereum/consensus-specs/pull/6128#pullrequestreview-6557741042) - 2026-12-30
+* [Review] [Review on: Refuse pre-Izar blocks with attester slashings in Izar fork choice](https://github.com/ethereum/consensus-specs/pull/6126#pullrequestreview-6556361093) - 2026-12-30
+* [Review] [Review on: Remove the balance limit on consolidation requests](https://github.com/ethereum/consensus-specs/pull/6131#pullrequestreview-6564134197) - 2026-12-30
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: ✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956#pullrequestreview-5828960336) - 2026-11-09
 * [Review] [Review on: ✨ feat(engine): engine_updatePaylaodV1](https://github.com/ethereum/execution-apis/pull/985#pullrequestreview-5991460802) - 2026-11-20

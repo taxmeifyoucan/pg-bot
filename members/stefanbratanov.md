@@ -117,6 +117,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3AStefan
 * [Pull Request] [Upgrade to consensus-specs v1.7.2](https://github.com/Consensys-Incorporated/teku/pull/12066) - 2026-12-23
 * [Commit] [Upgrade to consensus-specs v1.7.2 (#12066)](https://github.com/Consensys-Incorporated/teku/commit/c459801e6b7230338a4c0c710a91989e3865d732) - 2026-12-23
 * [Review] [Review on: Trim changelog after the 26.12.1 release](https://github.com/Consensys-Incorporated/teku/pull/12094#pullrequestreview-6513532709) - 2026-12-26
+* [Review] [Review on: Stop the builder circuit breaker check at finalized block](https://github.com/Consensys-Incorporated/teku/pull/12112#pullrequestreview-6565725952) - 2026-12-30
 [libp2p/jvm-libp2p](https://github.com/libp2p/jvm-libp2p)
 * [Pull Request] [Add AGENTS.md and point CLAUDE.md to it](https://github.com/libp2p/jvm-libp2p/pull/551) - 2026-11-16
 ## Q3 2026

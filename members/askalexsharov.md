@@ -2154,6 +2154,20 @@ Team: Erigon
 * [Commit] [execution/vm: read-only Run test fails in Go code, not on nil pointer (#28748)](https://github.com/erigontech/erigon/commit/407232b13c6dd00866debbcdb7b6aab5e8902d32) - 2026-12-30
 * [Commit] [execution/cache: newPayload reads fill the state cache again (#28688)](https://github.com/erigontech/erigon/commit/8deeeb5208bcb03bab21acfb903e3c26ca7874a7) - 2026-12-30
 * [Commit] [go.mod: bump otter to main, about 10% faster state-cache hits (#28756)](https://github.com/erigontech/erigon/commit/2011ac37721b7a72b648c7c506edb8c77d0acee2) - 2026-12-30
+* [Pull Request] [execution/tracing: stop JS getState on read errors, fix padding limit](https://github.com/erigontech/erigon/pull/28979) - 2026-12-31
+* [Pull Request] [db/state, btindex: return an error on a .kv file ending after a key](https://github.com/erigontech/erigon/pull/28980) - 2026-12-31
+* [Review] [Review on: execution/execmodule: open overlay reads outside the module lock](https://github.com/erigontech/erigon/pull/28872#pullrequestreview-6569811850) - 2026-12-31
+* [Review] [Review on: execution/stagedsync: start late heavy txs before the dispatch window reaches them](https://github.com/erigontech/erigon/pull/27706#pullrequestreview-6569841417) - 2026-12-31
+* [Pull Request] [common/crypto/bls12381, execution/vm: map Fp2 to G2 with blst](https://github.com/erigontech/erigon/pull/28961) - 2026-12-30
+* [Pull Request] [cl/p2p: keep the pooled msg-id buffer when the preimage is too large](https://github.com/erigontech/erigon/pull/28975) - 2026-12-31
+* [Pull Request] [execution/exec: keep a real read failure beside a permit refusal](https://github.com/erigontech/erigon/pull/28976) - 2026-12-31
+* [Pull Request] [db/kv/mdbx: keep the dirty page limit at or above the libmdbx minimum](https://github.com/erigontech/erigon/pull/28978) - 2026-12-31
+* [Pull Request] [node/gointerfaces/grpcutil: reject a TLS CA file with no certificates](https://github.com/erigontech/erigon/pull/28977) - 2026-12-31
+* [Review] [Review on: db/state: reuse history seek buffers and advance from DupSort hits](https://github.com/erigontech/erigon/pull/28955#pullrequestreview-6569835309) - 2026-12-31
+* [Commit] [db/datastruct/btindex, db/state: return read error from Cursor.Next (#28886)](https://github.com/erigontech/erigon/commit/f209982018421c1a0d46a16244431e16f2984df0) - 2026-12-31
+* [Commit] [all: drop benchmarks that never run or measure nothing useful (#28746)](https://github.com/erigontech/erigon/commit/5274868ccb43a2808c825a55a90fe9674a788e67) - 2026-12-31
+* [Commit] [db/state: speed up the storage prefix walk of self-destruct (#28742)](https://github.com/erigontech/erigon/commit/68eda4865ae62a0837ea8820fdfc6ce6aedc69fe) - 2026-12-30
+* [Commit] [execution/vm: skip the precompile cache for a rejected ecrecover input (#28791)](https://github.com/erigontech/erigon/commit/edc44c137b093f2a5026758af808d9df70d017d7) - 2026-12-30
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: eth_simulateV1: expect nonce has max value for a max-nonce sender without validation](https://github.com/erigontech/rpc-tests/pull/628#pullrequestreview-5567278660) - 2026-10-19
 * [Review] [Review on: mainnet/debug_accountAt: expect an out-of-range index error](https://github.com/erigontech/rpc-tests/pull/648#pullrequestreview-5753950689) - 2026-11-03

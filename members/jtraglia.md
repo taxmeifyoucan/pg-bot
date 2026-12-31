@@ -292,6 +292,30 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Review] [Review on: Add an Izar test for sweep below effective balance](https://github.com/ethereum/consensus-specs/pull/6124#pullrequestreview-6552195034) - 2026-12-29
 * [Pull Request] [Ignore payload envelopes from the finalized slot](https://github.com/ethereum/consensus-specs/pull/6123) - 2026-12-29
 * [Review] [Review on: Raise Izar's deposit limits](https://github.com/ethereum/consensus-specs/pull/6120#pullrequestreview-6547407577) - 2026-12-29
+* [Pull Request] [Use validator deposit requests in Izar fast confirmation tests](https://github.com/ethereum/consensus-specs/pull/6142) - 2026-12-31
+* [Review] [Review on: Set core entry churn limit independently](https://github.com/ethereum/consensus-specs/pull/6133#pullrequestreview-6569118905) - 2026-12-31
+* [Review] [Review on: Add gossip tests rejecting `data.index > 1` for unimported blocks](https://github.com/ethereum/consensus-specs/pull/6058#pullrequestreview-6569060425) - 2026-12-31
+* [Review] [Review on: Enable light client tests for Heze](https://github.com/ethereum/consensus-specs/pull/6139#pullrequestreview-6566469165) - 2026-12-30
+* [Review] [Review on: Add Izar validator and builder top-up requests](https://github.com/ethereum/consensus-specs/pull/6140#pullrequestreview-6566785205) - 2026-12-30
+* [Review] [Review on: Increase deposit churn and max deposits per epoch](https://github.com/ethereum/consensus-specs/pull/6120#pullrequestreview-6567147844) - 2026-12-30
+* [Pull Request] [Preserve historical validator versions](https://github.com/ethereum/consensus-specs/pull/6141) - 2026-12-30
+* [Review] [Review on: Preserve historical validator versions](https://github.com/ethereum/consensus-specs/pull/6141#pullrequestreview-6566836059) - 2026-12-30
+* [Pull Request] [Reduce the unregistered withdrawal delay to 2048 epochs](https://github.com/ethereum/consensus-specs/pull/6138) - 2026-12-30
+* [Review] [Review on: Refund legacy deposits as builder withdrawals](https://github.com/ethereum/consensus-specs/pull/6128#pullrequestreview-6563213050) - 2026-12-30
+* [Review] [Review on: Reduce core size and max attestations per block](https://github.com/ethereum/consensus-specs/pull/6137#pullrequestreview-6565395675) - 2026-12-30
+* [Pull Request] [Increase the PTC size to 64](https://github.com/ethereum/consensus-specs/pull/6136) - 2026-12-30
+* [Pull Request] [Remove the balance limit on consolidation requests](https://github.com/ethereum/consensus-specs/pull/6131) - 2026-12-30
+* [Pull Request] [Keep attester slashings disabled](https://github.com/ethereum/consensus-specs/pull/6135) - 2026-12-30
+* [Review] [Review on: Add an Izar test for a validator withdrawable at the fork](https://github.com/ethereum/consensus-specs/pull/6129#pullrequestreview-6561834649) - 2026-12-30
+* [Pull Request] [Bump version to v1.7.5](https://github.com/ethereum/consensus-specs/pull/6132) - 2026-12-30
+* [Commit] [Use validator deposit requests in Izar fast confirmation tests (#6142)](https://github.com/ethereum/consensus-specs/commit/fcc2faa420e03a279afd49b439e8cc03d510c324) - 2026-12-31
+* [Commit] [Preserve historical validator versions (#6141)](https://github.com/ethereum/consensus-specs/commit/2c521fc57cb90265d96fc8a7bd8dd236f933c81f) - 2026-12-30
+* [Commit] [Reduce the unregistered withdrawal delay to 2048 epochs (#6138)](https://github.com/ethereum/consensus-specs/commit/b118d368fdac07d700fd1374645e6a81469c4c71) - 2026-12-30
+* [Commit] [Increase the PTC size to 64 (#6136)](https://github.com/ethereum/consensus-specs/commit/e6a406435f2f3c28211bbc96cb28e808d5f2dacb) - 2026-12-30
+* [Commit] [Keep attester slashings disabled (#6135)](https://github.com/ethereum/consensus-specs/commit/4119e1f7559ca87e752d383c4064a1122ca4ec37) - 2026-12-30
+* [Commit] [Ignore data columns not newer than the finalized slot (#6122)](https://github.com/ethereum/consensus-specs/commit/d2b7c824220b4f74ab5500bddfb4419d4bb66009) - 2026-12-30
+* [Commit] [Bump version to v1.7.5 (#6132)](https://github.com/ethereum/consensus-specs/commit/6c6fc13f18a206cd4a2a6246a71ba77768324cc0) - 2026-12-30
+* [Commit] [Remove the balance limit on consolidation requests (#6131)](https://github.com/ethereum/consensus-specs/commit/64cbc966184fb003dda3620c7c2c3783107391ac) - 2026-12-30
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -323,6 +347,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Update EIP-8558: remove preregistrations and voluntary exits](https://github.com/ethereum/EIPs/pull/13038) - 2026-12-25
 * [Pull Request] [Update EIP-8390: redistribute the sync committee reward](https://github.com/ethereum/EIPs/pull/13037) - 2026-12-25
 * [Commit] [Update EIP-8530: align with the Izar specification](https://github.com/ethereum/EIPs/commit/962817682b75d9b1c14534210f75ca54f6faa7e9) - 2026-12-30
+* [Review] [Review on: Update EIP-8530: Describe impact on smart contracts](https://github.com/ethereum/EIPs/pull/13066#pullrequestreview-6562146083) - 2026-12-30
 ## Q3 2026
 
 

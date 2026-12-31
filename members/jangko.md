@@ -126,6 +126,7 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 * [Pull Request] [Move computeTxHash to nim-eth](https://github.com/status-im/nimbus-eth1/pull/5438) - 2026-12-29
 * [Pull Request] [Merge master to hegota-devnet-1](https://github.com/status-im/nimbus-eth1/pull/5432) - 2026-12-28
 * [Pull Request] [Check PooledTransaction and BAL trailing bytes](https://github.com/status-im/nimbus-eth1/pull/5440) - 2026-12-29
+* [Review] [Review on: rpc: only accept HS256 in the header of engine API tokens](https://github.com/status-im/nimbus-eth1/pull/5451#pullrequestreview-6569189168) - 2026-12-31
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-json-serialization: Format version = 1](https://github.com/status-im/nimbus-eth2/pull/9190) - 2026-10-03
 

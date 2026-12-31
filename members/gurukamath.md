@@ -100,6 +100,8 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: feat(tests): EIP-8141 - test contract deployment from frames](https://github.com/ethereum/execution-specs/pull/4173#pullrequestreview-6529610040) - 2026-12-28
 * [Review] [Review on: feat(test-forks,tests): EIP-8141 - test request predeploys reached from frames](https://github.com/ethereum/execution-specs/pull/4205#pullrequestreview-6543166102) - 2026-12-29
 * [Review] [Review on: feat(tests): EIP-8141 - pin four frame rules](https://github.com/ethereum/execution-specs/pull/4267#pullrequestreview-6542644387) - 2026-12-29
+* [Review] [Review on: feat(spec-specs,test-forks,tests,ci): add the Heze fork with EIP-8483 and keep frames in Bogota](https://github.com/ethereum/execution-specs/pull/4277#pullrequestreview-6558250858) - 2026-12-30
+* [Review] [Review on: feat(spec-specs,test-forks,test-execute,tests): update EIP-8483 constructors and addresses](https://github.com/ethereum/execution-specs/pull/4280#pullrequestreview-6557902720) - 2026-12-30
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: set code from the default code in SENDER mode](https://github.com/ethereum/EIPs/pull/12506#pullrequestreview-6020064054) - 2026-11-23
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6147892881) - 2026-12-02

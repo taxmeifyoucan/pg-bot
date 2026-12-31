@@ -734,6 +734,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [fix(rpc): ignore the frame transaction type in a call without frames](https://github.com/NethermindEth/nethermind/pull/17268) - 2026-12-27
 * [Pull Request] [fix(rpc): return 4444 for pruned history in debug_getRawBlock](https://github.com/NethermindEth/nethermind/pull/17267) - 2026-12-27
 * [Review] [Review on: fix(trie): keep a reorg's unpersisted nodes below the last persisted block](https://github.com/NethermindEth/nethermind/pull/17180#pullrequestreview-6530411291) - 2026-12-28
+* [Review] [Review on: fix(trie): keep a reorg's unpersisted nodes below the last persisted block](https://github.com/NethermindEth/nethermind/pull/17180#pullrequestreview-6562901063) - 2026-12-30
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Issue] [eth_blobBaseFee should return the blob base fee of the next block](https://github.com/status-im/nimbus-eth1/issues/5196) - 2026-11-21
 

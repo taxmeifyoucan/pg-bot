@@ -36,6 +36,9 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Orb devnet 1](https://github.com/status-im/nimbus-eth2/pull/9670) - 2026-12-21
 * [Pull Request] [sync: bound req/resp responses to requested item count in overseer2](https://github.com/status-im/nimbus-eth2/pull/9677) - 2026-12-22
 * [Pull Request] [Fix skipped epoch actions and stalled empty column ranges](https://github.com/status-im/nimbus-eth2/pull/9777) - 2026-12-29
+* [Pull Request] [look up Izar block proposers by XMSS key](https://github.com/status-im/nimbus-eth2/pull/9799) - 2026-12-30
+* [Pull Request] [compute duties across the Izar fork](https://github.com/status-im/nimbus-eth2/pull/9800) - 2026-12-30
+* [Pull Request] [fork choice: build on Gloas genesis block as empty](https://github.com/status-im/nimbus-eth2/pull/9793) - 2026-12-30
 ## Q3 2026
 
 
