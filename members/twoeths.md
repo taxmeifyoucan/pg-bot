@@ -330,6 +330,12 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix(cli): reject checkpoint states that are not at an epoch boundary](https://github.com/ChainSafe/lodestar/pull/11513#pullrequestreview-6555826019) - 2026-12-30
 * [Commit] [refactor(discv5): make Transport borrow its Engine (#11545)](https://github.com/ChainSafe/lodestar/commit/618a005a71aeea2260088c58e65b225942dd0b1a) - 2026-12-30
 * [Commit] [fix: release states during historical state regen (#11548)](https://github.com/ChainSafe/lodestar/commit/d5005968ca3dee141b3230a306b8b8bd9ee9b082) - 2026-12-30
+* [Review] [Review on: fix(fork-choice): ignore votes for invalid payloads in fast confirmation](https://github.com/ChainSafe/lodestar/pull/11547#pullrequestreview-6572161336) - 2026-12-31
+* [Review] [Review on: feat: add izar containers, presets and config](https://github.com/ChainSafe/lodestar/pull/11552#pullrequestreview-6571307288) - 2026-12-31
+* [Pull Request] [fix(discv5): return the newest known ENR from Engine responses](https://github.com/ChainSafe/lodestar/pull/11565) - 2026-12-31
+* [Review] [Review on: fix(discv5): return the newest known ENR from Engine responses](https://github.com/ChainSafe/lodestar/pull/11556#pullrequestreview-6570482982) - 2026-12-31
+* [Review] [Review on: feat: add QUIC transport for native networking](https://github.com/ChainSafe/lodestar/pull/10670#pullrequestreview-6572288105) - 2026-12-31
+* [Review] [Review on: fix(fork_choice): protect only what an unfinalized anchor's state includes](https://github.com/ChainSafe/lodestar/pull/11551#pullrequestreview-6571874862) - 2026-12-31
 [ChainSafe/lodestar-z](https://github.com/ChainSafe/lodestar-z)
 * [Review] [Review on: feat: support progressive ssz views](https://github.com/ChainSafe/lodestar-z/pull/763#pullrequestreview-5514105870) - 2026-10-14
 ## Q3 2026

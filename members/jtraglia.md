@@ -316,6 +316,10 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Commit] [Ignore data columns not newer than the finalized slot (#6122)](https://github.com/ethereum/consensus-specs/commit/d2b7c824220b4f74ab5500bddfb4419d4bb66009) - 2026-12-30
 * [Commit] [Bump version to v1.7.5 (#6132)](https://github.com/ethereum/consensus-specs/commit/6c6fc13f18a206cd4a2a6246a71ba77768324cc0) - 2026-12-30
 * [Commit] [Remove the balance limit on consolidation requests (#6131)](https://github.com/ethereum/consensus-specs/commit/64cbc966184fb003dda3620c7c2c3783107391ac) - 2026-12-30
+* [Review] [Review on: Add a Heze test for builder registrations on a full pre-fork parent](https://github.com/ethereum/consensus-specs/pull/6148#pullrequestreview-6579273587) - 2026-12-31
+* [Review] [Review on: Ignore attester slashings targeting a future fork](https://github.com/ethereum/consensus-specs/pull/6049#pullrequestreview-6578502262) - 2026-12-31
+* [Review] [Review on: Break ties in the first core with an earlier seed](https://github.com/ethereum/consensus-specs/pull/6144#pullrequestreview-6576348923) - 2026-12-31
+* [Review] [Review on: Limit `XMSSSignatures` to the attesters of a slot](https://github.com/ethereum/consensus-specs/pull/6146#pullrequestreview-6576558176) - 2026-12-31
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Issue] [All Core Devs - Testing (ACDT) #100, October 12, 2026](https://github.com/ethereum/pm/issues/2264) - 2026-10-07
 
@@ -348,6 +352,7 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 * [Pull Request] [Update EIP-8390: redistribute the sync committee reward](https://github.com/ethereum/EIPs/pull/13037) - 2026-12-25
 * [Commit] [Update EIP-8530: align with the Izar specification](https://github.com/ethereum/EIPs/commit/962817682b75d9b1c14534210f75ca54f6faa7e9) - 2026-12-30
 * [Review] [Review on: Update EIP-8530: Describe impact on smart contracts](https://github.com/ethereum/EIPs/pull/13066#pullrequestreview-6562146083) - 2026-12-30
+* [Review] [Review on: Update EIP-8483: note exiting validators and partial consolidations](https://github.com/ethereum/EIPs/pull/13073#pullrequestreview-6575786331) - 2026-12-31
 ## Q3 2026
 
 

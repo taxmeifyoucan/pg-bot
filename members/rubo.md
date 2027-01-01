@@ -217,6 +217,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [build(tests): remove Microsoft.NET.Test.Sdk (#17342)](https://github.com/NethermindEth/nethermind/commit/1fa87821ddbd6ccee683271179f07e5b70a11ba0) - 2026-12-30
 * [Commit] [chore(deps)!: update NuGet packages (#17341)](https://github.com/NethermindEth/nethermind/commit/3dc3124e75fd87f16fec3faad9a0032e8a6914d2) - 2026-12-30
 * [Commit] [chore: update CODEOWNERS (#17335)](https://github.com/NethermindEth/nethermind/commit/f6f08e269d73f55d834b96af37b286b0107f4b5a) - 2026-12-30
+* [Review] [Review on: ci: skip docs update on patch releases and remove old versions](https://github.com/NethermindEth/nethermind/pull/17340#pullrequestreview-6572484818) - 2026-12-31
+* [Commit] [ci: skip docs update on patch releases and remove old versions (#17340)](https://github.com/NethermindEth/nethermind/commit/5b3a659c8dabb891fc5ce9e94fa99602cdefa982) - 2026-12-31
+* [Commit] [ci: use bot identities for workflow commits (#17336)](https://github.com/NethermindEth/nethermind/commit/b17cd519aa214da09b71d7e77b97728619297dd6) - 2026-12-31
 [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844)
 * [Pull Request] [Push NuGet package to v3 service index to include symbols](https://github.com/ethereum/c-kzg-4844/pull/672) - 2026-10-06
 * [Commit] [Push NuGet package to v3 service index to include symbols (#672)](https://github.com/ethereum/c-kzg-4844/commit/a751e2d92abcd63b01d1400789789f5ea289a8b0) - 2026-10-06
@@ -226,6 +229,9 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Commit] [pal: wrap only the accelerators that allocate](https://github.com/NethermindEth/bflat-riscv64/commit/b6f7ddbe733b106ab5ed42160ec16efc6d7a1a8e) - 2026-10-14
 * [Commit] [pal: state only what the accelerator arena wrappers guarantee](https://github.com/NethermindEth/bflat-riscv64/commit/efb469876304ad5e6d668d563e15db66af7843ae) - 2026-10-14
 * [Commit] [pal: rewind the heap around ZisK accelerator calls, halt on Rust OOM](https://github.com/NethermindEth/bflat-riscv64/commit/d75e8337a950e7e9b671cec4d8818c6c3e3cb45c) - 2026-10-14
+
+[protocolguild/documentation](https://github.com/protocolguild/documentation)
+* [Pull Request] [Remove Ruben Buniatyan](https://github.com/protocolguild/documentation/pull/595) - 2026-12-31
 ## Q3 2026
 
 

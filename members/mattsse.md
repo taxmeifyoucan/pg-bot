@@ -1107,6 +1107,11 @@ Team: Reth
 * [Review] [Review on: fix(rpc): keep successful access list rerun](https://github.com/paradigmxyz/reth/pull/29467#pullrequestreview-6560121316) - 2026-12-30
 * [Pull Request] [feat(txpool): add values to intrinsic gas error](https://github.com/paradigmxyz/reth/pull/29496) - 2026-12-30
 * [Commit] [feat(txpool): add values to intrinsic gas error (#29496)](https://github.com/paradigmxyz/reth/commit/2a06dd9340c208b2f973dc4f69373edaab4a6f26) - 2026-12-30
+* [Review] [Review on: fix(rpc): use exact feeHistory rewards for off-grid percentiles](https://github.com/paradigmxyz/reth/pull/29477#pullrequestreview-6570931480) - 2026-12-31
+* [Review] [Review on: fix(net): retry moved peers at their new IP](https://github.com/paradigmxyz/reth/pull/29497#pullrequestreview-6570840644) - 2026-12-31
+* [Review] [Review on: fix(rpc): report pruned block receipts](https://github.com/paradigmxyz/reth/pull/29514#pullrequestreview-6570721758) - 2026-12-31
+* [Commit] [test(e2e): close node databases before exit (#29429)](https://github.com/paradigmxyz/reth/commit/a0bb72ae9d1c5d4af910b8038d52ab87290e6051) - 2026-12-31
+* [Commit] [fix(snap-sync): detect peers joining pre-wait (#29430)](https://github.com/paradigmxyz/reth/commit/a38449c1dda7ecf059603edb7700e128b4f13e35) - 2026-12-31
 [paradigmxyz/revmc](https://github.com/paradigmxyz/revmc)
 * [Pull Request] [chore(ci): use vendored dtolnay/rust-toolchain](https://github.com/paradigmxyz/revmc/pull/422) - 2026-10-03
 * [Commit] [chore(ci): use vendored dtolnay/rust-toolchain (#422)](https://github.com/paradigmxyz/revmc/commit/5fba0216ed6bb3c73c4ce214b58c8e434a948e98) - 2026-10-03

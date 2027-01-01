@@ -8,6 +8,17 @@ Team: Erigon
 
 ## Contributions
 
+## Q1 2027
+
+
+[erigontech/erigon](https://github.com/erigontech/erigon)
+* [Pull Request] [execution/exec: run heavy payload transactions ahead of the block](https://github.com/erigontech/erigon/pull/29008) - 2027-01-01
+* [Pull Request] [node/eth, cl: store the Caplin retention regime in the datadir](https://github.com/erigontech/erigon/pull/28427) - 2027-01-01
+* [Commit] [db/state: test commitment history wider than domain files (#28967)](https://github.com/erigontech/erigon/commit/3256c401c3f3e97a78288eaca5e6738958575c92) - 2027-01-01
+* [Commit] [ci: run five Hive gate jobs on GitHub-hosted runners (#28942)](https://github.com/erigontech/erigon/commit/80afcf1706ff91fe600883ba61a71cc4ccea2582) - 2027-01-01
+* [Commit] [db/state/execctx: benchmark storage hits with transaction visibility (#28969)](https://github.com/erigontech/erigon/commit/f02437f4533852e0d8c872a1bb220e415eed20eb) - 2027-01-01
+* [Commit] [db/integrity: check latest code and storage without account history files (#28971)](https://github.com/erigontech/erigon/commit/b646674cdbbcf02ee14245d1372f4861fb1f38bb) - 2027-01-01
+* [Commit] [node/eth, cl: store the Caplin retention regime in the datadir (#28427)](https://github.com/erigontech/erigon/commit/8f94fbae4e39a213255655167946fe0d199d5d14) - 2027-01-01
 ## Q4 2026
 
 
@@ -1684,6 +1695,13 @@ Team: Erigon
 * [Commit] [db/seg: reuse a byte buffer for Huffman depths (#28763)](https://github.com/erigontech/erigon/commit/41ace0b4a0c60a0160239b0155f727b7a00f4cdf) - 2026-12-30
 * [Commit] [db/seg: store Huffman child indices in pattern codewords (#28762)](https://github.com/erigontech/erigon/commit/5b9870c022427a771174787c0e0df69f6c6671ff) - 2026-12-30
 * [Commit] [db/kv/mdbx: reuse an idle cursor for read-only duplicate ranges (#28915)](https://github.com/erigontech/erigon/commit/5510b7509a29a9b02787a28971ae7239b8764b1b) - 2026-12-30
+* [Pull Request] [txnprovider/txpool: keep the validation cells of blobs from Osaka on](https://github.com/erigontech/erigon/pull/29005) - 2026-12-31
+* [Pull Request] [txnprovider/txpool: keep a blob while any pooled transaction has it](https://github.com/erigontech/erigon/pull/29004) - 2026-12-31
+* [Pull Request] [common/disk: report storage bytes in the process_io_storage metrics](https://github.com/erigontech/erigon/pull/29003) - 2026-12-31
+* [Review] [Review on: node/gointerfaces/grpcutil: reject a TLS CA file with no certificates](https://github.com/erigontech/erigon/pull/28977#pullrequestreview-6572781343) - 2026-12-31
+* [Review] [Review on: execution/exec: keep a real read failure beside a permit refusal](https://github.com/erigontech/erigon/pull/28976#pullrequestreview-6572803243) - 2026-12-31
+* [Pull Request] [[DNM] cl/beacon/handler: check duplicate claims and handoff deadlines](https://github.com/erigontech/erigon/pull/28994) - 2026-12-31
+* [Commit] [cl/beacon/handler: simplify builder handoff test setup (#28965)](https://github.com/erigontech/erigon/commit/b59574f538a062393c87d416b375bea282d5e44e) - 2026-12-31
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Review] [Review on: integration: debug_traceCall test_25 expects -32602 for an unsupported block override](https://github.com/erigontech/rpc-tests/pull/670#pullrequestreview-6067364553) - 2026-11-26
 

@@ -8,6 +8,13 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 
 ## Contributions
 
+## Q1 2027
+
+
+[status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
+* [Pull Request] [Avoid state replay when checking proposer of block](https://github.com/status-im/nimbus-eth2/pull/9822) - 2027-01-01
+* [Pull Request] [Reveal Heze payload envelopes with multiple beacon nodes](https://github.com/status-im/nimbus-eth2/pull/9820) - 2027-01-01
+* [Pull Request] [Support remote signing of Heze payload envelopes](https://github.com/status-im/nimbus-eth2/pull/9819) - 2027-01-01
 ## Q4 2026
 
 
@@ -99,6 +106,16 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Add Heze and Izar fork version and epoch to config/spec](https://github.com/status-im/nimbus-eth2/pull/9796) - 2026-12-30
 * [Pull Request] [Process Heze payload envelopes in light client sync](https://github.com/status-im/nimbus-eth2/pull/9795) - 2026-12-30
 * [Pull Request] [Request next sync committee before period ends](https://github.com/status-im/nimbus-eth2/pull/9790) - 2026-12-30
+* [Pull Request] [Use current fee recipient for self-built Gloas payloads](https://github.com/status-im/nimbus-eth2/pull/9818) - 2026-12-31
+* [Pull Request] [Restart range sync when finality gets past it](https://github.com/status-im/nimbus-eth2/pull/9816) - 2026-12-31
+* [Pull Request] [Run compile check and tests in parallel in CI](https://github.com/status-im/nimbus-eth2/pull/9811) - 2026-12-31
+* [Pull Request] [Request missing parent payload again](https://github.com/status-im/nimbus-eth2/pull/9814) - 2026-12-31
+* [Pull Request] [Support Heze payload envelopes in validator API](https://github.com/status-im/nimbus-eth2/pull/9808) - 2026-12-31
+* [Pull Request] [Use compounding withdrawal address as fee recipient](https://github.com/status-im/nimbus-eth2/pull/9812) - 2026-12-31
+* [Pull Request] [Keep requesting envelope until payload is imported](https://github.com/status-im/nimbus-eth2/pull/9809) - 2026-12-31
+* [Pull Request] [Reveal Heze payload envelopes in validator client](https://github.com/status-im/nimbus-eth2/pull/9807) - 2026-12-31
+* [Pull Request] [Download Heze payload envelope in trusted node sync](https://github.com/status-im/nimbus-eth2/pull/9805) - 2026-12-31
+* [Pull Request] [Speed up sync aggregate creation in tests](https://github.com/status-im/nimbus-eth2/pull/9803) - 2026-12-31
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Fix LC logic when ALTAIR_FORK_EPOCH = 0 and initial epochs all empty](https://github.com/ethereum/consensus-specs/pull/5707) - 2026-10-02
 
@@ -168,6 +185,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Update EIP-8141: Use SSZ tree hashes](https://github.com/ethereum/EIPs/commit/b02c5f5f8915879a3fad6748505c53c9709d3742) - 2026-12-30
 * [Commit] [Update EIP-8016: Fix claim about roots of empty lists](https://github.com/ethereum/EIPs/commit/4025507e45f00e43fb143fda7f1dd3c7d8ba8981) - 2026-12-29
 * [Commit] [Update EIP-8530: Describe impact on smart contracts](https://github.com/ethereum/EIPs/commit/7e9692c7af4ce1a83de5d62e9716bac94f24c732) - 2026-12-30
+* [Pull Request] [Update EIP-7688: Mention vector lengths and list capacities](https://github.com/ethereum/EIPs/pull/13075) - 2026-12-31
+* [Commit] [Update EIP-7688: Mention vector lengths and list capacities](https://github.com/ethereum/EIPs/commit/f24ee0a7e7fe8e302bb05309d3bab861400f7e2e) - 2026-12-31
 [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
 * [Pull Request] [Use RLP consumeList API for lists allowing additional elements](https://github.com/status-im/nimbus-eth1/pull/4958) - 2026-10-11
 * [Pull Request] [Bump nim-eth](https://github.com/status-im/nimbus-eth1/pull/4957) - 2026-10-10

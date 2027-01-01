@@ -102,6 +102,8 @@ Team: [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Review] [Review on: feat(tests): EIP-8141 - pin four frame rules](https://github.com/ethereum/execution-specs/pull/4267#pullrequestreview-6542644387) - 2026-12-29
 * [Review] [Review on: feat(spec-specs,test-forks,tests,ci): add the Heze fork with EIP-8483 and keep frames in Bogota](https://github.com/ethereum/execution-specs/pull/4277#pullrequestreview-6558250858) - 2026-12-30
 * [Review] [Review on: feat(spec-specs,test-forks,test-execute,tests): update EIP-8483 constructors and addresses](https://github.com/ethereum/execution-specs/pull/4280#pullrequestreview-6557902720) - 2026-12-30
+* [Pull Request] [chore(ci): add to the outside contributor gate bypass list](https://github.com/ethereum/execution-specs/pull/4286) - 2026-12-31
+* [Commit] [chore(ci): add frisitano to the outside contributor gate bypass list (#4286)](https://github.com/ethereum/execution-specs/commit/3708c44a5ce206783e0c45391509ff543a9ace1c) - 2026-12-31
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8141: set code from the default code in SENDER mode](https://github.com/ethereum/EIPs/pull/12506#pullrequestreview-6020064054) - 2026-11-23
 * [Review] [Review on: Update EIP-8141: Add `PROOF` frame mode](https://github.com/ethereum/EIPs/pull/12714#pullrequestreview-6147892881) - 2026-12-02

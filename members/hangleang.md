@@ -80,6 +80,7 @@ Team: [Grandine](https://github.com/grandinetech/grandine)
 * [Pull Request] [Stop the node if checkpoint sync fails](https://github.com/grandinetech/grandine/pull/1201) - 2026-12-30
 * [Pull Request] [Update fork digest at the fork boundary, not on the mutator tick](https://github.com/grandinetech/grandine/pull/1200) - 2026-12-30
 * [Review] [Review on: Support Gloas deposit requests beyond Electra limit](https://github.com/grandinetech/grandine/pull/1172#pullrequestreview-6558776553) - 2026-12-30
+* [Review] [Review on: Fix/back sync](https://github.com/grandinetech/grandine/pull/1199#pullrequestreview-6577079165) - 2026-12-31
 [OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
 * [Issue] [PQ: minimal preset keeps mainnet attestation signature limits, so Prysm proposes blocks that other clients reject](https://github.com/OffchainLabs/prysm/issues/18102) - 2026-12-17
 ## Q3 2026

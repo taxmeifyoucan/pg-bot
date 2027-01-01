@@ -8,6 +8,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 
 ## Contributions
 
+## Q1 2027
+
+
+[Consensys/teku](https://github.com/Consensys/teku)
+* [Pull Request] [Upgrade to consensus-specs v1.7.5](https://github.com/Consensys-Incorporated/teku/pull/12120) - 2027-01-01
 ## Q4 2026
 
 
@@ -439,6 +444,14 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 * [Commit] [Upgrade to consensus-specs v1.7.3 with configurable EIP-8560 epoch (#12070)](https://github.com/Consensys-Incorporated/teku/commit/a41c092eb1a268debb8564abe23b4a40a0ae05e7) - 2026-12-24
 * [Commit] [Add PQ registrations to Heze (EIP-8483) (#12067)](https://github.com/Consensys-Incorporated/teku/commit/47831013750f708b9329fe1b6ff6f4b45b0dd19a) - 2026-12-24
 * [Review] [Review on: Fork Art](https://github.com/Consensys-Incorporated/teku/pull/12097#pullrequestreview-6528357944) - 2026-12-28
+* [Pull Request] [Upgrade to consensus-specs v1.7.4](https://github.com/Consensys-Incorporated/teku/pull/12114) - 2026-12-31
+* [Review] [Review on: Upgrade to consensus-specs v1.7.4](https://github.com/Consensys-Incorporated/teku/pull/12114#pullrequestreview-6571730223) - 2026-12-31
+* [Review] [Review on: heze fork art](https://github.com/Consensys-Incorporated/teku/pull/12119#pullrequestreview-6578618107) - 2026-12-31
+* [Review] [Review on: Don't backfill columns of blocks whose payload was withheld](https://github.com/Consensys-Incorporated/teku/pull/12111#pullrequestreview-6571026079) - 2026-12-31
+* [Review] [Review on: Stop the builder circuit breaker check at finalized block](https://github.com/Consensys-Incorporated/teku/pull/12112#pullrequestreview-6571027154) - 2026-12-31
+* [Review] [Review on: Keep data columns of blocks waiting for their parent](https://github.com/Consensys-Incorporated/teku/pull/12110#pullrequestreview-6571022683) - 2026-12-31
+* [Review] [Review on: Upgrade minimatch to 11.0.25 in the OpenAPI docs tooling](https://github.com/Consensys-Incorporated/teku/pull/12113#pullrequestreview-6571036376) - 2026-12-31
+* [Commit] [Upgrade to consensus-specs v1.7.4 (#12114)](https://github.com/Consensys-Incorporated/teku/commit/ba200b769161b8f8a87e4bac6f3964f071e21f53) - 2026-12-31
 [ConsenSys/teku](https://github.com/ConsenSys/teku)
 * [Pull Request] [Accept inclusion list dependent roots from any branch](https://github.com/Consensys-Incorporated/teku/pull/11469) - 2026-10-10
 

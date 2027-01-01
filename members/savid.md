@@ -8,6 +8,20 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethpandaops/lab](https://github.com/ethpandaops/lab)
+* [Pull Request] [feat(forks): who still has 0x00 credentials, and how many will be left at Izar](https://github.com/ethpandaops/lab/pull/695) - 2027-01-01
+* [Review] [Review on: feat(forks): who still has 0x00 credentials, and how many will be left at Izar](https://github.com/ethpandaops/lab/pull/695#pullrequestreview-6581183322) - 2027-01-01
+* [Pull Request] [feat(validators): name the account behind requests that didn't take effect](https://github.com/ethpandaops/lab/pull/694) - 2027-01-01
+* [Pull Request] [fix(validators): keep the peak time and junk count inside their graphs](https://github.com/ethpandaops/lab/pull/693) - 2027-01-01
+* [Pull Request] [fix(validators): keep the junk count clear of its label and bars](https://github.com/ethpandaops/lab/pull/692) - 2027-01-01
+* [Pull Request] [feat(validators): request fees over any period, and what became of each request](https://github.com/ethpandaops/lab/pull/690) - 2027-01-01
+* [Review] [Review on: feat(validators): request fees over any period, and what became of each request](https://github.com/ethpandaops/lab/pull/690#pullrequestreview-6580288111) - 2027-01-01
+* [Commit] [fix(validators): keep the peak time and junk count inside their graphs (#693)](https://github.com/ethpandaops/lab/commit/1ff3728ced9db794a2c925d9edcc84a466cc248e) - 2027-01-01
+* [Commit] [fix(validators): keep the junk count clear of its label and bars (#692)](https://github.com/ethpandaops/lab/commit/7b714d0fbb8b444b29db1afdbf8cebfa0fc7cde2) - 2027-01-01
+* [Commit] [feat(validators): request fees over any period, and what became of each request (#690)](https://github.com/ethpandaops/lab/commit/83de7a67ee8d8d7804a4f39306ed5e4f42a52473) - 2027-01-01
 ## Q4 2026
 
 
@@ -341,6 +355,8 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [feat(forks): updated stake by client or operator on the EIP-8560 page (#675)](https://github.com/ethpandaops/lab/commit/5997b1a871b2f8162821441ea91895bb2a4b12d8) - 2026-12-30
 * [Commit] [feat(forks): link preview and review fixes for the EIP-8560 page (#674)](https://github.com/ethpandaops/lab/commit/3ae3a80428b432139947949bd7826409b8c575cd) - 2026-12-30
 * [Commit] [feat(forks): show how much stake has updated for EIP-8560 (#673)](https://github.com/ethpandaops/lab/commit/3df24b1c39ec54236a767390d2336892ab6639a7) - 2026-12-30
+* [Pull Request] [feat(validators): exit and consolidation fees right now](https://github.com/ethpandaops/lab/pull/689) - 2026-12-31
+* [Commit] [feat(validators): exit and consolidation fees right now (#689)](https://github.com/ethpandaops/lab/commit/4c876f2969300bf78c571182a8a552f8c0f6c93f) - 2026-12-31
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Pull Request] [perf(server): stop filters, sorts and counts from scanning whole tables](https://github.com/ethpandaops/tracoor/pull/75) - 2026-11-23
 * [Pull Request] [perf(server): give the blob collector's candidate scan a partial index](https://github.com/ethpandaops/tracoor/pull/76) - 2026-11-25
@@ -362,6 +378,11 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Pull Request] [hoodi: name Lodestar's and SSV Labs' deposits like their index ranges](https://github.com/ethpandaops/dora/pull/973) - 2026-12-15
 * [Commit] [hoodi: name Lodestar's and SSV Labs' deposits like their index ranges](https://github.com/ethpandaops/dora/commit/8f182300dc9ab89b0c2c435f01762e0d2fc81ad3) - 2026-12-15
 
+* [Pull Request] [slot waves: query the xatu-cbt tables directly](https://github.com/ethpandaops/dora/pull/988) - 2026-12-31
+* [Review] [Review on: slot waves: query the xatu-cbt tables directly](https://github.com/ethpandaops/dora/pull/988#pullrequestreview-6570935893) - 2026-12-31
+* [Commit] [Merge pull request #988 from ethpandaops/xatu-cbt-queries](https://github.com/ethpandaops/dora/commit/5c6a23e9cfe107dd48d1a4e8eef1170cd4eb080c) - 2026-12-31
+* [Commit] [slot waves: order column sightings by block root too](https://github.com/ethpandaops/dora/commit/c842d98b2ee9cb05009faac77ec1aac4214cdc7e) - 2026-12-31
+* [Commit] [slot waves: query the xatu-cbt tables directly](https://github.com/ethpandaops/dora/commit/9b8bf76d74adb4361174d455736a95548f442dfd) - 2026-12-31
 [sigp/lighthouse](https://github.com/sigp/lighthouse)
 * [Pull Request] [Don't wait for block import when reading an unpersisted block by root](https://github.com/sigp/lighthouse/pull/10843) - 2026-12-17
 ## Q3 2026

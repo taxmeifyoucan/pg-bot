@@ -88,6 +88,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [make buildinfo work with `nim check`](https://github.com/status-im/nimbus-eth2/pull/9676) - 2026-12-22
 * [Pull Request] [clean up makefile](https://github.com/status-im/nimbus-eth2/pull/9683) - 2026-12-23
 * [Review] [Review on: clean up makefile](https://github.com/status-im/nimbus-eth2/pull/9683#pullrequestreview-6478559138) - 2026-12-23
+* [Pull Request] [beacon_chain.nimble: update to current deps](https://github.com/status-im/nimbus-eth2/pull/9804) - 2026-12-31
 ## Q3 2026
 
 

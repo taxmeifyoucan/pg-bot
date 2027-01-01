@@ -1093,6 +1093,20 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Pull Request] [test: add nightly random state transition test against the pyspec](https://github.com/ChainSafe/lodestar/pull/11526) - 2026-12-29
 * [Review] [Review on: fix: verify izar gossip messages before upgrading a non-head block](https://github.com/ChainSafe/lodestar/pull/11476#pullrequestreview-6543647543) - 2026-12-29
 * [Commit] [chore: update consensus specs to v1.7.4 (#11534)](https://github.com/ChainSafe/lodestar/commit/69aec1f72acb10222e2c212c73273d55815208b5) - 2026-12-30
+* [Pull Request] [feat: update izar to consensus specs v1.7.5 for orb-devnet-2](https://github.com/ChainSafe/lodestar/pull/11561) - 2026-12-31
+* [Review] [Review on: feat: update izar to consensus specs v1.7.5 for orb-devnet-2](https://github.com/ChainSafe/lodestar/pull/11561#pullrequestreview-6571530522) - 2026-12-31
+* [Review] [Review on: fix: verify proposer signature before regenerating state in gossip validation](https://github.com/ChainSafe/lodestar/pull/11536#pullrequestreview-6575625489) - 2026-12-31
+* [Pull Request] [chore: update consensus specs to v1.7.5](https://github.com/ChainSafe/lodestar/pull/11568) - 2026-12-31
+* [Pull Request] [fix: replace cached blocks with an invalid signature in range sync](https://github.com/ChainSafe/lodestar/pull/11567) - 2026-12-31
+* [Pull Request] [fix: do not reuse invalid payload envelopes in range sync](https://github.com/ChainSafe/lodestar/pull/11566) - 2026-12-31
+* [Review] [Review on: fix(sync): stay on gossip while the network is halted at our head](https://github.com/ChainSafe/lodestar/pull/11496#pullrequestreview-6572502346) - 2026-12-31
+* [Review] [Review on: fix: handle izar validator keys that differ between branches](https://github.com/ChainSafe/lodestar/pull/11494#pullrequestreview-6571693141) - 2026-12-31
+* [Pull Request] [fix: accept votes for our head after more than 32 slots without a block](https://github.com/ChainSafe/lodestar/pull/11564) - 2026-12-31
+* [Pull Request] [fix: reject downloaded payload envelopes of the wrong fork](https://github.com/ChainSafe/lodestar/pull/11563) - 2026-12-31
+* [Review] [Review on: chore: update consensus specs to v1.7.4](https://github.com/ChainSafe/lodestar/pull/11534#pullrequestreview-6571378186) - 2026-12-31
+* [Pull Request] [fix: return 404 for historical states if `--serveHistoricalState` is not set](https://github.com/ChainSafe/lodestar/pull/11466) - 2026-12-31
+* [Commit] [fix: log the parent block hash the produced block builds on (#11435)](https://github.com/ChainSafe/lodestar/commit/509712cfe7238e75f94b9bce31add7a91e2e0631) - 2026-12-31
+* [Commit] [fix: return 404 for historical states if `--serveHistoricalState` is not set (#11466)](https://github.com/ChainSafe/lodestar/commit/cec6a288221ea24caa96e63e3054b29ac5092a4e) - 2026-12-31
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Exclude slashed validators from `calculate_committee_fraction`](https://github.com/ethereum/consensus-specs/pull/5679#pullrequestreview-5378408103) - 2026-10-01
 * [Review] [Review on: Clarify `next_fork_version` when a BPO fork is next](https://github.com/ethereum/consensus-specs/pull/5706#pullrequestreview-5378845419) - 2026-10-01

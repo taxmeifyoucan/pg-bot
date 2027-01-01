@@ -1124,6 +1124,7 @@ Github: [@tcoratger](https://github.com/tcoratger)
 * [Pull Request] [fix(rpc): return pruned history error from debug raw getters](https://github.com/paradigmxyz/reth/pull/29483) - 2026-12-29
 * [Review] [Review on: fix(rpc): return pruned history error for pruned transaction receipts](https://github.com/paradigmxyz/reth/pull/29476#pullrequestreview-6543086159) - 2026-12-29
 * [Commit] [fix(rpc): return pruned history error for pruned transaction receipts (#29476)](https://github.com/paradigmxyz/reth/commit/5a3e220ecad8e487b9963d567356c6c884e64331) - 2026-12-29
+* [Commit] [fix(rpc): use exact feeHistory rewards for off-grid percentiles (#29477)](https://github.com/paradigmxyz/reth/commit/7ceece7aa0a6ed7a11f13dc5b26c8c9a33cb6052) - 2026-12-31
 [ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo)
 * [Pull Request] [devp2p: reject RLPx messages above 16 MiB uncompressed](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4463) - 2026-12-02
 * [Pull Request] [e2store: reject an entry whose data ends before its length](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4465) - 2026-12-03

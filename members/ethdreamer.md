@@ -8,6 +8,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Preserve BLS withdrawal address changes for legacy validators in Izar](https://github.com/ethereum/consensus-specs/pull/6150) - 2027-01-01
 ## Q4 2026
 
 
@@ -52,6 +57,8 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 * [Issue] [Switch the XMSS backend from leanVM to eth-xmss-vrf once stable](https://github.com/sigp/lighthouse/issues/10979) - 2026-12-28
 * [Review] [Review on: Add a helper for signed blocks with an empty signature](https://github.com/sigp/lighthouse/pull/10978#pullrequestreview-6548303040) - 2026-12-29
 * [Pull Request] [Quote sweep_threshold in Heze PQ registration JSON](https://github.com/sigp/lighthouse/pull/10998) - 2026-12-30
+* [Pull Request] [Recompute the head after setup in EF gossip tests](https://github.com/sigp/lighthouse/pull/11003) - 2026-12-31
+* [Pull Request] [Prefer SSZ for Gloas Builder API requests](https://github.com/sigp/lighthouse/pull/11002) - 2026-12-31
 [ethpandaops/xatu](https://github.com/ethpandaops/xatu)
 * [Pull Request] [fix: preserve original Gloas/PQ aggregate payload votes](https://github.com/ethpandaops/xatu/pull/999) - 2026-11-30
 * [Pull Request] [fix(clmimicry): preserve explicit decoded gossip sizes](https://github.com/ethpandaops/xatu/pull/1022) - 2026-12-02

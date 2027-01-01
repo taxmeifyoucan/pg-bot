@@ -6,6 +6,19 @@ Github: [@stdevmac](https://github.com/stdevmac)
 
 ## Contributions
 
+## Q1 2027
+
+
+[NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+* [Review] [Review on: fix(sync): keep newPayload blocks refused by the block tree](https://github.com/NethermindEth/nethermind/pull/17377#pullrequestreview-6580988223) - 2027-01-01
+* [Review] [Review on: feat(rpc): add eth_callBundle](https://github.com/NethermindEth/nethermind/pull/17376#pullrequestreview-6580772775) - 2027-01-01
+* [Review] [Review on: feat(rpc): add eth_callMany](https://github.com/NethermindEth/nethermind/pull/17375#pullrequestreview-6580772738) - 2027-01-01
+* [Review] [Review on: feat(rpc): add eth_getTransactionBySenderAndNonce](https://github.com/NethermindEth/nethermind/pull/17374#pullrequestreview-6580767217) - 2027-01-01
+* [Pull Request] [test(sync): keep the helper's 200 ms deadline off the header sizing request under test](https://github.com/NethermindEth/nethermind/pull/17371) - 2027-01-01
+* [Pull Request] [test(network): remove races from four peer manager and discovery tests](https://github.com/NethermindEth/nethermind/pull/17370) - 2027-01-01
+* [Pull Request] [fix(rpc): report the simulated block and transaction hashes in trace_simulateV1 traces](https://github.com/NethermindEth/nethermind/pull/17372) - 2027-01-01
+* [Commit] [test: close the GC-accounting gap in fourteen zero-allocation tests (#17369)](https://github.com/NethermindEth/nethermind/commit/265d532dc57c0b1a4542dfa157c296c9ad77ef4f) - 2027-01-01
+* [Commit] [fix(runner): warn while no file descriptor is left, before a crash can lose its report (#17356)](https://github.com/NethermindEth/nethermind/commit/47d787b544a1a9b868a4e2f8cb6567b2133bbb46) - 2027-01-01
 ## Q4 2026
 
 
@@ -1227,6 +1240,34 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Commit] [fix(metrics): count trie operations in the flat node record path (#17326)](https://github.com/NethermindEth/nethermind/commit/3dd8b90df14ec1edb5539882f2742ad11e8445fa) - 2026-12-30
 * [Commit] [perf(receipts): decide regeneration from one iterator read (#17328)](https://github.com/NethermindEth/nethermind/commit/0ea578e9cf57f1d702b05a157bd0120cb1135339) - 2026-12-30
 * [Commit] [test(sync): track snap recovery buffer returns without relying on shared pool reuse (#17327)](https://github.com/NethermindEth/nethermind/commit/b5737a9b03e6d4762da02e29027f7554fa8c6075) - 2026-12-30
+* [Pull Request] [fix(rpc): report a zero state root for blocks simulated over state without a trie](https://github.com/NethermindEth/nethermind/pull/17368) - 2026-12-31
+* [Review] [Review on: fix(rpc): report a zero state root for blocks simulated over state without a trie](https://github.com/NethermindEth/nethermind/pull/17368#pullrequestreview-6579528785) - 2026-12-31
+* [Review] [Review on: fix(ots): replay transactions on a stored trace miss](https://github.com/NethermindEth/nethermind/pull/17367#pullrequestreview-6579542068) - 2026-12-31
+* [Review] [Review on: Alternative MIP-16, with extra indexes](https://github.com/NethermindEth/nethermind/pull/17325#pullrequestreview-6578947830) - 2026-12-31
+* [Review] [Review on: MIP-16: add support for eth_queryBlocks, eth_queryTransactions, eth_queryLogs, eth_queryTraces, eth_queryTransfers](https://github.com/NethermindEth/nethermind/pull/17301#pullrequestreview-6578946442) - 2026-12-31
+* [Pull Request] [test: close the GC-accounting gap in fourteen zero-allocation tests](https://github.com/NethermindEth/nethermind/pull/17369) - 2026-12-31
+* [Pull Request] [fix(runner): warn while no file descriptor is left, before a crash can lose its report](https://github.com/NethermindEth/nethermind/pull/17356) - 2026-12-31
+* [Review] [Review on: fix(runner): warn while no file descriptor is left, before a crash can lose its report](https://github.com/NethermindEth/nethermind/pull/17356#pullrequestreview-6572200858) - 2026-12-31
+* [Review] [Review on: fix(rpc): report the recorded transaction index floor in eth_capabilities](https://github.com/NethermindEth/nethermind/pull/17345#pullrequestreview-6576549615) - 2026-12-31
+* [Review] [Review on: test(txpool): evict on revalidation when a new pay-frame recovery is over the cap](https://github.com/NethermindEth/nethermind/pull/17115#pullrequestreview-6578984202) - 2026-12-31
+* [Review] [Review on: fix(ethstats): keep shutdown going after a failed start](https://github.com/NethermindEth/nethermind/pull/17329#pullrequestreview-6578977378) - 2026-12-31
+* [Review] [Review on: fix: accept newer P2P protocol versions per EIP-8](https://github.com/NethermindEth/nethermind/pull/17256#pullrequestreview-6578975949) - 2026-12-31
+* [Review] [Review on: fix(rpc): report a failed key import in personal_importRawKey](https://github.com/NethermindEth/nethermind/pull/17304#pullrequestreview-6578974239) - 2026-12-31
+* [Review] [Review on: fix(sync): keep peers when a header is missing in access list sync](https://github.com/NethermindEth/nethermind/pull/17337#pullrequestreview-6578940849) - 2026-12-31
+* [Review] [Review on: fix(txpool): keep peers relaying transactions under-gassed since a fork](https://github.com/NethermindEth/nethermind/pull/17299#pullrequestreview-6578939049) - 2026-12-31
+* [Review] [Review on: fix(discovery): exempt managed trusted nodes from subnet limits](https://github.com/NethermindEth/nethermind/pull/17292#pullrequestreview-6578928456) - 2026-12-31
+* [Review] [Review on: fix(era): stop writing zero accumulator roots and in-place manifests](https://github.com/NethermindEth/nethermind/pull/17333#pullrequestreview-6571931001) - 2026-12-31
+* [Pull Request] [fix(healthchecks): report a syncing node that rejects its next block](https://github.com/NethermindEth/nethermind/pull/17354) - 2026-12-31
+* [Review] [Review on: fix(healthchecks): report a syncing node that rejects its next block](https://github.com/NethermindEth/nethermind/pull/17354#pullrequestreview-6571469996) - 2026-12-31
+* [Review] [Review on: fix(sync): restore the followed branch below a downloaded stale block on hegota-devnet-1](https://github.com/NethermindEth/nethermind/pull/17344#pullrequestreview-6575513248) - 2026-12-31
+* [Review] [Review on: fix(sync): answer INVALID after a beacon reorg or a lost peer](https://github.com/NethermindEth/nethermind/pull/17339#pullrequestreview-6577223654) - 2026-12-31
+* [Review] [Review on: fix(snapshot): handle a linked archive as the file behind the link](https://github.com/NethermindEth/nethermind/pull/17346#pullrequestreview-6573000462) - 2026-12-31
+* [Review] [Review on: fix(sync): keep blocks behind a withheld one when the feed falls asleep](https://github.com/NethermindEth/nethermind/pull/17334#pullrequestreview-6575512756) - 2026-12-31
+* [Review] [Review on: fix(receipts): serve stored receipts the storage cannot iterate](https://github.com/NethermindEth/nethermind/pull/17364#pullrequestreview-6576071434) - 2026-12-31
+* [Commit] [fix(era): stop writing zero accumulator roots and in-place manifests (#17333)](https://github.com/NethermindEth/nethermind/commit/cdc20fc2ce2f43cb448380cae661c86023cb77a7) - 2026-12-31
+* [Commit] [fix(healthchecks): report a syncing node that rejects its next block (#17354)](https://github.com/NethermindEth/nethermind/commit/662f0a79598041c46000cd422a75d0cbccaab626) - 2026-12-31
+* [Commit] [fix(snapshot): handle a linked archive as the file behind the link (#17346)](https://github.com/NethermindEth/nethermind/commit/937b90c290bff6fc67c13a5df6047ae07edf279b) - 2026-12-31
+* [Commit] [test: remove timing and GC-accounting races from four flaky tests (#17355)](https://github.com/NethermindEth/nethermind/commit/c1938e5f7a32ee7f6f853de98d648e4a9b562b4a) - 2026-12-31
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Issue] [v26.9.1 Sepolia: discovery finds no peers (discovered_nodes=0) while the discv5 routing table holds 300+ nodes](https://github.com/status-im/nimbus-eth2/issues/9177) - 2026-10-03
 

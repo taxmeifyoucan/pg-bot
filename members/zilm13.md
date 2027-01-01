@@ -174,6 +174,15 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Azilm13
 * [Pull Request] [Tolerate peers switching fork digest slightly before or after us](https://github.com/Consensys-Incorporated/teku/pull/12108) - 2026-12-30
 * [Pull Request] [Use the valid message id when publishing to unsubscribed gossip topics](https://github.com/Consensys-Incorporated/teku/pull/12107) - 2026-12-30
 * [Issue] [Gloas: data columns are gossiped while the block is still uploading, delaying our own block](https://github.com/Consensys-Incorporated/teku/issues/12106) - 2026-12-30
+* [Review] [Review on: Ignore Gloas data columns not newer than the finalized slot](https://github.com/Consensys-Incorporated/teku/pull/12117#pullrequestreview-6576194949) - 2026-12-31
+* [Review] [Review on: Queue Gloas data column sidecars until their block is imported](https://github.com/Consensys-Incorporated/teku/pull/12105#pullrequestreview-6576490504) - 2026-12-31
+* [Review] [Review on: Upgrade to consensus-specs v1.7.4](https://github.com/Consensys-Incorporated/teku/pull/12114#pullrequestreview-6573760806) - 2026-12-31
+* [Pull Request] [Ignore gossip messages from another fork instead of rejecting them](https://github.com/Consensys-Incorporated/teku/pull/12116) - 2026-12-31
+* [Pull Request] [Stop gossiping reconstructed data columns of finalized blocks](https://github.com/Consensys-Incorporated/teku/pull/12115) - 2026-12-31
+* [Issue] [Gloas: sampler requests data columns of a block before its payload is delivered](https://github.com/Consensys-Incorporated/teku/issues/12118) - 2026-12-31
+* [Commit] [Ignore gossip messages from another fork instead of rejecting them (#12116)](https://github.com/Consensys-Incorporated/teku/commit/6a71248d8b2ea3db7ec258b0d47eddd623920b13) - 2026-12-31
+* [Commit] [Keep data columns of blocks waiting for their parent (#12110)](https://github.com/Consensys-Incorporated/teku/commit/407ac91c9131bf193b9f13f16a0f4ade67d8567e) - 2026-12-31
+* [Commit] [Upgrade minimatch to 11.0.25 in the OpenAPI docs tooling (#12113)](https://github.com/Consensys-Incorporated/teku/commit/a1164f6ad9ffc22b8490109e0c11615bbd3f2601) - 2026-12-31
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Review] [Review on: Update EIP-8560: List the block rules like the other rules](https://github.com/ethereum/EIPs/pull/13008#pullrequestreview-6461502695) - 2026-12-22
 ## Q3 2026

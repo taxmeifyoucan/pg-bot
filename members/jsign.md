@@ -8,6 +8,12 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Pull Request] [Update EIP-8394: Clarify the deposit contract interface and registry state](https://github.com/ethereum/EIPs/pull/13085) - 2027-01-01
+* [Review] [Review on: Update EIP-8394: Clarify the deposit contract interface and registry state](https://github.com/ethereum/EIPs/pull/13085#pullrequestreview-6580102610) - 2027-01-01
 ## Q4 2026
 
 
@@ -38,6 +44,10 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 * [Commit] [Update EIP-8483: hegota-devnet-2 updates](https://github.com/ethereum/EIPs/commit/7107043e221513e888054c266b6fb0b1b53b7c1d) - 2026-12-26
 * [Pull Request] [Update EIP-8483: remove constructor value check and update predeploy addresses](https://github.com/ethereum/EIPs/pull/13058) - 2026-12-28
 * [Commit] [Update EIP-8483: remove constructor value check and update predeploy addresses](https://github.com/ethereum/EIPs/commit/f47b12ce76f518c65223aa782e7defa3f8bf5e9e) - 2026-12-29
+* [Review] [Review on: Update EIP-8483: note exiting validators and partial consolidations](https://github.com/ethereum/EIPs/pull/13073#pullrequestreview-6575430695) - 2026-12-31
+* [Pull Request] [Update EIP-8483: clarify duplicate leanXMSS key checks for builders](https://github.com/ethereum/EIPs/pull/13082) - 2026-12-31
+* [Review] [Review on: Update EIP-8483: note duplicate keys and exiting consolidation targets](https://github.com/ethereum/EIPs/pull/13079#pullrequestreview-6575081554) - 2026-12-31
+* [Commit] [Update EIP-8483: clarify duplicate leanXMSS key checks for builders](https://github.com/ethereum/EIPs/commit/49a74fd55cd4246b5ff9e9f5e225db29148aeb49) - 2026-12-31
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [chore(zkevm): update geth filler for v21](https://github.com/ethereum/execution-specs/pull/3697) - 2026-10-02
 * [Pull Request] [fix(zkevm): split zkevm-benchmark release into one tarball per gas value](https://github.com/ethereum/execution-specs/pull/3700) - 2026-10-03
@@ -163,6 +173,9 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Update XMSS leaf notes for EIP-8483 proofs of possession](https://github.com/ethereum/consensus-specs/pull/5995) - 2026-12-13
+
+[ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
+* [Pull Request] [core, core/vm: distinguish protocol system calls from ordinary calls](https://github.com/ethereum/go-ethereum/pull/36578) - 2026-12-31
 ## Q3 2026
 
 

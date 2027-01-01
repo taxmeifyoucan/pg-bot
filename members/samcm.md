@@ -382,6 +382,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(discovery): dial QUIC, and skip execution nodes on another fork (#1216)](https://github.com/ethpandaops/xatu/commit/c7a7179deaabb1a1711493012c82eca72832656e) - 2026-12-30
 * [Commit] [discovery: advertise the discv5 UDP port in the local ENR (#1184)](https://github.com/ethpandaops/xatu/commit/6c5f418f856ce4ef3d4cf091bb82d392dbe41363) - 2026-12-29
 * [Commit] [fix: record Lighthouse, Teku and Lodestar nodes in discovery, and accept node records the server never stored (#1209)](https://github.com/ethpandaops/xatu/commit/2da305e63e01283c582a0a9929e243bf3cf6db43) - 2026-12-29
+* [Pull Request] [feat: decode Izar of consensus-specs v1.7.5](https://github.com/ethpandaops/xatu/pull/1218) - 2026-12-31
 [ethpandaops/template-devnets](https://github.com/ethpandaops/template-devnets)
 * [Pull Request] [Move ingress credentials into ingress.sops.yaml](https://github.com/ethpandaops/template-devnets/pull/195) - 2026-10-08
 * [Commit] [Move ingress credentials into ingress.sops.yaml (#195)](https://github.com/ethpandaops/template-devnets/commit/02ffbb1f5f92ed53943fef7c6aac7ec6568a7bca) - 2026-10-08
@@ -758,6 +759,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [Merge pull request #940 from ethpandaops/image-mirror](https://github.com/ethpandaops/dora/commit/b26fef1a1701ef4ca01b8ebe44c7a1261b7b76cd) - 2026-11-24
 * [Pull Request] [Move to github.com/ethpandaops/xatu/v2](https://github.com/ethpandaops/dora/pull/958) - 2026-12-07
 * [Review] [Review on: Move to github.com/ethpandaops/xatu/v2](https://github.com/ethpandaops/dora/pull/958#pullrequestreview-6237382759) - 2026-12-08
+* [Review] [Review on: slot waves: query the xatu-cbt tables directly](https://github.com/ethpandaops/dora/pull/988#pullrequestreview-6571696369) - 2026-12-31
 [ethpandaops/assertoor](https://github.com/ethpandaops/assertoor)
 * [Review] [Review on: fix: build with Go 1.26.10 for the eMudhra CA compromise](https://github.com/ethpandaops/assertoor/pull/246#pullrequestreview-5596802760) - 2026-10-21
 

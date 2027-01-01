@@ -41,12 +41,16 @@ Team: Consensus R&D (EF)
 * [Commit] [Set exit and consolidation churn limits from the core's stake (#6134)](https://github.com/ethereum/consensus-specs/commit/c837e9f46f9911ef181c2b133d87e25b91b1b2f7) - 2026-12-30
 * [Commit] [Increase deposit churn and max deposits per epoch (#6120)](https://github.com/ethereum/consensus-specs/commit/f3834bd38746ed327d0074ab1b406558256b705f) - 2026-12-30
 * [Commit] [Reduce core size and max attestations per block (#6137)](https://github.com/ethereum/consensus-specs/commit/c2f71151edd5cc12c49b304844f2e4c3788b8cf1) - 2026-12-30
+* [Pull Request] [Break ties in the first core with an earlier seed](https://github.com/ethereum/consensus-specs/pull/6144) - 2026-12-31
+* [Pull Request] [Count attestations from before the Izar upgrade in fork choice](https://github.com/ethereum/consensus-specs/pull/6147) - 2026-12-31
+* [Commit] [Break ties in the first core with an earlier seed (#6144)](https://github.com/ethereum/consensus-specs/commit/4520cf84bdf07bc9ad0abac9090d57bfa2ace50c) - 2026-12-31
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/pull/13051) - 2026-12-28
 * [Commit] [Update EIP-8558: remove the attestation packing order](https://github.com/ethereum/EIPs/commit/59cd5a7324ec3d5e34d87223ebe98cd248e4f762) - 2026-12-28
 * [Pull Request] [Update EIP-8483: note exiting validators and partial consolidations](https://github.com/ethereum/EIPs/pull/13073) - 2026-12-30
 * [Pull Request] [Update EIP-8558: correct balances and consolidations at the fork](https://github.com/ethereum/EIPs/pull/13072) - 2026-12-30
 * [Pull Request] [Update EIP-8530: correct the treatment of unregistered validators](https://github.com/ethereum/EIPs/pull/13071) - 2026-12-30
+* [Commit] [Update EIP-8483: note exiting validators and partial consolidations](https://github.com/ethereum/EIPs/commit/c7bcb4ae70ce5c8333915df7281cc5e9934b70f5) - 2026-12-31
 ## Q2 2026
 
 

@@ -48,6 +48,7 @@ Team: [ethresearch](https://ethresear.ch/u/mkalinin), [hackmd](https://hackmd.io
 * [Review] [Review on: Refund legacy deposits as builder withdrawals](https://github.com/ethereum/consensus-specs/pull/6128#pullrequestreview-6557741042) - 2026-12-30
 * [Review] [Review on: Refuse pre-Izar blocks with attester slashings in Izar fork choice](https://github.com/ethereum/consensus-specs/pull/6126#pullrequestreview-6556361093) - 2026-12-30
 * [Review] [Review on: Remove the balance limit on consolidation requests](https://github.com/ethereum/consensus-specs/pull/6131#pullrequestreview-6564134197) - 2026-12-30
+* [Review] [Review on: One withdrawable epoch for legacy validators exited Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6145#pullrequestreview-6574392943) - 2026-12-31
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: ✨ feat(engine): Simplify inclusion list type](https://github.com/ethereum/execution-apis/pull/956#pullrequestreview-5828960336) - 2026-11-09
 * [Review] [Review on: ✨ feat(engine): engine_updatePaylaodV1](https://github.com/ethereum/execution-apis/pull/985#pullrequestreview-5991460802) - 2026-11-20

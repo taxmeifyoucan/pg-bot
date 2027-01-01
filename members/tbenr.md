@@ -306,6 +306,11 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 * [Commit] [Enable archive state diff retention and offline pruning (#12064)](https://github.com/Consensys-Incorporated/teku/commit/befbed15ba0a22942383b21bcdc4a02e7e6ed772) - 2026-12-23
 * [Commit] [Delta-encode copied entries in state diff payloads (#12063)](https://github.com/Consensys-Incorporated/teku/commit/46aa3118cc6891ab4d74f756bcdd920c6d8075d5) - 2026-12-23
 * [Review] [Review on: Upgrade to consensus-specs v1.7.3 with configurable EIP-8560 epoch](https://github.com/Consensys-Incorporated/teku/pull/12070#pullrequestreview-6495389388) - 2026-12-24
+* [Pull Request] [Ignore Gloas data columns not newer than the finalized slot](https://github.com/Consensys-Incorporated/teku/pull/12117) - 2026-12-31
+* [Review] [Review on: Upgrade to consensus-specs v1.7.4](https://github.com/Consensys-Incorporated/teku/pull/12114#pullrequestreview-6575634106) - 2026-12-31
+* [Review] [Review on: Ignore gossip messages from another fork instead of rejecting them](https://github.com/Consensys-Incorporated/teku/pull/12116#pullrequestreview-6575472358) - 2026-12-31
+* [Review] [Review on: Stop gossiping reconstructed data columns of finalized blocks](https://github.com/Consensys-Incorporated/teku/pull/12115#pullrequestreview-6575489605) - 2026-12-31
+* [Commit] [Ignore Gloas data columns not newer than the finalized slot (#12117)](https://github.com/Consensys-Incorporated/teku/commit/13a420c1b2a241ba36c11ff16a4f75fc8519c4f3) - 2026-12-31
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Settle builder payment before parent requests](https://github.com/ethereum/consensus-specs/pull/5695#pullrequestreview-5394087729) - 2026-10-02
 

@@ -532,6 +532,8 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 * [Commit] [evm: Place the EVM stacks and memories in segments of the VM context (#1878)](https://github.com/ipsilon/evmone/commit/2eb34abfcc3fa431b4727a6c6c2bd09f6dc0a199) - 2026-12-23
 * [Pull Request] [ci: Pin and verify the downloads and actions used in CI](https://github.com/ipsilon/evmone/pull/1966) - 2026-12-27
 * [Pull Request] [state: Default the code hash in StateView::Account to the empty code](https://github.com/ipsilon/evmone/pull/1965) - 2026-12-27
+* [Pull Request] [ci: Enable ADX in CodSpeed's Valgrind](https://github.com/ipsilon/evmone/pull/1967) - 2026-12-31
+* [Commit] [ci: Pin and verify the downloads and actions used in CI (#1966)](https://github.com/ipsilon/evmone/commit/70614f9dc52ce2c1c8f061b6e58452420cb8799c) - 2026-12-31
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Pull Request] [feat(test-benchmark): add stacked storage commit benchmark](https://github.com/ethereum/execution-specs/pull/3811) - 2026-10-13
 

@@ -133,6 +133,9 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 * [Review] [Review on: fix: keep failed shuffling regen in ShufflingCache](https://github.com/ChainSafe/lodestar/pull/10970#pullrequestreview-6405515687) - 2026-12-18
 * [Review] [Review on: feat: add slot and consolidations to PQ registrations](https://github.com/ChainSafe/lodestar/pull/11131#pullrequestreview-6405885499) - 2026-12-18
 * [Review] [Review on: chore: v2.1.0 release](https://github.com/ChainSafe/lodestar/pull/11270#pullrequestreview-6500934628) - 2026-12-24
+* [Pull Request] [feat: add hidden option to delay block publishing](https://github.com/ChainSafe/lodestar/pull/11558) - 2026-12-31
+* [Pull Request] [feat: update izar to consensus specs v1.7.5](https://github.com/ChainSafe/lodestar/pull/11560) - 2026-12-31
+* [Review] [Review on: fix: delay rate limited reqresp requests instead of banning the peer](https://github.com/ChainSafe/lodestar/pull/10967#pullrequestreview-6570670227) - 2026-12-31
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Commit] [Add `equivocation_delay` mutation to fork choice compliance tests (#5572)](https://github.com/ethereum/consensus-specs/commit/fbc43a435db996bafecaa6fbaa74889dfed49086) - 2026-10-07
 

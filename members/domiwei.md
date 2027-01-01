@@ -8,6 +8,13 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 
 ## Contributions
 
+## Q1 2027
+
+
+[erigontech/erigon](https://github.com/erigontech/erigon)
+* [Pull Request] [cl/phase1/network/services: ignore Gloas data columns at or before the finalized slot](https://github.com/erigontech/erigon/pull/29013) - 2027-01-01
+* [Pull Request] [cl/phase1: ignore votes when the target or the head is off the finalized chain](https://github.com/erigontech/erigon/pull/28873) - 2027-01-01
+* [Commit] [cl/phase1: ignore votes when the target or the head is off the finalized chain (#28873)](https://github.com/erigontech/erigon/commit/913d4f743ef4d42165d02795c494d4e5276d7e9e) - 2027-01-01
 ## Q4 2026
 
 
@@ -777,6 +784,8 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Commit] [cl/transition, cl/phase1, cl/utils: process block attestations in parallel (#28848)](https://github.com/erigontech/erigon/commit/448893b86f5c0f8776ce1ea1e58d1b62bd60b240) - 2026-12-31
 * [Commit] [cl/phase1/forkchoice: avoid checkpoint state rebuilds after a restart (#28934)](https://github.com/erigontech/erigon/commit/8b62b2e4ae69a4b8c81e5d346cf09f947a73a7fe) - 2026-12-30
 * [Commit] [cl/phase1, cl/transition: follow the bid and Heze deposit rules of consensus-specs v1.7.4 (#28880)](https://github.com/erigontech/erigon/commit/d6adba9de42a6ae141597003ec24a8a6275c5002) - 2026-12-30
+* [Review] [Review on: cl/phase1/network/gossip: stop the remaining goroutines of the gossip test suites](https://github.com/erigontech/erigon/pull/28987#pullrequestreview-6570860276) - 2026-12-31
+* [Commit] [cl/sentinel, cl/phase1: hide held envelopes that build on a rejected payload (#28962)](https://github.com/erigontech/erigon/commit/c092f4836173d25efe04e2bd92b960faabdfb108) - 2026-12-31
 ## Q3 2026
 
 

@@ -212,6 +212,7 @@ Team: [ethereum/execution-spec-tests](https://github.com/ethereum/execution-spec
 * [Commit] [feat(spec-specs,test-forks,tests): add EIP-8483 post-quantum material registration (#4236)](https://github.com/ethereum/execution-specs/commit/2ccb54390c175759e09c505dadf5d4c64ad0a43f) - 2026-12-29
 * [Commit] [fix(ci): sweep pull requests into the default branch in the outside contributor gate (#4248)](https://github.com/ethereum/execution-specs/commit/03fc7ef66ea6bfb46a759805946e06d5e7b365c2) - 2026-12-29
 * [Issue] [Test Release Tracker: `heze-devnet@v4.1.0`](https://github.com/ethereum/execution-specs/issues/4283) - 2026-12-30
+* [Review] [Review on: chore(ci): add to the outside contributor gate bypass list](https://github.com/ethereum/execution-specs/pull/4286#pullrequestreview-6573491141) - 2026-12-31
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-7906: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12444) - 2026-10-06
 * [Pull Request] [Update EIP-8250: small clarifications for alignment](https://github.com/ethereum/EIPs/pull/12440) - 2026-10-06

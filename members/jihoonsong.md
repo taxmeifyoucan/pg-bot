@@ -55,6 +55,8 @@ Github: [@jihoonsong](https://github.com/jihoonsong)
 * [Review] [Review on: Avoid quadratic list lookups in the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6066#pullrequestreview-6480521924) - 2026-12-23
 * [Review] [Review on: Fix key order in `XMSSPubkey` docstring](https://github.com/ethereum/consensus-specs/pull/6092#pullrequestreview-6506763757) - 2026-12-25
 * [Review] [Review on: Set exit and consolidation churn limits from the core's stake](https://github.com/ethereum/consensus-specs/pull/6134#pullrequestreview-6566821941) - 2026-12-30
+* [Review] [Review on: One withdrawable epoch for legacy validators exited Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6145#pullrequestreview-6577477328) - 2026-12-31
+* [Review] [Review on: Limit `XMSSSignatures` to the attesters of a slot](https://github.com/ethereum/consensus-specs/pull/6146#pullrequestreview-6577516667) - 2026-12-31
 [ethereum/execution-apis](https://github.com/ethereum/execution-apis)
 * [Review] [Review on: feat: add Bogota to the REST + SSZ engine spec](https://github.com/ethereum/execution-apis/pull/920#pullrequestreview-5441369877) - 2026-10-07
 

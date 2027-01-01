@@ -43,6 +43,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: feat: recognise ethlambda and ethrex](https://github.com/ethpandaops/assertoor/pull/267#pullrequestreview-6500999368) - 2026-12-24
 * [Commit] [Merge pull request #267 from MegaRedHand/add-ethlambda](https://github.com/ethpandaops/assertoor/commit/9e5c3c4e4373ac40f8a8a6908a350ced8598782c) - 2026-12-24
 * [Pull Request] [fix: support izar as of consensus-specs v1.7.3](https://github.com/ethpandaops/assertoor/pull/271) - 2026-12-28
+* [Pull Request] [feat: support izar as of consensus-specs v1.7.5](https://github.com/ethpandaops/assertoor/pull/272) - 2026-12-31
 [ethpandaops/contributoor](https://github.com/ethpandaops/contributoor)
 * [Pull Request] [Fix finalized checkpoint slots per epoch and time, output server address, ParseAddress](https://github.com/ethpandaops/contributoor/pull/266) - 2026-12-07
 * [Pull Request] [Fix beacon restart, health, subnet and shutdown bugs from scanner review](https://github.com/ethpandaops/contributoor/pull/267) - 2026-12-08
@@ -51,6 +52,7 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Review] [Review on: hoodi: add ethrex and ethrex + ethlambda validator names](https://github.com/ethpandaops/dora/pull/977#pullrequestreview-6358794023) - 2026-12-15
 * [Commit] [Merge pull request #977 from lambdaclass/hoodi-ethrex-ethlambda-names](https://github.com/ethpandaops/dora/commit/7e32356a22497b00fef52505ecbfb7b400454acb) - 2026-12-15
 
+* [Pull Request] [Izar support for consensus-specs v1.7.5](https://github.com/ethpandaops/dora/pull/990) - 2026-12-31
 [ethpandaops/tracoor](https://github.com/ethpandaops/tracoor)
 * [Review] [Review on: feat(agent): recognise ethlambda and ethrex nodes](https://github.com/ethpandaops/tracoor/pull/83#pullrequestreview-6501001663) - 2026-12-24
 

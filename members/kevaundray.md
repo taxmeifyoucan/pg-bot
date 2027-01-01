@@ -20,6 +20,7 @@ Team: Consensus R&D (EF)
 [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
 * [Commit] [feat(hegota): Implement 7709 (#12742)](https://github.com/NethermindEth/nethermind/commit/9288ff7546479d0e66d72f0e67dc175d8273269f) - 2026-10-15
 
+* [Pull Request] [feat(specs)!: enable EIP-8483 in Bogota and remove Eip8483Prototype](https://github.com/NethermindEth/nethermind/pull/17365) - 2026-12-31
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Do not activate 0x00 validators](https://github.com/ethereum/consensus-specs/pull/5744#pullrequestreview-5554508764) - 2026-10-16
 
@@ -38,6 +39,12 @@ Team: Consensus R&D (EF)
 * [Pull Request] [Add EIP: leanSPHINCS Protocol Verifier](https://github.com/ethereum/EIPs/pull/13013) - 2026-12-22
 * [Review] [Review on: Update EIP-8394: Post-Quantum Deposit System Contract](https://github.com/ethereum/EIPs/pull/12968#pullrequestreview-6569180993) - 2026-12-31
 * [Review] [Review on: Add EIP: System Registry](https://github.com/ethereum/EIPs/pull/13053#pullrequestreview-6569322559) - 2026-12-31
+* [Review] [Review on: Add EIP: System Registry](https://github.com/ethereum/EIPs/pull/13053#pullrequestreview-6576455535) - 2026-12-31
+* [Review] [Review on: Add EIP: Key Registry Backfill](https://github.com/ethereum/EIPs/pull/13076#pullrequestreview-6575057254) - 2026-12-31
+
+[ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
+* [Pull Request] [core:Rename Heze to Bogota and Bogota to Bogota2](https://github.com/ethereum/go-ethereum/pull/36582) - 2026-12-31
+* [Review] [Review on: core:Rename Heze to Bogota and Bogota to Bogota2](https://github.com/ethereum/go-ethereum/pull/36582#pullrequestreview-6579386703) - 2026-12-31
 ## Q3 2026
 
 

@@ -8,6 +8,20 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 
 ## Contributions
 
+## Q1 2027
+
+
+[NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+* [Review] [Review on: fix(rpc): report a zero state root for blocks simulated over state without a trie](https://github.com/NethermindEth/nethermind/pull/17368#pullrequestreview-6580486128) - 2027-01-01
+* [Review] [Review on: fix(rpc): accept 0x as storage slot 0 in eth_getStorageAt and eth_getStorageValues](https://github.com/NethermindEth/nethermind/pull/17366#pullrequestreview-6580697263) - 2027-01-01
+* [Review] [Review on: Alternative MIP-16, with extra indexes](https://github.com/NethermindEth/nethermind/pull/17325#pullrequestreview-6580580889) - 2027-01-01
+* [Review] [Review on: feat(rpc): add eth_callBundle](https://github.com/NethermindEth/nethermind/pull/17376#pullrequestreview-6580706676) - 2027-01-01
+* [Review] [Review on: feat(rpc): add eth_callMany](https://github.com/NethermindEth/nethermind/pull/17375#pullrequestreview-6580706961) - 2027-01-01
+* [Review] [Review on: feat(rpc): add eth_getTransactionBySenderAndNonce](https://github.com/NethermindEth/nethermind/pull/17374#pullrequestreview-6580705967) - 2027-01-01
+* [Review] [Review on: test: sign test chain transfers after setting their fields](https://github.com/NethermindEth/nethermind/pull/17373#pullrequestreview-6580697260) - 2027-01-01
+* [Review] [Review on: test: close the GC-accounting gap in fourteen zero-allocation tests](https://github.com/NethermindEth/nethermind/pull/17369#pullrequestreview-6580486118) - 2027-01-01
+* [Review] [Review on: test(sync): keep the helper's 200 ms deadline off the header sizing request under test](https://github.com/NethermindEth/nethermind/pull/17371#pullrequestreview-6580486115) - 2027-01-01
+* [Review] [Review on: test(network): remove races from four peer manager and discovery tests](https://github.com/NethermindEth/nethermind/pull/17370#pullrequestreview-6580486125) - 2027-01-01
 ## Q4 2026
 
 
@@ -912,6 +926,12 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(sync): answer INVALID after a beacon reorg or a lost peer](https://github.com/NethermindEth/nethermind/pull/17339#pullrequestreview-6565814915) - 2026-12-30
 * [Review] [Review on: fix(sync): keep blocks behind a withheld one when the feed falls asleep](https://github.com/NethermindEth/nethermind/pull/17334#pullrequestreview-6565793202) - 2026-12-30
 * [Review] [Review on: fix(pq): harden key state, key restore and long inputs in the PQ libraries](https://github.com/NethermindEth/nethermind/pull/17322#pullrequestreview-6565778036) - 2026-12-30
+* [Review] [Review on: fix(runner): warn while no file descriptor is left, before a crash can lose its report](https://github.com/NethermindEth/nethermind/pull/17356#pullrequestreview-6574790521) - 2026-12-31
+* [Review] [Review on: fix(era): stop writing zero accumulator roots and in-place manifests](https://github.com/NethermindEth/nethermind/pull/17333#pullrequestreview-6577795289) - 2026-12-31
+* [Review] [Review on: fix(healthchecks): report a syncing node that rejects its next block](https://github.com/NethermindEth/nethermind/pull/17354#pullrequestreview-6574800498) - 2026-12-31
+* [Review] [Review on: fix(sync): answer INVALID after a beacon reorg or a lost peer](https://github.com/NethermindEth/nethermind/pull/17339#pullrequestreview-6574850529) - 2026-12-31
+* [Review] [Review on: fix(sync): keep blocks behind a withheld one when the feed falls asleep](https://github.com/NethermindEth/nethermind/pull/17334#pullrequestreview-6574815382) - 2026-12-31
+* [Review] [Review on: fix(receipts): serve stored receipts the storage cannot iterate](https://github.com/NethermindEth/nethermind/pull/17364#pullrequestreview-6577787707) - 2026-12-31
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Review] [Review on: Add Nethermind Glamsterdam Coordinators](https://github.com/ethereum/pm/pull/2255#pullrequestreview-5412844219) - 2026-10-05
 

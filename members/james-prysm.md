@@ -8,6 +8,12 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 
 ## Contributions
 
+## Q1 2027
+
+
+[OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
+* [Review] [Review on: Sunset Web UI support for Prysm validator client](https://github.com/OffchainLabs/prysm/pull/17276#pullrequestreview-6580804377) - 2027-01-01
+* [Review] [Review on: Bump consensus spec tests and spec references to v1.7.5](https://github.com/OffchainLabs/prysm/pull/18221#pullrequestreview-6580629296) - 2027-01-01
 ## Q4 2026
 
 
@@ -173,6 +179,15 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Ajames-prys
 * [Review] [Review on: Add the EIP-8483 execution request types and config](https://github.com/OffchainLabs/prysm/pull/18174#pullrequestreview-6566391188) - 2026-12-30
 * [Review] [Review on: Bump consensus spec tests and spec references to v1.7.2](https://github.com/OffchainLabs/prysm/pull/18173#pullrequestreview-6566165067) - 2026-12-30
 * [Review] [Review on: Start E2E from Fulu](https://github.com/OffchainLabs/prysm/pull/18211#pullrequestreview-6570088414) - 2026-12-31
+* [Review] [Review on: Run the Heze fork choice and networking spec tests](https://github.com/OffchainLabs/prysm/pull/18180#pullrequestreview-6579367527) - 2026-12-31
+* [Review] [Review on: Count Heze as a supported fork version](https://github.com/OffchainLabs/prysm/pull/18182#pullrequestreview-6579332427) - 2026-12-31
+* [Review] [Review on: Run the Heze state transition spec tests](https://github.com/OffchainLabs/prysm/pull/18179#pullrequestreview-6579247916) - 2026-12-31
+* [Review] [Review on: Carry and process the EIP-8483 requests in Heze blocks](https://github.com/OffchainLabs/prysm/pull/18178#pullrequestreview-6578762312) - 2026-12-31
+* [Review] [Review on: Add the Heze execution payload envelope types](https://github.com/OffchainLabs/prysm/pull/18177#pullrequestreview-6576212911) - 2026-12-31
+* [Review] [Review on: Handle execution payload envelopes through their interfaces](https://github.com/OffchainLabs/prysm/pull/18183#pullrequestreview-6570540649) - 2026-12-31
+* [Pull Request] [Validate execution payloads when decoding Fulu and Gloas responses](https://github.com/OffchainLabs/prysm/pull/18220) - 2026-12-31
+* [Review] [Review on: Keep some metrics updated after the Gloas fork](https://github.com/OffchainLabs/prysm/pull/18217#pullrequestreview-6575651763) - 2026-12-31
+* [Commit] [Validate execution payloads when decoding Fulu and Gloas responses (#18220)](https://github.com/OffchainLabs/prysm/commit/e63809f6f379b54619b0d27db9e09f148bc08dc2) - 2026-12-31
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Review] [Review on: Schedule Gloas for mainnet](https://github.com/ethereum/consensus-specs/pull/6010#pullrequestreview-6395879825) - 2026-12-17
 ## Q3 2026

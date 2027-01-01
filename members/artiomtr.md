@@ -179,6 +179,7 @@ Team: [Grandine](https://github.com/grandinetech/grandine), [rust-kzg](https://g
 * [Pull Request] [Avoid next-slot state prep for old blocks](https://github.com/grandinetech/grandine/pull/1198) - 2026-12-29
 * [Review] [Review on: Derive withdrawal validator statuses from balance](https://github.com/grandinetech/grandine/pull/1197#pullrequestreview-6545098674) - 2026-12-29
 * [Review] [Review on: Fix/back sync](https://github.com/grandinetech/grandine/pull/1199#pullrequestreview-6559561021) - 2026-12-30
+* [Review] [Review on: Fix/back sync](https://github.com/grandinetech/grandine/pull/1199#pullrequestreview-6575479875) - 2026-12-31
 ## Q3 2026
 
 

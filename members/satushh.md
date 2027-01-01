@@ -132,6 +132,7 @@ Github: [@satushh](https://github.com/satushh)
 * [Review] [Review on: Update libp2p, GossipSub, and quic-go](https://github.com/OffchainLabs/prysm/pull/18114#pullrequestreview-6440526755) - 2026-12-21
 
 * [Review] [Review on: Apply `--reject-attester-slashings` from a per-network epoch](https://github.com/OffchainLabs/prysm/pull/18127#pullrequestreview-6485714506) - 2026-12-23
+* [Review] [Review on: Add the EIP-8483 execution request types and config](https://github.com/OffchainLabs/prysm/pull/18174#pullrequestreview-6575903580) - 2026-12-31
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Add EIP: Post-Quantum Validator Key Rotation](https://github.com/ethereum/EIPs/pull/13024) - 2026-12-24
 * [Commit] [Add EIP: Post-Quantum Validator Key Rotation](https://github.com/ethereum/EIPs/commit/c1c3ff4a19408d4e82e8e498637a3a83f8d7a9df) - 2026-12-28

@@ -8,6 +8,16 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 
 ## Contributions
 
+## Q1 2027
+
+
+[NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+* [Pull Request] [refactor: remove duplicated queue wait, payload cache lookup and body handling](https://github.com/NethermindEth/nethermind/pull/17381) - 2027-01-01
+* [Pull Request] [refactor(merge): let the processing queue track the copies newPayload queued](https://github.com/NethermindEth/nethermind/pull/17382) - 2027-01-01
+* [Pull Request] [fix(merge): record blocks that newPayload validation rejects as bad blocks](https://github.com/NethermindEth/nethermind/pull/17379) - 2027-01-01
+* [Pull Request] [fix(merge): answer SYNCING instead of INVALID for a skipped block](https://github.com/NethermindEth/nethermind/pull/17380) - 2027-01-01
+* [Pull Request] [fix(sync): keep newPayload blocks refused by the block tree](https://github.com/NethermindEth/nethermind/pull/17377) - 2027-01-01
+* [Pull Request] [refactor: merge duplicated block tree and engine handler code](https://github.com/NethermindEth/nethermind/pull/17378) - 2027-01-01
 ## Q4 2026
 
 
@@ -305,6 +315,12 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: fix(logging): use NLog matching for Init.LogRules overrides](https://github.com/NethermindEth/nethermind/pull/17277#pullrequestreview-6545746631) - 2026-12-29
 * [Review] [Review on: fix(discovery): exempt managed trusted nodes from subnet limits](https://github.com/NethermindEth/nethermind/pull/17292#pullrequestreview-6545734862) - 2026-12-29
 * [Commit] [feat(history): add opt-in flat file storage for historical blocks, receipts and BALs (#17124)](https://github.com/NethermindEth/nethermind/commit/e299222f2134c9322dded817158734fb9bf9c2e8) - 2026-12-30
+* [Review] [Review on: fix(runner): warn while no file descriptor is left, before a crash can lose its report](https://github.com/NethermindEth/nethermind/pull/17356#pullrequestreview-6572602428) - 2026-12-31
+* [Review] [Review on: fix(rpc): report the recorded transaction index floor in eth_capabilities](https://github.com/NethermindEth/nethermind/pull/17345#pullrequestreview-6572718660) - 2026-12-31
+* [Review] [Review on: fix(sync): answer INVALID after a beacon reorg or a lost peer](https://github.com/NethermindEth/nethermind/pull/17339#pullrequestreview-6572722852) - 2026-12-31
+* [Review] [Review on: fix(sync): keep blocks behind a withheld one when the feed falls asleep](https://github.com/NethermindEth/nethermind/pull/17334#pullrequestreview-6572733222) - 2026-12-31
+* [Pull Request] [fix(receipts): serve stored receipts the storage cannot iterate](https://github.com/NethermindEth/nethermind/pull/17364) - 2026-12-31
+* [Commit] [refactor(receipts)!: remove InMemoryReceiptStorage (#17357)](https://github.com/NethermindEth/nethermind/commit/4ae8e93a1e99c751a7ac8c3238f37a3ff10d4d9e) - 2026-12-31
 ## Q3 2026
 
 

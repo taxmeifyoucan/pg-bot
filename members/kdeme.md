@@ -249,6 +249,8 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Commit] [Hegota devnet 0 (#5370)](https://github.com/status-im/nimbus-eth1/commit/b6e55277a8b24c45f550904ca4b95b5b79b045db) - 2026-12-20
 * [Commit] [fc: set the head after RLP imports and pending fork choice updates (#5343)](https://github.com/status-im/nimbus-eth1/commit/0ccd02188885d94329db3469631ce79ac66600d8) - 2026-12-23
 * [Commit] [Hegota devnet 1 (#5371)](https://github.com/status-im/nimbus-eth1/commit/b9afdb60a9de21777a30186ac3cde942f88afbc2) - 2026-12-30
+* [Pull Request] [heze-devnet-0: add Heze fork with EIP-8483, move it from Bogota](https://github.com/status-im/nimbus-eth1/pull/5456) - 2026-12-31
+* [Review] [Review on: docs: fix dead links in the READMEs](https://github.com/status-im/nimbus-eth1/pull/5442#pullrequestreview-6577249769) - 2026-12-31
 [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
 * [Pull Request] [Bump nim-eth & adapt to discv5 API changes (deprecations)](https://github.com/status-im/nimbus-eth2/pull/9269) - 2026-10-12
 * [Pull Request] [Use strictParse for REST UInt256 decimal values](https://github.com/status-im/nimbus-eth2/pull/9349) - 2026-10-22
@@ -260,6 +262,7 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Review] [Review on: jsonrpc: fix hexString and uint256 patterns](https://github.com/ethereum/portal-network-specs/pull/419#pullrequestreview-6014220467) - 2026-11-22
 * [Review] [Review on: Add the Gloas proof of HistoricalSummariesWithProof](https://github.com/ethereum/portal-network-specs/pull/420#pullrequestreview-6185940278) - 2026-12-04
 * [Review] [Review on: Update devp2p spec links after rename to ethereum/network-specs](https://github.com/ethereum/portal-network-specs/pull/421#pullrequestreview-6294870402) - 2026-12-11
+* [Review] [Review on: Update consensus-specs links after the branch rename](https://github.com/ethereum/portal-network-specs/pull/422#pullrequestreview-6577142855) - 2026-12-31
 ## Q3 2026
 
 

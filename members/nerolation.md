@@ -120,6 +120,8 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 * [Commit] [Add EIP: Disable Post-Quantum Material Registration](https://github.com/ethereum/EIPs/commit/61e1cfdca08dbe8e153f0faa9e1955c13dd15be9) - 2026-12-28
 * [Review] [Review on: Update EIP-8141: keep tx.sender after SELFDESTRUCT](https://github.com/ethereum/EIPs/pull/13016#pullrequestreview-6541649325) - 2026-12-29
 * [Pull Request] [Update EIP-8141: claim the hash of a leanSPHINCS public key](https://github.com/ethereum/EIPs/pull/13074) - 2026-12-30
+* [Pull Request] [Add EIP: Key Registry Backfill](https://github.com/ethereum/EIPs/pull/13076) - 2026-12-31
+* [Review] [Review on: Add EIP: Key Registry Backfill](https://github.com/ethereum/EIPs/pull/13076#pullrequestreview-6575790123) - 2026-12-31
 [ethereum/execution-specs](https://github.com/ethereum/execution-specs)
 * [Commit] [feat(test-benchmark): Add worst-case `SSTORE` test (#2757)](https://github.com/ethereum/execution-specs/commit/46a9855d8e00d1b93c0eb58076dc6ebae0ac0861) - 2026-10-12
 * [Pull Request] [feat(tests): add a deployed-idiom invariant corpus](https://github.com/ethereum/execution-specs/pull/3948) - 2026-11-01

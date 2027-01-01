@@ -374,6 +374,7 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 * [Commit] [execution/state, rpc/jsonrpc: return next as hex in debug_accountRange (#28704)](https://github.com/erigontech/erigon/commit/e15fbb9d596e539b64607ddb37c82c28ddbbf14c) - 2026-12-29
 * [Review] [Review on: db/rawdb, db/state, rpc/jsonrpc: re-execute receipts below the receipt cache window](https://github.com/erigontech/erigon/pull/28825#pullrequestreview-6557609060) - 2026-12-30
 * [Commit] [execution/tracing/tracers/js: report the refund before the step in log.getRefund (#28826)](https://github.com/erigontech/erigon/commit/87bf69bf725994e749f2568eaa5a37aea2a83fd5) - 2026-12-30
+* [Commit] [db/rawdb, db/state, rpc/jsonrpc: re-execute receipts below the receipt cache window (#28825)](https://github.com/erigontech/erigon/commit/ff5de30ef6a3f430d7197c283b76d41d0ff86317) - 2026-12-31
 [erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
 * [Pull Request] [perf: count JSON-RPC errors in response bodies](https://github.com/erigontech/rpc-tests/pull/615) - 2026-10-03
 * [Pull Request] [rpc_pattern_gen: generate eth_call vegeta patterns from recent blocks](https://github.com/erigontech/rpc-tests/pull/614) - 2026-10-03

@@ -8,6 +8,13 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 
 ## Contributions
 
+## Q1 2027
+
+
+[NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+* [Review] [Review on: fix(rpc): report a zero state root for blocks simulated over state without a trie](https://github.com/NethermindEth/nethermind/pull/17368#pullrequestreview-6581147032) - 2027-01-01
+* [Review] [Review on: fix(ots): replay transactions on a stored trace miss](https://github.com/NethermindEth/nethermind/pull/17367#pullrequestreview-6581130306) - 2027-01-01
+* [Review] [Review on: fix(rpc): accept 0x as storage slot 0 in eth_getStorageAt and eth_getStorageValues](https://github.com/NethermindEth/nethermind/pull/17366#pullrequestreview-6580897474) - 2027-01-01
 ## Q4 2026
 
 
@@ -224,6 +231,15 @@ Team: [NethermindEth contributions](https://github.com/flcl42?org=NethermindEth)
 * [Review] [Review on: Alternative MIP-16, with extra indexes](https://github.com/NethermindEth/nethermind/pull/17325#pullrequestreview-6565791399) - 2026-12-30
 * [Review] [Review on: MIP-16: add support for eth_queryBlocks, eth_queryTransactions, eth_queryLogs, eth_queryTraces, eth_queryTransfers](https://github.com/NethermindEth/nethermind/pull/17301#pullrequestreview-6556590715) - 2026-12-30
 * [Commit] [fix(light-client): identify as nmlc to peers (#17243)](https://github.com/NethermindEth/nethermind/commit/95ea4fc6d07f29126400c30c5327029fe936fcc8) - 2026-12-30
+* [Review] [Review on: Alternative MIP-16, with extra indexes](https://github.com/NethermindEth/nethermind/pull/17325#pullrequestreview-6577509715) - 2026-12-31
+* [Review] [Review on: MIP-16: add support for eth_queryBlocks, eth_queryTransactions, eth_queryLogs, eth_queryTraces, eth_queryTransfers](https://github.com/NethermindEth/nethermind/pull/17301#pullrequestreview-6576300978) - 2026-12-31
+* [Review] [Review on: fix(rpc): report the recorded transaction index floor in eth_capabilities](https://github.com/NethermindEth/nethermind/pull/17345#pullrequestreview-6573674995) - 2026-12-31
+* [Review] [Review on: feat(specs)!: enable EIP-8483 in Bogota and remove Eip8483Prototype](https://github.com/NethermindEth/nethermind/pull/17365#pullrequestreview-6579475366) - 2026-12-31
+* [Review] [Review on: ci: skip docs update on patch releases and remove old versions](https://github.com/NethermindEth/nethermind/pull/17340#pullrequestreview-6571919759) - 2026-12-31
+* [Review] [Review on: fix(era): stop writing zero accumulator roots and in-place manifests](https://github.com/NethermindEth/nethermind/pull/17333#pullrequestreview-6571776159) - 2026-12-31
+* [Review] [Review on: fix(sync): answer INVALID after a beacon reorg or a lost peer](https://github.com/NethermindEth/nethermind/pull/17339#pullrequestreview-6572119095) - 2026-12-31
+* [Review] [Review on: fix(sync): keep blocks behind a withheld one when the feed falls asleep](https://github.com/NethermindEth/nethermind/pull/17334#pullrequestreview-6571099200) - 2026-12-31
+* [Commit] [fix(pq): harden key state, key restore and long inputs in the PQ libraries (#17322)](https://github.com/NethermindEth/nethermind/commit/6a054fc5342c63a18463be2c7be956750b3f1b43) - 2026-12-31
 [hyperledger/besu](https://github.com/hyperledger/besu)
 * [Commit] [fix(chain): publish sync heads after storage commit (#10842)](https://github.com/besu-eth/besu/commit/95cac2efc4dad29816eaecc644f7a43ea30288b7) - 2026-10-06
 

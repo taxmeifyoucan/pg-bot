@@ -8,6 +8,13 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 
 ## Contributions
 
+## Q1 2027
+
+
+[status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
+* [Pull Request] [set up block_sim Heze fork to enable Izar validator transition](https://github.com/status-im/nimbus-eth2/pull/9824) - 2027-01-01
+* [Pull Request] [add leanXMSS signing support to Izar objects](https://github.com/status-im/nimbus-eth2/pull/9823) - 2027-01-01
+* [Pull Request] [bump nim-unittest2 to enable adding further tests](https://github.com/status-im/nimbus-eth2/pull/9821) - 2027-01-01
 ## Q4 2026
 
 
@@ -289,6 +296,11 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [add Izar slashing gossip validator and consolidation epoch processing tests](https://github.com/status-im/nimbus-eth2/pull/9791) - 2026-12-30
 * [Pull Request] [add leanXMSS support](https://github.com/status-im/nimbus-eth2/pull/9788) - 2026-12-30
 * [Pull Request] [enable Izar tests requiring xmss_verify](https://github.com/status-im/nimbus-eth2/pull/9789) - 2026-12-30
+* [Pull Request] [add post-Deneb block/state forked reader tests](https://github.com/status-im/nimbus-eth2/pull/9817) - 2026-12-31
+* [Pull Request] [add Izar beacon block gossip validation tests](https://github.com/status-im/nimbus-eth2/pull/9815) - 2026-12-31
+* [Pull Request] [use v1.7.5 consensus reference tests](https://github.com/status-im/nimbus-eth2/pull/9813) - 2026-12-31
+* [Review] [Review on: check attestation target epoch from beacon node](https://github.com/status-im/nimbus-eth2/pull/9810#pullrequestreview-6577055728) - 2026-12-31
+* [Pull Request] [subscribe to izar gossip topics](https://github.com/status-im/nimbus-eth2/pull/9806) - 2026-12-31
 [ethereum/pm](https://github.com/ethereum/pm)
 * [Pull Request] [Add Nimbus incident response coordinators for Glamsterdam](https://github.com/ethereum/pm/pull/2250) - 2026-10-03
 
