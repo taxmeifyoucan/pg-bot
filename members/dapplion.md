@@ -8,6 +8,11 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Adapp
 
 ## Contributions
 
+## Q1 2027
+
+
+[sigp/lighthouse](https://github.com/sigp/lighthouse)
+* [Pull Request] [Add the Izar validator record](https://github.com/sigp/lighthouse/pull/11011) - 2027-01-01
 ## Q4 2026
 
 

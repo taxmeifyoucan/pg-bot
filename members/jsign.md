@@ -14,6 +14,14 @@ Team: [ethereum/go-verkle](https://github.com/ethereum/go-verkle/pulls?q=author%
 [ethereum/eips](https://github.com/ethereum/eips)
 * [Pull Request] [Update EIP-8394: Clarify the deposit contract interface and registry state](https://github.com/ethereum/EIPs/pull/13085) - 2027-01-01
 * [Review] [Review on: Update EIP-8394: Clarify the deposit contract interface and registry state](https://github.com/ethereum/EIPs/pull/13085#pullrequestreview-6580102610) - 2027-01-01
+* [Review] [Review on: Update EIP-8394: Store typed validator configuration digests](https://github.com/ethereum/EIPs/pull/13093#pullrequestreview-6587128351) - 2027-01-02
+* [Pull Request] [Update EIP-8394: Use two execution request types for deposits and top-ups](https://github.com/ethereum/EIPs/pull/13089) - 2027-01-01
+* [Review] [Review on: Update EIP-8394: Use two execution request types for deposits and top-ups](https://github.com/ethereum/EIPs/pull/13089#pullrequestreview-6585073127) - 2027-01-01
+* [Commit] [Update EIP-8394: Use two execution request types for deposits and top-ups](https://github.com/ethereum/EIPs/commit/77f1e2641eb80daf0f9ad8847565cd190bbc83d4) - 2027-01-01
+* [Commit] [Update EIP-8394: Clarify the deposit contract interface and registry state](https://github.com/ethereum/EIPs/commit/4ef5bd4de6cebfbf902cf001b83827af18669ff7) - 2027-01-01
+
+[ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
+* [Commit] [core, core/vm: distinguish protocol system calls from ordinary calls (#36578)](https://github.com/ethereum/go-ethereum/commit/df94691c06a924ce15880d9235ab8a5b50817258) - 2027-01-02
 ## Q4 2026
 
 

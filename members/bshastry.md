@@ -8,6 +8,12 @@ Team: [ethereum/protocol-security](https://github.com/ethereum/protocol-security
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Izar: Guard pending-balance scan in get_builders_sweep_withdrawals](https://github.com/ethereum/consensus-specs/pull/6160) - 2027-01-01
+* [Issue] [Izar: Legacy deposit refunds in builder_pending_withdrawals enable queue griefing and O(B * L) sweep scans](https://github.com/ethereum/consensus-specs/issues/6159) - 2027-01-01
 ## Q3 2026
 
 

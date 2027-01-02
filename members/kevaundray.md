@@ -8,6 +8,23 @@ Team: Consensus R&D (EF)
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Review] [Review on: Update EIP-8394: warn exited builders against topping up their old key](https://github.com/ethereum/EIPs/pull/13094#pullrequestreview-6586744087) - 2027-01-01
+* [Pull Request] [Add EIP: 0x00 Validator Balance Recovery](https://github.com/ethereum/EIPs/pull/13092) - 2027-01-01
+* [Review] [Review on: Update EIP-8394: Clarify the deposit contract interface and registry state](https://github.com/ethereum/EIPs/pull/13085#pullrequestreview-6582431087) - 2027-01-01
+
+[ethereum/go-ethereum](https://github.com/ethereum/go-ethereum)
+* [Commit] [params, core, eth, cmd: rename heze to bogota and bogota to bogota2 (#36582)](https://github.com/ethereum/go-ethereum/commit/7437d1891818c1ba559e8e635f45df3092f0eb22) - 2027-01-02
+
+[hyperledger/besu](https://github.com/hyperledger/besu)
+* [Pull Request] [Enable EIP-8483 on Bogota (bogotaTime)](https://github.com/besu-eth/besu/pull/12445) - 2027-01-01
+* [Review] [Review on: Enable EIP-8483 on Bogota (bogotaTime)](https://github.com/besu-eth/besu/pull/12445#pullrequestreview-6585517114) - 2027-01-01
+
+[NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+* [Commit] [feat(specs)!: enable EIP-8483 in Bogota and remove Eip8483Prototype (#17365)](https://github.com/NethermindEth/nethermind/commit/1a6bf0d5666e981a096abf4a26a7b6579668a6a0) - 2027-01-01
 ## Q4 2026
 
 

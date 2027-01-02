@@ -8,6 +8,11 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethpandaops/xatu](https://github.com/ethpandaops/xatu)
+* [Pull Request] [fix(clickhouse): store the 40-byte key of Izar builders without padding](https://github.com/ethpandaops/xatu/pull/1219) - 2027-01-01
 ## Q4 2026
 
 

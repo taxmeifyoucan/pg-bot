@@ -13,6 +13,7 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Arolfyo
 
 [Consensys/teku](https://github.com/Consensys/teku)
 * [Pull Request] [Upgrade to consensus-specs v1.7.5](https://github.com/Consensys-Incorporated/teku/pull/12120) - 2027-01-01
+* [Commit] [Upgrade to consensus-specs v1.7.5 (#12120)](https://github.com/Consensys-Incorporated/teku/commit/9db6b2fb5062fe3f2c2b133bf5f562dd7a82a33c) - 2027-01-01
 ## Q4 2026
 
 

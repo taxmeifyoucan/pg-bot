@@ -22,6 +22,40 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Review] [Review on: test: close the GC-accounting gap in fourteen zero-allocation tests](https://github.com/NethermindEth/nethermind/pull/17369#pullrequestreview-6580486118) - 2027-01-01
 * [Review] [Review on: test(sync): keep the helper's 200 ms deadline off the header sizing request under test](https://github.com/NethermindEth/nethermind/pull/17371#pullrequestreview-6580486115) - 2027-01-01
 * [Review] [Review on: test(network): remove races from four peer manager and discovery tests](https://github.com/NethermindEth/nethermind/pull/17370#pullrequestreview-6580486125) - 2027-01-01
+* [Review] [Review on: fix(sync): keep an access list that arrives while its body is handled](https://github.com/NethermindEth/nethermind/pull/17384#pullrequestreview-6585786206) - 2027-01-01
+* [Review] [Review on: fix(merge): share the verdict of a block queued after its newPayload timed out](https://github.com/NethermindEth/nethermind/pull/17385#pullrequestreview-6585782123) - 2027-01-01
+* [Review] [Review on: fix(sync): keep newPayload blocks refused by the block tree](https://github.com/NethermindEth/nethermind/pull/17377#pullrequestreview-6581268188) - 2027-01-01
+* [Review] [Review on: refactor: merge duplicated block tree and engine handler code](https://github.com/NethermindEth/nethermind/pull/17378#pullrequestreview-6581263710) - 2027-01-01
+* [Review] [Review on: refactor: remove duplicated queue wait, payload cache lookup and body handling](https://github.com/NethermindEth/nethermind/pull/17381#pullrequestreview-6585818901) - 2027-01-01
+* [Review] [Review on: fix(rpc): limit the return data kept by one eth_simulateV1 request](https://github.com/NethermindEth/nethermind/pull/17390#pullrequestreview-6586783461) - 2027-01-01
+* [Review] [Review on: feat(beaconchain): perform validator duties on Gloas](https://github.com/NethermindEth/nethermind/pull/17389#pullrequestreview-6585796709) - 2027-01-01
+* [Review] [Review on: fix(rpc): report final hashes in debug_simulateV1 traces](https://github.com/NethermindEth/nethermind/pull/17392#pullrequestreview-6586601295) - 2027-01-01
+* [Review] [Review on: fix(rpc): reject odd-length hex data in web3_sha3](https://github.com/NethermindEth/nethermind/pull/17391#pullrequestreview-6585782136) - 2027-01-01
+* [Review] [Review on: fix(rpc): include decoded revert reasons in eth_createAccessList](https://github.com/NethermindEth/nethermind/pull/17387#pullrequestreview-6585786240) - 2027-01-01
+* [Review] [Review on: fix(scripts): validate retrospective preview arguments](https://github.com/NethermindEth/nethermind/pull/16934#pullrequestreview-6586815796) - 2027-01-01
+* [Review] [Review on: fix(hivecompare): propagate command invocation exit codes](https://github.com/NethermindEth/nethermind/pull/16882#pullrequestreview-6586815802) - 2027-01-01
+* [Review] [Review on: fix(benchmarks): reject negative block numbers in fixture export](https://github.com/NethermindEth/nethermind/pull/16940#pullrequestreview-6586815220) - 2027-01-01
+* [Review] [Review on: fix(beaconchain): reject a non-numeric slot in the headers query](https://github.com/NethermindEth/nethermind/pull/17098#pullrequestreview-6586814615) - 2027-01-01
+* [Review] [Review on: fix(rpc-tests): correct source line numbers in JsonlProcessor](https://github.com/NethermindEth/nethermind/pull/16976#pullrequestreview-6586814607) - 2027-01-01
+* [Review] [Review on: fix(rpc): reject non-array topics and accept null bounds with blockHash in log filters](https://github.com/NethermindEth/nethermind/pull/17181#pullrequestreview-6586813938) - 2027-01-01
+* [Review] [Review on: test(txpool): evict on revalidation when a new pay-frame recovery is over the cap](https://github.com/NethermindEth/nethermind/pull/17115#pullrequestreview-6586813925) - 2027-01-01
+* [Review] [Review on: fix(discovery): require ENR replies from the requested endpoint](https://github.com/NethermindEth/nethermind/pull/17207#pullrequestreview-6586813376) - 2027-01-01
+* [Review] [Review on: fix(network): keep complete blocks when the last eth/70 receipt list is empty](https://github.com/NethermindEth/nethermind/pull/17239#pullrequestreview-6586812785) - 2027-01-01
+* [Review] [Review on: fix(rpc): report the signer's public key in parity_pendingTransactions](https://github.com/NethermindEth/nethermind/pull/17225#pullrequestreview-6586812752) - 2027-01-01
+* [Review] [Review on: Auto-update fast sync settings](https://github.com/NethermindEth/nethermind/pull/17258#pullrequestreview-6586812237) - 2027-01-01
+* [Review] [Review on: fix: accept newer P2P protocol versions per EIP-8](https://github.com/NethermindEth/nethermind/pull/17256#pullrequestreview-6586812264) - 2027-01-01
+* [Review] [Review on: fix(rpc): return 4444 for pruned history in debug_getRawBlock and debug_getRawHeader](https://github.com/NethermindEth/nethermind/pull/17267#pullrequestreview-6586811677) - 2027-01-01
+* [Review] [Review on: fix(beaconchain): derive the withdrawal status from the balance](https://github.com/NethermindEth/nethermind/pull/17262#pullrequestreview-6586811668) - 2027-01-01
+* [Review] [Review on: fix(evm): validate BAL storage reads after PreBlockStorageWipe.Created](https://github.com/NethermindEth/nethermind/pull/17282#pullrequestreview-6586811058) - 2027-01-01
+* [Review] [Review on: fix(rpc): ignore the frame transaction type in a call without frames](https://github.com/NethermindEth/nethermind/pull/17268#pullrequestreview-6586811054) - 2027-01-01
+* [Review] [Review on: fix(ethstats): keep shutdown going after a failed start](https://github.com/NethermindEth/nethermind/pull/17329#pullrequestreview-6586810425) - 2027-01-01
+* [Review] [Review on: fix(rpc): report a failed key import in personal_importRawKey](https://github.com/NethermindEth/nethermind/pull/17304#pullrequestreview-6586810438) - 2027-01-01
+* [Review] [Review on: fix(discovery): exempt managed trusted nodes from subnet limits](https://github.com/NethermindEth/nethermind/pull/17292#pullrequestreview-6586784257) - 2027-01-01
+* [Review] [Review on: fix(txpool): keep peers relaying transactions under-gassed since a fork](https://github.com/NethermindEth/nethermind/pull/17299#pullrequestreview-6586783874) - 2027-01-01
+* [Review] [Review on: fix(sync): keep peers when a header is missing in access list sync](https://github.com/NethermindEth/nethermind/pull/17337#pullrequestreview-6586783450) - 2027-01-01
+* [Review] [Review on: fix(rpc): report a zero state root for blocks simulated over state without a trie](https://github.com/NethermindEth/nethermind/pull/17368#pullrequestreview-6581297857) - 2027-01-01
+* [Review] [Review on: fix(light-client): return short eth_getProof keys as quantities](https://github.com/NethermindEth/nethermind/pull/17386#pullrequestreview-6585782131) - 2027-01-01
+* [Commit] [perf(evm): fuse hot instruction sequences in block processing and RPC calls (#17388)](https://github.com/NethermindEth/nethermind/commit/f76d96484b4798e614b3d1a0c527e080b5199613) - 2027-01-01
 ## Q4 2026
 
 

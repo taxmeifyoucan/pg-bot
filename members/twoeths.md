@@ -8,6 +8,11 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 
 ## Contributions
 
+## Q1 2027
+
+
+[ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
+* [Commit] [fix: release states loaded from bytes in API handlers (#11549)](https://github.com/ChainSafe/lodestar/commit/f90509a356e00e01c3eb359cc608aa576fa42142) - 2027-01-01
 ## Q4 2026
 
 

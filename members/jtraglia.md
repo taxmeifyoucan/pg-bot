@@ -8,6 +8,11 @@ Team: [ethereum/c-kzg-4844](https://github.com/ethereum/c-kzg-4844/pulls?q=is%3A
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Use validator version to check withdrawability](https://github.com/ethereum/consensus-specs/pull/6163) - 2027-01-02
 ## Q4 2026
 
 

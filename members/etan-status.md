@@ -15,6 +15,10 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [Avoid state replay when checking proposer of block](https://github.com/status-im/nimbus-eth2/pull/9822) - 2027-01-01
 * [Pull Request] [Reveal Heze payload envelopes with multiple beacon nodes](https://github.com/status-im/nimbus-eth2/pull/9820) - 2027-01-01
 * [Pull Request] [Support remote signing of Heze payload envelopes](https://github.com/status-im/nimbus-eth2/pull/9819) - 2027-01-01
+* [Pull Request] [Make payload attestations independent of execution client](https://github.com/status-im/nimbus-eth2/pull/9832) - 2027-01-01
+* [Review] [Review on: Make payload attestations independent of execution client](https://github.com/status-im/nimbus-eth2/pull/9832#pullrequestreview-6586444871) - 2027-01-01
+* [Pull Request] [Lower builder bid timeout to 500 ms in Gloas](https://github.com/status-im/nimbus-eth2/pull/9835) - 2027-01-01
+* [Pull Request] [Follow fork changes in light client while it runs](https://github.com/status-im/nimbus-eth2/pull/9826) - 2027-01-01
 ## Q4 2026
 
 

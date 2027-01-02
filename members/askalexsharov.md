@@ -28,6 +28,34 @@ Team: Erigon
 * [Review] [Review on: db/version: mask the legacy v1- prefix in file names](https://github.com/erigontech/erigon/pull/28884#pullrequestreview-6580833698) - 2027-01-01
 * [Commit] [node/gointerfaces/grpcutil: reject a TLS CA file with no certificates (#28977)](https://github.com/erigontech/erigon/commit/11d20ef12b8cfb30935a5df039b070411874547c) - 2027-01-01
 * [Commit] [execution/exec: keep a real read failure beside a permit refusal (#28976)](https://github.com/erigontech/erigon/commit/d7210a41fbf9f33868b90c121f08ad2091eb07d5) - 2027-01-01
+* [Review] [Review on: cmd/utils/app: report segment length and content mismatches in seg diff](https://github.com/erigontech/erigon/pull/29030#pullrequestreview-6588033072) - 2027-01-02
+* [Review] [Review on: rpc/jsonrpc, docs: accept a block number or tag in debug_storageRangeAt](https://github.com/erigontech/erigon/pull/29020#pullrequestreview-6588004267) - 2027-01-02
+* [Pull Request] [execution: zero-value CALL skips the read of an absent callee](https://github.com/erigontech/erigon/pull/29027) - 2027-01-01
+* [Review] [Review on: db/integrity: take the Caplin check floors from the stored retention](https://github.com/erigontech/erigon/pull/28429#pullrequestreview-6587839908) - 2027-01-02
+* [Review] [Review on: cl: check builder retry order and caller deadlines](https://github.com/erigontech/erigon/pull/29015#pullrequestreview-6587835902) - 2027-01-02
+* [Review] [Review on: rpc/jsonrpc: return -32602 for overlay_getLogs range errors](https://github.com/erigontech/erigon/pull/29026#pullrequestreview-6587948920) - 2027-01-02
+* [Review] [Review on: cl/beacon: accept '*' in --beacon.api.vhosts](https://github.com/erigontech/erigon/pull/29035#pullrequestreview-6587944494) - 2027-01-02
+* [Review] [Review on: cmd/erigon/node: release the datadir lock on a devnet config error](https://github.com/erigontech/erigon/pull/29038#pullrequestreview-6587939432) - 2027-01-02
+* [Pull Request] [execution/vm: push stack values by pointer](https://github.com/erigontech/erigon/pull/29022) - 2027-01-01
+* [Pull Request] [execution: newPayload exec no longer waits for all senders](https://github.com/erigontech/erigon/pull/29019) - 2027-01-01
+* [Review] [Review on: db/state, btindex: return an error on a .kv file ending after a key](https://github.com/erigontech/erigon/pull/28980#pullrequestreview-6583026142) - 2027-01-01
+* [Review] [Review on: execution/abi: unpack into an interface that already holds a value](https://github.com/erigontech/erigon/pull/29024#pullrequestreview-6583861440) - 2027-01-01
+* [Review] [Review on: rpc/jsonrpc: report pruned history in ots_* as 4444](https://github.com/erigontech/erigon/pull/29016#pullrequestreview-6583858043) - 2027-01-01
+* [Review] [Review on: common/disk: report storage bytes in the process_io_storage metrics](https://github.com/erigontech/erigon/pull/29003#pullrequestreview-6583408262) - 2027-01-01
+* [Pull Request] [execution/tracing: legacy prestate reads delegates and new contracts](https://github.com/erigontech/erigon/pull/28738) - 2027-01-01
+* [Review] [Review on: txnprovider/txpool: keep the validation cells of blobs from Osaka on](https://github.com/erigontech/erigon/pull/29005#pullrequestreview-6583412551) - 2027-01-01
+* [Commit] [execution/vm: push stack values by pointer (#29022)](https://github.com/erigontech/erigon/commit/aca102fe8d8fdba291b441edeecb77fecffce0aa) - 2027-01-02
+* [Commit] [db/state, btindex: return an error on a .kv file ending after a key (#28980)](https://github.com/erigontech/erigon/commit/cea88cde7c6f23f7d58ad7e1cba252a5fd775de7) - 2027-01-01
+* [Commit] [db/kv/mdbx: chaindata readahead only while the DB fits in half of RAM (#28798)](https://github.com/erigontech/erigon/commit/60ad281ceab4d1678972262ed2fbff52a0ea8843) - 2027-01-01
+* [Commit] [execution/tracing: legacy prestate reads delegates and new contracts (#28738)](https://github.com/erigontech/erigon/commit/6867a1de58e721229488bc7cd40a08f8e1a8999c) - 2027-01-01
+* [Commit] [execution/stagedsync: build the BAL compute-ahead feed from the BAL (#28686)](https://github.com/erigontech/erigon/commit/23f80faec4b253bec809530a546d607d6688334e) - 2027-01-01
+* [Commit] [db, cl, cmd, execution/types: cut test waits, test fsyncs and repeated KZG work (#29011)](https://github.com/erigontech/erigon/commit/b682c3391db92a45d7dade992e78c2fed0158866) - 2027-01-01
+* [Commit] [execution/tracing: stop JS getState on read errors, fix padding limit (#28979)](https://github.com/erigontech/erigon/commit/52aeba972886fd86aeb0ab3e114d7911f5234e9d) - 2027-01-01
+* [Commit] [execution/vm: MCOPY of zero bytes takes the fast path at any offsets (#29012)](https://github.com/erigontech/erigon/commit/8e374927e42f89114dea277bf11f38cb29a4c8fe) - 2027-01-01
+* [Commit] [db/rawdb: decode chain config and genesis from a copy of the DB value (#29010)](https://github.com/erigontech/erigon/commit/ed78e06020ce696d8bf12d4ea17b9df594ef13e3) - 2027-01-01
+* [Commit] [execution/vm: STATICCALL skips the existence read of a callee absent before the block (#29017)](https://github.com/erigontech/erigon/commit/a94d874547d6235913ed8dbdf3104f702e4f8f9e) - 2027-01-01
+* [Commit] [common/crypto/bls12381, execution/vm: map Fp2 to G2 with blst (#28961)](https://github.com/erigontech/erigon/commit/3c2b8e58431393aa49933107a50c3b03db5c14c4) - 2027-01-01
+* [Commit] [cl/p2p: keep the pooled msg-id buffer when the preimage is too large (#28975)](https://github.com/erigontech/erigon/commit/fd8e3e5b15eabf597fb68476daa158a9189dff1b) - 2027-01-01
 ## Q4 2026
 
 

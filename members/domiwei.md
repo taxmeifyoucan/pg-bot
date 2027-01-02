@@ -15,6 +15,9 @@ Team: [erigontech/erigon](https://github.com/erigontech/erigon/pulls?q=author%3A
 * [Pull Request] [cl/phase1/network/services: ignore Gloas data columns at or before the finalized slot](https://github.com/erigontech/erigon/pull/29013) - 2027-01-01
 * [Pull Request] [cl/phase1: ignore votes when the target or the head is off the finalized chain](https://github.com/erigontech/erigon/pull/28873) - 2027-01-01
 * [Commit] [cl/phase1: ignore votes when the target or the head is off the finalized chain (#28873)](https://github.com/erigontech/erigon/commit/913d4f743ef4d42165d02795c494d4e5276d7e9e) - 2027-01-01
+* [Review] [Review on: cl/phase1/network/services: track seen proposer slashings per fork version](https://github.com/erigontech/erigon/pull/29001#pullrequestreview-6581332905) - 2027-01-01
+* [Review] [Review on: cl/beacon/handler: read the participation of validator inclusion from the state of the canonical block](https://github.com/erigontech/erigon/pull/28990#pullrequestreview-6581338077) - 2027-01-01
+* [Commit] [cl/phase1/network/services: ignore Gloas data columns at or before the finalized slot (#29013)](https://github.com/erigontech/erigon/commit/29e3c125fc28e093853363bf5510da4c2a785ed5) - 2027-01-01
 ## Q4 2026
 
 

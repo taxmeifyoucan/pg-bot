@@ -13,6 +13,9 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3AethD
 
 [ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 * [Pull Request] [Preserve BLS withdrawal address changes for legacy validators in Izar](https://github.com/ethereum/consensus-specs/pull/6150) - 2027-01-01
+
+[sigp/lighthouse](https://github.com/sigp/lighthouse)
+* [Review] [Review on: Run Heze EF tests](https://github.com/sigp/lighthouse/pull/10994#pullrequestreview-6586424652) - 2027-01-01
 ## Q4 2026
 
 

@@ -22,6 +22,24 @@ Team: [ethPandaOps](https://github.com/ethpandaops)
 * [Commit] [fix(validators): keep the peak time and junk count inside their graphs (#693)](https://github.com/ethpandaops/lab/commit/1ff3728ced9db794a2c925d9edcc84a466cc248e) - 2027-01-01
 * [Commit] [fix(validators): keep the junk count clear of its label and bars (#692)](https://github.com/ethpandaops/lab/commit/7b714d0fbb8b444b29db1afdbf8cebfa0fc7cde2) - 2027-01-01
 * [Commit] [feat(validators): request fees over any period, and what became of each request (#690)](https://github.com/ethpandaops/lab/commit/83de7a67ee8d8d7804a4f39306ed5e4f42a52473) - 2027-01-01
+
+* [Pull Request] [fix(validators): fit the sender table on a phone](https://github.com/ethpandaops/lab/pull/701) - 2027-01-01
+* [Pull Request] [fix(tables): keep a table's page, sorting and open rows when its data changes](https://github.com/ethpandaops/lab/pull/700) - 2027-01-01
+* [Pull Request] [feat(forks): Grandine 3.0.0 is the version EIP-8560 needs on Mainnet](https://github.com/ethpandaops/lab/pull/699) - 2027-01-01
+* [Pull Request] [fix(forks): an updated share never reads as half before it is, and three smaller fixes](https://github.com/ethpandaops/lab/pull/698) - 2027-01-01
+* [Review] [Review on: fix(forks): an updated share never reads as half before it is, and three smaller fixes](https://github.com/ethpandaops/lab/pull/698#pullrequestreview-6581808947) - 2027-01-01
+* [Pull Request] [feat(forks): the live fork and what comes next on one road](https://github.com/ethpandaops/lab/pull/697) - 2027-01-01
+* [Review] [Review on: feat(forks): the live fork and what comes next on one road](https://github.com/ethpandaops/lab/pull/697#pullrequestreview-6581573690) - 2027-01-01
+* [Pull Request] [fix(forks): the 0x00 validators page goes by its EIP, at /ethereum/forks/eip-8365](https://github.com/ethpandaops/lab/pull/696) - 2027-01-01
+* [Commit] [fix(tables): keep a table's page, sorting and open rows when its data changes (#700)](https://github.com/ethpandaops/lab/commit/37cd8af6ef4f5b83332b1ee0fbfe6b404eeb4ecd) - 2027-01-01
+* [Commit] [feat(validators): name the account behind requests that didn't take effect (#694)](https://github.com/ethpandaops/lab/commit/add62d456ab8b2b68a99946a8f846a6435b477a7) - 2027-01-01
+* [Commit] [feat(forks): Grandine 3.0.0 is the version EIP-8560 needs on Mainnet (#699)](https://github.com/ethpandaops/lab/commit/f31805fbed4a331ca5011b271ae52c8d2bfd4ff9) - 2027-01-01
+* [Commit] [fix(forks): an updated share never reads as half before it is, and three smaller fixes (#698)](https://github.com/ethpandaops/lab/commit/cfb3b9391e26b19afa83c0dfad6f32850eabe0e0) - 2027-01-01
+* [Commit] [feat(forks): the live fork and what comes next on one road (#697)](https://github.com/ethpandaops/lab/commit/19eeb7b91457a79cd42eaf2c3a23c0dd7e408aed) - 2027-01-01
+* [Commit] [fix(forks): the 0x00 validators page goes by its EIP, at /ethereum/forks/eip-8365 (#696)](https://github.com/ethpandaops/lab/commit/d956731583c3aa1444cb587dc0de4cad5eea7aae) - 2027-01-01
+* [Commit] [feat(forks): who still has 0x00 credentials, and how many will be left at Izar (#695)](https://github.com/ethpandaops/lab/commit/edd8d7a8a2a6c6b63fb77a3b47a8a6f8223e4957) - 2027-01-01
+[ethpandaops/dora](https://github.com/ethpandaops/dora)
+* [Pull Request] [bump go-eth2-client to decode attesting sets above 16,384 validators](https://github.com/ethpandaops/dora/pull/992) - 2027-01-01
 ## Q4 2026
 
 

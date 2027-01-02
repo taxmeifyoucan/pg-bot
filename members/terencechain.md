@@ -8,6 +8,35 @@ Team: [Prysm](https://github.com/Prysmaticlabs/Prysm/pulls?q=author%3Aterencecha
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Note and test the Izar correlation penalty divisor](https://github.com/ethereum/consensus-specs/pull/6162) - 2027-01-01
+* [Pull Request] [Keep unsettled payments of unregistered builders at the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6152) - 2027-01-01
+* [Review] [Review on: Keep unsettled payments of unregistered builders at the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6152#pullrequestreview-6586071151) - 2027-01-01
+
+[OffchainLabs/prysm](https://github.com/OffchainLabs/prysm)
+* [Pull Request] [Upgrade the Heze state to Izar at the fork epoch](https://github.com/OffchainLabs/prysm/pull/18249) - 2027-01-02
+* [Pull Request] [Process Izar parent execution requests and gate block operations](https://github.com/OffchainLabs/prysm/pull/18248) - 2027-01-02
+* [Pull Request] [Process Izar epoch rewards and justification from the attesting set](https://github.com/OffchainLabs/prysm/pull/18245) - 2027-01-02
+* [Pull Request] [Process Izar attestations with one XMSS signature per attester](https://github.com/OffchainLabs/prysm/pull/18243) - 2027-01-02
+* [Pull Request] [Draw Izar committees, proposers and the PTC from the attesting set](https://github.com/OffchainLabs/prysm/pull/18242) - 2027-01-02
+* [Pull Request] [Select the Izar attesting set in epoch processing](https://github.com/OffchainLabs/prysm/pull/18241) - 2027-01-02
+* [Pull Request] [Derive the Izar churn limits from the core balance](https://github.com/OffchainLabs/prysm/pull/18240) - 2027-01-02
+* [Pull Request] [Weigh Izar fork choice votes by the core and apply the payload vote margin](https://github.com/OffchainLabs/prysm/pull/18251) - 2027-01-02
+* [Pull Request] [Store Izar blocks, states and payload envelopes](https://github.com/OffchainLabs/prysm/pull/18250) - 2027-01-02
+* [Pull Request] [Process Izar withdrawals, withdrawal requests and consolidation requests](https://github.com/OffchainLabs/prysm/pull/18247) - 2027-01-02
+* [Pull Request] [Process Izar pending validator deposits in the epoch transition](https://github.com/OffchainLabs/prysm/pull/18246) - 2027-01-02
+* [Pull Request] [Process Izar proposer and attester slashings with XMSS signatures](https://github.com/OffchainLabs/prysm/pull/18244) - 2027-01-02
+* [Pull Request] [Verify the VRF RANDAO reveal on Izar blocks](https://github.com/OffchainLabs/prysm/pull/18239) - 2027-01-02
+* [Pull Request] [Verify XMSS signatures on Izar blocks, bids and envelopes](https://github.com/OffchainLabs/prysm/pull/18238) - 2027-01-02
+* [Pull Request] [Add XMSS signature verification](https://github.com/OffchainLabs/prysm/pull/18227) - 2027-01-01
+* [Pull Request] [Add the Izar block and execution payload envelope wrappers](https://github.com/OffchainLabs/prysm/pull/18226) - 2027-01-01
+* [Pull Request] [Add the Izar beacon state](https://github.com/OffchainLabs/prysm/pull/18225) - 2027-01-01
+* [Pull Request] [Add the Izar consensus types](https://github.com/OffchainLabs/prysm/pull/18224) - 2027-01-01
+* [Pull Request] [Add the Izar execution request types](https://github.com/OffchainLabs/prysm/pull/18223) - 2027-01-01
+* [Pull Request] [Add the Izar fork version and config](https://github.com/OffchainLabs/prysm/pull/18222) - 2027-01-01
 ## Q4 2026
 
 

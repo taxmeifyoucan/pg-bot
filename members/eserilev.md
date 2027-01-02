@@ -8,6 +8,14 @@ Team: [sigp/lighthouse](https://github.com/sigp/lighthouse/pulls?q=author%3Aeser
 
 ## Contributions
 
+## Q1 2027
+
+
+[sigp/lighthouse](https://github.com/sigp/lighthouse)
+* [Review] [Review on: Enforce progressive list limits and run the ssz_limit EF tests](https://github.com/sigp/lighthouse/pull/10995#pullrequestreview-6583524505) - 2027-01-01
+* [Pull Request] [Prime the Gloas fork epoch attester shuffling in the state advance](https://github.com/sigp/lighthouse/pull/11010) - 2027-01-01
+* [Pull Request] [Upgrade the parent state once when gossip verifying the first block of an epoch](https://github.com/sigp/lighthouse/pull/11009) - 2027-01-01
+* [Pull Request] [Don't penalize PTC vote forwarders for missing data columns](https://github.com/sigp/lighthouse/pull/11008) - 2027-01-01
 ## Q4 2026
 
 

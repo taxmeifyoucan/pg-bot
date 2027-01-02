@@ -8,6 +8,12 @@ Team: [Consensys/teku](https://github.com/Consensys/teku/pulls?q=author%3Atbenr)
 
 ## Contributions
 
+## Q1 2027
+
+
+[Consensys/teku](https://github.com/Consensys/teku)
+* [Review] [Review on: Upgrade to consensus-specs v1.7.5](https://github.com/Consensys-Incorporated/teku/pull/12120#pullrequestreview-6582135467) - 2027-01-01
+* [Pull Request] [Run the light client reference tests](https://github.com/Consensys-Incorporated/teku/pull/12121) - 2027-01-01
 ## Q4 2026
 
 

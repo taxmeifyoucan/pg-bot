@@ -8,6 +8,11 @@ Team: [research](https://github.com/nerolation/pglanding-nerolation)
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/execution-specs](https://github.com/ethereum/execution-specs)
+* [Pull Request] [feat(spec-specs,test-forks,tests): add EIP-8588 disabling of PQ registration](https://github.com/ethereum/execution-specs/pull/4289) - 2027-01-01
 ## Q4 2026
 
 

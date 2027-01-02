@@ -8,6 +8,11 @@ Team: Consensus R&D (EF)
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Pull Request] [Update EIP-8530: describe deposits after the fork](https://github.com/ethereum/EIPs/pull/13090) - 2027-01-01
 ## Q4 2026
 
 

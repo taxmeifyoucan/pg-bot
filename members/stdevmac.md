@@ -19,6 +19,22 @@ Github: [@stdevmac](https://github.com/stdevmac)
 * [Pull Request] [fix(rpc): report the simulated block and transaction hashes in trace_simulateV1 traces](https://github.com/NethermindEth/nethermind/pull/17372) - 2027-01-01
 * [Commit] [test: close the GC-accounting gap in fourteen zero-allocation tests (#17369)](https://github.com/NethermindEth/nethermind/commit/265d532dc57c0b1a4542dfa157c296c9ad77ef4f) - 2027-01-01
 * [Commit] [fix(runner): warn while no file descriptor is left, before a crash can lose its report (#17356)](https://github.com/NethermindEth/nethermind/commit/47d787b544a1a9b868a4e2f8cb6567b2133bbb46) - 2027-01-01
+* [Review] [Review on: fix(sync): keep an access list that arrives while its body is handled](https://github.com/NethermindEth/nethermind/pull/17384#pullrequestreview-6583943195) - 2027-01-01
+* [Review] [Review on: fix(merge): share the verdict of a block queued after its newPayload timed out](https://github.com/NethermindEth/nethermind/pull/17385#pullrequestreview-6584455827) - 2027-01-01
+* [Review] [Review on: fix(rpc): limit the return data kept by one eth_simulateV1 request](https://github.com/NethermindEth/nethermind/pull/17390#pullrequestreview-6584824136) - 2027-01-01
+* [Review] [Review on: feat(beaconchain): perform validator duties on Gloas](https://github.com/NethermindEth/nethermind/pull/17389#pullrequestreview-6584848513) - 2027-01-01
+* [Pull Request] [fix(rpc): report final hashes in debug_simulateV1 traces](https://github.com/NethermindEth/nethermind/pull/17392) - 2027-01-01
+* [Review] [Review on: fix(rpc): report final hashes in debug_simulateV1 traces](https://github.com/NethermindEth/nethermind/pull/17392#pullrequestreview-6586466029) - 2027-01-01
+* [Review] [Review on: feat(eest): serve fixture chains to the sync peer pool for reorg tests](https://github.com/NethermindEth/nethermind/pull/17395#pullrequestreview-6587411446) - 2027-01-02
+* [Review] [Review on: fix(eest): return RPC modules after reorg log assertions](https://github.com/NethermindEth/nethermind/pull/17394#pullrequestreview-6587406962) - 2027-01-02
+* [Review] [Review on: feat(eip8563): add KECCAKF1600 opcode](https://github.com/NethermindEth/nethermind/pull/17054#pullrequestreview-6586620246) - 2027-01-01
+* [Pull Request] [fix(rpc): include decoded revert reasons in eth_createAccessList](https://github.com/NethermindEth/nethermind/pull/17387) - 2027-01-01
+* [Review] [Review on: fix(rpc): include decoded revert reasons in eth_createAccessList](https://github.com/NethermindEth/nethermind/pull/17387#pullrequestreview-6584585777) - 2027-01-01
+* [Review] [Review on: Alternative MIP-16, with extra indexes](https://github.com/NethermindEth/nethermind/pull/17325#pullrequestreview-6581768314) - 2027-01-01
+* [Review] [Review on: fix(rpc): report a zero state root for blocks simulated over state without a trie](https://github.com/NethermindEth/nethermind/pull/17368#pullrequestreview-6581286095) - 2027-01-01
+* [Commit] [fix(rpc): include decoded revert reasons in eth_createAccessList (#17387)](https://github.com/NethermindEth/nethermind/commit/bb19ca7f41d4ec951a0f2359e341c01b022df186) - 2027-01-02
+* [Commit] [test(sync): keep the helper's 200 ms deadline off the header sizing request under test (#17371)](https://github.com/NethermindEth/nethermind/commit/2ad374d5bf53fe708f9ca602af8b165bae00062b) - 2027-01-01
+* [Commit] [test(network): remove races from four peer manager and discovery tests (#17370)](https://github.com/NethermindEth/nethermind/commit/d6a06faee38680f603ac9ca8cc2084f2916052b4) - 2027-01-01
 ## Q4 2026
 
 

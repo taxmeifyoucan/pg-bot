@@ -8,6 +8,26 @@ Team: [ChainSafe/lodestar](https://github.com/ChainSafe/lodestar/pulls?q=author%
 
 ## Contributions
 
+## Q1 2027
+
+
+[ChainSafe/lodestar](https://github.com/ChainSafe/lodestar)
+* [Pull Request] [feat: update izar to consensus-specs v1.7.5](https://github.com/ChainSafe/lodestar/pull/11573) - 2027-01-01
+* [Pull Request] [fix: verify proposer signature before regenerating state in range sync](https://github.com/ChainSafe/lodestar/pull/11572) - 2027-01-01
+* [Review] [Review on: chore: update consensus specs to v1.7.5](https://github.com/ChainSafe/lodestar/pull/11568#pullrequestreview-6581588195) - 2027-01-01
+* [Review] [Review on: fix: verify proposer signature before regenerating state in gossip validation](https://github.com/ChainSafe/lodestar/pull/11536#pullrequestreview-6581708607) - 2027-01-01
+* [Review] [Review on: fix: release states loaded from bytes in API handlers](https://github.com/ChainSafe/lodestar/pull/11549#pullrequestreview-6581791806) - 2027-01-01
+* [Pull Request] [fix: keep sync committee duties when a new validator is discovered](https://github.com/ChainSafe/lodestar/pull/11469) - 2027-01-01
+* [Issue] [Gossipsub requests the same block from every peer that announces it](https://github.com/ChainSafe/lodestar/issues/11574) - 2027-01-02
+* [Commit] [chore: update consensus specs to v1.7.5 (#11568)](https://github.com/ChainSafe/lodestar/commit/35de8578a380d92f966c4897b56896fd1ecff9eb) - 2027-01-01
+* [Commit] [fix: keep sync committee duties when a new validator is discovered (#11469)](https://github.com/ChainSafe/lodestar/commit/5a4a6a119d99b02573ce922c966cee33d9ec724e) - 2027-01-01
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Review] [Review on: Keep unsettled payments of unregistered builders at the Izar upgrade](https://github.com/ethereum/consensus-specs/pull/6152#pullrequestreview-6584742834) - 2027-01-01
+* [Pull Request] [Register validators once in Izar builder transition tests](https://github.com/ethereum/consensus-specs/pull/6153) - 2027-01-01
+
+[sigp/lighthouse](https://github.com/sigp/lighthouse)
+* [Issue] [Izar: valid blocks of the fork epoch are rejected with IncorrectBlockProposer](https://github.com/sigp/lighthouse/issues/11014) - 2027-01-02
 ## Q4 2026
 
 

@@ -8,6 +8,14 @@ Team: [erigontech/silkworm](https://github.com/erigontech/silkworm/pulls?q=autho
 
 ## Contributions
 
+## Q1 2027
+
+
+[erigontech/erigon](https://github.com/erigontech/erigon)
+* [Pull Request] [rpc/jsonrpc, docs: accept a block number or tag in debug_storageRangeAt](https://github.com/erigontech/erigon/pull/29020) - 2027-01-01
+
+[erigontech/rpc-tests](https://github.com/erigontech/rpc-tests)
+* [Pull Request] [integration: add latest tests for debug_getRaw*, eth_config and omitted block parameter](https://github.com/erigontech/rpc-tests/pull/686) - 2027-01-01
 ## Q4 2026
 
 

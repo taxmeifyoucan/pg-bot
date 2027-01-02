@@ -6,6 +6,48 @@ Github: [@tcoratger](https://github.com/tcoratger)
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
+* [Pull Request] [Ignore voluntary exits that are not yet eligible by the wall clock](https://github.com/ethereum/consensus-specs/pull/6161) - 2027-01-01
+* [Pull Request] [Add bid gossip test for a builder activated at epoch transition](https://github.com/ethereum/consensus-specs/pull/6158) - 2027-01-01
+* [Pull Request] [Add proposer head test for a proposer equivocation](https://github.com/ethereum/consensus-specs/pull/6157) - 2027-01-01
+* [Pull Request] [Add proposer head test for equivocating weight of the head](https://github.com/ethereum/consensus-specs/pull/6156) - 2027-01-01
+* [Pull Request] [Add fork choice test for an attester slashing in an old block](https://github.com/ethereum/consensus-specs/pull/6155) - 2027-01-01
+
+[ethereum/eips](https://github.com/ethereum/eips)
+* [Pull Request] [Update EIP-8394: warn exited builders against topping up their old key](https://github.com/ethereum/EIPs/pull/13094) - 2027-01-01
+
+[ethereum/execution-apis](https://github.com/ethereum/execution-apis)
+* [Pull Request] [eth: give the EIP-1898 error for an unknown block in state methods](https://github.com/ethereum/execution-apis/pull/1108) - 2027-01-01
+* [Pull Request] [eth: define the lifecycle of polling filters](https://github.com/ethereum/execution-apis/pull/1107) - 2027-01-01
+* [Pull Request] [engine: keep block access lists for HISTORY_PRUNE_EPOCHS in getPayloadBodiesV2](https://github.com/ethereum/execution-apis/pull/1106) - 2027-01-01
+* [Pull Request] [engine: include the block access list hash and slotNumber in the newPayloadV5 blockHash check](https://github.com/ethereum/execution-apis/pull/1105) - 2027-01-01
+* [Pull Request] [engine: decide the getBlobsV1 Osaka check by the head timestamp](https://github.com/ethereum/execution-apis/pull/1104) - 2027-01-01
+* [Pull Request] [engine: define the time frame of a fork](https://github.com/ethereum/execution-apis/pull/1103) - 2027-01-01
+
+[ethereumjs/ethereumjs-monorepo](https://github.com/ethereumjs/ethereumjs-monorepo)
+* [Pull Request] [common: skip Paris when computing the next fork for the fork id](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4544) - 2027-01-01
+* [Pull Request] [devp2p: disconnect a peer that sends a second HELLO](https://github.com/ethereumjs/ethereumjs-monorepo/pull/4543) - 2027-01-01
+
+[grandinetech/grandine](https://github.com/grandinetech/grandine)
+* [Pull Request] [Reject out-of-range sync committee indices in subscriptions](https://github.com/grandinetech/grandine/pull/1204) - 2027-01-01
+
+[hyperledger/besu](https://github.com/hyperledger/besu)
+* [Pull Request] [Bound the call and return data that tracers keep](https://github.com/besu-eth/besu/pull/12443) - 2027-01-01
+* [Pull Request] [Disconnect RLPx peers that stop reading instead of buffering without bound](https://github.com/besu-eth/besu/pull/12441) - 2027-01-01
+
+[NethermindEth/nethermind](https://github.com/NethermindEth/nethermind)
+* [Pull Request] [fix(rpc): limit the return data kept by one eth_simulateV1 request](https://github.com/NethermindEth/nethermind/pull/17390) - 2027-01-01
+* [Review] [Review on: fix(rpc): limit the return data kept by one eth_simulateV1 request](https://github.com/NethermindEth/nethermind/pull/17390#pullrequestreview-6584907933) - 2027-01-01
+
+[paradigmxyz/reth](https://github.com/paradigmxyz/reth)
+* [Pull Request] [fix(engine): wipe pre-Cancun selfdestructed storage in the synchronous state root](https://github.com/paradigmxyz/reth/pull/29528) - 2027-01-01
+* [Pull Request] [fix(engine): fall back to the serial root on pre-Cancun selfdestructs](https://github.com/paradigmxyz/reth/pull/29529) - 2027-01-01
+
+[status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
+* [Issue] [eth: a post-merge NewBlock is decoded in full before it is rejected](https://github.com/status-im/nimbus-eth1/issues/5461) - 2027-01-01
 ## Q4 2026
 
 

@@ -8,6 +8,12 @@ Team: [status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1/commits?a
 
 ## Contributions
 
+## Q1 2027
+
+
+[status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
+* [Pull Request] [eth_blockNumber/config/gasPrice/maxPriorityFeePerGasfollow follow fcu head](https://github.com/status-im/nimbus-eth1/pull/5459) - 2027-01-01
+* [Commit] [eth_blockNumber/config/gasPrice/maxPriorityFeePerGasfollow follow fcu head (#5459)](https://github.com/status-im/nimbus-eth1/commit/977e98e31ca9da61f2ef9cfa0ef315352eacbfdf) - 2027-01-02
 ## Q4 2026
 
 

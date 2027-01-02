@@ -8,6 +8,12 @@ Team: [ethereum/evmone](https://github.com/ethereum/evmone/commits?author=chfast
 
 ## Contributions
 
+## Q1 2027
+
+
+[ethereum/evmone](https://github.com/ethereum/evmone)
+* [Pull Request] [ci: Don't install GMP in the CodSpeed workflow](https://github.com/ipsilon/evmone/pull/1968) - 2027-01-01
+* [Commit] [ci: Don't install GMP in the CodSpeed workflow (#1968)](https://github.com/ipsilon/evmone/commit/1abcd21c27c33143955a30c6cda852bbeca47e30) - 2027-01-01
 ## Q4 2026
 
 

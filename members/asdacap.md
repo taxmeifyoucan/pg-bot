@@ -18,6 +18,19 @@ Team: [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind/pul
 * [Pull Request] [fix(merge): answer SYNCING instead of INVALID for a skipped block](https://github.com/NethermindEth/nethermind/pull/17380) - 2027-01-01
 * [Pull Request] [fix(sync): keep newPayload blocks refused by the block tree](https://github.com/NethermindEth/nethermind/pull/17377) - 2027-01-01
 * [Pull Request] [refactor: merge duplicated block tree and engine handler code](https://github.com/NethermindEth/nethermind/pull/17378) - 2027-01-01
+* [Pull Request] [fix(sync): keep an access list that arrives while its body is handled](https://github.com/NethermindEth/nethermind/pull/17384) - 2027-01-01
+* [Review] [Review on: fix(sync): keep an access list that arrives while its body is handled](https://github.com/NethermindEth/nethermind/pull/17384#pullrequestreview-6583714995) - 2027-01-01
+* [Pull Request] [fix(merge): share the verdict of a block queued after its newPayload timed out](https://github.com/NethermindEth/nethermind/pull/17385) - 2027-01-01
+* [Review] [Review on: refactor: remove duplicated queue wait, payload cache lookup and body handling](https://github.com/NethermindEth/nethermind/pull/17381#pullrequestreview-6582754731) - 2027-01-01
+* [Pull Request] [feat(beaconchain): perform validator duties on Gloas](https://github.com/NethermindEth/nethermind/pull/17389) - 2027-01-01
+* [Commit] [fix(merge): share the verdict of a block queued after its newPayload timed out (#17385)](https://github.com/NethermindEth/nethermind/commit/a7600870ccf8db7cfe9b5b108aac8f70f61a382b) - 2027-01-02
+* [Commit] [fix(sync): keep newPayload blocks refused by the block tree (#17377)](https://github.com/NethermindEth/nethermind/commit/0b81d006039776eb1ce59e4e89a68c8f900adb53) - 2027-01-02
+* [Commit] [refactor: merge duplicated block tree and engine handler code (#17378)](https://github.com/NethermindEth/nethermind/commit/0854197ae3316db8dcee9f93740d94e8815abdee) - 2027-01-02
+* [Commit] [fix(receipts): serve stored receipts the storage cannot iterate (#17364)](https://github.com/NethermindEth/nethermind/commit/e7da589df1a02a7cd2b93840d413078b63c96e80) - 2027-01-02
+* [Commit] [refactor: remove duplicated queue wait, payload cache lookup and body handling (#17381)](https://github.com/NethermindEth/nethermind/commit/a479b85211205204bed2cb4ee98367e35d097bcb) - 2027-01-02
+* [Commit] [refactor(merge): let the processing queue track the copies newPayload queued (#17382)](https://github.com/NethermindEth/nethermind/commit/b4a91faecfe8cea519589f4f56c37a0609796a02) - 2027-01-01
+* [Commit] [fix(merge): answer SYNCING instead of INVALID for a skipped block (#17380)](https://github.com/NethermindEth/nethermind/commit/0315f715943535366aa563ab53f2378d29bf5d3c) - 2027-01-01
+* [Commit] [fix(merge): record blocks that newPayload validation rejects as bad blocks (#17379)](https://github.com/NethermindEth/nethermind/commit/c545f8029a56366debae5823e5e9ce0d139694c0) - 2027-01-01
 ## Q4 2026
 
 

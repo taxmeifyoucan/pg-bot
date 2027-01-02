@@ -7,6 +7,13 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 
 ## Contributions
 
+## Q1 2027
+
+
+[status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2)
+* [Pull Request] [Orb devnet 2](https://github.com/status-im/nimbus-eth2/pull/9834) - 2027-01-01
+* [Pull Request] [VC: validate attestation data epochs from the beacon node](https://github.com/status-im/nimbus-eth2/pull/9825) - 2027-01-01
+* [Pull Request] [Process Izar votes, preferences and slashings from gossip](https://github.com/status-im/nimbus-eth2/pull/9827) - 2027-01-01
 ## Q4 2026
 
 

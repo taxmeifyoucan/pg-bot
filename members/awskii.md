@@ -19,6 +19,34 @@ Team: Erigon
 * [Commit] [db/state/execctx: benchmark storage hits with transaction visibility (#28969)](https://github.com/erigontech/erigon/commit/f02437f4533852e0d8c872a1bb220e415eed20eb) - 2027-01-01
 * [Commit] [db/integrity: check latest code and storage without account history files (#28971)](https://github.com/erigontech/erigon/commit/b646674cdbbcf02ee14245d1372f4861fb1f38bb) - 2027-01-01
 * [Commit] [node/eth, cl: store the Caplin retention regime in the datadir (#28427)](https://github.com/erigontech/erigon/commit/8f94fbae4e39a213255655167946fe0d199d5d14) - 2027-01-01
+* [Pull Request] [db/integrity: take the Caplin check floors from the stored retention](https://github.com/erigontech/erigon/pull/28429) - 2027-01-02
+* [Review] [Review on: cl/beacon/handler: decode published blocks before Deneb](https://github.com/erigontech/erigon/pull/28751#pullrequestreview-6583060080) - 2027-01-01
+* [Pull Request] [cl: check builder retry order and caller deadlines](https://github.com/erigontech/erigon/pull/29015) - 2027-01-01
+* [Review] [Review on: execution/vm: push stack values by pointer](https://github.com/erigontech/erigon/pull/29022#pullrequestreview-6584300192) - 2027-01-01
+* [Review] [Review on: cl/cltypes: return an error for a JSON block with a null and then a second body](https://github.com/erigontech/erigon/pull/28749#pullrequestreview-6582866463) - 2027-01-01
+* [Pull Request] [txnprovider/txpool: refresh a sender after one of its txns is removed](https://github.com/erigontech/erigon/pull/29028) - 2027-01-01
+* [Pull Request] [txnprovider/txpool: evict the lowest fee cap from a full base-fee sub-pool](https://github.com/erigontech/erigon/pull/29032) - 2027-01-01
+* [Review] [Review on: cl/phase1/forkchoice: export real validity and the matching execution hash in v1 debug fork choice](https://github.com/erigontech/erigon/pull/28676#pullrequestreview-6582955087) - 2027-01-01
+* [Review] [Review on: execution/vm/asm: reject unknown characters instead of truncating the program](https://github.com/erigontech/erigon/pull/28998#pullrequestreview-6582851353) - 2027-01-01
+* [Review] [Review on: db/state, btindex: return an error on a .kv file ending after a key](https://github.com/erigontech/erigon/pull/28980#pullrequestreview-6582699714) - 2027-01-01
+* [Review] [Review on: cl/phase1/network/services: track seen proposer slashings per fork version](https://github.com/erigontech/erigon/pull/29001#pullrequestreview-6583010063) - 2027-01-01
+* [Review] [Review on: execution/abi: unpack into an interface that already holds a value](https://github.com/erigontech/erigon/pull/29024#pullrequestreview-6584323846) - 2027-01-01
+* [Review] [Review on: execution/types: marshal set code tx json as type 4](https://github.com/erigontech/erigon/pull/29002#pullrequestreview-6582887246) - 2027-01-01
+* [Pull Request] [[r3.9] txnprovider/txpool: evict the lowest fee cap from a full base-fee sub-pool](https://github.com/erigontech/erigon/pull/29033) - 2027-01-01
+* [Review] [Review on: cl: prepare the partial data column exchange for Caplin](https://github.com/erigontech/erigon/pull/29006#pullrequestreview-6582813522) - 2027-01-01
+* [Review] [Review on: cl/beacon/handler: read the participation of validator inclusion from the state of the canonical block](https://github.com/erigontech/erigon/pull/28990#pullrequestreview-6582899360) - 2027-01-01
+* [Issue] [cl/beacon/handler: liveness misses votes that the next epoch includes](https://github.com/erigontech/erigon/issues/29034) - 2027-01-01
+* [Issue] [cl: two more paths lose the early receive time of a payload envelope after a temporary failure](https://github.com/erigontech/erigon/issues/29025) - 2027-01-01
+* [Issue] [Protect standalone Caplin files from Erigon startup and snapshot commands](https://github.com/erigontech/erigon/issues/29014) - 2027-01-01
+* [Commit] [db/integrity: take the Caplin check floors from the stored retention (#28429)](https://github.com/erigontech/erigon/commit/7194c08a3bb86c58f2a65234e037d46cb639d43f) - 2027-01-02
+* [Commit] [cl: check builder retry order and caller deadlines (#29015)](https://github.com/erigontech/erigon/commit/d5299ba18dee0fe3595a4a2006e60444a8128849) - 2027-01-02
+* [Commit] [common/disk: report storage bytes in the process_io_storage metrics (#29003)](https://github.com/erigontech/erigon/commit/a5fd69584e4d8a4d9d967c77f702a544b3c5bd56) - 2027-01-01
+* [Commit] [txnprovider/txpool: keep the validation cells of blobs from Osaka on (#29005)](https://github.com/erigontech/erigon/commit/641699609b9a7a5de433f66aa01eee9ba857334c) - 2027-01-01
+* [Commit] [execution: fix the chain tip and per-block execution gauges (#29023)](https://github.com/erigontech/erigon/commit/25b687fada4ecc942d03c14219985d2cf8db1bc0) - 2027-01-01
+* [Commit] [txnprovider/txpool: keep a blob while any pooled transaction has it (#29004)](https://github.com/erigontech/erigon/commit/eeab30a1cdd2dcfd297f37a97d9adf1792f15edf) - 2027-01-01
+* [Commit] [caplin, capcli: exclude concurrent Caplin writers (#28970)](https://github.com/erigontech/erigon/commit/f6cfd2c141493555ff14c5c1efd809aa58e23ae8) - 2027-01-01
+* [Commit] [cl/beacon/handler: check duplicate claims and handoff deadlines (#28994)](https://github.com/erigontech/erigon/commit/a50f9e41947b49e7d150a4cece35ad7d91fb8a0b) - 2027-01-01
+* [Commit] [db/integrity, cmd/utils/app: check all latest code entries on request (#28983)](https://github.com/erigontech/erigon/commit/97804c2b9fe3008707a6113ee2054944434bda9f) - 2027-01-01
 ## Q4 2026
 
 

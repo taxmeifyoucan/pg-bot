@@ -15,6 +15,20 @@ Team: [status-im/nimbus-eth2](https://github.com/status-im/nimbus-eth2/pulls?q=a
 * [Pull Request] [set up block_sim Heze fork to enable Izar validator transition](https://github.com/status-im/nimbus-eth2/pull/9824) - 2027-01-01
 * [Pull Request] [add leanXMSS signing support to Izar objects](https://github.com/status-im/nimbus-eth2/pull/9823) - 2027-01-01
 * [Pull Request] [bump nim-unittest2 to enable adding further tests](https://github.com/status-im/nimbus-eth2/pull/9821) - 2027-01-01
+
+* [Pull Request] [add Izar block assembly](https://github.com/status-im/nimbus-eth2/pull/9841) - 2027-01-02
+* [Pull Request] [handle Izar parent execution requests](https://github.com/status-im/nimbus-eth2/pull/9839) - 2027-01-02
+* [Pull Request] [add Izar execution request parsing](https://github.com/status-im/nimbus-eth2/pull/9838) - 2027-01-01
+* [Pull Request] [fix statecache pruning](https://github.com/status-im/nimbus-eth2/pull/9837) - 2027-01-01
+* [Review] [Review on: Make payload attestations independent of execution client](https://github.com/status-im/nimbus-eth2/pull/9832#pullrequestreview-6584349091) - 2027-01-01
+* [Pull Request] [run block_sim through multiple Izar epochs](https://github.com/status-im/nimbus-eth2/pull/9836) - 2027-01-01
+* [Review] [Review on: compute duties across the Izar fork](https://github.com/status-im/nimbus-eth2/pull/9800#pullrequestreview-6584929647) - 2027-01-01
+* [Pull Request] [run block_sim through an Izar epoch](https://github.com/status-im/nimbus-eth2/pull/9833) - 2027-01-01
+* [Review] [Review on: VC: Account for all beacon node statuses in health counts](https://github.com/status-im/nimbus-eth2/pull/9830#pullrequestreview-6584080480) - 2027-01-01
+* [Pull Request] [200M gas limit for Ethereum; keep Gnosis at 60](https://github.com/status-im/nimbus-eth2/pull/9831) - 2027-01-01
+* [Review] [Review on: Process Izar votes, preferences and slashings from gossip](https://github.com/status-im/nimbus-eth2/pull/9827#pullrequestreview-6583401246) - 2027-01-01
+[status-im/nimbus-eth1](https://github.com/status-im/nimbus-eth1)
+* [Commit] [version v0.4.6](https://github.com/status-im/nimbus-eth1/commit/ad21a1efb8e70c630638025ab8776a129f0f8a60) - 2027-01-02
 ## Q4 2026
 
 
